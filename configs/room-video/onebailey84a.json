@@ -1,0 +1,356 @@
+{
+  "home_path": "data/experiments/wo-34/onebailey84a/mesh-video-01/home.json",
+  "videos": [
+    {
+      "id": "primary",
+      "youtubeId": "j2iXHXIzFbQ",
+      "title": "원베일리84A · 기준 영상",
+      "sameUnit": true
+    },
+    {
+      "id": "secondary",
+      "youtubeId": "sCIYGN3TH7g",
+      "title": "원베일리84A · 다른 세대·좌우형 참고",
+      "sameUnit": false
+    }
+  ],
+  "segments": [
+    {
+      "room": "entry",
+      "video": "primary",
+      "startSeconds": 9,
+      "endSeconds": 13,
+      "basis": "원본 연락표와 경계 시점으로 방 확인. 다른 세대의 좌우 방향·옵션은 다를 수 있음.",
+      "method": "agent_visual_review",
+      "unit_scope": "primary-unit"
+    },
+    {
+      "room": "corridor",
+      "video": "primary",
+      "startSeconds": 14,
+      "endSeconds": 16,
+      "basis": "원본 연락표와 경계 시점으로 방 확인. 다른 세대의 좌우 방향·옵션은 다를 수 있음.",
+      "method": "agent_visual_review",
+      "unit_scope": "primary-unit"
+    },
+    {
+      "room": "corridor",
+      "video": "primary",
+      "startSeconds": 34,
+      "endSeconds": 37,
+      "basis": "원본 연락표와 경계 시점으로 방 확인. 다른 세대의 좌우 방향·옵션은 다를 수 있음.",
+      "method": "agent_visual_review",
+      "unit_scope": "primary-unit"
+    },
+    {
+      "room": "corridor",
+      "video": "primary",
+      "startSeconds": 64,
+      "endSeconds": 67,
+      "basis": "원본 연락표와 경계 시점으로 방 확인. 다른 세대의 좌우 방향·옵션은 다를 수 있음.",
+      "method": "agent_visual_review",
+      "unit_scope": "primary-unit"
+    },
+    {
+      "room": "bathroom1",
+      "video": "primary",
+      "startSeconds": 17,
+      "endSeconds": 22,
+      "basis": "원본 연락표와 경계 시점으로 방 확인. 다른 세대의 좌우 방향·옵션은 다를 수 있음.",
+      "method": "agent_visual_review",
+      "unit_scope": "primary-unit"
+    },
+    {
+      "room": "bedroom3",
+      "video": "primary",
+      "startSeconds": 23,
+      "endSeconds": 34,
+      "basis": "원본 연락표와 경계 시점으로 방 확인. 다른 세대의 좌우 방향·옵션은 다를 수 있음.",
+      "method": "agent_visual_review",
+      "unit_scope": "primary-unit"
+    },
+    {
+      "room": "bedroom2",
+      "video": "primary",
+      "startSeconds": 38,
+      "endSeconds": 49,
+      "basis": "원본 연락표와 경계 시점으로 방 확인. 다른 세대의 좌우 방향·옵션은 다를 수 있음.",
+      "method": "agent_visual_review",
+      "unit_scope": "primary-unit"
+    },
+    {
+      "room": "bedroom2",
+      "video": "primary",
+      "startSeconds": 60,
+      "endSeconds": 64,
+      "basis": "원본 연락표와 경계 시점으로 방 확인. 다른 세대의 좌우 방향·옵션은 다를 수 있음.",
+      "method": "agent_visual_review",
+      "unit_scope": "primary-unit"
+    },
+    {
+      "room": "living",
+      "video": "primary",
+      "startSeconds": 67,
+      "endSeconds": 82,
+      "basis": "원본 연락표와 경계 시점으로 방 확인. 다른 세대의 좌우 방향·옵션은 다를 수 있음.",
+      "method": "agent_visual_review",
+      "unit_scope": "primary-unit"
+    },
+    {
+      "room": "living",
+      "video": "primary",
+      "startSeconds": 160,
+      "endSeconds": 164,
+      "basis": "원본 연락표와 경계 시점으로 방 확인. 다른 세대의 좌우 방향·옵션은 다를 수 있음.",
+      "method": "agent_visual_review",
+      "unit_scope": "primary-unit"
+    },
+    {
+      "room": "kitchen",
+      "video": "primary",
+      "startSeconds": 83,
+      "endSeconds": 92,
+      "basis": "원본 연락표와 경계 시점으로 방 확인. 다른 세대의 좌우 방향·옵션은 다를 수 있음.",
+      "method": "agent_visual_review",
+      "unit_scope": "primary-unit"
+    },
+    {
+      "room": "kitchen",
+      "video": "primary",
+      "startSeconds": 97,
+      "endSeconds": 101,
+      "basis": "원본 연락표와 경계 시점으로 방 확인. 다른 세대의 좌우 방향·옵션은 다를 수 있음.",
+      "method": "agent_visual_review",
+      "unit_scope": "primary-unit"
+    },
+    {
+      "room": "utility",
+      "video": "primary",
+      "startSeconds": 92,
+      "endSeconds": 96,
+      "basis": "원본 연락표와 경계 시점으로 방 확인. 다른 세대의 좌우 방향·옵션은 다를 수 있음.",
+      "method": "agent_visual_review",
+      "unit_scope": "primary-unit"
+    },
+    {
+      "room": "master",
+      "video": "primary",
+      "startSeconds": 103,
+      "endSeconds": 109,
+      "basis": "원본 연락표와 경계 시점으로 방 확인. 다른 세대의 좌우 방향·옵션은 다를 수 있음.",
+      "method": "agent_visual_review",
+      "unit_scope": "primary-unit"
+    },
+    {
+      "room": "master",
+      "video": "primary",
+      "startSeconds": 114,
+      "endSeconds": 119,
+      "basis": "원본 연락표와 경계 시점으로 방 확인. 다른 세대의 좌우 방향·옵션은 다를 수 있음.",
+      "method": "agent_visual_review",
+      "unit_scope": "primary-unit"
+    },
+    {
+      "room": "balcony1",
+      "video": "primary",
+      "startSeconds": 109,
+      "endSeconds": 114,
+      "basis": "원본 연락표와 경계 시점으로 방 확인. 다른 세대의 좌우 방향·옵션은 다를 수 있음.",
+      "method": "agent_visual_review",
+      "unit_scope": "primary-unit"
+    },
+    {
+      "room": "dressing",
+      "video": "primary",
+      "startSeconds": 119,
+      "endSeconds": 132,
+      "basis": "원본 연락표와 경계 시점으로 방 확인. 다른 세대의 좌우 방향·옵션은 다를 수 있음.",
+      "method": "agent_visual_review",
+      "unit_scope": "primary-unit"
+    },
+    {
+      "room": "dressing",
+      "video": "primary",
+      "startSeconds": 142,
+      "endSeconds": 147,
+      "basis": "원본 연락표와 경계 시점으로 방 확인. 다른 세대의 좌우 방향·옵션은 다를 수 있음.",
+      "method": "agent_visual_review",
+      "unit_scope": "primary-unit"
+    },
+    {
+      "room": "ac",
+      "video": "primary",
+      "startSeconds": 133,
+      "endSeconds": 142,
+      "basis": "원본 연락표와 경계 시점으로 방 확인. 다른 세대의 좌우 방향·옵션은 다를 수 있음.",
+      "method": "agent_visual_review",
+      "unit_scope": "primary-unit"
+    },
+    {
+      "room": "bathroom2",
+      "video": "primary",
+      "startSeconds": 148,
+      "endSeconds": 157,
+      "basis": "원본 연락표와 경계 시점으로 방 확인. 다른 세대의 좌우 방향·옵션은 다를 수 있음.",
+      "method": "agent_visual_review",
+      "unit_scope": "primary-unit"
+    },
+    {
+      "room": "openbalcony",
+      "video": "primary",
+      "startSeconds": 49,
+      "endSeconds": 58,
+      "basis": "침실2문 밖 오픈 발코니. 실내SfM에서 제외한 실외 전경.",
+      "method": "agent_visual_review",
+      "unit_scope": "primary-unit"
+    },
+    {
+      "room": "entry",
+      "video": "secondary",
+      "startSeconds": 28,
+      "endSeconds": 32,
+      "basis": "원본 연락표와 경계 시점으로 방 확인. 다른 세대의 좌우 방향·옵션은 다를 수 있음.",
+      "method": "agent_visual_review",
+      "unit_scope": "different-unit-mirror-reference"
+    },
+    {
+      "room": "corridor",
+      "video": "secondary",
+      "startSeconds": 41,
+      "endSeconds": 43,
+      "basis": "원본 연락표와 경계 시점으로 방 확인. 다른 세대의 좌우 방향·옵션은 다를 수 있음.",
+      "method": "agent_visual_review",
+      "unit_scope": "different-unit-mirror-reference"
+    },
+    {
+      "room": "corridor",
+      "video": "secondary",
+      "startSeconds": 61,
+      "endSeconds": 66,
+      "basis": "원본 연락표와 경계 시점으로 방 확인. 다른 세대의 좌우 방향·옵션은 다를 수 있음.",
+      "method": "agent_visual_review",
+      "unit_scope": "different-unit-mirror-reference"
+    },
+    {
+      "room": "bathroom1",
+      "video": "secondary",
+      "startSeconds": 33,
+      "endSeconds": 40,
+      "basis": "원본 연락표와 경계 시점으로 방 확인. 다른 세대의 좌우 방향·옵션은 다를 수 있음.",
+      "method": "agent_visual_review",
+      "unit_scope": "different-unit-mirror-reference"
+    },
+    {
+      "room": "bedroom3",
+      "video": "secondary",
+      "startSeconds": 12,
+      "endSeconds": 27,
+      "basis": "원본 연락표와 경계 시점으로 방 확인. 다른 세대의 좌우 방향·옵션은 다를 수 있음.",
+      "method": "agent_visual_review",
+      "unit_scope": "different-unit-mirror-reference"
+    },
+    {
+      "room": "bedroom2",
+      "video": "secondary",
+      "startSeconds": 44,
+      "endSeconds": 48,
+      "basis": "원본 연락표와 경계 시점으로 방 확인. 다른 세대의 좌우 방향·옵션은 다를 수 있음.",
+      "method": "agent_visual_review",
+      "unit_scope": "different-unit-mirror-reference"
+    },
+    {
+      "room": "bedroom2",
+      "video": "secondary",
+      "startSeconds": 57,
+      "endSeconds": 61,
+      "basis": "원본 연락표와 경계 시점으로 방 확인. 다른 세대의 좌우 방향·옵션은 다를 수 있음.",
+      "method": "agent_visual_review",
+      "unit_scope": "different-unit-mirror-reference"
+    },
+    {
+      "room": "living",
+      "video": "secondary",
+      "startSeconds": 67,
+      "endSeconds": 80,
+      "basis": "원본 연락표와 경계 시점으로 방 확인. 다른 세대의 좌우 방향·옵션은 다를 수 있음.",
+      "method": "agent_visual_review",
+      "unit_scope": "different-unit-mirror-reference"
+    },
+    {
+      "room": "living",
+      "video": "secondary",
+      "startSeconds": 94,
+      "endSeconds": 98,
+      "basis": "원본 연락표와 경계 시점으로 방 확인. 다른 세대의 좌우 방향·옵션은 다를 수 있음.",
+      "method": "agent_visual_review",
+      "unit_scope": "different-unit-mirror-reference"
+    },
+    {
+      "room": "kitchen",
+      "video": "secondary",
+      "startSeconds": 99,
+      "endSeconds": 119,
+      "basis": "원본 연락표와 경계 시점으로 방 확인. 다른 세대의 좌우 방향·옵션은 다를 수 있음.",
+      "method": "agent_visual_review",
+      "unit_scope": "different-unit-mirror-reference"
+    },
+    {
+      "room": "utility",
+      "video": "secondary",
+      "startSeconds": 120,
+      "endSeconds": 123,
+      "basis": "원본 연락표와 경계 시점으로 방 확인. 다른 세대의 좌우 방향·옵션은 다를 수 있음.",
+      "method": "agent_visual_review",
+      "unit_scope": "different-unit-mirror-reference"
+    },
+    {
+      "room": "master",
+      "video": "secondary",
+      "startSeconds": 124,
+      "endSeconds": 140,
+      "basis": "원본 연락표와 경계 시점으로 방 확인. 다른 세대의 좌우 방향·옵션은 다를 수 있음.",
+      "method": "agent_visual_review",
+      "unit_scope": "different-unit-mirror-reference"
+    },
+    {
+      "room": "master",
+      "video": "secondary",
+      "startSeconds": 162,
+      "endSeconds": 166,
+      "basis": "원본 연락표와 경계 시점으로 방 확인. 다른 세대의 좌우 방향·옵션은 다를 수 있음.",
+      "method": "agent_visual_review",
+      "unit_scope": "different-unit-mirror-reference"
+    },
+    {
+      "room": "dressing",
+      "video": "secondary",
+      "startSeconds": 141,
+      "endSeconds": 152,
+      "basis": "원본 연락표와 경계 시점으로 방 확인. 다른 세대의 좌우 방향·옵션은 다를 수 있음.",
+      "method": "agent_visual_review",
+      "unit_scope": "different-unit-mirror-reference"
+    },
+    {
+      "room": "bathroom2",
+      "video": "secondary",
+      "startSeconds": 153,
+      "endSeconds": 161,
+      "basis": "원본 연락표와 경계 시점으로 방 확인. 다른 세대의 좌우 방향·옵션은 다를 수 있음.",
+      "method": "agent_visual_review",
+      "unit_scope": "different-unit-mirror-reference"
+    },
+    {
+      "room": "openbalcony",
+      "video": "secondary",
+      "startSeconds": 49,
+      "endSeconds": 56,
+      "basis": "침실2문 밖 오픈 발코니. 실내SfM에서 제외한 실외 전경.",
+      "method": "agent_visual_review",
+      "unit_scope": "different-unit-mirror-reference"
+    }
+  ],
+  "requires": [
+    "Build configs/homes/onebailey84a.json into mesh-03/home.json; copy to mesh-video-01/home.json before metadata attachment."
+  ],
+  "annotation_scope": "Room intervals reviewed in input stage02; metadata attachment is needed before validating video-sourced furnishings."
+}

@@ -1,0 +1,77 @@
+{
+  "homes": {
+    "onebailey84a-mesh-v1": {
+      "facades": {
+        "face-2": {
+          "status": "candidate",
+          "url": "/visual/outside/onebailey84a-south-layer-0-27b9e7de2ef4.webp",
+          "sha256": "27b9e7de2ef49af3175880bec5e81f82a0a85d47ae2fe9d72f03d26dc990605c",
+          "bytes": 232498,
+          "anchor": [
+            7.659115138750001,
+            9.918976545
+          ],
+          "rotationY": 3.141592653589793,
+          "windows": [
+            "living-plan-window",
+            "bedroom3-plan-window",
+            "balcony-plan-window",
+            "openbalcony-view"
+          ],
+          "phiBounds": [
+            -1.0640294942304849,
+            1.2379078586701262
+          ],
+          "verticalBounds": [
+            -1.1388218704094972,
+            0.434633997700899
+          ],
+          "radius": 55,
+          "source": "https://www.youtube.com/watch?v=j2iXHXIzFbQ",
+          "sameUnit": true,
+          "sourceSeconds": [
+            55.0,
+            56.0,
+            57.0
+          ],
+          "skyColor": "#d5dbea",
+          "groundColor": "#293d23",
+          "buildingColor": "#9ea5b0",
+          "angularSpanDegrees": 131.89129502472179,
+          "horizonStatus": "estimated from exterior vertical lines; independent calibration and floor height unmeasured",
+          "measuredLayout": false,
+          "supportedAngularSpan": true,
+          "promotion": {
+            "passed": true,
+            "reason": "WO-51 user blind review approved; WO-52 applies south facade only",
+            "work_order": "WO-52"
+          },
+          "layers": [
+            {
+              "url": "/visual/outside/onebailey84a-south-layer-0-27b9e7de2ef4.webp",
+              "sha256": "27b9e7de2ef49af3175880bec5e81f82a0a85d47ae2fe9d72f03d26dc990605c",
+              "bytes": 36290,
+              "radius": 110,
+              "colourFieldUrl": "/visual/outside/onebailey84a-face-2-colours-e559b136cec2.webp",
+              "colourFieldSha256": "e559b136cec2026638e180dbff5d96368f6afbfbbbe54335c204ff57a2225709"
+            },
+            {
+              "url": "/visual/outside/onebailey84a-south-layer-1-99fb9192fc5a.webp",
+              "sha256": "99fb9192fc5afa51b79821fdf64d92635605644c0dc2a14fcdf7bda3fc872e08",
+              "bytes": 127786,
+              "radius": 75
+            },
+            {
+              "url": "/visual/outside/onebailey84a-south-layer-2-52b567b7753b.webp",
+              "sha256": "52b567b7753bc9a457d56bf5b6d1fa7622024b2583600eb660dd64cb7cf067a5",
+              "bytes": 68422,
+              "radius": 55
+            }
+          ],
+          "metricDepthVerified": false,
+          "illustrativeBackdrop": "Retained approved 6x4 median-colour field behind observed layers; not recovered geometry"
+        }
+      }
+    }
+  }
+}

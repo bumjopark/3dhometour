@@ -1,0 +1,155 @@
+[
+  {
+    "asset": "marble_01",
+    "role": "color",
+    "source": "https://polyhaven.com/a/marble_01",
+    "license": "CC0-1.0",
+    "license_url": "https://polyhaven.com/license",
+    "original_path": "viewer/public/visual/materials/marble_01-color.webp",
+    "original_sha256": "234853009f2fd5df1f4e9d99ea8ca1a935e83c7560be7cf2772abad851386c27",
+    "path": "viewer/public/visual/materials/compact256/marble_01-color.webp",
+    "sha256": "7493545641913b3a521a266a09d37da4207ff9c922a28392afa5464ad0e5b108",
+    "pixels": [
+      256,
+      256
+    ],
+    "bytes": 4000,
+    "transform": "Lanczos downsample of retained CC0 source, WebP quality88; no AI or generated content"
+  },
+  {
+    "asset": "marble_01",
+    "role": "normal",
+    "source": "https://polyhaven.com/a/marble_01",
+    "license": "CC0-1.0",
+    "license_url": "https://polyhaven.com/license",
+    "original_path": "viewer/public/visual/materials/marble_01-normal.webp",
+    "original_sha256": "30f02c2a97fd004346966e83ab4e72128923fdadfc50200eb9dcba8a1f1df2e6",
+    "path": "viewer/public/visual/materials/compact256/marble_01-normal.webp",
+    "sha256": "6fe75f5ce5071768d3070397082b63094d7bd49cbc95acac2d626bd4e4381bec",
+    "pixels": [
+      256,
+      256
+    ],
+    "bytes": 572,
+    "transform": "Lanczos downsample of retained CC0 source, WebP quality88; no AI or generated content"
+  },
+  {
+    "asset": "marble_01",
+    "role": "roughness",
+    "source": "https://polyhaven.com/a/marble_01",
+    "license": "CC0-1.0",
+    "license_url": "https://polyhaven.com/license",
+    "original_path": "viewer/public/visual/materials/marble_01-roughness.webp",
+    "original_sha256": "2823066cd75783ed630cd62dbbe8b666ae8c15a7fef1cfee563acc70314c7c84",
+    "path": "viewer/public/visual/materials/compact256/marble_01-roughness.webp",
+    "sha256": "0fe1c4efc85cfa2bc76ebda59333b556d7aaa39f470545097d6c762c328fc74f",
+    "pixels": [
+      256,
+      256
+    ],
+    "bytes": 2884,
+    "transform": "Lanczos downsample of retained CC0 source, WebP quality88; no AI or generated content"
+  },
+  {
+    "asset": "white_plaster_02",
+    "role": "color",
+    "source": "https://polyhaven.com/a/white_plaster_02",
+    "license": "CC0-1.0",
+    "license_url": "https://polyhaven.com/license",
+    "original_path": "viewer/public/visual/materials/white_plaster_02-color.webp",
+    "original_sha256": "5c557beb5c229f559f84ddcc3ada61a6efbd26a824d63fee0d690c6d4a4cc796",
+    "path": "viewer/public/visual/materials/compact256/white_plaster_02-color.webp",
+    "sha256": "45d7dee865147671a001f80ecfd69933a98d4dd4b2eb2300185c5a90be28e3e6",
+    "pixels": [
+      256,
+      256
+    ],
+    "bytes": 8316,
+    "transform": "Lanczos downsample of retained CC0 source, WebP quality88; no AI or generated content"
+  },
+  {
+    "asset": "white_plaster_02",
+    "role": "normal",
+    "source": "https://polyhaven.com/a/white_plaster_02",
+    "license": "CC0-1.0",
+    "license_url": "https://polyhaven.com/license",
+    "original_path": "viewer/public/visual/materials/white_plaster_02-normal.webp",
+    "original_sha256": "c8bd5437a9cf56c69ed8f696a1f1ff1d4353657166c4efe61c81bd2e7e128d23",
+    "path": "viewer/public/visual/materials/compact256/white_plaster_02-normal.webp",
+    "sha256": "bef7556d3e548760ae1c41bdae4fb91675bb99435c98c93022a56aaa66723618",
+    "pixels": [
+      256,
+      256
+    ],
+    "bytes": 1540,
+    "transform": "Lanczos downsample of retained CC0 source, WebP quality88; no AI or generated content"
+  },
+  {
+    "asset": "white_plaster_02",
+    "role": "roughness",
+    "source": "https://polyhaven.com/a/white_plaster_02",
+    "license": "CC0-1.0",
+    "license_url": "https://polyhaven.com/license",
+    "original_path": "viewer/public/visual/materials/white_plaster_02-roughness.webp",
+    "original_sha256": "87b22f4952a28975e2510eedcd48b753d4d7bd612d16d3630e28b62e015a6d74",
+    "path": "viewer/public/visual/materials/compact256/white_plaster_02-roughness.webp",
+    "sha256": "c4d51c3c140ad05f00d1c25a6e7b6c1ce0a1a40c8b96b0d13b4d0f69b4e5bac0",
+    "pixels": [
+      256,
+      256
+    ],
+    "bytes": 1948,
+    "transform": "Lanczos downsample of retained CC0 source, WebP quality88; no AI or generated content"
+  },
+  {
+    "asset": "wood_floor",
+    "role": "color",
+    "source": "https://polyhaven.com/a/wood_floor",
+    "license": "CC0-1.0",
+    "license_url": "https://polyhaven.com/license",
+    "original_path": "viewer/public/visual/materials/wood_floor-color.webp",
+    "original_sha256": "52abfe51411d76e2700066c82ef29bc759a201ba49c4c3d3ca52c89a75cdcb05",
+    "path": "viewer/public/visual/materials/compact256/wood_floor-color.webp",
+    "sha256": "3e04af651f30c3f244212198eea1b1d2551ae5b966e9b401d75f2961f4d45cae",
+    "pixels": [
+      256,
+      256
+    ],
+    "bytes": 6622,
+    "transform": "Lanczos downsample of retained CC0 source, WebP quality88; no AI or generated content"
+  },
+  {
+    "asset": "wood_floor",
+    "role": "normal",
+    "source": "https://polyhaven.com/a/wood_floor",
+    "license": "CC0-1.0",
+    "license_url": "https://polyhaven.com/license",
+    "original_path": "viewer/public/visual/materials/wood_floor-normal.webp",
+    "original_sha256": "a43d2298cecbb236ee2980e53d6894787854204fec558023a09101cf05892400",
+    "path": "viewer/public/visual/materials/compact256/wood_floor-normal.webp",
+    "sha256": "6f14cd63bced74366f0dba8f931edf33fcc4ddfd1b2a8f706c1f00056f59d7e8",
+    "pixels": [
+      256,
+      256
+    ],
+    "bytes": 332,
+    "transform": "Lanczos downsample of retained CC0 source, WebP quality88; no AI or generated content"
+  },
+  {
+    "asset": "wood_floor",
+    "role": "roughness",
+    "source": "https://polyhaven.com/a/wood_floor",
+    "license": "CC0-1.0",
+    "license_url": "https://polyhaven.com/license",
+    "original_path": "viewer/public/visual/materials/wood_floor-roughness.webp",
+    "original_sha256": "5cac227b0a97836eb673c852f24a00c5bacefbbf4c44a4428288be92dca4a6bc",
+    "path": "viewer/public/visual/materials/compact256/wood_floor-roughness.webp",
+    "sha256": "362a0570f89d6beb796aae43da4dfe8c092f1fa96d8bae4e621dc7beec9107e8",
+    "pixels": [
+      256,
+      256
+    ],
+    "bytes": 2726,
+    "transform": "Lanczos downsample of retained CC0 source, WebP quality88; no AI or generated content"
+  }
+]

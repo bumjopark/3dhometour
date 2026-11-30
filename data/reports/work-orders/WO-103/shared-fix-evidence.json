@@ -1,0 +1,2208 @@
+{
+  "rows": [
+    {
+      "id": "cheongjuhighvill84a",
+      "source": "data/experiments/wo-102/rebuild-01/cheongjuhighvill84a/plan-evidence/independent-inventory/inventory.json",
+      "sha256": "fada99537d4771021f1e62f9487c0b5df1bb46d91300bcf6d9d7e32ea510b550",
+      "before": {
+        "status": "needs_review",
+        "labels": [
+          {
+            "text": "멀티룸",
+            "confidence": 0.95,
+            "position": [
+              359.72,
+              1423.78
+            ],
+            "tile": "0",
+            "model_record": "data/experiments/wo-102/rebuild-01/cheongjuhighvill84a/plan-evidence/independent-inventory/qwen-000/review.json",
+            "status": "room",
+            "kind": "alpha",
+            "canonical": "멀티룸",
+            "number": null,
+            "source_text": "멀티룸"
+          },
+          {
+            "text": "주방/식당",
+            "confidence": 0.95,
+            "position": [
+              824.12,
+              1423.78
+            ],
+            "tile": "0",
+            "model_record": "data/experiments/wo-102/rebuild-01/cheongjuhighvill84a/plan-evidence/independent-inventory/qwen-000/review.json",
+            "status": "room",
+            "kind": "kitchen",
+            "canonical": "주방식당",
+            "number": null,
+            "source_text": "주방/식당"
+          },
+          {
+            "text": "부부욕실",
+            "confidence": 0.95,
+            "position": [
+              308.12,
+              1704.58
+            ],
+            "tile": "0",
+            "model_record": "data/experiments/wo-102/rebuild-01/cheongjuhighvill84a/plan-evidence/independent-inventory/qwen-000/review.json",
+            "status": "room",
+            "kind": "bath",
+            "canonical": "부부욕실",
+            "number": null,
+            "source_text": "부부욕실"
+          },
+          {
+            "text": "실외기실",
+            "confidence": 0.95,
+            "position": [
+              1166.16,
+              1192.12
+            ],
+            "tile": "1",
+            "model_record": "data/experiments/wo-102/rebuild-01/cheongjuhighvill84a/plan-evidence/independent-inventory/qwen-000/review.json",
+            "status": "room",
+            "kind": "utility",
+            "canonical": "실외기실",
+            "number": null,
+            "source_text": "실외기실"
+          },
+          {
+            "text": "다용도실",
+            "confidence": 0.95,
+            "position": [
+              1197.12,
+              1374.64
+            ],
+            "tile": "1",
+            "model_record": "data/experiments/wo-102/rebuild-01/cheongjuhighvill84a/plan-evidence/independent-inventory/qwen-000/review.json",
+            "status": "room",
+            "kind": "utility",
+            "canonical": "다용도실",
+            "number": null,
+            "source_text": "다용도실"
+          },
+          {
+            "text": "현관",
+            "confidence": 0.95,
+            "position": [
+              1455.12,
+              1486.96
+            ],
+            "tile": "1",
+            "model_record": "data/experiments/wo-102/rebuild-01/cheongjuhighvill84a/plan-evidence/independent-inventory/qwen-000/review.json",
+            "status": "room",
+            "kind": "entry",
+            "canonical": "현관",
+            "number": null,
+            "source_text": "현관"
+          },
+          {
+            "text": "팬트리",
+            "confidence": 0.95,
+            "position": [
+              1207.44,
+              1606.3
+            ],
+            "tile": "1",
+            "model_record": "data/experiments/wo-102/rebuild-01/cheongjuhighvill84a/plan-evidence/independent-inventory/qwen-000/review.json",
+            "status": "room",
+            "kind": "utility",
+            "canonical": "팬트리",
+            "number": null,
+            "source_text": "팬트리"
+          },
+          {
+            "text": "공용욕실",
+            "confidence": 0.95,
+            "position": [
+              1671.8400000000001,
+              1753.72
+            ],
+            "tile": "1",
+            "model_record": "data/experiments/wo-102/rebuild-01/cheongjuhighvill84a/plan-evidence/independent-inventory/qwen-000/review.json",
+            "status": "room",
+            "kind": "bath",
+            "canonical": "공용욕실",
+            "number": null,
+            "source_text": "공용욕실"
+          },
+          {
+            "text": "안방",
+            "confidence": 0.95,
+            "position": [
+              390.67999999999995,
+              2056.36
+            ],
+            "tile": "2",
+            "model_record": "data/experiments/wo-102/rebuild-01/cheongjuhighvill84a/plan-evidence/independent-inventory/qwen-000/review.json",
+            "status": "room",
+            "kind": "bedroom",
+            "canonical": "안방",
+            "number": null,
+            "source_text": "안방"
+          },
+          {
+            "text": "거실",
+            "confidence": 0.95,
+            "position": [
+              844.7600000000001,
+              2007.22
+            ],
+            "tile": "2",
+            "model_record": "data/experiments/wo-102/rebuild-01/cheongjuhighvill84a/plan-evidence/independent-inventory/qwen-000/review.json",
+            "status": "room",
+            "kind": "living",
+            "canonical": "거실",
+            "number": null,
+            "source_text": "거실"
+          },
+          {
+            "text": "침실1",
+            "confidence": 0.95,
+            "position": [
+              1269.36,
+              2098.48
+            ],
+            "tile": "3",
+            "model_record": "data/experiments/wo-102/rebuild-01/cheongjuhighvill84a/plan-evidence/independent-inventory/qwen-000/review.json",
+            "status": "room",
+            "kind": "bedroom",
+            "canonical": "침실1",
+            "number": "1",
+            "source_text": "침실1"
+          },
+          {
+            "text": "침실2",
+            "confidence": 0.95,
+            "position": [
+              1651.1999999999998,
+              2098.48
+            ],
+            "tile": "3",
+            "model_record": "data/experiments/wo-102/rebuild-01/cheongjuhighvill84a/plan-evidence/independent-inventory/qwen-000/review.json",
+            "status": "room",
+            "kind": "bedroom",
+            "canonical": "침실2",
+            "number": "2",
+            "source_text": "침실2"
+          }
+        ],
+        "needs_review": [
+          {
+            "text": "1",
+            "confidence": 0.9,
+            "position": [
+              1351.92,
+              1704.58
+            ],
+            "tile": "1",
+            "model_record": "data/experiments/wo-102/rebuild-01/cheongjuhighvill84a/plan-evidence/independent-inventory/qwen-000/review.json",
+            "status": "needs_review",
+            "kind": null,
+            "canonical": null,
+            "source_text": "1",
+            "nonroom_terms": []
+          },
+          {
+            "text": "2",
+            "confidence": 0.9,
+            "position": [
+              1517.04,
+              1655.44
+            ],
+            "tile": "1",
+            "model_record": "data/experiments/wo-102/rebuild-01/cheongjuhighvill84a/plan-evidence/independent-inventory/qwen-000/review.json",
+            "status": "needs_review",
+            "kind": null,
+            "canonical": null,
+            "source_text": "2",
+            "nonroom_terms": []
+          },
+          {
+            "text": "1",
+            "confidence": 0.9,
+            "position": [
+              1351.92,
+              1691.32
+            ],
+            "tile": "3",
+            "model_record": "data/experiments/wo-102/rebuild-01/cheongjuhighvill84a/plan-evidence/independent-inventory/qwen-000/review.json",
+            "status": "needs_review",
+            "kind": null,
+            "canonical": null,
+            "source_text": "1",
+            "nonroom_terms": []
+          },
+          {
+            "text": "2",
+            "confidence": 0.9,
+            "position": [
+              1517.04,
+              1649.2
+            ],
+            "tile": "3",
+            "model_record": "data/experiments/wo-102/rebuild-01/cheongjuhighvill84a/plan-evidence/independent-inventory/qwen-000/review.json",
+            "status": "needs_review",
+            "kind": null,
+            "canonical": null,
+            "source_text": "2",
+            "nonroom_terms": []
+          },
+          {
+            "text": "3",
+            "confidence": 0.9,
+            "position": [
+              1310.6399999999999,
+              1866.82
+            ],
+            "tile": "3",
+            "model_record": "data/experiments/wo-102/rebuild-01/cheongjuhighvill84a/plan-evidence/independent-inventory/qwen-000/review.json",
+            "status": "needs_review",
+            "kind": null,
+            "canonical": null,
+            "source_text": "3",
+            "nonroom_terms": []
+          },
+          {
+            "text": "4",
+            "confidence": 0.9,
+            "position": [
+              1671.8400000000001,
+              1866.82
+            ],
+            "tile": "3",
+            "model_record": "data/experiments/wo-102/rebuild-01/cheongjuhighvill84a/plan-evidence/independent-inventory/qwen-000/review.json",
+            "status": "needs_review",
+            "kind": null,
+            "canonical": null,
+            "source_text": "4",
+            "nonroom_terms": []
+          }
+        ],
+        "covered_partial_reads": [
+          {
+            "fragment": {
+              "text": "실외",
+              "confidence": 0.9,
+              "position": [
+                1133.7199999999998,
+                1206.16
+              ],
+              "tile": "0",
+              "model_record": "data/experiments/wo-102/rebuild-01/cheongjuhighvill84a/plan-evidence/independent-inventory/qwen-000/review.json",
+              "status": "needs_review",
+              "kind": null,
+              "canonical": null,
+              "source_text": "실외",
+              "nonroom_terms": []
+            },
+            "complete_neighbor_read": {
+              "text": "실외기실",
+              "confidence": 0.95,
+              "position": [
+                1166.16,
+                1192.12
+              ],
+              "tile": "1",
+              "model_record": "data/experiments/wo-102/rebuild-01/cheongjuhighvill84a/plan-evidence/independent-inventory/qwen-000/review.json",
+              "status": "room",
+              "kind": "utility",
+              "canonical": "실외기실",
+              "number": null,
+              "source_text": "실외기실"
+            },
+            "reason": "Same printed label clipped by tile edge; complete independent neighbor retained"
+          },
+          {
+            "fragment": {
+              "text": "다용",
+              "confidence": 0.9,
+              "position": [
+                1133.7199999999998,
+                1374.64
+              ],
+              "tile": "0",
+              "model_record": "data/experiments/wo-102/rebuild-01/cheongjuhighvill84a/plan-evidence/independent-inventory/qwen-000/review.json",
+              "status": "needs_review",
+              "kind": null,
+              "canonical": null,
+              "source_text": "다용",
+              "nonroom_terms": []
+            },
+            "complete_neighbor_read": {
+              "text": "다용도실",
+              "confidence": 0.95,
+              "position": [
+                1197.12,
+                1374.64
+              ],
+              "tile": "1",
+              "model_record": "data/experiments/wo-102/rebuild-01/cheongjuhighvill84a/plan-evidence/independent-inventory/qwen-000/review.json",
+              "status": "room",
+              "kind": "utility",
+              "canonical": "다용도실",
+              "number": null,
+              "source_text": "다용도실"
+            },
+            "reason": "Same printed label clipped by tile edge; complete independent neighbor retained"
+          }
+        ]
+      },
+      "after": {
+        "labels": [
+          {
+            "text": "멀티룸",
+            "confidence": 0.95,
+            "position": [
+              359.72,
+              1423.78
+            ],
+            "tile": "0",
+            "model_record": "data/experiments/wo-102/rebuild-01/cheongjuhighvill84a/plan-evidence/independent-inventory/qwen-000/review.json",
+            "status": "room",
+            "kind": "alpha",
+            "canonical": "멀티룸",
+            "number": null,
+            "source_text": "멀티룸"
+          },
+          {
+            "text": "주방/식당",
+            "confidence": 0.95,
+            "position": [
+              824.12,
+              1423.78
+            ],
+            "tile": "0",
+            "model_record": "data/experiments/wo-102/rebuild-01/cheongjuhighvill84a/plan-evidence/independent-inventory/qwen-000/review.json",
+            "status": "room",
+            "kind": "kitchen",
+            "canonical": "주방식당",
+            "number": null,
+            "source_text": "주방/식당"
+          },
+          {
+            "text": "부부욕실",
+            "confidence": 0.95,
+            "position": [
+              308.12,
+              1704.58
+            ],
+            "tile": "0",
+            "model_record": "data/experiments/wo-102/rebuild-01/cheongjuhighvill84a/plan-evidence/independent-inventory/qwen-000/review.json",
+            "status": "room",
+            "kind": "bath",
+            "canonical": "부부욕실",
+            "number": null,
+            "source_text": "부부욕실"
+          },
+          {
+            "text": "실외기실",
+            "confidence": 0.95,
+            "position": [
+              1166.16,
+              1192.12
+            ],
+            "tile": "1",
+            "model_record": "data/experiments/wo-102/rebuild-01/cheongjuhighvill84a/plan-evidence/independent-inventory/qwen-000/review.json",
+            "status": "room",
+            "kind": "utility",
+            "canonical": "실외기실",
+            "number": null,
+            "source_text": "실외기실"
+          },
+          {
+            "text": "다용도실",
+            "confidence": 0.95,
+            "position": [
+              1197.12,
+              1374.64
+            ],
+            "tile": "1",
+            "model_record": "data/experiments/wo-102/rebuild-01/cheongjuhighvill84a/plan-evidence/independent-inventory/qwen-000/review.json",
+            "status": "room",
+            "kind": "utility",
+            "canonical": "다용도실",
+            "number": null,
+            "source_text": "다용도실"
+          },
+          {
+            "text": "현관",
+            "confidence": 0.95,
+            "position": [
+              1455.12,
+              1486.96
+            ],
+            "tile": "1",
+            "model_record": "data/experiments/wo-102/rebuild-01/cheongjuhighvill84a/plan-evidence/independent-inventory/qwen-000/review.json",
+            "status": "room",
+            "kind": "entry",
+            "canonical": "현관",
+            "number": null,
+            "source_text": "현관"
+          },
+          {
+            "text": "팬트리",
+            "confidence": 0.95,
+            "position": [
+              1207.44,
+              1606.3
+            ],
+            "tile": "1",
+            "model_record": "data/experiments/wo-102/rebuild-01/cheongjuhighvill84a/plan-evidence/independent-inventory/qwen-000/review.json",
+            "status": "room",
+            "kind": "utility",
+            "canonical": "팬트리",
+            "number": null,
+            "source_text": "팬트리"
+          },
+          {
+            "text": "공용욕실",
+            "confidence": 0.95,
+            "position": [
+              1671.8400000000001,
+              1753.72
+            ],
+            "tile": "1",
+            "model_record": "data/experiments/wo-102/rebuild-01/cheongjuhighvill84a/plan-evidence/independent-inventory/qwen-000/review.json",
+            "status": "room",
+            "kind": "bath",
+            "canonical": "공용욕실",
+            "number": null,
+            "source_text": "공용욕실"
+          },
+          {
+            "text": "안방",
+            "confidence": 0.95,
+            "position": [
+              390.67999999999995,
+              2056.36
+            ],
+            "tile": "2",
+            "model_record": "data/experiments/wo-102/rebuild-01/cheongjuhighvill84a/plan-evidence/independent-inventory/qwen-000/review.json",
+            "status": "room",
+            "kind": "bedroom",
+            "canonical": "안방",
+            "number": null,
+            "source_text": "안방"
+          },
+          {
+            "text": "거실",
+            "confidence": 0.95,
+            "position": [
+              844.7600000000001,
+              2007.22
+            ],
+            "tile": "2",
+            "model_record": "data/experiments/wo-102/rebuild-01/cheongjuhighvill84a/plan-evidence/independent-inventory/qwen-000/review.json",
+            "status": "room",
+            "kind": "living",
+            "canonical": "거실",
+            "number": null,
+            "source_text": "거실"
+          },
+          {
+            "text": "침실1",
+            "confidence": 0.95,
+            "position": [
+              1269.36,
+              2098.48
+            ],
+            "tile": "3",
+            "model_record": "data/experiments/wo-102/rebuild-01/cheongjuhighvill84a/plan-evidence/independent-inventory/qwen-000/review.json",
+            "status": "room",
+            "kind": "bedroom",
+            "canonical": "침실1",
+            "number": "1",
+            "source_text": "침실1"
+          },
+          {
+            "text": "침실2",
+            "confidence": 0.95,
+            "position": [
+              1651.1999999999998,
+              2098.48
+            ],
+            "tile": "3",
+            "model_record": "data/experiments/wo-102/rebuild-01/cheongjuhighvill84a/plan-evidence/independent-inventory/qwen-000/review.json",
+            "status": "room",
+            "kind": "bedroom",
+            "canonical": "침실2",
+            "number": "2",
+            "source_text": "침실2"
+          }
+        ],
+        "excluded_nonrooms": [
+          {
+            "text": "1",
+            "confidence": 0.9,
+            "position": [
+              1351.92,
+              1704.58
+            ],
+            "tile": "1",
+            "model_record": "data/experiments/wo-102/rebuild-01/cheongjuhighvill84a/plan-evidence/independent-inventory/qwen-000/review.json",
+            "status": "nonroom",
+            "kind": null,
+            "canonical": null,
+            "source_text": "1",
+            "nonroom_terms": [],
+            "nonroom_pattern": "standalone-option-number-or-punctuation"
+          },
+          {
+            "text": "2",
+            "confidence": 0.9,
+            "position": [
+              1517.04,
+              1655.44
+            ],
+            "tile": "1",
+            "model_record": "data/experiments/wo-102/rebuild-01/cheongjuhighvill84a/plan-evidence/independent-inventory/qwen-000/review.json",
+            "status": "nonroom",
+            "kind": null,
+            "canonical": null,
+            "source_text": "2",
+            "nonroom_terms": [],
+            "nonroom_pattern": "standalone-option-number-or-punctuation"
+          },
+          {
+            "text": "1",
+            "confidence": 0.9,
+            "position": [
+              1351.92,
+              1691.32
+            ],
+            "tile": "3",
+            "model_record": "data/experiments/wo-102/rebuild-01/cheongjuhighvill84a/plan-evidence/independent-inventory/qwen-000/review.json",
+            "status": "nonroom",
+            "kind": null,
+            "canonical": null,
+            "source_text": "1",
+            "nonroom_terms": [],
+            "nonroom_pattern": "standalone-option-number-or-punctuation"
+          },
+          {
+            "text": "2",
+            "confidence": 0.9,
+            "position": [
+              1517.04,
+              1649.2
+            ],
+            "tile": "3",
+            "model_record": "data/experiments/wo-102/rebuild-01/cheongjuhighvill84a/plan-evidence/independent-inventory/qwen-000/review.json",
+            "status": "nonroom",
+            "kind": null,
+            "canonical": null,
+            "source_text": "2",
+            "nonroom_terms": [],
+            "nonroom_pattern": "standalone-option-number-or-punctuation"
+          },
+          {
+            "text": "3",
+            "confidence": 0.9,
+            "position": [
+              1310.6399999999999,
+              1866.82
+            ],
+            "tile": "3",
+            "model_record": "data/experiments/wo-102/rebuild-01/cheongjuhighvill84a/plan-evidence/independent-inventory/qwen-000/review.json",
+            "status": "nonroom",
+            "kind": null,
+            "canonical": null,
+            "source_text": "3",
+            "nonroom_terms": [],
+            "nonroom_pattern": "standalone-option-number-or-punctuation"
+          },
+          {
+            "text": "4",
+            "confidence": 0.9,
+            "position": [
+              1671.8400000000001,
+              1866.82
+            ],
+            "tile": "3",
+            "model_record": "data/experiments/wo-102/rebuild-01/cheongjuhighvill84a/plan-evidence/independent-inventory/qwen-000/review.json",
+            "status": "nonroom",
+            "kind": null,
+            "canonical": null,
+            "source_text": "4",
+            "nonroom_terms": [],
+            "nonroom_pattern": "standalone-option-number-or-punctuation"
+          }
+        ],
+        "needs_review": [],
+        "duplicate_reads": [
+          {
+            "kept": {
+              "text": "주방/식당",
+              "confidence": 0.95,
+              "position": [
+                824.12,
+                1423.78
+              ],
+              "tile": "0",
+              "model_record": "data/experiments/wo-102/rebuild-01/cheongjuhighvill84a/plan-evidence/independent-inventory/qwen-000/review.json",
+              "status": "room",
+              "kind": "kitchen",
+              "canonical": "주방식당",
+              "number": null,
+              "source_text": "주방/식당"
+            },
+            "duplicate": {
+              "text": "주방/식당",
+              "confidence": 0.9,
+              "position": [
+                815.28,
+                1416.76
+              ],
+              "tile": "1",
+              "model_record": "data/experiments/wo-102/rebuild-01/cheongjuhighvill84a/plan-evidence/independent-inventory/qwen-000/review.json",
+              "status": "room",
+              "kind": "kitchen",
+              "canonical": "주방식당",
+              "number": null,
+              "source_text": "주방/식당"
+            }
+          },
+          {
+            "kept": {
+              "text": "부부욕실",
+              "confidence": 0.95,
+              "position": [
+                308.12,
+                1704.58
+              ],
+              "tile": "0",
+              "model_record": "data/experiments/wo-102/rebuild-01/cheongjuhighvill84a/plan-evidence/independent-inventory/qwen-000/review.json",
+              "status": "room",
+              "kind": "bath",
+              "canonical": "부부욕실",
+              "number": null,
+              "source_text": "부부욕실"
+            },
+            "duplicate": {
+              "text": "부부욕실",
+              "confidence": 0.95,
+              "position": [
+                308.12,
+                1670.26
+              ],
+              "tile": "2",
+              "model_record": "data/experiments/wo-102/rebuild-01/cheongjuhighvill84a/plan-evidence/independent-inventory/qwen-000/review.json",
+              "status": "room",
+              "kind": "bath",
+              "canonical": "부부욕실",
+              "number": null,
+              "source_text": "부부욕실"
+            }
+          },
+          {
+            "kept": {
+              "text": "팬트리",
+              "confidence": 0.95,
+              "position": [
+                1207.44,
+                1606.3
+              ],
+              "tile": "1",
+              "model_record": "data/experiments/wo-102/rebuild-01/cheongjuhighvill84a/plan-evidence/independent-inventory/qwen-000/review.json",
+              "status": "room",
+              "kind": "utility",
+              "canonical": "팬트리",
+              "number": null,
+              "source_text": "팬트리"
+            },
+            "duplicate": {
+              "text": "팬트리",
+              "confidence": 0.95,
+              "position": [
+                1207.44,
+                1614.1
+              ],
+              "tile": "3",
+              "model_record": "data/experiments/wo-102/rebuild-01/cheongjuhighvill84a/plan-evidence/independent-inventory/qwen-000/review.json",
+              "status": "room",
+              "kind": "utility",
+              "canonical": "팬트리",
+              "number": null,
+              "source_text": "팬트리"
+            }
+          },
+          {
+            "kept": {
+              "text": "공용욕실",
+              "confidence": 0.95,
+              "position": [
+                1671.8400000000001,
+                1753.72
+              ],
+              "tile": "1",
+              "model_record": "data/experiments/wo-102/rebuild-01/cheongjuhighvill84a/plan-evidence/independent-inventory/qwen-000/review.json",
+              "status": "room",
+              "kind": "bath",
+              "canonical": "공용욕실",
+              "number": null,
+              "source_text": "공용욕실"
+            },
+            "duplicate": {
+              "text": "공용욕실",
+              "confidence": 0.95,
+              "position": [
+                1671.8400000000001,
+                1726.42
+              ],
+              "tile": "3",
+              "model_record": "data/experiments/wo-102/rebuild-01/cheongjuhighvill84a/plan-evidence/independent-inventory/qwen-000/review.json",
+              "status": "room",
+              "kind": "bath",
+              "canonical": "공용욕실",
+              "number": null,
+              "source_text": "공용욕실"
+            }
+          },
+          {
+            "kept": {
+              "text": "거실",
+              "confidence": 0.95,
+              "position": [
+                844.7600000000001,
+                2007.22
+              ],
+              "tile": "2",
+              "model_record": "data/experiments/wo-102/rebuild-01/cheongjuhighvill84a/plan-evidence/independent-inventory/qwen-000/review.json",
+              "status": "room",
+              "kind": "living",
+              "canonical": "거실",
+              "number": null,
+              "source_text": "거실"
+            },
+            "duplicate": {
+              "text": "거실",
+              "confidence": 0.95,
+              "position": [
+                815.28,
+                2007.22
+              ],
+              "tile": "3",
+              "model_record": "data/experiments/wo-102/rebuild-01/cheongjuhighvill84a/plan-evidence/independent-inventory/qwen-000/review.json",
+              "status": "room",
+              "kind": "living",
+              "canonical": "거실",
+              "number": null,
+              "source_text": "거실"
+            }
+          }
+        ],
+        "covered_partial_reads": [
+          {
+            "fragment": {
+              "text": "실외",
+              "confidence": 0.9,
+              "position": [
+                1133.7199999999998,
+                1206.16
+              ],
+              "tile": "0",
+              "model_record": "data/experiments/wo-102/rebuild-01/cheongjuhighvill84a/plan-evidence/independent-inventory/qwen-000/review.json",
+              "status": "needs_review",
+              "kind": null,
+              "canonical": null,
+              "source_text": "실외",
+              "nonroom_terms": []
+            },
+            "complete_neighbor_read": {
+              "text": "실외기실",
+              "confidence": 0.95,
+              "position": [
+                1166.16,
+                1192.12
+              ],
+              "tile": "1",
+              "model_record": "data/experiments/wo-102/rebuild-01/cheongjuhighvill84a/plan-evidence/independent-inventory/qwen-000/review.json",
+              "status": "room",
+              "kind": "utility",
+              "canonical": "실외기실",
+              "number": null,
+              "source_text": "실외기실"
+            },
+            "reason": "Same printed label clipped by tile edge; complete independent neighbor retained"
+          },
+          {
+            "fragment": {
+              "text": "다용",
+              "confidence": 0.9,
+              "position": [
+                1133.7199999999998,
+                1374.64
+              ],
+              "tile": "0",
+              "model_record": "data/experiments/wo-102/rebuild-01/cheongjuhighvill84a/plan-evidence/independent-inventory/qwen-000/review.json",
+              "status": "needs_review",
+              "kind": null,
+              "canonical": null,
+              "source_text": "다용",
+              "nonroom_terms": []
+            },
+            "complete_neighbor_read": {
+              "text": "다용도실",
+              "confidence": 0.95,
+              "position": [
+                1197.12,
+                1374.64
+              ],
+              "tile": "1",
+              "model_record": "data/experiments/wo-102/rebuild-01/cheongjuhighvill84a/plan-evidence/independent-inventory/qwen-000/review.json",
+              "status": "room",
+              "kind": "utility",
+              "canonical": "다용도실",
+              "number": null,
+              "source_text": "다용도실"
+            },
+            "reason": "Same printed label clipped by tile edge; complete independent neighbor retained"
+          }
+        ],
+        "invalid_reads": [],
+        "tile_failures": [],
+        "covered_low_confidence_reads": [],
+        "status": "complete",
+        "empty_response": false
+      }
+    },
+    {
+      "id": "gwangjuforest84b",
+      "source": "data/experiments/wo-98/fresh-01/gwangjuforest84b/plan-evidence/independent-inventory/inventory.json",
+      "sha256": "625ec670af2d11bc3482c777dbbae4f279f804e5f55dbba523e80a5f4686f33f",
+      "before": {
+        "status": "complete",
+        "labels": [
+          {
+            "text": "드레스룸",
+            "confidence": 0.95,
+            "position": [
+              600.4,
+              164.0
+            ],
+            "tile": "0",
+            "model_record": "data/experiments/wo-98/fresh-01/gwangjuforest84b/plan-evidence/independent-inventory/qwen-000/review.json",
+            "status": "room",
+            "kind": "dress",
+            "canonical": "드레스룸",
+            "number": null,
+            "source_text": "드레스룸"
+          },
+          {
+            "text": "욕실2",
+            "confidence": 0.95,
+            "position": [
+              621.7,
+              215.45
+            ],
+            "tile": "0",
+            "model_record": "data/experiments/wo-98/fresh-01/gwangjuforest84b/plan-evidence/independent-inventory/qwen-000/review.json",
+            "status": "room",
+            "kind": "bath",
+            "canonical": "욕실2",
+            "number": "2",
+            "source_text": "욕실2"
+          },
+          {
+            "text": "현관",
+            "confidence": 0.95,
+            "position": [
+              529.4,
+              227.7
+            ],
+            "tile": "0",
+            "model_record": "data/experiments/wo-98/fresh-01/gwangjuforest84b/plan-evidence/independent-inventory/qwen-000/review.json",
+            "status": "room",
+            "kind": "entry",
+            "canonical": "현관",
+            "number": null,
+            "source_text": "현관"
+          },
+          {
+            "text": "욕실1",
+            "confidence": 0.95,
+            "position": [
+              348.35,
+              288.95
+            ],
+            "tile": "0",
+            "model_record": "data/experiments/wo-98/fresh-01/gwangjuforest84b/plan-evidence/independent-inventory/qwen-000/review.json",
+            "status": "room",
+            "kind": "bath",
+            "canonical": "욕실1",
+            "number": "1",
+            "source_text": "욕실1"
+          },
+          {
+            "text": "케어룸",
+            "confidence": 0.95,
+            "position": [
+              401.6,
+              288.95
+            ],
+            "tile": "0",
+            "model_record": "data/experiments/wo-98/fresh-01/gwangjuforest84b/plan-evidence/independent-inventory/qwen-000/review.json",
+            "status": "room",
+            "kind": "utility",
+            "canonical": "케어룸",
+            "number": null,
+            "source_text": "케어룸"
+          },
+          {
+            "text": "안방",
+            "confidence": 0.95,
+            "position": [
+              721.55,
+              198.3
+            ],
+            "tile": "1",
+            "model_record": "data/experiments/wo-98/fresh-01/gwangjuforest84b/plan-evidence/independent-inventory/qwen-000/review.json",
+            "status": "room",
+            "kind": "bedroom",
+            "canonical": "안방",
+            "number": null,
+            "source_text": "안방"
+          },
+          {
+            "text": "발코니1",
+            "confidence": 0.95,
+            "position": [
+              828.05,
+              230.14999999999998
+            ],
+            "tile": "1",
+            "model_record": "data/experiments/wo-98/fresh-01/gwangjuforest84b/plan-evidence/independent-inventory/qwen-000/review.json",
+            "status": "room",
+            "kind": "balcony",
+            "canonical": "발코니1",
+            "number": "1",
+            "source_text": "발코니1"
+          },
+          {
+            "text": "거실",
+            "confidence": 0.95,
+            "position": [
+              760.6,
+              350.2
+            ],
+            "tile": "1",
+            "model_record": "data/experiments/wo-98/fresh-01/gwangjuforest84b/plan-evidence/independent-inventory/qwen-000/review.json",
+            "status": "room",
+            "kind": "living",
+            "canonical": "거실",
+            "number": null,
+            "source_text": "거실"
+          },
+          {
+            "text": "알파룸",
+            "confidence": 0.95,
+            "position": [
+              319.95,
+              388.95
+            ],
+            "tile": "2",
+            "model_record": "data/experiments/wo-98/fresh-01/gwangjuforest84b/plan-evidence/independent-inventory/qwen-000/review.json",
+            "status": "room",
+            "kind": "alpha",
+            "canonical": "알파룸",
+            "number": null,
+            "source_text": "알파룸"
+          },
+          {
+            "text": "침실2",
+            "confidence": 0.95,
+            "position": [
+              408.7,
+              388.95
+            ],
+            "tile": "2",
+            "model_record": "data/experiments/wo-98/fresh-01/gwangjuforest84b/plan-evidence/independent-inventory/qwen-000/review.json",
+            "status": "room",
+            "kind": "bedroom",
+            "canonical": "침실2",
+            "number": "2",
+            "source_text": "침실2"
+          },
+          {
+            "text": "침실1",
+            "confidence": 0.95,
+            "position": [
+              504.54999999999995,
+              388.95
+            ],
+            "tile": "2",
+            "model_record": "data/experiments/wo-98/fresh-01/gwangjuforest84b/plan-evidence/independent-inventory/qwen-000/review.json",
+            "status": "room",
+            "kind": "bedroom",
+            "canonical": "침실1",
+            "number": "1",
+            "source_text": "침실1"
+          },
+          {
+            "text": "주방/",
+            "confidence": 0.9,
+            "position": [
+              628.8,
+              450.2
+            ],
+            "tile": "2",
+            "model_record": "data/experiments/wo-98/fresh-01/gwangjuforest84b/plan-evidence/independent-inventory/qwen-000/review.json",
+            "status": "room",
+            "kind": "kitchen",
+            "canonical": "주방",
+            "number": null,
+            "source_text": "주방/"
+          },
+          {
+            "text": "주방/식당",
+            "confidence": 0.95,
+            "position": [
+              643.45,
+              462.45000000000005
+            ],
+            "tile": "3",
+            "model_record": "data/experiments/wo-98/fresh-01/gwangjuforest84b/plan-evidence/independent-inventory/qwen-000/review.json",
+            "status": "room",
+            "kind": "kitchen",
+            "canonical": "주방식당",
+            "number": null,
+            "source_text": "주방/식당"
+          },
+          {
+            "text": "다용도실",
+            "confidence": 0.95,
+            "position": [
+              746.4,
+              462.45000000000005
+            ],
+            "tile": "3",
+            "model_record": "data/experiments/wo-98/fresh-01/gwangjuforest84b/plan-evidence/independent-inventory/qwen-000/review.json",
+            "status": "room",
+            "kind": "utility",
+            "canonical": "다용도실",
+            "number": null,
+            "source_text": "다용도실"
+          }
+        ],
+        "needs_review": [],
+        "covered_partial_reads": []
+      },
+      "after": {
+        "labels": [
+          {
+            "text": "드레스룸",
+            "confidence": 0.95,
+            "position": [
+              600.4,
+              164.0
+            ],
+            "tile": "0",
+            "model_record": "data/experiments/wo-98/fresh-01/gwangjuforest84b/plan-evidence/independent-inventory/qwen-000/review.json",
+            "status": "room",
+            "kind": "dress",
+            "canonical": "드레스룸",
+            "number": null,
+            "source_text": "드레스룸"
+          },
+          {
+            "text": "욕실2",
+            "confidence": 0.95,
+            "position": [
+              621.7,
+              215.45
+            ],
+            "tile": "0",
+            "model_record": "data/experiments/wo-98/fresh-01/gwangjuforest84b/plan-evidence/independent-inventory/qwen-000/review.json",
+            "status": "room",
+            "kind": "bath",
+            "canonical": "욕실2",
+            "number": "2",
+            "source_text": "욕실2"
+          },
+          {
+            "text": "현관",
+            "confidence": 0.95,
+            "position": [
+              529.4,
+              227.7
+            ],
+            "tile": "0",
+            "model_record": "data/experiments/wo-98/fresh-01/gwangjuforest84b/plan-evidence/independent-inventory/qwen-000/review.json",
+            "status": "room",
+            "kind": "entry",
+            "canonical": "현관",
+            "number": null,
+            "source_text": "현관"
+          },
+          {
+            "text": "욕실1",
+            "confidence": 0.95,
+            "position": [
+              348.35,
+              288.95
+            ],
+            "tile": "0",
+            "model_record": "data/experiments/wo-98/fresh-01/gwangjuforest84b/plan-evidence/independent-inventory/qwen-000/review.json",
+            "status": "room",
+            "kind": "bath",
+            "canonical": "욕실1",
+            "number": "1",
+            "source_text": "욕실1"
+          },
+          {
+            "text": "케어룸",
+            "confidence": 0.95,
+            "position": [
+              401.6,
+              288.95
+            ],
+            "tile": "0",
+            "model_record": "data/experiments/wo-98/fresh-01/gwangjuforest84b/plan-evidence/independent-inventory/qwen-000/review.json",
+            "status": "room",
+            "kind": "utility",
+            "canonical": "케어룸",
+            "number": null,
+            "source_text": "케어룸"
+          },
+          {
+            "text": "안방",
+            "confidence": 0.95,
+            "position": [
+              721.55,
+              198.3
+            ],
+            "tile": "1",
+            "model_record": "data/experiments/wo-98/fresh-01/gwangjuforest84b/plan-evidence/independent-inventory/qwen-000/review.json",
+            "status": "room",
+            "kind": "bedroom",
+            "canonical": "안방",
+            "number": null,
+            "source_text": "안방"
+          },
+          {
+            "text": "발코니1",
+            "confidence": 0.95,
+            "position": [
+              828.05,
+              230.14999999999998
+            ],
+            "tile": "1",
+            "model_record": "data/experiments/wo-98/fresh-01/gwangjuforest84b/plan-evidence/independent-inventory/qwen-000/review.json",
+            "status": "room",
+            "kind": "balcony",
+            "canonical": "발코니1",
+            "number": "1",
+            "source_text": "발코니1"
+          },
+          {
+            "text": "거실",
+            "confidence": 0.95,
+            "position": [
+              760.6,
+              350.2
+            ],
+            "tile": "1",
+            "model_record": "data/experiments/wo-98/fresh-01/gwangjuforest84b/plan-evidence/independent-inventory/qwen-000/review.json",
+            "status": "room",
+            "kind": "living",
+            "canonical": "거실",
+            "number": null,
+            "source_text": "거실"
+          },
+          {
+            "text": "알파룸",
+            "confidence": 0.95,
+            "position": [
+              319.95,
+              388.95
+            ],
+            "tile": "2",
+            "model_record": "data/experiments/wo-98/fresh-01/gwangjuforest84b/plan-evidence/independent-inventory/qwen-000/review.json",
+            "status": "room",
+            "kind": "alpha",
+            "canonical": "알파룸",
+            "number": null,
+            "source_text": "알파룸"
+          },
+          {
+            "text": "침실2",
+            "confidence": 0.95,
+            "position": [
+              408.7,
+              388.95
+            ],
+            "tile": "2",
+            "model_record": "data/experiments/wo-98/fresh-01/gwangjuforest84b/plan-evidence/independent-inventory/qwen-000/review.json",
+            "status": "room",
+            "kind": "bedroom",
+            "canonical": "침실2",
+            "number": "2",
+            "source_text": "침실2"
+          },
+          {
+            "text": "침실1",
+            "confidence": 0.95,
+            "position": [
+              504.54999999999995,
+              388.95
+            ],
+            "tile": "2",
+            "model_record": "data/experiments/wo-98/fresh-01/gwangjuforest84b/plan-evidence/independent-inventory/qwen-000/review.json",
+            "status": "room",
+            "kind": "bedroom",
+            "canonical": "침실1",
+            "number": "1",
+            "source_text": "침실1"
+          },
+          {
+            "text": "주방/식당",
+            "confidence": 0.95,
+            "position": [
+              643.45,
+              462.45000000000005
+            ],
+            "tile": "3",
+            "model_record": "data/experiments/wo-98/fresh-01/gwangjuforest84b/plan-evidence/independent-inventory/qwen-000/review.json",
+            "status": "room",
+            "kind": "kitchen",
+            "canonical": "주방식당",
+            "number": null,
+            "source_text": "주방/식당"
+          },
+          {
+            "text": "다용도실",
+            "confidence": 0.95,
+            "position": [
+              746.4,
+              462.45000000000005
+            ],
+            "tile": "3",
+            "model_record": "data/experiments/wo-98/fresh-01/gwangjuforest84b/plan-evidence/independent-inventory/qwen-000/review.json",
+            "status": "room",
+            "kind": "utility",
+            "canonical": "다용도실",
+            "number": null,
+            "source_text": "다용도실"
+          }
+        ],
+        "excluded_nonrooms": [
+          {
+            "text": "하향식피난구(실외기실)",
+            "confidence": 0.9,
+            "position": [
+              828.05,
+              151.75
+            ],
+            "tile": "1",
+            "model_record": "data/experiments/wo-98/fresh-01/gwangjuforest84b/plan-evidence/independent-inventory/qwen-000/review.json",
+            "status": "nonroom",
+            "kind": null,
+            "canonical": null,
+            "source_text": "하향식피난구(실외기실)",
+            "nonroom_terms": [
+              "하향식피난구",
+              "하향식",
+              "피난구"
+            ]
+          }
+        ],
+        "needs_review": [],
+        "duplicate_reads": [
+          {
+            "kept": {
+              "text": "드레스룸",
+              "confidence": 0.95,
+              "position": [
+                600.4,
+                164.0
+              ],
+              "tile": "0",
+              "model_record": "data/experiments/wo-98/fresh-01/gwangjuforest84b/plan-evidence/independent-inventory/qwen-000/review.json",
+              "status": "room",
+              "kind": "dress",
+              "canonical": "드레스룸",
+              "number": null,
+              "source_text": "드레스룸"
+            },
+            "duplicate": {
+              "text": "드레스룸",
+              "confidence": 0.95,
+              "position": [
+                590.2,
+                159.1
+              ],
+              "tile": "1",
+              "model_record": "data/experiments/wo-98/fresh-01/gwangjuforest84b/plan-evidence/independent-inventory/qwen-000/review.json",
+              "status": "room",
+              "kind": "dress",
+              "canonical": "드레스룸",
+              "number": null,
+              "source_text": "드레스룸"
+            }
+          },
+          {
+            "kept": {
+              "text": "현관",
+              "confidence": 0.95,
+              "position": [
+                529.4,
+                227.7
+              ],
+              "tile": "0",
+              "model_record": "data/experiments/wo-98/fresh-01/gwangjuforest84b/plan-evidence/independent-inventory/qwen-000/review.json",
+              "status": "room",
+              "kind": "entry",
+              "canonical": "현관",
+              "number": null,
+              "source_text": "현관"
+            },
+            "duplicate": {
+              "text": "현관",
+              "confidence": 0.95,
+              "position": [
+                529.85,
+                227.7
+              ],
+              "tile": "1",
+              "model_record": "data/experiments/wo-98/fresh-01/gwangjuforest84b/plan-evidence/independent-inventory/qwen-000/review.json",
+              "status": "room",
+              "kind": "entry",
+              "canonical": "현관",
+              "number": null,
+              "source_text": "현관"
+            }
+          },
+          {
+            "kept": {
+              "text": "욕실2",
+              "confidence": 0.95,
+              "position": [
+                621.7,
+                215.45
+              ],
+              "tile": "0",
+              "model_record": "data/experiments/wo-98/fresh-01/gwangjuforest84b/plan-evidence/independent-inventory/qwen-000/review.json",
+              "status": "room",
+              "kind": "bath",
+              "canonical": "욕실2",
+              "number": "2",
+              "source_text": "욕실2"
+            },
+            "duplicate": {
+              "text": "욕실2",
+              "confidence": 0.95,
+              "position": [
+                615.05,
+                215.45
+              ],
+              "tile": "1",
+              "model_record": "data/experiments/wo-98/fresh-01/gwangjuforest84b/plan-evidence/independent-inventory/qwen-000/review.json",
+              "status": "room",
+              "kind": "bath",
+              "canonical": "욕실2",
+              "number": "2",
+              "source_text": "욕실2"
+            }
+          },
+          {
+            "kept": {
+              "text": "욕실1",
+              "confidence": 0.95,
+              "position": [
+                348.35,
+                288.95
+              ],
+              "tile": "0",
+              "model_record": "data/experiments/wo-98/fresh-01/gwangjuforest84b/plan-evidence/independent-inventory/qwen-000/review.json",
+              "status": "room",
+              "kind": "bath",
+              "canonical": "욕실1",
+              "number": "1",
+              "source_text": "욕실1"
+            },
+            "duplicate": {
+              "text": "욕실1",
+              "confidence": 0.95,
+              "position": [
+                348.35,
+                278.7
+              ],
+              "tile": "2",
+              "model_record": "data/experiments/wo-98/fresh-01/gwangjuforest84b/plan-evidence/independent-inventory/qwen-000/review.json",
+              "status": "room",
+              "kind": "bath",
+              "canonical": "욕실1",
+              "number": "1",
+              "source_text": "욕실1"
+            }
+          },
+          {
+            "kept": {
+              "text": "케어룸",
+              "confidence": 0.95,
+              "position": [
+                401.6,
+                288.95
+              ],
+              "tile": "0",
+              "model_record": "data/experiments/wo-98/fresh-01/gwangjuforest84b/plan-evidence/independent-inventory/qwen-000/review.json",
+              "status": "room",
+              "kind": "utility",
+              "canonical": "케어룸",
+              "number": null,
+              "source_text": "케어룸"
+            },
+            "duplicate": {
+              "text": "케어룸",
+              "confidence": 0.95,
+              "position": [
+                401.6,
+                278.7
+              ],
+              "tile": "2",
+              "model_record": "data/experiments/wo-98/fresh-01/gwangjuforest84b/plan-evidence/independent-inventory/qwen-000/review.json",
+              "status": "room",
+              "kind": "utility",
+              "canonical": "케어룸",
+              "number": null,
+              "source_text": "케어룸"
+            }
+          },
+          {
+            "kept": {
+              "text": "거실",
+              "confidence": 0.95,
+              "position": [
+                760.6,
+                350.2
+              ],
+              "tile": "1",
+              "model_record": "data/experiments/wo-98/fresh-01/gwangjuforest84b/plan-evidence/independent-inventory/qwen-000/review.json",
+              "status": "room",
+              "kind": "living",
+              "canonical": "거실",
+              "number": null,
+              "source_text": "거실"
+            },
+            "duplicate": {
+              "text": "거실",
+              "confidence": 0.95,
+              "position": [
+                767.7,
+                339.95
+              ],
+              "tile": "3",
+              "model_record": "data/experiments/wo-98/fresh-01/gwangjuforest84b/plan-evidence/independent-inventory/qwen-000/review.json",
+              "status": "room",
+              "kind": "living",
+              "canonical": "거실",
+              "number": null,
+              "source_text": "거실"
+            }
+          },
+          {
+            "kept": {
+              "text": "침실1",
+              "confidence": 0.95,
+              "position": [
+                504.54999999999995,
+                388.95
+              ],
+              "tile": "2",
+              "model_record": "data/experiments/wo-98/fresh-01/gwangjuforest84b/plan-evidence/independent-inventory/qwen-000/review.json",
+              "status": "room",
+              "kind": "bedroom",
+              "canonical": "침실1",
+              "number": "1",
+              "source_text": "침실1"
+            },
+            "duplicate": {
+              "text": "침실1",
+              "confidence": 0.95,
+              "position": [
+                519.2,
+                388.95
+              ],
+              "tile": "3",
+              "model_record": "data/experiments/wo-98/fresh-01/gwangjuforest84b/plan-evidence/independent-inventory/qwen-000/review.json",
+              "status": "room",
+              "kind": "bedroom",
+              "canonical": "침실1",
+              "number": "1",
+              "source_text": "침실1"
+            }
+          }
+        ],
+        "covered_partial_reads": [
+          {
+            "fragment": {
+              "text": "주방/",
+              "confidence": 0.9,
+              "position": [
+                628.8,
+                450.2
+              ],
+              "tile": "2",
+              "model_record": "data/experiments/wo-98/fresh-01/gwangjuforest84b/plan-evidence/independent-inventory/qwen-000/review.json",
+              "status": "room",
+              "kind": "kitchen",
+              "canonical": "주방",
+              "number": null,
+              "source_text": "주방/"
+            },
+            "complete_neighbor_read": {
+              "text": "주방/식당",
+              "confidence": 0.95,
+              "position": [
+                643.45,
+                462.45000000000005
+              ],
+              "tile": "3",
+              "model_record": "data/experiments/wo-98/fresh-01/gwangjuforest84b/plan-evidence/independent-inventory/qwen-000/review.json",
+              "status": "room",
+              "kind": "kitchen",
+              "canonical": "주방식당",
+              "number": null,
+              "source_text": "주방/식당"
+            },
+            "reason": "Dangling compound separator at overlapping tile edge; complete same-kind source label retained"
+          }
+        ],
+        "invalid_reads": [],
+        "tile_failures": [],
+        "covered_low_confidence_reads": [],
+        "status": "complete",
+        "empty_response": false
+      }
+    },
+    {
+      "id": "reventus84a",
+      "source": "data/experiments/wo-98/fresh-01/reventus84a/plan-evidence/independent-inventory/inventory.json",
+      "sha256": "341afe9c434a1c6d51179d1054efaf91d7726d7b40862e1e3a0e9f4148728b65",
+      "before": {
+        "status": "needs_review",
+        "labels": [
+          {
+            "text": "주방/식당",
+            "confidence": 0.95,
+            "position": [
+              532.86,
+              1064.68
+            ],
+            "tile": "0",
+            "model_record": "data/experiments/wo-98/fresh-01/reventus84a/plan-evidence/independent-inventory/qwen-000/review.json",
+            "status": "room",
+            "kind": "kitchen",
+            "canonical": "주방식당",
+            "number": null,
+            "source_text": "주방/식당"
+          },
+          {
+            "text": "욕실2",
+            "confidence": 0.95,
+            "position": [
+              366.95,
+              1095.4
+            ],
+            "tile": "0",
+            "model_record": "data/experiments/wo-98/fresh-01/reventus84a/plan-evidence/independent-inventory/qwen-000/review.json",
+            "status": "room",
+            "kind": "bath",
+            "canonical": "욕실2",
+            "number": "2",
+            "source_text": "욕실2"
+          },
+          {
+            "text": "침실",
+            "confidence": 0.9,
+            "position": [
+              652.88,
+              1110.76
+            ],
+            "tile": "0",
+            "model_record": "data/experiments/wo-98/fresh-01/reventus84a/plan-evidence/independent-inventory/qwen-000/review.json",
+            "status": "room",
+            "kind": "bedroom",
+            "canonical": "침실",
+            "number": null,
+            "source_text": "침실"
+          },
+          {
+            "text": "파우\n더룸",
+            "confidence": 0.95,
+            "position": [
+              370.48,
+              1167.08
+            ],
+            "tile": "0",
+            "model_record": "data/experiments/wo-98/fresh-01/reventus84a/plan-evidence/independent-inventory/qwen-000/review.json",
+            "status": "room",
+            "kind": "dress",
+            "canonical": "파우더룸",
+            "number": null,
+            "source_text": "파우\n더룸"
+          },
+          {
+            "text": "드레\n스룸",
+            "confidence": 0.95,
+            "position": [
+              423.43,
+              1167.08
+            ],
+            "tile": "0",
+            "model_record": "data/experiments/wo-98/fresh-01/reventus84a/plan-evidence/independent-inventory/qwen-000/review.json",
+            "status": "room",
+            "kind": "dress",
+            "canonical": "드레스룸",
+            "number": null,
+            "source_text": "드레\n스룸"
+          },
+          {
+            "text": "/식당",
+            "confidence": 0.9,
+            "position": [
+              558.24,
+              1057.0
+            ],
+            "tile": "1",
+            "model_record": "data/experiments/wo-98/fresh-01/reventus84a/plan-evidence/independent-inventory/qwen-000/review.json",
+            "status": "room",
+            "kind": "kitchen",
+            "canonical": "식당",
+            "number": null,
+            "source_text": "/식당"
+          },
+          {
+            "text": "침실4",
+            "confidence": 0.95,
+            "position": [
+              657.08,
+              1115.88
+            ],
+            "tile": "1",
+            "model_record": "data/experiments/wo-98/fresh-01/reventus84a/plan-evidence/independent-inventory/qwen-000/review.json",
+            "status": "room",
+            "kind": "bedroom",
+            "canonical": "침실4",
+            "number": "4",
+            "source_text": "침실4"
+          },
+          {
+            "text": "현관",
+            "confidence": 0.95,
+            "position": [
+              755.9200000000001,
+              1126.12
+            ],
+            "tile": "1",
+            "model_record": "data/experiments/wo-98/fresh-01/reventus84a/plan-evidence/independent-inventory/qwen-000/review.json",
+            "status": "room",
+            "kind": "entry",
+            "canonical": "현관",
+            "number": null,
+            "source_text": "현관"
+          },
+          {
+            "text": "욕실1",
+            "confidence": 0.95,
+            "position": [
+              840.64,
+              1141.48
+            ],
+            "tile": "1",
+            "model_record": "data/experiments/wo-98/fresh-01/reventus84a/plan-evidence/independent-inventory/qwen-000/review.json",
+            "status": "room",
+            "kind": "bath",
+            "canonical": "욕실1",
+            "number": "1",
+            "source_text": "욕실1"
+          },
+          {
+            "text": "거실",
+            "confidence": 0.95,
+            "position": [
+              568.16,
+              1307.72
+            ],
+            "tile": "2",
+            "model_record": "data/experiments/wo-98/fresh-01/reventus84a/plan-evidence/independent-inventory/qwen-000/review.json",
+            "status": "room",
+            "kind": "living",
+            "canonical": "거실",
+            "number": null,
+            "source_text": "거실"
+          },
+          {
+            "text": "침실2",
+            "confidence": 0.95,
+            "position": [
+              713.56,
+              1289.8
+            ],
+            "tile": "3",
+            "model_record": "data/experiments/wo-98/fresh-01/reventus84a/plan-evidence/independent-inventory/qwen-000/review.json",
+            "status": "room",
+            "kind": "bedroom",
+            "canonical": "침실2",
+            "number": "2",
+            "source_text": "침실2"
+          },
+          {
+            "text": "침실3",
+            "confidence": 0.95,
+            "position": [
+              819.46,
+              1289.8
+            ],
+            "tile": "3",
+            "model_record": "data/experiments/wo-98/fresh-01/reventus84a/plan-evidence/independent-inventory/qwen-000/review.json",
+            "status": "room",
+            "kind": "bedroom",
+            "canonical": "침실3",
+            "number": "3",
+            "source_text": "침실3"
+          }
+        ],
+        "needs_review": [
+          {
+            "text": "실외기\n공간",
+            "confidence": 0.95,
+            "position": [
+              437.55,
+              1039.08
+            ],
+            "tile": "0",
+            "model_record": "data/experiments/wo-98/fresh-01/reventus84a/plan-evidence/independent-inventory/qwen-000/review.json",
+            "status": "needs_review",
+            "kind": null,
+            "canonical": null,
+            "source_text": "실외기\n공간",
+            "nonroom_terms": []
+          },
+          {
+            "text": "세탁공간",
+            "confidence": 0.95,
+            "position": [
+              434.02,
+              1090.28
+            ],
+            "tile": "0",
+            "model_record": "data/experiments/wo-98/fresh-01/reventus84a/plan-evidence/independent-inventory/qwen-000/review.json",
+            "status": "needs_review",
+            "kind": null,
+            "canonical": null,
+            "source_text": "세탁공간",
+            "nonroom_terms": []
+          },
+          {
+            "text": "침실1(안방)",
+            "confidence": 0.95,
+            "position": [
+              391.65999999999997,
+              1307.72
+            ],
+            "tile": "2",
+            "model_record": "data/experiments/wo-98/fresh-01/reventus84a/plan-evidence/independent-inventory/qwen-000/review.json",
+            "status": "needs_review",
+            "kind": null,
+            "canonical": null,
+            "source_text": "침실1(안방)",
+            "nonroom_terms": []
+          }
+        ],
+        "covered_partial_reads": []
+      },
+      "after": {
+        "labels": [
+          {
+            "text": "주방/식당",
+            "confidence": 0.95,
+            "position": [
+              532.86,
+              1064.68
+            ],
+            "tile": "0",
+            "model_record": "data/experiments/wo-98/fresh-01/reventus84a/plan-evidence/independent-inventory/qwen-000/review.json",
+            "status": "room",
+            "kind": "kitchen",
+            "canonical": "주방식당",
+            "number": null,
+            "source_text": "주방/식당"
+          },
+          {
+            "text": "욕실2",
+            "confidence": 0.95,
+            "position": [
+              366.95,
+              1095.4
+            ],
+            "tile": "0",
+            "model_record": "data/experiments/wo-98/fresh-01/reventus84a/plan-evidence/independent-inventory/qwen-000/review.json",
+            "status": "room",
+            "kind": "bath",
+            "canonical": "욕실2",
+            "number": "2",
+            "source_text": "욕실2"
+          },
+          {
+            "text": "침실",
+            "confidence": 0.9,
+            "position": [
+              652.88,
+              1110.76
+            ],
+            "tile": "0",
+            "model_record": "data/experiments/wo-98/fresh-01/reventus84a/plan-evidence/independent-inventory/qwen-000/review.json",
+            "status": "room",
+            "kind": "bedroom",
+            "canonical": "침실",
+            "number": null,
+            "source_text": "침실"
+          },
+          {
+            "text": "파우\n더룸",
+            "confidence": 0.95,
+            "position": [
+              370.48,
+              1167.08
+            ],
+            "tile": "0",
+            "model_record": "data/experiments/wo-98/fresh-01/reventus84a/plan-evidence/independent-inventory/qwen-000/review.json",
+            "status": "room",
+            "kind": "dress",
+            "canonical": "파우더룸",
+            "number": null,
+            "source_text": "파우\n더룸"
+          },
+          {
+            "text": "드레\n스룸",
+            "confidence": 0.95,
+            "position": [
+              423.43,
+              1167.08
+            ],
+            "tile": "0",
+            "model_record": "data/experiments/wo-98/fresh-01/reventus84a/plan-evidence/independent-inventory/qwen-000/review.json",
+            "status": "room",
+            "kind": "dress",
+            "canonical": "드레스룸",
+            "number": null,
+            "source_text": "드레\n스룸"
+          },
+          {
+            "text": "침실4",
+            "confidence": 0.95,
+            "position": [
+              657.08,
+              1115.88
+            ],
+            "tile": "1",
+            "model_record": "data/experiments/wo-98/fresh-01/reventus84a/plan-evidence/independent-inventory/qwen-000/review.json",
+            "status": "room",
+            "kind": "bedroom",
+            "canonical": "침실4",
+            "number": "4",
+            "source_text": "침실4"
+          },
+          {
+            "text": "현관",
+            "confidence": 0.95,
+            "position": [
+              755.9200000000001,
+              1126.12
+            ],
+            "tile": "1",
+            "model_record": "data/experiments/wo-98/fresh-01/reventus84a/plan-evidence/independent-inventory/qwen-000/review.json",
+            "status": "room",
+            "kind": "entry",
+            "canonical": "현관",
+            "number": null,
+            "source_text": "현관"
+          },
+          {
+            "text": "욕실1",
+            "confidence": 0.95,
+            "position": [
+              840.64,
+              1141.48
+            ],
+            "tile": "1",
+            "model_record": "data/experiments/wo-98/fresh-01/reventus84a/plan-evidence/independent-inventory/qwen-000/review.json",
+            "status": "room",
+            "kind": "bath",
+            "canonical": "욕실1",
+            "number": "1",
+            "source_text": "욕실1"
+          },
+          {
+            "text": "거실",
+            "confidence": 0.95,
+            "position": [
+              568.16,
+              1307.72
+            ],
+            "tile": "2",
+            "model_record": "data/experiments/wo-98/fresh-01/reventus84a/plan-evidence/independent-inventory/qwen-000/review.json",
+            "status": "room",
+            "kind": "living",
+            "canonical": "거실",
+            "number": null,
+            "source_text": "거실"
+          },
+          {
+            "text": "침실2",
+            "confidence": 0.95,
+            "position": [
+              713.56,
+              1289.8
+            ],
+            "tile": "3",
+            "model_record": "data/experiments/wo-98/fresh-01/reventus84a/plan-evidence/independent-inventory/qwen-000/review.json",
+            "status": "room",
+            "kind": "bedroom",
+            "canonical": "침실2",
+            "number": "2",
+            "source_text": "침실2"
+          },
+          {
+            "text": "침실3",
+            "confidence": 0.95,
+            "position": [
+              819.46,
+              1289.8
+            ],
+            "tile": "3",
+            "model_record": "data/experiments/wo-98/fresh-01/reventus84a/plan-evidence/independent-inventory/qwen-000/review.json",
+            "status": "room",
+            "kind": "bedroom",
+            "canonical": "침실3",
+            "number": "3",
+            "source_text": "침실3"
+          }
+        ],
+        "excluded_nonrooms": [],
+        "needs_review": [
+          {
+            "text": "실외기\n공간",
+            "confidence": 0.95,
+            "position": [
+              437.55,
+              1039.08
+            ],
+            "tile": "0",
+            "model_record": "data/experiments/wo-98/fresh-01/reventus84a/plan-evidence/independent-inventory/qwen-000/review.json",
+            "status": "needs_review",
+            "kind": null,
+            "canonical": null,
+            "source_text": "실외기\n공간",
+            "nonroom_terms": []
+          },
+          {
+            "text": "세탁공간",
+            "confidence": 0.95,
+            "position": [
+              434.02,
+              1090.28
+            ],
+            "tile": "0",
+            "model_record": "data/experiments/wo-98/fresh-01/reventus84a/plan-evidence/independent-inventory/qwen-000/review.json",
+            "status": "needs_review",
+            "kind": null,
+            "canonical": null,
+            "source_text": "세탁공간",
+            "nonroom_terms": []
+          },
+          {
+            "text": "침실1(안방)",
+            "confidence": 0.95,
+            "position": [
+              391.65999999999997,
+              1307.72
+            ],
+            "tile": "2",
+            "model_record": "data/experiments/wo-98/fresh-01/reventus84a/plan-evidence/independent-inventory/qwen-000/review.json",
+            "status": "needs_review",
+            "kind": null,
+            "canonical": null,
+            "source_text": "침실1(안방)",
+            "nonroom_terms": []
+          }
+        ],
+        "duplicate_reads": [
+          {
+            "kept": {
+              "text": "파우\n더룸",
+              "confidence": 0.95,
+              "position": [
+                370.48,
+                1167.08
+              ],
+              "tile": "0",
+              "model_record": "data/experiments/wo-98/fresh-01/reventus84a/plan-evidence/independent-inventory/qwen-000/review.json",
+              "status": "room",
+              "kind": "dress",
+              "canonical": "파우더룸",
+              "number": null,
+              "source_text": "파우\n더룸"
+            },
+            "duplicate": {
+              "text": "파우\n더룸",
+              "confidence": 0.95,
+              "position": [
+                370.48,
+                1169.48
+              ],
+              "tile": "2",
+              "model_record": "data/experiments/wo-98/fresh-01/reventus84a/plan-evidence/independent-inventory/qwen-000/review.json",
+              "status": "room",
+              "kind": "dress",
+              "canonical": "파우더룸",
+              "number": null,
+              "source_text": "파우\n더룸"
+            }
+          },
+          {
+            "kept": {
+              "text": "드레\n스룸",
+              "confidence": 0.95,
+              "position": [
+                423.43,
+                1167.08
+              ],
+              "tile": "0",
+              "model_record": "data/experiments/wo-98/fresh-01/reventus84a/plan-evidence/independent-inventory/qwen-000/review.json",
+              "status": "room",
+              "kind": "dress",
+              "canonical": "드레스룸",
+              "number": null,
+              "source_text": "드레\n스룸"
+            },
+            "duplicate": {
+              "text": "드레\n스룸",
+              "confidence": 0.95,
+              "position": [
+                423.43,
+                1169.48
+              ],
+              "tile": "2",
+              "model_record": "data/experiments/wo-98/fresh-01/reventus84a/plan-evidence/independent-inventory/qwen-000/review.json",
+              "status": "room",
+              "kind": "dress",
+              "canonical": "드레스룸",
+              "number": null,
+              "source_text": "드레\n스룸"
+            }
+          },
+          {
+            "kept": {
+              "text": "욕실1",
+              "confidence": 0.95,
+              "position": [
+                840.64,
+                1141.48
+              ],
+              "tile": "1",
+              "model_record": "data/experiments/wo-98/fresh-01/reventus84a/plan-evidence/independent-inventory/qwen-000/review.json",
+              "status": "room",
+              "kind": "bath",
+              "canonical": "욕실1",
+              "number": "1",
+              "source_text": "욕실1"
+            },
+            "duplicate": {
+              "text": "욕실1",
+              "confidence": 0.95,
+              "position": [
+                854.76,
+                1161.8
+              ],
+              "tile": "3",
+              "model_record": "data/experiments/wo-98/fresh-01/reventus84a/plan-evidence/independent-inventory/qwen-000/review.json",
+              "status": "room",
+              "kind": "bath",
+              "canonical": "욕실1",
+              "number": "1",
+              "source_text": "욕실1"
+            }
+          },
+          {
+            "kept": {
+              "text": "거실",
+              "confidence": 0.95,
+              "position": [
+                568.16,
+                1307.72
+              ],
+              "tile": "2",
+              "model_record": "data/experiments/wo-98/fresh-01/reventus84a/plan-evidence/independent-inventory/qwen-000/review.json",
+              "status": "room",
+              "kind": "living",
+              "canonical": "거실",
+              "number": null,
+              "source_text": "거실"
+            },
+            "duplicate": {
+              "text": "거실",
+              "confidence": 0.95,
+              "position": [
+                558.24,
+                1289.8
+              ],
+              "tile": "3",
+              "model_record": "data/experiments/wo-98/fresh-01/reventus84a/plan-evidence/independent-inventory/qwen-000/review.json",
+              "status": "room",
+              "kind": "living",
+              "canonical": "거실",
+              "number": null,
+              "source_text": "거실"
+            }
+          }
+        ],
+        "covered_partial_reads": [
+          {
+            "fragment": {
+              "text": "/식당",
+              "confidence": 0.9,
+              "position": [
+                558.24,
+                1057.0
+              ],
+              "tile": "1",
+              "model_record": "data/experiments/wo-98/fresh-01/reventus84a/plan-evidence/independent-inventory/qwen-000/review.json",
+              "status": "room",
+              "kind": "kitchen",
+              "canonical": "식당",
+              "number": null,
+              "source_text": "/식당"
+            },
+            "complete_neighbor_read": {
+              "text": "주방/식당",
+              "confidence": 0.95,
+              "position": [
+                532.86,
+                1064.68
+              ],
+              "tile": "0",
+              "model_record": "data/experiments/wo-98/fresh-01/reventus84a/plan-evidence/independent-inventory/qwen-000/review.json",
+              "status": "room",
+              "kind": "kitchen",
+              "canonical": "주방식당",
+              "number": null,
+              "source_text": "주방/식당"
+            },
+            "reason": "Dangling compound separator at overlapping tile edge; complete same-kind source label retained"
+          }
+        ],
+        "invalid_reads": [],
+        "tile_failures": [],
+        "covered_low_confidence_reads": [],
+        "status": "needs_review",
+        "empty_response": false
+      }
+    }
+  ],
+  "hand_coordinates_added_to_generator": false,
+  "first_run_judgements_unchanged": true
+}

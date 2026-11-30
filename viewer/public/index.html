@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="ko" data-listed-homes-only>
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Roomtour에서 도면과 집 소개 영상으로 지은 집을 걸어 보세요." data-t-content="releaseDescription">
+  <title data-t="releaseTitle">Roomtour · 집 둘러보기</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='10' fill='%23223832'/%3E%3Cpath d='M10 28V16L20 10L30 16V28H10M20 10V22M10 16L20 22L30 16M20 22V32' stroke='%23d8e9d8' fill='none' stroke-width='2'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="./style.css">
+<link rel="icon" type="image/svg+xml" href="./favicon.svg"></head>
+<body class="tour-page">
+  <header class="header">
+    <a class="brand" href="./"><span class="brand-mark">⌂</span><strong data-t="releaseBrand">Roomtour</strong></a>
+    <nav class="quick-links" aria-label="바로 가기" data-t-aria-label="shortcuts"><a href="/app/" data-t="homes">집 목록</a><span class="tour-languages" data-tour-language role="group" data-t-aria-label="language"><button type="button" lang="ko" data-lang="ko" data-t="korean">한국어</button><button type="button" lang="en" data-lang="en" data-t="english">English</button></span></nav>
+    
+  </header>
+  <main>
+    <section class="heading"><div><p class="eyebrow" data-t="videoToSpace">VIDEO → SPACE</p><h1 data-t="heading">공간을 걷고, 구조를 확인하다.</h1><p class="subtitle" data-t="subtitle">집 안의 경험과 집 전체의 구조를 하나의 화면에서 살펴보세요.</p></div></section>
+    <div class="workspace">
+      <aside class="sidebar">
+        <div class="project-label"><span data-t="project">PROJECT</span><span data-t="research">RESEARCH</span></div>
+        <label for="home-select" class="sr-only" data-t="selectHome">주택 선택</label><select id="home-select" aria-label="주택 선택" data-t-aria-label="selectHome"><option data-t="loading">불러오는 중…</option></select>
+        <button id="mobile-rooms" class="mobile-tour-control" aria-controls="rooms" aria-expanded="false" data-t="selectRoom">방 선택 ▾</button>
+        <span class="badge amber" id="source-badge" data-t="syntheticBadge">가상 조작 예제</span>
+        <p id="home-description" class="small muted"></p>
+        <div class="section-line"></div>
+        <div class="section-title"><h2 data-t="roomList">공간 둘러보기</h2><span id="room-count"></span></div>
+        <p class="small muted tight" data-t="walkHelp">공간을 선택하면 내부 시점으로 이동합니다.</p>
+        <nav id="rooms" aria-label="공간 선택" data-t-aria-label="chooseSpace"></nav>
+        <div class="section-line"></div>
+        <div class="section-title"><h2 data-t="dataSources">데이터 출처</h2><span class="info-icon">i</span></div>
+        <dl class="evidence"><div><dt data-t="structure"><i class="key green"></i>구조 모형</dt><dd id="structure-source" data-t="sampleGeometry">가상 도형</dd></div><div><dt data-t="reconstruction"><i class="key blue"></i>영상 복원</dt><dd id="splat-source" data-t="unavailable">미제공</dd></div><div><dt data-t="unknownAreas"><i class="key amber-key"></i>미확인 영역</dt><dd data-t="restricted">출입 제한</dd></div></dl>
+        <button id="evidence" class="text-button" data-t="viewEvidence">근거와 미확인 항목 보기 <span>↗</span></button>
+        
+      </aside>
+      <section class="stage-panel" aria-label="3D 주택 뷰어" data-t-aria-label="viewer">
+        <div class="stage-toolbar"><button id="mobile-home-menu" class="mobile-tour-control" aria-controls="home-select rooms" aria-expanded="false" data-t="homeRooms">집·방</button><div class="segmented" role="group" aria-label="시점 선택" data-t-aria-label="viewMode"><button id="overview" class="active" aria-pressed="true" data-t="overview">▱ 위에서 보기</button><button id="walk" aria-pressed="false" data-t="walk">⌾ 내부 투어</button></div><div class="toolbar-actions"><div id="mobile-option-panel"><button id="room-video" class="room-video-button" disabled aria-haspopup="dialog" data-t="videoNoClip">이 공간은 영상 없음</button><label class="splat-switch" data-t="wide"><input type="checkbox" id="wide-view">넓게 보기</label><label id="furnishings-control" class="splat-switch" hidden data-t="examples"><input type="checkbox" id="furnishings-toggle" checked>예시 가구</label><label class="splat-switch" data-t="reconstruction"><input type="checkbox" id="splat-toggle" disabled>영상 복원</label><button id="mobile-evidence" class="mobile-tour-control" data-t="evidenceShort">근거·미확인 항목</button><nav class="mobile-tour-control mobile-menu-links"><a href="/app/" data-t="homes">집 목록</a></nav></div><button id="mobile-options" class="mobile-tour-control" aria-controls="mobile-option-panel" aria-expanded="false" data-t="settings">설정</button><button id="reset" class="icon-button" aria-label="시점 초기화" title="시점 초기화" data-t-aria-label="resetView" data-t-title="resetView">↺</button></div></div>
+        <div id="viewport" tabindex="0" aria-label="3D 공간. 위에서 보기는 드래그와 스크롤, 내부 투어는 WASD와 마우스로 조작합니다." data-t-aria-label="viewport">
+          <button id="tour-fullscreen" class="mobile-tour-control" aria-label="전체 화면" title="전체 화면" hidden data-t-aria-label="fullscreenEnter" data-t-title="fullscreenEnter">⛶</button><span id="mobile-ui-status" class="sr-only" role="status"></span>
+          <div class="canvas-label"><span class="label-dot"></span><span id="view-label" data-t="structureOverview">구조 모형 · 천장 숨김</span></div>
+          <div class="north" data-t="unknownNorth">방향 미확인 <span>◇</span></div>
+          <div id="labels" aria-hidden="true"></div>
+          <div id="crosshair" hidden>+</div>
+          <button id="enter-walk" hidden data-t="clickWalk">클릭하여 둘러보기 <span data-t="mouseWalk">WASD 이동 · 마우스 시선</span></button>
+          <div id="touch-pad" role="group" aria-label="이동 패드" hidden data-t-aria-label="movePad">
+            <button data-move="forward" aria-label="앞으로 이동" aria-pressed="false" data-t-aria-label="forward">↑</button>
+            <button data-move="left" aria-label="왼쪽으로 이동" aria-pressed="false" data-t-aria-label="left">←</button>
+            <button data-move="back" aria-label="뒤로 이동" aria-pressed="false" data-t-aria-label="back">↓</button>
+            <button data-move="right" aria-label="오른쪽으로 이동" aria-pressed="false" data-t-aria-label="right">→</button>
+          </div>
+          <div id="loading" role="status" data-t="preparing">공간을 준비하고 있습니다…</div>
+          <div id="toast" role="status" hidden></div>
+          <div class="stage-bottom"><span id="mode-hint" data-t="dragRotate scrollZoom">드래그로 회전 <b>·</b> 스크롤로 확대</span><span class="scale" data-t="sampleScale">가상 예제 · 미터 단위</span></div>
+        </div>
+        <div class="stage-footer"><span><i class="key amber-key"></i><span id="disclosure" data-t="notReal">실제 주택 복원 결과가 아닙니다.</span></span><span id="performance" data-t="measuringRender">렌더링 측정 중</span></div>
+      </section>
+    </div>
+    
+    <footer class="page-footer"><span data-t="releaseBrand">Roomtour </span><span data-t="footer">보여주는 것과 확인된 것을 구분합니다.</span></footer>
+  </main>
+  <dialog id="evidence-dialog"><div class="dialog-heading"><div><p class="eyebrow" data-t="sourceAndUncertainty">SOURCE & UNCERTAINTY</p><h2 data-t="evidenceHeading">확인된 것, 아직 모르는 것</h2></div><button id="close-dialog" class="icon-button" aria-label="닫기" data-t-aria-label="close">×</button></div><p id="evidence-language" hidden data-t="recordedInKorean">아래 내용은 한국어로 기록되어 있습니다.</p><p id="evidence-description"></p><ul id="uncertainties"></ul><div class="dialog-note" data-t="evidenceNote">비용·GPU 처리 시간·실제 주택 정확도는 자료가 없으면 미측정으로 남깁니다. 가상 예제의 성능을 실사 데이터의 성능으로 일반화할 수 없습니다.</div></dialog>
+  <dialog id="room-video-dialog" aria-labelledby="room-video-title">
+    <div class="dialog-heading"><h2 id="room-video-title" data-t="videoDialogClip">실제 영상</h2><button id="close-room-video" class="icon-button" aria-label="영상 닫기" autofocus data-t-aria-label="videoClose">×</button></div>
+    <label for="room-video-segments" class="small" data-t="videoSelectSegment">영상 구간 선택</label><select id="room-video-segments"></select>
+    <p id="room-video-warning" hidden data-t="otherUnitWarning">같은 타입 다른 세대일 수 있음</p>
+    <p class="video-help" data-t="playbackHelp">재생되지 않으면 <a id="room-video-link" target="_blank" rel="noopener" data-t="youtubeLink">YouTube에서 이 구간 보기 ↗</a></p>
+    <div id="room-video-player"></div>
+  </dialog>
+  <script type="module" src="./assets/main.js"></script>
+</body></html>

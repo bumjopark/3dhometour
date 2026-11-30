@@ -1,0 +1,61 @@
+{
+  "panorama": {
+    "url": "/visual/outside/urban-street-03-1k.hdr",
+    "source": "https://polyhaven.com/a/urban_street_03",
+    "license": "CC0-1.0",
+    "author": "Andreas Mischok",
+    "yaw": -1.25,
+    "note": "London residential street; illustrative shared backdrop, not the actual location."
+  },
+  "city": {
+    "seed": 26023,
+    "groundBelowFloor": 18,
+    "radius": 58,
+    "blocks": 20,
+    "heightMin": 18,
+    "heightMax": 32,
+    "widthMin": 6,
+    "widthMax": 9
+  },
+  "wallTolerance": 0.36,
+  "photos": {
+    "foreon84a-mesh-v2": {
+      "living-plan-window": {
+        "url": "/visual/outside/foreon-living-94s.jpg",
+        "source": "https://www.youtube.com/watch?v=SrjaZkqmGyY&t=94s",
+        "seconds": 94,
+        "crop": [
+          0,
+          210,
+          335,
+          600
+        ],
+        "depth": 20,
+        "width": 28,
+        "height": 32.6,
+        "verticalOffset": -8
+      },
+      "balcony1-plan-window": {
+        "url": "/visual/outside/foreon-master-157s.jpg",
+        "source": "https://www.youtube.com/watch?v=SrjaZkqmGyY&t=157s",
+        "seconds": 157,
+        "crop": [
+          76,
+          260,
+          238,
+          573
+        ],
+        "depth": 20,
+        "width": 20,
+        "height": 38.64,
+        "verticalOffset": -8
+      }
+    }
+  },
+  "assumptions": [
+    "City ground is 18 m below the apartment floor (assumed middle floor).",
+    "Photo plates are fixed 20 m outside the window; their depth and scale are illustrative, not measured.",
+    "Only explicit window fixtures are opened; photo-only windows without an opening mask stay unchanged."
+  ],
+  "windowFillMax": 3
+}

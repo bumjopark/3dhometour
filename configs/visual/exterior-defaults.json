@@ -1,0 +1,13 @@
+{
+  "enabled": true,
+  "publication_status": "WO-89: publish approved v5 exterior selections with immutable structure hash validation",
+  "automatic_illustration": "apartment-study",
+  "window_plane_homes": {
+    "ujeonghanyang84-auto-v1": [
+      "auto-window-36-5",
+      "auto-window-40-5"
+    ]
+  },
+  "approval": "work-orders.md section8 WO-78 blind v5 decoded2026-11-01; WO-89 completion",
+  "living_starts": "unchanged"
+}

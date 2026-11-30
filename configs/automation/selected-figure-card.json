@@ -1,0 +1,7 @@
+{
+  "enabled": true,
+  "max_attempts": 2,
+  "source": "plan-evidence/report.json:selected.box",
+  "whole_sheet": "skip",
+  "selection_change": "discard-card-and-rebuild-without-card"
+}

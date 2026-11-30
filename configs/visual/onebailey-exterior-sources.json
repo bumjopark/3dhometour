@@ -1,0 +1,253 @@
+{
+  "home": "onebailey84a",
+  "source_youtube": "j2iXHXIzFbQ",
+  "sameUnit": true,
+  "max_bytes": 1000000,
+  "max_dimension": 1600,
+  "quality": 80,
+  "mask_feather_px": 18,
+  "assets": [
+    {
+      "id": "onebailey-openbalcony",
+      "reference": 0,
+      "sources": [
+        {
+          "path": "data/experiments/wo-34/onebailey84a/exterior-frames-01/004-55s.jpg",
+          "include": [
+            [
+              [
+                550,
+                3
+              ],
+              [
+                1917,
+                3
+              ],
+              [
+                1917,
+                945
+              ],
+              [
+                550,
+                945
+              ]
+            ]
+          ],
+          "exclude": [],
+          "blur_regions": [],
+          "removed": [
+            "관측 마스크 밖 실내·창틀·상단 도면·하단 영상 글자 제외",
+            "선택 영역에 식별 가능한 얼굴·전화번호 없음; 건물 자체 표식은 환경으로 남김",
+            "도면 오버레이가 남기는 내부 구멍을 피하도록 왼쪽 전체를 보수적으로 제외"
+          ],
+          "same_window": true
+        },
+        {
+          "path": "data/experiments/wo-34/onebailey84a/exterior-frames-01/005-57s.jpg",
+          "include": [
+            [
+              [
+                550,
+                3
+              ],
+              [
+                1917,
+                3
+              ],
+              [
+                1917,
+                945
+              ],
+              [
+                550,
+                945
+              ]
+            ]
+          ],
+          "exclude": [],
+          "blur_regions": [],
+          "removed": [
+            "관측 마스크 밖 실내·창틀·상단 도면·하단 영상 글자 제외",
+            "선택 영역에 식별 가능한 얼굴·전화번호 없음; 건물 자체 표식은 환경으로 남김",
+            "도면 오버레이가 남기는 내부 구멍을 피하도록 왼쪽 전체를 보수적으로 제외"
+          ],
+          "same_window": true
+        }
+      ]
+    },
+    {
+      "id": "onebailey-living",
+      "reference": 0,
+      "sources": [
+        {
+          "path": "data/experiments/wo-34/onebailey84a/exterior-frames-01/007-75s.jpg",
+          "include": [
+            [
+              [
+                510,
+                375
+              ],
+              [
+                995,
+                400
+              ],
+              [
+                995,
+                890
+              ],
+              [
+                518,
+                970
+              ]
+            ]
+          ],
+          "exclude": [],
+          "blur_regions": [],
+          "removed": [
+            "관측 마스크 밖 실내·창틀·상단 도면·하단 영상 글자 제외",
+            "선택 영역에 식별 가능한 얼굴·전화번호 없음; 건물 자체 표식은 환경으로 남김"
+          ],
+          "same_window": true
+        },
+        {
+          "path": "data/experiments/wo-34/onebailey84a/exterior-frames-02/003-76s.jpg",
+          "include": [
+            [
+              [
+                545,
+                445
+              ],
+              [
+                898,
+                445
+              ],
+              [
+                898,
+                900
+              ],
+              [
+                545,
+                900
+              ]
+            ]
+          ],
+          "exclude": [],
+          "blur_regions": [],
+          "removed": [
+            "관측 마스크 밖 실내·창틀·상단 도면·하단 영상 글자 제외",
+            "선택 영역에 식별 가능한 얼굴·전화번호 없음; 건물 자체 표식은 환경으로 남김",
+            "76초 영상의 상단 도면·가로 반사·움직이는 도로 차량을 제외하고 고정 건물 하단·수목만 보완"
+          ],
+          "same_window": true
+        }
+      ]
+    },
+    {
+      "id": "onebailey-bedroom3",
+      "reference": 0,
+      "sources": [
+        {
+          "path": "data/experiments/wo-34/onebailey84a/exterior-frames-01/000-30s.jpg",
+          "include": [
+            [
+              [
+                844,
+                265
+              ],
+              [
+                1025,
+                255
+              ],
+              [
+                1025,
+                630
+              ],
+              [
+                854,
+                630
+              ]
+            ]
+          ],
+          "exclude": [],
+          "blur_regions": [],
+          "removed": [
+            "관측 마스크 밖 실내·창틀·상단 도면·하단 영상 글자 제외",
+            "선택 영역에 식별 가능한 얼굴·전화번호 없음; 건물 자체 표식은 환경으로 남김"
+          ],
+          "same_window": true
+        }
+      ]
+    },
+    {
+      "id": "onebailey-balcony",
+      "reference": 0,
+      "sources": [
+        {
+          "path": "data/experiments/wo-34/onebailey84a/exterior-frames-01/011-111s.jpg",
+          "include": [
+            [
+              [
+                760,
+                3
+              ],
+              [
+                1160,
+                3
+              ],
+              [
+                1092,
+                493
+              ],
+              [
+                810,
+                490
+              ]
+            ]
+          ],
+          "exclude": [],
+          "blur_regions": [],
+          "removed": [
+            "관측 마스크 밖 실내·창틀·상단 도면·하단 영상 글자 제외",
+            "선택 영역에 식별 가능한 얼굴·전화번호 없음; 건물 자체 표식은 환경으로 남김"
+          ],
+          "same_window": true
+        },
+        {
+          "path": "data/experiments/wo-34/onebailey84a/exterior-frames-01/010-110s.jpg",
+          "include": [
+            [
+              [
+                800,
+                25
+              ],
+              [
+                1023,
+                22
+              ],
+              [
+                1008,
+                455
+              ],
+              [
+                825,
+                451
+              ]
+            ]
+          ],
+          "exclude": [],
+          "blur_regions": [],
+          "removed": [
+            "관측 마스크 밖 실내·창틀·상단 도면·하단 영상 글자 제외",
+            "선택 영역에 식별 가능한 얼굴·전화번호 없음; 건물 자체 표식은 환경으로 남김"
+          ],
+          "same_window": true
+        }
+      ]
+    }
+  ],
+  "limitations": [
+    "유리 색·좁은 화각·과노출은 남음. 실제 입체 전망이 아니라 관측 영역의 합성.",
+    "외부 미관측 방향은 예시 모형. 다른 세대 영상은 전망에 섞지 않음.",
+    "주방은 반사, 실외기실은 흔들림, 다용도실은 관측 부족으로 사진 적용 보류."
+  ]
+}

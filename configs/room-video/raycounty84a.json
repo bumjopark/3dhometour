@@ -1,0 +1,459 @@
+{
+  "home_path": "data/experiments/wo-34/raycounty84a/mesh-video-03/home.json",
+  "videos": [
+    {
+      "id": "primary",
+      "youtubeId": "GqRxUGlr9Ao",
+      "title": "레이카운티84A · 사전점검 내부구조",
+      "sameUnit": true
+    },
+    {
+      "id": "secondary",
+      "youtubeId": "lZ7nA4E3rfg",
+      "title": "레이카운티34평A · 다른 영상 (동일 세대 미확인)",
+      "sameUnit": false
+    }
+  ],
+  "segments": [
+    {
+      "room": "entry",
+      "video": "primary",
+      "startSeconds": 795,
+      "endSeconds": 815,
+      "basis": "확인한 방의 연속 구간. 촬영 전체 공간 커버리지는 아님.",
+      "method": "agent_visual_review",
+      "unit_scope": "primary-unit"
+    },
+    {
+      "room": "entry",
+      "video": "primary",
+      "startSeconds": 845,
+      "endSeconds": 856,
+      "basis": "확인한 방의 연속 구간. 촬영 전체 공간 커버리지는 아님.",
+      "method": "agent_visual_review",
+      "unit_scope": "primary-unit"
+    },
+    {
+      "room": "corridor",
+      "video": "primary",
+      "startSeconds": 820,
+      "endSeconds": 844,
+      "basis": "확인한 방의 연속 구간. 촬영 전체 공간 커버리지는 아님.",
+      "method": "agent_visual_review",
+      "unit_scope": "primary-unit"
+    },
+    {
+      "room": "corridor",
+      "video": "primary",
+      "startSeconds": 856,
+      "endSeconds": 879,
+      "basis": "확인한 방의 연속 구간. 촬영 전체 공간 커버리지는 아님.",
+      "method": "agent_visual_review",
+      "unit_scope": "primary-unit"
+    },
+    {
+      "room": "bedroom2",
+      "video": "primary",
+      "startSeconds": 1332,
+      "endSeconds": 1350,
+      "basis": "확인한 방의 연속 구간. 촬영 전체 공간 커버리지는 아님.",
+      "method": "agent_visual_review",
+      "unit_scope": "primary-unit"
+    },
+    {
+      "room": "bedroom2",
+      "video": "primary",
+      "startSeconds": 1429,
+      "endSeconds": 1468,
+      "basis": "확인한 방의 연속 구간. 촬영 전체 공간 커버리지는 아님.",
+      "method": "agent_visual_review",
+      "unit_scope": "primary-unit"
+    },
+    {
+      "room": "bathroom2",
+      "video": "primary",
+      "startSeconds": 1359,
+      "endSeconds": 1375,
+      "basis": "확인한 방의 연속 구간. 촬영 전체 공간 커버리지는 아님.",
+      "method": "agent_visual_review",
+      "unit_scope": "primary-unit"
+    },
+    {
+      "room": "bathroom2",
+      "video": "primary",
+      "startSeconds": 1380,
+      "endSeconds": 1384,
+      "basis": "확인한 방의 연속 구간. 촬영 전체 공간 커버리지는 아님.",
+      "method": "agent_visual_review",
+      "unit_scope": "primary-unit"
+    },
+    {
+      "room": "living",
+      "video": "primary",
+      "startSeconds": 879,
+      "endSeconds": 884,
+      "basis": "확인한 방의 연속 구간. 촬영 전체 공간 커버리지는 아님.",
+      "method": "agent_visual_review",
+      "unit_scope": "primary-unit"
+    },
+    {
+      "room": "living",
+      "video": "primary",
+      "startSeconds": 934,
+      "endSeconds": 954,
+      "basis": "확인한 방의 연속 구간. 촬영 전체 공간 커버리지는 아님.",
+      "method": "agent_visual_review",
+      "unit_scope": "primary-unit"
+    },
+    {
+      "room": "living",
+      "video": "primary",
+      "startSeconds": 1110,
+      "endSeconds": 1134,
+      "basis": "확인한 방의 연속 구간. 촬영 전체 공간 커버리지는 아님.",
+      "method": "agent_visual_review",
+      "unit_scope": "primary-unit"
+    },
+    {
+      "room": "living",
+      "video": "primary",
+      "startSeconds": 1468,
+      "endSeconds": 1475,
+      "basis": "확인한 방의 연속 구간. 촬영 전체 공간 커버리지는 아님.",
+      "method": "agent_visual_review",
+      "unit_scope": "primary-unit"
+    },
+    {
+      "room": "kitchen",
+      "video": "primary",
+      "startSeconds": 954,
+      "endSeconds": 976,
+      "basis": "확인한 방의 연속 구간. 촬영 전체 공간 커버리지는 아님.",
+      "method": "agent_visual_review",
+      "unit_scope": "primary-unit"
+    },
+    {
+      "room": "kitchen",
+      "video": "primary",
+      "startSeconds": 984,
+      "endSeconds": 1000,
+      "basis": "확인한 방의 연속 구간. 촬영 전체 공간 커버리지는 아님.",
+      "method": "agent_visual_review",
+      "unit_scope": "primary-unit"
+    },
+    {
+      "room": "kitchen",
+      "video": "primary",
+      "startSeconds": 1063,
+      "endSeconds": 1069,
+      "basis": "확인한 방의 연속 구간. 촬영 전체 공간 커버리지는 아님.",
+      "method": "agent_visual_review",
+      "unit_scope": "primary-unit"
+    },
+    {
+      "room": "kitchen",
+      "video": "primary",
+      "startSeconds": 1085,
+      "endSeconds": 1110,
+      "basis": "확인한 방의 연속 구간. 촬영 전체 공간 커버리지는 아님.",
+      "method": "agent_visual_review",
+      "unit_scope": "primary-unit"
+    },
+    {
+      "room": "bedroom3",
+      "video": "primary",
+      "startSeconds": 1244,
+      "endSeconds": 1255,
+      "basis": "확인한 방의 연속 구간. 촬영 전체 공간 커버리지는 아님.",
+      "method": "agent_visual_review",
+      "unit_scope": "primary-unit"
+    },
+    {
+      "room": "bedroom3",
+      "video": "primary",
+      "startSeconds": 1270,
+      "endSeconds": 1284,
+      "basis": "확인한 방의 연속 구간. 촬영 전체 공간 커버리지는 아님.",
+      "method": "agent_visual_review",
+      "unit_scope": "primary-unit"
+    },
+    {
+      "room": "ac",
+      "video": "primary",
+      "startSeconds": 1284,
+      "endSeconds": 1300,
+      "basis": "확인한 방의 연속 구간. 촬영 전체 공간 커버리지는 아님.",
+      "method": "agent_visual_review",
+      "unit_scope": "primary-unit"
+    },
+    {
+      "room": "ac",
+      "video": "primary",
+      "startSeconds": 1315,
+      "endSeconds": 1330,
+      "basis": "확인한 방의 연속 구간. 촬영 전체 공간 커버리지는 아님.",
+      "method": "agent_visual_review",
+      "unit_scope": "primary-unit"
+    },
+    {
+      "room": "master",
+      "video": "primary",
+      "startSeconds": 1134,
+      "endSeconds": 1156,
+      "basis": "확인한 방의 연속 구간. 촬영 전체 공간 커버리지는 아님.",
+      "method": "agent_visual_review",
+      "unit_scope": "primary-unit"
+    },
+    {
+      "room": "master",
+      "video": "primary",
+      "startSeconds": 1163,
+      "endSeconds": 1168,
+      "basis": "확인한 방의 연속 구간. 촬영 전체 공간 커버리지는 아님.",
+      "method": "agent_visual_review",
+      "unit_scope": "primary-unit"
+    },
+    {
+      "room": "master",
+      "video": "primary",
+      "startSeconds": 1177,
+      "endSeconds": 1182,
+      "basis": "확인한 방의 연속 구간. 촬영 전체 공간 커버리지는 아님.",
+      "method": "agent_visual_review",
+      "unit_scope": "primary-unit"
+    },
+    {
+      "room": "balcony1",
+      "video": "primary",
+      "startSeconds": 1156,
+      "endSeconds": 1163,
+      "basis": "확인한 방의 연속 구간. 촬영 전체 공간 커버리지는 아님.",
+      "method": "agent_visual_review",
+      "unit_scope": "primary-unit"
+    },
+    {
+      "room": "balcony1",
+      "video": "primary",
+      "startSeconds": 1168,
+      "endSeconds": 1177,
+      "basis": "확인한 방의 연속 구간. 촬영 전체 공간 커버리지는 아님.",
+      "method": "agent_visual_review",
+      "unit_scope": "primary-unit"
+    },
+    {
+      "room": "dressing",
+      "video": "primary",
+      "startSeconds": 1182,
+      "endSeconds": 1200,
+      "basis": "확인한 방의 연속 구간. 촬영 전체 공간 커버리지는 아님.",
+      "method": "agent_visual_review",
+      "unit_scope": "primary-unit"
+    },
+    {
+      "room": "dressing",
+      "video": "primary",
+      "startSeconds": 1208,
+      "endSeconds": 1225,
+      "basis": "확인한 방의 연속 구간. 촬영 전체 공간 커버리지는 아님.",
+      "method": "agent_visual_review",
+      "unit_scope": "primary-unit"
+    },
+    {
+      "room": "bathroom1",
+      "video": "primary",
+      "startSeconds": 1225,
+      "endSeconds": 1244,
+      "basis": "확인한 방의 연속 구간. 촬영 전체 공간 커버리지는 아님.",
+      "method": "agent_visual_review",
+      "unit_scope": "primary-unit"
+    },
+    {
+      "room": "entry",
+      "video": "secondary",
+      "startSeconds": 9,
+      "endSeconds": 12,
+      "basis": "확인한 방의 연속 구간. 촬영 전체 공간 커버리지는 아님.",
+      "method": "agent_visual_review",
+      "unit_scope": "same-type-unit-unverified"
+    },
+    {
+      "room": "corridor",
+      "video": "secondary",
+      "startSeconds": 20,
+      "endSeconds": 24,
+      "basis": "확인한 방의 연속 구간. 촬영 전체 공간 커버리지는 아님.",
+      "method": "agent_visual_review",
+      "unit_scope": "same-type-unit-unverified"
+    },
+    {
+      "room": "corridor",
+      "video": "secondary",
+      "startSeconds": 33,
+      "endSeconds": 36,
+      "basis": "확인한 방의 연속 구간. 촬영 전체 공간 커버리지는 아님.",
+      "method": "agent_visual_review",
+      "unit_scope": "same-type-unit-unverified"
+    },
+    {
+      "room": "corridor",
+      "video": "secondary",
+      "startSeconds": 40,
+      "endSeconds": 43,
+      "basis": "확인한 방의 연속 구간. 촬영 전체 공간 커버리지는 아님.",
+      "method": "agent_visual_review",
+      "unit_scope": "same-type-unit-unverified"
+    },
+    {
+      "room": "corridor",
+      "video": "secondary",
+      "startSeconds": 72,
+      "endSeconds": 74,
+      "basis": "확인한 방의 연속 구간. 촬영 전체 공간 커버리지는 아님.",
+      "method": "agent_visual_review",
+      "unit_scope": "same-type-unit-unverified"
+    },
+    {
+      "room": "bedroom2",
+      "video": "secondary",
+      "startSeconds": 24,
+      "endSeconds": 34,
+      "basis": "확인한 방의 연속 구간. 촬영 전체 공간 커버리지는 아님.",
+      "method": "agent_visual_review",
+      "unit_scope": "same-type-unit-unverified"
+    },
+    {
+      "room": "bathroom2",
+      "video": "secondary",
+      "startSeconds": 36,
+      "endSeconds": 40,
+      "basis": "확인한 방의 연속 구간. 촬영 전체 공간 커버리지는 아님.",
+      "method": "agent_visual_review",
+      "unit_scope": "same-type-unit-unverified"
+    },
+    {
+      "room": "living",
+      "video": "secondary",
+      "startSeconds": 12,
+      "endSeconds": 23,
+      "basis": "확인한 방의 연속 구간. 촬영 전체 공간 커버리지는 아님.",
+      "method": "agent_visual_review",
+      "unit_scope": "same-type-unit-unverified"
+    },
+    {
+      "room": "living",
+      "video": "secondary",
+      "startSeconds": 43,
+      "endSeconds": 58,
+      "basis": "확인한 방의 연속 구간. 촬영 전체 공간 커버리지는 아님.",
+      "method": "agent_visual_review",
+      "unit_scope": "same-type-unit-unverified"
+    },
+    {
+      "room": "living",
+      "video": "secondary",
+      "startSeconds": 74,
+      "endSeconds": 79,
+      "basis": "확인한 방의 연속 구간. 촬영 전체 공간 커버리지는 아님.",
+      "method": "agent_visual_review",
+      "unit_scope": "same-type-unit-unverified"
+    },
+    {
+      "room": "kitchen",
+      "video": "secondary",
+      "startSeconds": 58,
+      "endSeconds": 69,
+      "basis": "확인한 방의 연속 구간. 촬영 전체 공간 커버리지는 아님.",
+      "method": "agent_visual_review",
+      "unit_scope": "same-type-unit-unverified"
+    },
+    {
+      "room": "utility",
+      "video": "secondary",
+      "startSeconds": 69,
+      "endSeconds": 71,
+      "basis": "추가영상69·70초에서 타일 바닥·배수구·세탁 수전 확인. 내부로 들어가지 않은 출입구 시점.",
+      "method": "agent_visual_review",
+      "unit_scope": "same-type-unit-unverified"
+    },
+    {
+      "room": "bedroom3",
+      "video": "secondary",
+      "startSeconds": 79,
+      "endSeconds": 93,
+      "basis": "확인한 방의 연속 구간. 촬영 전체 공간 커버리지는 아님.",
+      "method": "agent_visual_review",
+      "unit_scope": "same-type-unit-unverified"
+    },
+    {
+      "room": "ac",
+      "video": "secondary",
+      "startSeconds": 86,
+      "endSeconds": 88,
+      "basis": "확인한 방의 연속 구간. 촬영 전체 공간 커버리지는 아님.",
+      "method": "agent_visual_review",
+      "unit_scope": "same-type-unit-unverified"
+    },
+    {
+      "room": "master",
+      "video": "secondary",
+      "startSeconds": 93,
+      "endSeconds": 105,
+      "basis": "확인한 방의 연속 구간. 촬영 전체 공간 커버리지는 아님.",
+      "method": "agent_visual_review",
+      "unit_scope": "same-type-unit-unverified"
+    },
+    {
+      "room": "master",
+      "video": "secondary",
+      "startSeconds": 110,
+      "endSeconds": 114,
+      "basis": "확인한 방의 연속 구간. 촬영 전체 공간 커버리지는 아님.",
+      "method": "agent_visual_review",
+      "unit_scope": "same-type-unit-unverified"
+    },
+    {
+      "room": "master",
+      "video": "secondary",
+      "startSeconds": 127,
+      "endSeconds": 130,
+      "basis": "확인한 방의 연속 구간. 촬영 전체 공간 커버리지는 아님.",
+      "method": "agent_visual_review",
+      "unit_scope": "same-type-unit-unverified"
+    },
+    {
+      "room": "balcony1",
+      "video": "secondary",
+      "startSeconds": 105,
+      "endSeconds": 110,
+      "basis": "확인한 방의 연속 구간. 촬영 전체 공간 커버리지는 아님.",
+      "method": "agent_visual_review",
+      "unit_scope": "same-type-unit-unverified"
+    },
+    {
+      "room": "dressing",
+      "video": "secondary",
+      "startSeconds": 114,
+      "endSeconds": 119,
+      "basis": "확인한 방의 연속 구간. 촬영 전체 공간 커버리지는 아님.",
+      "method": "agent_visual_review",
+      "unit_scope": "same-type-unit-unverified"
+    },
+    {
+      "room": "bathroom1",
+      "video": "secondary",
+      "startSeconds": 119,
+      "endSeconds": 127,
+      "basis": "확인한 방의 연속 구간. 촬영 전체 공간 커버리지는 아님.",
+      "method": "agent_visual_review",
+      "unit_scope": "same-type-unit-unverified"
+    }
+  ],
+  "requires": [
+    "Build configs/homes/raycounty84a.json to mesh-04/home.json, then copy to home_path before attachment."
+  ],
+  "notes": [
+    "다용도실 추가영상69·70초에서 실제 수전/배수구 확인. 고정 입력 판정 자체는 변경하지 않음.",
+    "다른 세대 가능성이 있는 영상은 공간 비교만 하며 SfM 또는 텍스처를 합치지 않음.",
+    "영상 두 편의 침실3/실외기 문과 주방/다용도실 인접관계는 공식 도면의 좌우반전형. 모델은 이에 맞춰 반사함."
+  ]
+}

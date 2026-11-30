@@ -1,0 +1,16 @@
+{
+  "viewpoint": "photo-room-study",
+  "scope": "WO-90 bedroom2 and WO-118 v7 bedroom3 approved",
+  "room_kinds": [
+    "bedroom"
+  ],
+  "clearance_slack": 0.3,
+  "approved_rooms": {
+    "ujeonghanyang84-auto-v1": [
+      "bedroom2",
+      "bedroom3"
+    ]
+  },
+  "approval": "WO-90 v6 and WO-118 v7 decoded approvals",
+  "previous_viewpoint": "photo-room-original"
+}

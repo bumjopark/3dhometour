@@ -1,0 +1,981 @@
+{
+  "base": "data/experiments/wo-34/onebailey84a/structure-03/onebailey84a-traced-v1.json",
+  "id": "onebailey84a-mesh-v1",
+  "title": "원베일리84A · 도면과 영상",
+  "description": "오픈 발코니를 포함한14공간. 기준 영상과 도면의 구조를 수동 대응한 근사 모형. 실내 사진 정합은 보류.",
+  "meshDescription": "도면 구조와 공용 예시. 오픈 발코니는 천장을 제외하고 난간을 간략히 표현. 실측·실사 복원이 아닙니다.",
+  "evidenceUrl": "./evidence/onebailey84a-mesh-v1/index.json",
+  "roomIds": [
+    "ac",
+    "dressing",
+    "bathroom2",
+    "balcony1",
+    "utility",
+    "kitchen",
+    "entry",
+    "bathroom1",
+    "bedroom2",
+    "bedroom3",
+    "openbalcony",
+    "corridor",
+    "master",
+    "living"
+  ],
+  "surfaces": {
+    "floor": {
+      "color": "#d4cbb9",
+      "roughness": 0.8,
+      "metalness": 0
+    },
+    "wall": {
+      "color": "#e8e4da",
+      "roughness": 0.9,
+      "metalness": 0
+    },
+    "roomFloors": [
+      {
+        "roomId": "bathroom1",
+        "color": "#bfc4c1",
+        "roughness": 0.85,
+        "metalness": 0,
+        "pattern": "tile",
+        "tileSize": 0.6
+      },
+      {
+        "roomId": "bathroom2",
+        "color": "#bfc4c1",
+        "roughness": 0.85,
+        "metalness": 0,
+        "pattern": "tile",
+        "tileSize": 0.6
+      },
+      {
+        "roomId": "utility",
+        "color": "#bfc4c1",
+        "roughness": 0.85,
+        "metalness": 0,
+        "pattern": "tile",
+        "tileSize": 0.6
+      },
+      {
+        "roomId": "balcony1",
+        "color": "#bfc4c1",
+        "roughness": 0.85,
+        "metalness": 0,
+        "pattern": "tile",
+        "tileSize": 0.6
+      },
+      {
+        "roomId": "ac",
+        "color": "#bfc4c1",
+        "roughness": 0.85,
+        "metalness": 0,
+        "pattern": "tile",
+        "tileSize": 0.6
+      },
+      {
+        "roomId": "openbalcony",
+        "color": "#bfc4c1",
+        "roughness": 0.85,
+        "metalness": 0,
+        "pattern": "tile",
+        "tileSize": 0.6
+      }
+    ]
+  },
+  "fixtures": [
+    {
+      "id": "living-plan-window",
+      "type": "living-window",
+      "roomId": "living",
+      "box": [
+        4.28891258,
+        0.18,
+        9.55709808,
+        7.89658849,
+        2.25,
+        9.57509808
+      ],
+      "front": "-z",
+      "collision": false,
+      "confidence": "low",
+      "material": {
+        "color": "#c4d6db",
+        "roughness": 0.65,
+        "metalness": 0
+      },
+      "evidence": "도면의 창 위치와 영상 대조. 창틀 분할·높이는 공용 근사이며 실측 미확인.",
+      "label": "도면 창 · 높이 추정"
+    },
+    {
+      "id": "bedroom3-plan-window",
+      "type": "living-window",
+      "roomId": "bedroom3",
+      "box": [
+        11.63859275,
+        0.25,
+        9.55709808,
+        13.40405117,
+        2.2,
+        9.57509808
+      ],
+      "front": "-z",
+      "collision": false,
+      "confidence": "low",
+      "material": {
+        "color": "#c4d6db",
+        "roughness": 0.65,
+        "metalness": 0
+      },
+      "evidence": "도면의 창 위치와 영상 대조. 창틀 분할·높이는 공용 근사이며 실측 미확인.",
+      "label": "도면 창 · 높이 추정"
+    },
+    {
+      "id": "balcony-plan-window",
+      "type": "living-window",
+      "roomId": "balcony1",
+      "box": [
+        1.31449893,
+        0.18,
+        9.55709808,
+        3.11833689,
+        2.25,
+        9.57509808
+      ],
+      "front": "-z",
+      "collision": false,
+      "confidence": "low",
+      "material": {
+        "color": "#c4d6db",
+        "roughness": 0.65,
+        "metalness": 0
+      },
+      "evidence": "도면의 창 위치와 영상 대조. 창틀 분할·높이는 공용 근사이며 실측 미확인.",
+      "label": "도면 창 · 높이 추정"
+    },
+    {
+      "id": "kitchen-plan-window",
+      "type": "living-window",
+      "roomId": "kitchen",
+      "box": [
+        4.84541578,
+        1.1,
+        -0.009,
+        5.84328358,
+        2.15,
+        0.009
+      ],
+      "front": "+z",
+      "collision": false,
+      "confidence": "low",
+      "material": {
+        "color": "#c4d6db",
+        "roughness": 0.65,
+        "metalness": 0
+      },
+      "evidence": "도면의 창 위치와 영상 대조. 창틀 분할·높이는 공용 근사이며 실측 미확인.",
+      "label": "도면 창 · 높이 추정"
+    },
+    {
+      "id": "utility-plan-window",
+      "type": "living-window",
+      "roomId": "utility",
+      "box": [
+        7.12899787,
+        1.05,
+        -0.009,
+        8.01172708,
+        2.15,
+        0.009
+      ],
+      "front": "+z",
+      "collision": false,
+      "confidence": "low",
+      "material": {
+        "color": "#c4d6db",
+        "roughness": 0.65,
+        "metalness": 0
+      },
+      "evidence": "도면의 창 위치와 영상 대조. 창틀 분할·높이는 공용 근사이며 실측 미확인.",
+      "label": "도면 창 · 높이 추정"
+    },
+    {
+      "id": "ac-left-window",
+      "type": "living-window",
+      "roomId": "ac",
+      "box": [
+        0.54690832,
+        0.3,
+        -0.009,
+        1.44882729,
+        2.15,
+        0.009
+      ],
+      "front": "+z",
+      "collision": false,
+      "confidence": "low",
+      "material": {
+        "color": "#c4d6db",
+        "roughness": 0.65,
+        "metalness": 0
+      },
+      "evidence": "도면의 창 위치와 영상 대조. 창틀 분할·높이는 공용 근사이며 실측 미확인.",
+      "label": "도면 창 · 높이 추정"
+    },
+    {
+      "id": "ac-right-window",
+      "type": "living-window",
+      "roomId": "ac",
+      "box": [
+        2.42750533,
+        0.3,
+        -0.009,
+        3.40618337,
+        2.15,
+        0.009
+      ],
+      "front": "+z",
+      "collision": false,
+      "confidence": "low",
+      "material": {
+        "color": "#c4d6db",
+        "roughness": 0.65,
+        "metalness": 0
+      },
+      "evidence": "도면의 창 위치와 영상 대조. 창틀 분할·높이는 공용 근사이며 실측 미확인.",
+      "label": "도면 창 · 높이 추정"
+    },
+    {
+      "id": "open-balcony-door-frame",
+      "type": "door-frame",
+      "roomId": "bedroom2",
+      "box": [
+        8.52985075,
+        0,
+        9.52609808,
+        11.06289979,
+        2.25,
+        9.606098079999999
+      ],
+      "front": "-z",
+      "collision": false,
+      "confidence": "low",
+      "material": {
+        "color": "#ddd9d0",
+        "roughness": 0.7,
+        "metalness": 0
+      },
+      "evidence": "기준 영상47·51초의 침실2에서 오픈 발코니로 나가는 문. 열린 문틀만 표시.",
+      "label": "발코니 출입구"
+    },
+    {
+      "id": "balcony-rail-post-0",
+      "type": "wall-panel",
+      "roomId": "openbalcony",
+      "box": [
+        8.41390192,
+        0.1,
+        10.91316631,
+        8.45390192,
+        1.12,
+        10.96316631
+      ],
+      "front": "+z",
+      "collision": false,
+      "confidence": "low",
+      "material": {
+        "color": "#9da6a8",
+        "roughness": 0.4,
+        "metalness": 0.65
+      },
+      "evidence": "기준 영상51·55초의 난간을 참고한 예시; 간격·높이 미측정."
+    },
+    {
+      "id": "balcony-rail-post-1",
+      "type": "wall-panel",
+      "roomId": "openbalcony",
+      "box": [
+        8.962729212000001,
+        0.1,
+        10.91316631,
+        9.002729212,
+        1.12,
+        10.96316631
+      ],
+      "front": "+z",
+      "collision": false,
+      "confidence": "low",
+      "material": {
+        "color": "#9da6a8",
+        "roughness": 0.4,
+        "metalness": 0.65
+      },
+      "evidence": "기준 영상51·55초의 난간을 참고한 예시; 간격·높이 미측정."
+    },
+    {
+      "id": "balcony-rail-post-2",
+      "type": "wall-panel",
+      "roomId": "openbalcony",
+      "box": [
+        9.511556504000001,
+        0.1,
+        10.91316631,
+        9.551556504,
+        1.12,
+        10.96316631
+      ],
+      "front": "+z",
+      "collision": false,
+      "confidence": "low",
+      "material": {
+        "color": "#9da6a8",
+        "roughness": 0.4,
+        "metalness": 0.65
+      },
+      "evidence": "기준 영상51·55초의 난간을 참고한 예시; 간격·높이 미측정."
+    },
+    {
+      "id": "balcony-rail-post-3",
+      "type": "wall-panel",
+      "roomId": "openbalcony",
+      "box": [
+        10.060383796,
+        0.1,
+        10.91316631,
+        10.100383796,
+        1.12,
+        10.96316631
+      ],
+      "front": "+z",
+      "collision": false,
+      "confidence": "low",
+      "material": {
+        "color": "#9da6a8",
+        "roughness": 0.4,
+        "metalness": 0.65
+      },
+      "evidence": "기준 영상51·55초의 난간을 참고한 예시; 간격·높이 미측정."
+    },
+    {
+      "id": "balcony-rail-post-4",
+      "type": "wall-panel",
+      "roomId": "openbalcony",
+      "box": [
+        10.609211088,
+        0.1,
+        10.91316631,
+        10.649211088,
+        1.12,
+        10.96316631
+      ],
+      "front": "+z",
+      "collision": false,
+      "confidence": "low",
+      "material": {
+        "color": "#9da6a8",
+        "roughness": 0.4,
+        "metalness": 0.65
+      },
+      "evidence": "기준 영상51·55초의 난간을 참고한 예시; 간격·높이 미측정."
+    },
+    {
+      "id": "balcony-rail-post-5",
+      "type": "wall-panel",
+      "roomId": "openbalcony",
+      "box": [
+        11.15803838,
+        0.1,
+        10.91316631,
+        11.19803838,
+        1.12,
+        10.96316631
+      ],
+      "front": "+z",
+      "collision": false,
+      "confidence": "low",
+      "material": {
+        "color": "#9da6a8",
+        "roughness": 0.4,
+        "metalness": 0.65
+      },
+      "evidence": "기준 영상51·55초의 난간을 참고한 예시; 간격·높이 미측정."
+    },
+    {
+      "id": "balcony-top-rail",
+      "type": "wall-panel",
+      "roomId": "openbalcony",
+      "box": [
+        8.41390192,
+        1.08,
+        10.90316631,
+        11.19803838,
+        1.14,
+        10.97316631
+      ],
+      "front": "+z",
+      "collision": false,
+      "confidence": "low",
+      "material": {
+        "color": "#9da6a8",
+        "roughness": 0.4,
+        "metalness": 0.65
+      },
+      "evidence": "기준 영상51·55초의 개방된 발코니 난간. 유리 세부는 생략한 예시."
+    },
+    {
+      "id": "ac-unit-example",
+      "type": "appliance",
+      "roomId": "ac",
+      "box": [
+        2.5,
+        0.02,
+        0.18,
+        3.3,
+        1.05,
+        0.65
+      ],
+      "front": "+z",
+      "collision": true,
+      "confidence": "low",
+      "material": {
+        "color": "#cfcebf",
+        "roughness": 0.8,
+        "metalness": 0.1
+      },
+      "evidence": "기준 영상135·137초의 실외기 위치를 참고한 예시. 제품·치수 미확인."
+    }
+  ],
+  "floor": {
+    "minX": -0.20149254,
+    "maxX": 14.44029851,
+    "minZ": -0.19189765,
+    "maxZ": 11.09168443,
+    "y": 0,
+    "footprint": [
+      [
+        -0.20149254,
+        -0.19189765
+      ],
+      [
+        9.3358209,
+        -0.19189765
+      ],
+      [
+        9.3358209,
+        2.59061834
+      ],
+      [
+        14.44029851,
+        2.59061834
+      ],
+      [
+        14.44029851,
+        9.71002132
+      ],
+      [
+        11.4466951,
+        9.71002132
+      ],
+      [
+        11.4466951,
+        11.09168443
+      ],
+      [
+        8.1652452,
+        11.09168443
+      ],
+      [
+        8.1652452,
+        9.71002132
+      ],
+      [
+        -0.20149254,
+        9.71002132
+      ]
+    ],
+    "ceilingFootprint": [
+      [
+        -0.20149254,
+        -0.19189765
+      ],
+      [
+        9.3358209,
+        -0.19189765
+      ],
+      [
+        9.3358209,
+        2.59061834
+      ],
+      [
+        14.44029851,
+        2.59061834
+      ],
+      [
+        14.44029851,
+        9.71002132
+      ],
+      [
+        -0.20149254,
+        9.71002132
+      ]
+    ]
+  },
+  "walls": [
+    {
+      "id": "outer-1",
+      "from": [
+        0.0,
+        0.0
+      ],
+      "to": [
+        9.18230277,
+        0.0
+      ],
+      "thickness": 0.22,
+      "height": 2.4
+    },
+    {
+      "id": "outer-2",
+      "from": [
+        9.18230277,
+        0.0
+      ],
+      "to": [
+        9.18230277,
+        2.74413646
+      ],
+      "thickness": 0.22,
+      "height": 2.4
+    },
+    {
+      "id": "outer-3",
+      "from": [
+        9.18230277,
+        2.74413646
+      ],
+      "to": [
+        14.2771855,
+        2.74413646
+      ],
+      "thickness": 0.22,
+      "height": 2.4
+    },
+    {
+      "id": "outer-4",
+      "from": [
+        14.2771855,
+        2.74413646
+      ],
+      "to": [
+        14.2771855,
+        9.56609808
+      ],
+      "thickness": 0.22,
+      "height": 2.4
+    },
+    {
+      "id": "outer-5",
+      "from": [
+        14.2771855,
+        9.56609808
+      ],
+      "to": [
+        11.29317697,
+        9.56609808
+      ],
+      "thickness": 0.22,
+      "height": 2.4
+    },
+    {
+      "id": "outer-6",
+      "from": [
+        11.29317697,
+        9.56609808
+      ],
+      "to": [
+        11.29317697,
+        10.97654584
+      ],
+      "thickness": 0.22,
+      "height": 1.1
+    },
+    {
+      "id": "outer-7",
+      "from": [
+        11.29317697,
+        10.97654584
+      ],
+      "to": [
+        8.31876333,
+        10.97654584
+      ],
+      "thickness": 0.22,
+      "height": 0.2
+    },
+    {
+      "id": "outer-8",
+      "from": [
+        8.31876333,
+        10.97654584
+      ],
+      "to": [
+        8.31876333,
+        9.56609808
+      ],
+      "thickness": 0.22,
+      "height": 1.1
+    },
+    {
+      "id": "outer-9",
+      "from": [
+        8.31876333,
+        9.56609808
+      ],
+      "to": [
+        0.0,
+        9.56609808
+      ],
+      "thickness": 0.22,
+      "height": 2.4
+    },
+    {
+      "id": "outer-10",
+      "from": [
+        0.0,
+        9.56609808
+      ],
+      "to": [
+        0.0,
+        0.0
+      ],
+      "thickness": 0.22,
+      "height": 2.4
+    },
+    {
+      "id": "wall-006",
+      "from": [
+        -0.20149254,
+        1.2761194
+      ],
+      "to": [
+        0.7771855,
+        1.2761194
+      ],
+      "thickness": 0.16,
+      "height": 2.4
+    },
+    {
+      "id": "wall-007",
+      "from": [
+        1.50639659,
+        1.2761194
+      ],
+      "to": [
+        3.92430704,
+        1.2761194
+      ],
+      "thickness": 0.16,
+      "height": 2.4
+    },
+    {
+      "id": "wall-008",
+      "from": [
+        6.76439232,
+        1.89978678
+      ],
+      "to": [
+        9.29744136,
+        1.89978678
+      ],
+      "thickness": 0.16,
+      "height": 2.4
+    },
+    {
+      "id": "wall-012",
+      "from": [
+        -0.20149254,
+        4.47121535
+      ],
+      "to": [
+        0.8347548,
+        4.47121535
+      ],
+      "thickness": 0.16,
+      "height": 2.4
+    },
+    {
+      "id": "wall-013",
+      "from": [
+        2.13006397,
+        4.47121535
+      ],
+      "to": [
+        3.81876333,
+        4.47121535
+      ],
+      "thickness": 0.16,
+      "height": 2.4
+    },
+    {
+      "id": "wall-014",
+      "from": [
+        12.17590618,
+        5.8336887
+      ],
+      "to": [
+        14.2771855,
+        5.8336887
+      ],
+      "thickness": 0.16,
+      "height": 2.4
+    },
+    {
+      "id": "wall-015",
+      "from": [
+        -0.20149254,
+        8.2228145
+      ],
+      "to": [
+        1.31449893,
+        8.2228145
+      ],
+      "thickness": 0.16,
+      "height": 2.4
+    },
+    {
+      "id": "wall-016",
+      "from": [
+        3.11833689,
+        8.2228145
+      ],
+      "to": [
+        3.92430704,
+        8.2228145
+      ],
+      "thickness": 0.16,
+      "height": 2.4
+    },
+    {
+      "id": "wall-021",
+      "from": [
+        3.81876333,
+        -0.15351812
+      ],
+      "to": [
+        3.81876333,
+        4.60554371
+      ],
+      "thickness": 0.16,
+      "height": 2.4
+    },
+    {
+      "id": "wall-022",
+      "from": [
+        6.86034115,
+        -0.15351812
+      ],
+      "to": [
+        6.86034115,
+        0.86353945
+      ],
+      "thickness": 0.16,
+      "height": 2.4
+    },
+    {
+      "id": "wall-025",
+      "from": [
+        2.13006397,
+        1.2761194
+      ],
+      "to": [
+        2.13006397,
+        3.62686567
+      ],
+      "thickness": 0.16,
+      "height": 2.4
+    },
+    {
+      "id": "wall-026",
+      "from": [
+        7.51279318,
+        1.78464819
+      ],
+      "to": [
+        7.51279318,
+        4.49040512
+      ],
+      "thickness": 0.16,
+      "height": 2.4
+    },
+    {
+      "id": "wall-027",
+      "from": [
+        12.59808102,
+        2.6098081
+      ],
+      "to": [
+        12.59808102,
+        4.95095949
+      ],
+      "thickness": 0.16,
+      "height": 2.4
+    },
+    {
+      "id": "wall-030",
+      "from": [
+        3.81876333,
+        5.56503198
+      ],
+      "to": [
+        3.81876333,
+        9.56609808
+      ],
+      "thickness": 0.16,
+      "height": 2.4
+    },
+    {
+      "id": "dress-divider-left",
+      "from": [
+        0.0,
+        3.14712154
+      ],
+      "to": [
+        0.66204691,
+        3.14712154
+      ],
+      "thickness": 0.16,
+      "height": 2.4
+    },
+    {
+      "id": "dress-divider-right",
+      "from": [
+        1.56396588,
+        3.14712154
+      ],
+      "to": [
+        2.13006397,
+        3.14712154
+      ],
+      "thickness": 0.16,
+      "height": 2.4
+    },
+    {
+      "id": "bath2-shaft-bottom",
+      "from": [
+        2.13006397,
+        2.07249467
+      ],
+      "to": [
+        3.81876333,
+        2.07249467
+      ],
+      "thickness": 0.16,
+      "height": 2.4
+    },
+    {
+      "id": "shaft-bottom",
+      "from": [
+        7.51279318,
+        4.49040512
+      ],
+      "to": [
+        10.86140725,
+        4.49040512
+      ],
+      "thickness": 0.16,
+      "height": 2.4
+    },
+    {
+      "id": "bed2-left",
+      "from": [
+        8.31876333,
+        5.8336887
+      ],
+      "to": [
+        8.31876333,
+        9.56609808
+      ],
+      "thickness": 0.16,
+      "height": 2.4
+    },
+    {
+      "id": "bed2-right",
+      "from": [
+        11.29317697,
+        5.8336887
+      ],
+      "to": [
+        11.29317697,
+        9.56609808
+      ],
+      "thickness": 0.16,
+      "height": 2.4
+    },
+    {
+      "id": "bed2-top",
+      "from": [
+        9.2206823,
+        5.8336887
+      ],
+      "to": [
+        11.29317697,
+        5.8336887
+      ],
+      "thickness": 0.16,
+      "height": 2.4
+    },
+    {
+      "id": "bed2-balcony-left",
+      "from": [
+        8.31876333,
+        9.56609808
+      ],
+      "to": [
+        8.52985075,
+        9.56609808
+      ],
+      "thickness": 0.16,
+      "height": 2.4
+    },
+    {
+      "id": "bed2-balcony-right",
+      "from": [
+        11.06289979,
+        9.56609808
+      ],
+      "to": [
+        11.29317697,
+        9.56609808
+      ],
+      "thickness": 0.16,
+      "height": 2.4
+    },
+    {
+      "id": "wall-011",
+      "from": [
+        12.54051173,
+        3.41577825
+      ],
+      "to": [
+        14.38272921,
+        3.41577825
+      ],
+      "thickness": 0.16,
+      "height": 2.4
+    }
+  ],
+  "initialMode": "walk",
+  "sourceVideo": {
+    "youtubeId": "j2iXHXIzFbQ",
+    "initialTimeSeconds": 67
+  },
+  "start": {
+    "x": 6.07356077,
+    "z": 7.29211087,
+    "yaw": 3.0,
+    "pitch": -0.04
+  },
+  "requires": [
+    "scripts/build_additional_homes.py onebailey84a --trace configs/plan/onebailey84a-navigation.json --output-dir data/experiments/wo-34/onebailey84a/structure-03 --report-dir NEW-private-overlay-directory"
+  ]
+}

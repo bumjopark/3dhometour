@@ -1,0 +1,23 @@
+{
+  "enabled_by_default": false,
+  "query": "mask=observed",
+  "repairs": {
+    "/visual/outside/ujeonghanyang84-auto-v1-face-2-f354d8b3ebd0.webp": {
+      "url": "/assets/observed-mask-study-65f4d42310b5.png",
+      "original_sha256": "f354d8b3ebd04af78119664ceb1e5c0825b92db6dd26353501f13d8d87b939dc",
+      "repaired_sha256": "65f4d42310b5a3be0d1937d8d82ae2bbd077ab00d3a5fcfa57b5d95a7630e343",
+      "method": "Same original-frame pixels restored across tiny enclosed outdoor-confidence gaps; privacy exclusions unchanged"
+    }
+  },
+  "approved_windows": {
+    "ujeonghanyang84-auto-v1": [
+      {
+        "room": "bedroom2",
+        "button": "침실1",
+        "window": "auto-window-40-5",
+        "source": "/visual/outside/ujeonghanyang84-auto-v1-face-2-f354d8b3ebd0.webp"
+      }
+    ]
+  },
+  "approval": "WO-118 / section 8 v7, only bedroom2 window"
+}

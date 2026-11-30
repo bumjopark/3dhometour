@@ -1,0 +1,133 @@
+{
+  "home": "bangbae84a",
+  "max_dimension": 1600,
+  "quality": 82,
+  "mask_feather_px": 12,
+  "max_bytes": 1000000,
+  "assets": [
+    {
+      "id": "bangbae-living",
+      "rgb_gain": [
+        1,
+        1,
+        1
+      ],
+      "sources": [
+        {
+          "path": "data/reports/work-orders/WO-30/c-bangbae-review-02/003-360s.jpg",
+          "include": [
+            [
+              [
+                210,
+                340
+              ],
+              [
+                415,
+                355
+              ],
+              [
+                665,
+                320
+              ],
+              [
+                790,
+                295
+              ],
+              [
+                790,
+                265
+              ],
+              [
+                890,
+                245
+              ],
+              [
+                890,
+                215
+              ],
+              [
+                1045,
+                215
+              ],
+              [
+                1045,
+                620
+              ],
+              [
+                210,
+                620
+              ]
+            ]
+          ],
+          "exclude": [],
+          "removed": "Indoor frame, sky reflections, presenter portrait, overlaid phone/logo cropped or masked; building label blurred. Faint glass reflections may remain.",
+          "blur_regions": [
+            [
+              660,
+              400,
+              765,
+              485
+            ]
+          ]
+        },
+        {
+          "path": "data/reports/work-orders/WO-30/c-bangbae-review-02/002-358s.jpg",
+          "include": [
+            [
+              [
+                260,
+                340
+              ],
+              [
+                470,
+                350
+              ],
+              [
+                710,
+                320
+              ],
+              [
+                815,
+                290
+              ],
+              [
+                815,
+                260
+              ],
+              [
+                900,
+                235
+              ],
+              [
+                900,
+                210
+              ],
+              [
+                1030,
+                215
+              ],
+              [
+                1030,
+                620
+              ],
+              [
+                260,
+                620
+              ]
+            ]
+          ],
+          "exclude": [],
+          "removed": "Indoor frame, sky reflections, presenter portrait, overlaid phone/logo cropped or masked; building label blurred. Faint glass reflections may remain.",
+          "blur_regions": [
+            [
+              660,
+              400,
+              765,
+              485
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "enabled": true,
+  "scope": "WO-159 automatic window-view stage (no human approval). Development calibration, not yet checked on new homes.",
+  "grid": 128,
+  "alpha_threshold": 0.5,
+  "minimum_coverage": 0.25,
+  "minimum_largest_fraction": 0.98,
+  "maximum_detached_pieces": 0,
+  "calibration": {
+    "positive_faces": 1,
+    "negative_faces": 8,
+    "data": "data/reports/work-orders/WO-65/photo-metrics-development.json",
+    "rule": "At least 35% of the complete aperture at start and 1m, one dominant connected patch (98%), no detached patches >=0.1% of sampled aperture. Development only, not a quality guarantee."
+  },
+  "recalibration": {
+    "from": "configs/automation/photo-adoption.json (minimum_coverage 0.35)",
+    "to": 0.25
+  }
+}

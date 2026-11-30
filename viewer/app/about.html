@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="ko"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Roomtour</title><link rel="icon" href="/favicon.svg"><link rel="stylesheet" href="./app.css">
+</head><body><div class="frame">
+<header><a href="./" id="brand">Roomtour</a><div class="header-tools"><a href="./about.html" aria-current="page" data-t="about"></a><div class="langs" data-language><button id="ko" lang="ko">한국어</button><button id="en" lang="en">English</button></div></div></header>
+<main class="about-page">
+<h1 class="about-lead" data-t="aboutLead"></h1>
+<div class="actions"><a class="primary" data-destination="library" data-t="browse"></a><a class="action" data-destination="build" data-t="build"></a></div>
+<p class="build-invite" data-t="browseOnly" hidden></p>
+<div id="films" hidden></div>
+<section class="process"><h2 data-t="steps"></h2>
+<div class="process-grid">
+<figure><img src="./step-input.webp" width="800" height="450" data-alt="inputAlt" alt=""><figcaption data-t="inputStep"></figcaption></figure>
+<figure><img src="./step-build.webp" width="800" height="450" data-alt="buildAlt" alt=""><figcaption data-t="buildStep"></figcaption></figure>
+<figure><img src="./step-walk.webp" width="800" height="450" data-alt="walkAlt" alt=""><figcaption data-t="walkStep"></figcaption></figure>
+</div></section>
+<div class="about-details"><section><h2 data-t="measured"></h2><dl>
+<dt data-t="time"></dt><dd data-t="timeValue"></dd><dt data-t="cost"></dt><dd data-t="costValue"></dd>
+<dt data-t="completion"></dt><dd data-t="completedValue"></dd><dt data-t="target"></dt><dd data-t="targetValue"></dd>
+</dl></section><section><h2 data-t="limits"></h2><ul><li data-t="scopeValue"></li><li data-t="hardware"></li><li data-t="appearance"></li><li data-t="permission"></li></ul></section></div>
+</main></div><script type="module" src="./about.js"></script></body></html>

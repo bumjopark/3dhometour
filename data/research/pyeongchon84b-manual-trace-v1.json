@@ -1,0 +1,62 @@
+{
+  "title": "평촌 84B · 도면 비율 기반 추정 구조",
+  "description": "평촌 래미안 푸르지오 84B로 표기된 재게시 도면을 수동 추적한 구조모형입니다. 도면 비율 기반 / 미터 축척 추정이며, 촬영 세대·확장·옵션 전체 일치는 미검증입니다. 실사 복원 완성본이 아닙니다.",
+  "sourcePlan": "data/research/pyeongchon84b-plan-rehosted.jpg",
+  "sourcePage": "https://smilesmiletax.tistory.com/706",
+  "sourceImageSize": [650,1067],
+  "video": "https://www.youtube.com/watch?v=ISewZ5b_69E",
+  "method": "Manual source-pixel tracing; source plan and video contact sheet visually reviewed; no metric registration or image-based reconstruction",
+  "visualEvidence": ["도면 상단 본 평면의 외곽·방문을 사용. 아래 유상 선택품목 예시를 별도 방으로 복제하지 않음.", "영상 약45초 복도와 작은 방 출입구, 70~100초 주방·거실, 115~140초 안방·드레스룸·욕실 장면 확인. 이 영상과 도면의 동일 세대·확장 일치까지 확인한 것은 아님.", "독립 시각 검토: 침실1 북측 x369..397/y280, 침실2 북측 x457..485/y280, 안방 동측 x220/y242..273의 개구 판독 일치."],
+  "originPixel": [95,100],
+  "startPixel": [290,335],
+  "footprintPixels": [[95,100],[398,100],[398,178],[468,178],[468,190],[555,190],[555,414],[95,414]],
+  "outerWallCenterlinePixels": [[100,105],[392,105],[392,184],[462,184],[462,196],[550,196],[550,408],[100,408]],
+  "scaleReference": {"pixelFrom":[95,414],"pixelTo":[555,414],"approximateMeters":12,"evidence":"도면에 선형 치수가 없습니다. 표시 외곽 폭460px를 탐색용12m로 임시 설정한 가정이며 실측·영상 치수 근거가 아닙니다. 도면 비율만 보존하고 축척 신뢰도 낮음을 표시합니다."},
+  "alignmentNotes": "공개 자료에서 같은84B 타입 표기는 확인했지만 촬영 세대·확장·선택품목의 전체 일치는 미검증입니다. 구조모형과 SfM/Gaussian의 정합은 수행하지 않았습니다.",
+  "assumptions": ["도면 비율 기반 / 미터 축척 추정. 외곽 폭12m는 탐색용 가정이며 독립 실측값이 아닙니다.", "벽 높이2.4m, 외벽0.22m, 내벽0.16m, 눈높이1.6m와 수평 바닥은 탐색용 가정입니다.", "도면의 좌우 반전·실제 촬영 세대·확장 옵션 전체 동일성은 미검증입니다.", "창문·문짝·문틀·가구·표면 재질·바닥 단차를 재현하지 않았습니다. 원본의 창 위치를 실제 개방된 출구로 만들지 않았습니다.", "욕실·드레스룸·팬트리·발코니·붙박이 수납 영역은 출입 세부와 단차를 단순화하지 않기 위해 제한했습니다."],
+  "uncertainties": ["도면 치수 없으므로 절대 길이·문 폭·면적 정확도 미검증.", "원본 영상과 동일 호실 또는 동일 옵션 도면이라고 단정하지 않음.", "벽 중심선과 방문은 저해상도 도면의 수동 근사.", "방 색은 구역 표시이며 사진 재질이 아님."],
+  "rooms": [
+    {"id":"living","name":"거실","bounds":[224,282,360,402],"spawn":[290,335],"color":"#e7dfd0","evidence":"도면 중앙 전면 거실, 영상 약95~100초 거실 확인. 모형 재질은 실제 영상과 무관한 구역 색."},
+    {"id":"corridor","name":"공용 복도","bounds":[224,244,497,279],"spawn":[294,261],"color":"#e3e1d9","evidence":"도면에서 안방·주방·현관·두 침실을 잇는 가로 열린 통로. 방 경계 색은 편의상 구분."},
+    {"id":"kitchen","name":"주방 · 식당","bounds":[225,112,329,240],"spawn":[278,181],"color":"#dce4df","evidence":"도면 상단 중앙 주방·식당과 아래 복도 연결. 영상70~90초 주방 확인, 가구와 아일랜드는 모형에서 생략."},
+    {"id":"master","name":"안방","bounds":[105,244,215,356],"spawn":[159,303],"color":"#dddde5","evidence":"도면 좌측 안방, 동측 위쪽 문 개구. 영상115초 이후 안방 확인; 창·발코니 세부 미모델링."},
+    {"id":"bedroom1","name":"침실1","bounds":[371,288,450,402],"spawn":[411,340],"color":"#e2d9d0","evidence":"도면 우측 두 방 중 왼쪽 침실1. 북측 왼쪽 여닫이문 표기 확인. 붙박이장 선택품목은 생략."},
+    {"id":"bedroom2","name":"침실2","bounds":[461,288,544,402],"spawn":[504,340],"color":"#dbe3e4","evidence":"도면 맨 우측 침실2. 북측 왼쪽 문 표기 확인. 영상의 작은방 번호와 정확한 대응은 미검증."},
+    {"id":"entry","name":"현관","bounds":[404,190,457,237],"spawn":[430,213],"color":"#dce1e3","evidence":"도면 상단 오른쪽 현관과 하단 복도의 열린 연결. 외부 공용부는 만들지 않음."}
+  ],
+  "walls": [
+    {"id":"master-kitchen-divider","from":[219,105],"to":[219,242]},
+    {"id":"master-living-divider","from":[219,274],"to":[219,364]},
+    {"id":"master-service-north-left","from":[100,240],"to":[163,240]},
+    {"id":"master-service-north-right","from":[200,240],"to":[219,240]},
+    {"id":"master-balcony-left","from":[100,358],"to":[145,358]},
+    {"id":"master-balcony-right","from":[204,358],"to":[219,358]},
+    {"id":"kitchen-service-upper","from":[333,105],"to":[333,166]},
+    {"id":"kitchen-service-lower","from":[333,201],"to":[333,241]},
+    {"id":"pantry-south-left","from":[333,241],"to":[350,241]},
+    {"id":"pantry-south-right","from":[378,241],"to":[398,241]},
+    {"id":"entry-west","from":[398,184],"to":[398,241]},
+    {"id":"entry-east","from":[462,184],"to":[462,241]},
+    {"id":"storage-south","from":[462,241],"to":[499,241]},
+    {"id":"bath1-west","from":[499,196],"to":[499,249]},
+    {"id":"bedroom1-west","from":[365,281],"to":[365,408]},
+    {"id":"bedroom1-north","from":[397,281],"to":[455,281]},
+    {"id":"bedroom-divider","from":[455,281],"to":[455,408]},
+    {"id":"bedroom2-north","from":[485,281],"to":[550,281]}
+  ],
+  "openings": [
+    {"id":"living-corridor","kind":"open-passage","from":[224,280],"to":[360,280],"connects":["living","corridor"],"evidence":"벽 없이 연결된 도면 중앙 거실·가로 통로."},
+    {"id":"kitchen-corridor","kind":"open-passage","from":[225,242],"to":[329,242],"connects":["kitchen","corridor"],"evidence":"주방·식당 남쪽의 열린 통로. 주방 아일랜드는 가구로 생략."},
+    {"id":"master-corridor","kind":"doorway","from":[219,242],"to":[219,274],"connects":["master","corridor"],"evidence":"안방 동측 x220/y242..273에 문이 보임. 정확한 폭·문짝 상태 미검증."},
+    {"id":"bedroom1-corridor","kind":"doorway","from":[369,281],"to":[397,281],"connects":["bedroom1","corridor"],"evidence":"침실1 북측 왼쪽 개구와 방 안으로 여는 문 표기."},
+    {"id":"bedroom2-corridor","kind":"doorway","from":[457,281],"to":[485,281],"connects":["bedroom2","corridor"],"evidence":"침실2 북측 왼쪽 개구와 방 안으로 여는 문 표기."},
+    {"id":"entry-corridor","kind":"open-passage","from":[404,241],"to":[457,241],"connects":["entry","corridor"],"evidence":"현관 하단 경계에서 가로 복도로 이어지는 도면 통로. 중문 세부는 생략."}
+  ],
+  "exclusions": [
+    {"id":"master-service-restricted","label":"욕실2·드레스룸 제한","bounds":[105,110,215,237],"reason":"욕실·드레스룸 내부 벽과 출입 세부, 촬영 옵션의 정확한 대응을 추적하지 않아 제한."},
+    {"id":"kitchen-service-restricted","label":"발코니2·팬트리 제한","bounds":[336,110,389,237],"reason":"발코니2와 팬트리의 문·단차·붙박이장 세부가 미모델링되어 제한."},
+    {"id":"bath1-restricted","label":"욕실1 제한","bounds":[502,201,545,277],"reason":"욕실1 내부 설비와 문 세부·바닥 단차를 모델링하지 않아 제한."},
+    {"id":"storage-restricted","label":"수납 구역 제한","bounds":[466,201,496,237],"reason":"현관 우측의 붙박이 수납·벽체 표기 구역은 통로로 만들지 않음."},
+    {"id":"balcony1-restricted","label":"발코니1·대피공간 제한","bounds":[105,363,215,403],"reason":"발코니·대피공간의 단차와 방화문 세부를 확인하지 않아 제한."}
+  ]
+}

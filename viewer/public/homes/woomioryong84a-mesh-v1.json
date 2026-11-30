@@ -1,0 +1,1223 @@
+{
+  "schemaVersion": 1,
+  "id": "woomioryong84a-mesh-v1",
+  "kind": "floorplan",
+  "title": "우미 오룡 84A · 주방 복원 v1",
+  "description": "공식 도면과 12.8초 영상으로 만든 주방 체험입니다. 후반 판정 20개 선의 평균 오차8.1px. 다른 방은 도면 구조이며 빈 면은 기본 재질입니다.",
+  "units": "meters",
+  "floor": {
+    "minX": -0.19148936,
+    "maxX": 14.17021277,
+    "minZ": -0.19148936,
+    "maxZ": 9.28723404,
+    "y": 0,
+    "footprint": [
+      [
+        -0.19148936,
+        -0.19148936
+      ],
+      [
+        10.6037234,
+        -0.19148936
+      ],
+      [
+        10.6037234,
+        2.27393617
+      ],
+      [
+        14.17021277,
+        2.27393617
+      ],
+      [
+        14.17021277,
+        9.28723404
+      ],
+      [
+        -0.19148936,
+        9.28723404
+      ]
+    ]
+  },
+  "eyeHeight": 1.6,
+  "start": {
+    "x": 7.15,
+    "z": 3.6,
+    "yaw": 0
+  },
+  "rooms": [
+    {
+      "id": "living",
+      "name": "거실",
+      "bounds": [
+        3.90159574,
+        5.48138298,
+        8.09042553,
+        8.90425532
+      ],
+      "spawn": [
+        6.00797872,
+        7.2287234
+      ],
+      "color": "#e7dfd0",
+      "evidence": "공식 확장형 도면의 해당 공간을 수동 추적"
+    },
+    {
+      "id": "corridor",
+      "name": "공용 복도",
+      "bounds": [
+        3.82978723,
+        4.18882979,
+        12.11170213,
+        5.26595745
+      ],
+      "spawn": [
+        6.36702128,
+        4.71542553
+      ],
+      "color": "#e3e1d9",
+      "evidence": "공식 확장형 도면의 해당 공간을 수동 추적"
+    },
+    {
+      "id": "kitchen",
+      "name": "주방 · 식당",
+      "bounds": [
+        4.5,
+        0.11968085,
+        8.44946809,
+        4.06914894
+      ],
+      "spawn": [
+        6.70212766,
+        3.66223404
+      ],
+      "color": "#dce4df",
+      "evidence": "공식 확장형 도면의 해당 공간을 수동 추적"
+    },
+    {
+      "id": "master",
+      "name": "안방",
+      "bounds": [
+        0.2393617,
+        4.38031915,
+        3.56648936,
+        7.46808511
+      ],
+      "spawn": [
+        1.81914894,
+        5.91223404
+      ],
+      "color": "#dddde5",
+      "evidence": "공식 확장형 도면의 해당 공간을 수동 추적"
+    },
+    {
+      "id": "bedroom2",
+      "name": "침실2",
+      "bounds": [
+        8.40159574,
+        5.57712766,
+        10.96276596,
+        8.90425532
+      ],
+      "spawn": [
+        9.59840426,
+        7.2287234
+      ],
+      "color": "#e2d9d0",
+      "evidence": "공식 확장형 도면의 해당 공간을 수동 추적"
+    },
+    {
+      "id": "bedroom1",
+      "name": "침실1",
+      "bounds": [
+        11.29787234,
+        5.57712766,
+        13.78723404,
+        8.90425532
+      ],
+      "spawn": [
+        12.59042553,
+        7.2287234
+      ],
+      "color": "#dbe3e4",
+      "evidence": "공식 확장형 도면의 해당 공간을 수동 추적"
+    },
+    {
+      "id": "entry",
+      "name": "현관",
+      "bounds": [
+        9.38297872,
+        2.68085106,
+        11.87234043,
+        3.87765957
+      ],
+      "spawn": [
+        10.55585106,
+        3.30319149
+      ],
+      "color": "#dce1e3",
+      "evidence": "공식 확장형 도면의 해당 공간을 수동 추적"
+    }
+  ],
+  "walls": [
+    {
+      "id": "outer-1",
+      "from": [
+        0.0,
+        0.0
+      ],
+      "to": [
+        10.41223404,
+        0.0
+      ],
+      "thickness": 0.22,
+      "height": 2.4
+    },
+    {
+      "id": "outer-2",
+      "from": [
+        10.41223404,
+        0.0
+      ],
+      "to": [
+        10.41223404,
+        2.4893617
+      ],
+      "thickness": 0.22,
+      "height": 2.4
+    },
+    {
+      "id": "outer-3",
+      "from": [
+        10.41223404,
+        2.4893617
+      ],
+      "to": [
+        13.9787234,
+        2.4893617
+      ],
+      "thickness": 0.22,
+      "height": 2.4
+    },
+    {
+      "id": "outer-4",
+      "from": [
+        13.9787234,
+        2.4893617
+      ],
+      "to": [
+        13.9787234,
+        9.07180851
+      ],
+      "thickness": 0.22,
+      "height": 2.4
+    },
+    {
+      "id": "outer-5",
+      "from": [
+        13.9787234,
+        9.07180851
+      ],
+      "to": [
+        0.0,
+        9.07180851
+      ],
+      "thickness": 0.22,
+      "height": 2.4
+    },
+    {
+      "id": "outer-6",
+      "from": [
+        0.0,
+        9.07180851
+      ],
+      "to": [
+        0.0,
+        0.0
+      ],
+      "thickness": 0.22,
+      "height": 2.4
+    },
+    {
+      "id": "utility-east",
+      "from": [
+        4.33244681,
+        0.0
+      ],
+      "to": [
+        4.33244681,
+        1.91489362
+      ],
+      "thickness": 0.16,
+      "height": 2.4
+    },
+    {
+      "id": "utility-south",
+      "from": [
+        1.91489362,
+        1.91489362
+      ],
+      "to": [
+        4.33244681,
+        1.91489362
+      ],
+      "thickness": 0.16,
+      "height": 2.4
+    },
+    {
+      "id": "suite-west",
+      "from": [
+        1.91489362,
+        0.0
+      ],
+      "to": [
+        1.91489362,
+        4.06914894
+      ],
+      "thickness": 0.16,
+      "height": 2.4
+    },
+    {
+      "id": "suite-east",
+      "from": [
+        4.33244681,
+        2.0106383
+      ],
+      "to": [
+        4.33244681,
+        4.06914894
+      ],
+      "thickness": 0.16,
+      "height": 2.4
+    },
+    {
+      "id": "suite-south",
+      "from": [
+        1.91489362,
+        4.06914894
+      ],
+      "to": [
+        4.33244681,
+        4.06914894
+      ],
+      "thickness": 0.16,
+      "height": 2.4
+    },
+    {
+      "id": "master-living",
+      "from": [
+        3.75797872,
+        5.21808511
+      ],
+      "to": [
+        3.75797872,
+        9.07180851
+      ],
+      "thickness": 0.16,
+      "height": 2.4
+    },
+    {
+      "id": "master-balcony",
+      "from": [
+        0.0,
+        7.68351064
+      ],
+      "to": [
+        3.75797872,
+        7.68351064
+      ],
+      "thickness": 0.16,
+      "height": 2.4
+    },
+    {
+      "id": "entry-west",
+      "from": [
+        9.19148936,
+        2.17819149
+      ],
+      "to": [
+        9.19148936,
+        4.06914894
+      ],
+      "thickness": 0.16,
+      "height": 2.4
+    },
+    {
+      "id": "entry-south-left",
+      "from": [
+        8.37765957,
+        4.06914894
+      ],
+      "to": [
+        10.67553191,
+        4.06914894
+      ],
+      "thickness": 0.16,
+      "height": 2.4
+    },
+    {
+      "id": "entry-south-right",
+      "from": [
+        11.82446809,
+        4.06914894
+      ],
+      "to": [
+        12.20744681,
+        4.06914894
+      ],
+      "thickness": 0.16,
+      "height": 2.4
+    },
+    {
+      "id": "bath-west",
+      "from": [
+        12.20744681,
+        2.4893617
+      ],
+      "to": [
+        12.20744681,
+        5.45744681
+      ],
+      "thickness": 0.16,
+      "height": 2.4
+    },
+    {
+      "id": "bath-south",
+      "from": [
+        12.06382979,
+        5.45744681
+      ],
+      "to": [
+        13.9787234,
+        5.45744681
+      ],
+      "thickness": 0.16,
+      "height": 2.4
+    },
+    {
+      "id": "bed2-north",
+      "from": [
+        9.16755319,
+        5.45744681
+      ],
+      "to": [
+        11.10638298,
+        5.45744681
+      ],
+      "thickness": 0.16,
+      "height": 2.4
+    },
+    {
+      "id": "bed2-west",
+      "from": [
+        8.25797872,
+        5.45744681
+      ],
+      "to": [
+        8.25797872,
+        9.07180851
+      ],
+      "thickness": 0.16,
+      "height": 2.4
+    },
+    {
+      "id": "bed-divider",
+      "from": [
+        11.10638298,
+        5.45744681
+      ],
+      "to": [
+        11.10638298,
+        9.07180851
+      ],
+      "thickness": 0.16,
+      "height": 2.4
+    }
+  ],
+  "openings": [
+    {
+      "id": "living-corridor",
+      "kind": "open-passage",
+      "from": [
+        3.90159574,
+        5.3856383
+      ],
+      "to": [
+        8.09042553,
+        5.3856383
+      ],
+      "connects": [
+        "living",
+        "corridor"
+      ],
+      "evidence": "공식 도면 개구. 문짝은 열린 상태로 생략"
+    },
+    {
+      "id": "kitchen-corridor",
+      "kind": "open-passage",
+      "from": [
+        4.61968085,
+        4.09308511
+      ],
+      "to": [
+        8.3537234,
+        4.09308511
+      ],
+      "connects": [
+        "kitchen",
+        "corridor"
+      ],
+      "evidence": "공식 도면 개구. 문짝은 열린 상태로 생략"
+    },
+    {
+      "id": "master-corridor",
+      "kind": "doorway",
+      "from": [
+        3.75797872,
+        4.09308511
+      ],
+      "to": [
+        3.75797872,
+        5.19414894
+      ],
+      "connects": [
+        "master",
+        "corridor"
+      ],
+      "evidence": "공식 도면 개구. 문짝은 열린 상태로 생략"
+    },
+    {
+      "id": "bedroom2-corridor",
+      "kind": "doorway",
+      "from": [
+        8.28191489,
+        5.45744681
+      ],
+      "to": [
+        9.16755319,
+        5.45744681
+      ],
+      "connects": [
+        "bedroom2",
+        "corridor"
+      ],
+      "evidence": "공식 도면 개구. 문짝은 열린 상태로 생략"
+    },
+    {
+      "id": "bedroom1-corridor",
+      "kind": "doorway",
+      "from": [
+        11.15425532,
+        5.45744681
+      ],
+      "to": [
+        12.06382979,
+        5.45744681
+      ],
+      "connects": [
+        "bedroom1",
+        "corridor"
+      ],
+      "evidence": "공식 도면 개구. 문짝은 열린 상태로 생략"
+    },
+    {
+      "id": "entry-corridor",
+      "kind": "doorway",
+      "from": [
+        10.67553191,
+        4.06914894
+      ],
+      "to": [
+        11.82446809,
+        4.06914894
+      ],
+      "connects": [
+        "entry",
+        "corridor"
+      ],
+      "evidence": "공식 도면 개구. 문짝은 열린 상태로 생략"
+    }
+  ],
+  "exclusions": [
+    {
+      "id": "master-suite",
+      "label": "드레스룸·부부욕실 · 제한",
+      "bounds": [
+        1.91489362,
+        0.14361702,
+        4.33244681,
+        4.06914894
+      ],
+      "reason": "영상 대응 및 내부 시설 미확인으로 보행 제외"
+    },
+    {
+      "id": "common-bath",
+      "label": "공용 욕실 · 제한",
+      "bounds": [
+        12.23138298,
+        2.65691489,
+        13.81117021,
+        5.36170213
+      ],
+      "reason": "영상 대응 및 내부 시설 미확인으로 보행 제외"
+    },
+    {
+      "id": "master-balcony-restricted",
+      "label": "발코니·실외기실 · 제한",
+      "bounds": [
+        0.16755319,
+        7.70744681,
+        3.63829787,
+        8.90425532
+      ],
+      "reason": "영상 대응 및 내부 시설 미확인으로 보행 제외"
+    },
+    {
+      "id": "kitchen-pantry",
+      "label": "유상 옵션 팬트리 · 제한",
+      "bounds": [
+        8.61702128,
+        0.2393617,
+        10.22074468,
+        2.17819149
+      ],
+      "reason": "영상 대응 및 내부 시설 미확인으로 보행 제외"
+    }
+  ],
+  "sources": {
+    "video": "https://www.youtube.com/watch?v=or5IGhPkiIA",
+    "floorplan": "https://mor.lynn.co.kr/space-view-01"
+  },
+  "alignment": {
+    "status": "estimated",
+    "notes": "북쪽 벽 가설·역방향 창 검사 통과. 원본 전체 SfM 위에서 오븐 폭으로 축척 추정, 실측 미검증.",
+    "metricVerified": false,
+    "confidence": "low",
+    "evidenceUrl": "./evidence/woomioryong84a-mesh-v1/index.json"
+  },
+  "scaleEstimation": {
+    "status": "estimated",
+    "confidence": "low",
+    "metersPerPixel": 0.023936170212765957,
+    "referenceLengthMeters": 4.5,
+    "referencePixels": 188,
+    "evidence": "공식 도면 거실 4,500 mm 치수선 기준. 다른 인쇄 치수의 픽셀 비례와 최대 약 4% 차이가 있어 전체 치수 정밀성은 미확정.",
+    "assumptions": [
+      "거실 인쇄 치수 4,500 mm / 188px를 사용한다. 도면 전체를 정밀 CAD로 간주하지 않는다.",
+      "벽 높이 2.4m, 외벽 두께 0.22m, 내벽 0.16m는 미측정 가정이다.",
+      "유상 옵션 팬트리·드레스룸·욕실·발코니 내부는 보행 제외.",
+      "주방 고정 시설은 영상 확인 후 별도 생성한다."
+    ]
+  },
+  "splat": null,
+  "metrics": {
+    "gpuSeconds": null,
+    "manualMinutes": null,
+    "costAmount": null,
+    "currency": null
+  },
+  "uncertainties": [
+    "주방 한 벽과 붙박이 시설만 영상에 맞췄으며 다른 방은 도면 모형입니다.",
+    "축척은 595mm급 오븐 폭 한 가지 기준이며 두 번째 독립 기준은 없습니다.",
+    "정면 벽 근사와 도면 인쇄 치수의 픽셀 비례 차이로 전체 미터 치수는 미확정입니다.",
+    "아일랜드의 가려진 폭·깊이는 가정이며 전시품과 사람은 3D로 복원하지 않았습니다.",
+    "사진에 관측되지 않은 곳은 기본 재질로 표시합니다."
+  ],
+  "traceProvenance": {
+    "path": "data/research/woomioryong84a-manual-trace-v1.json",
+    "sha256": "06e586525d0b515b6e636b51d3d8e640fa0896e57d0f4a62c624d16979bdb980",
+    "sourcePlanSha256": "a78be237921be90f45d8ea83a4f96d6260fe3e79aacd00360bafd0620128a717",
+    "method": "Manual native-pixel tracing of expanded official plan; printed living-room 4500 mm baseline; option kitchen cross-checked separately"
+  },
+  "meshInterior": {
+    "schemaVersion": 1,
+    "status": "manual-approximation",
+    "metricVerified": false,
+    "description": "주방 붙박이 11개와 진단 구간 사진 투영. 인물·자막을 제외해 관측하지 못한 면은 재질색으로 남겼습니다.",
+    "evidenceUrl": "./evidence/woomioryong84a-mesh-v1/index.json",
+    "roomIds": [
+      "kitchen"
+    ],
+    "surfaces": {
+      "floor": {
+        "color": "#d5d0c5",
+        "roughness": 0.85,
+        "metalness": 0
+      },
+      "wall": {
+        "color": "#e9e6df",
+        "roughness": 0.9,
+        "metalness": 0
+      }
+    },
+    "fixtures": [
+      {
+        "id": "north-backsplash",
+        "type": "wall-panel",
+        "roomId": "kitchen",
+        "collision": false,
+        "confidence": "low",
+        "material": {
+          "color": "#8c8a80",
+          "roughness": 0.8,
+          "metalness": 0
+        },
+        "evidence": "Frame012 diagnosis-only plane back-projection, with explicitly assumed depth.",
+        "dimensionsStatus": "영상 역투영과 표준 폭/깊이 추정; 실측 아님",
+        "position": [
+          7.002845000000001,
+          1.625309383811848,
+          0.141681
+        ],
+        "size": [
+          2.7943100000000003,
+          1.5493812323763039,
+          0.020000000000000018
+        ],
+        "rotationY": 0.0
+      },
+      {
+        "id": "kitchen-window",
+        "type": "window",
+        "roomId": "kitchen",
+        "collision": false,
+        "confidence": "low",
+        "material": {
+          "color": "#cfd8ce",
+          "roughness": 0.8,
+          "metalness": 0
+        },
+        "evidence": "Frame012 diagnosis-only plane back-projection, with explicitly assumed depth.",
+        "dimensionsStatus": "영상 역투영과 표준 폭/깊이 추정; 실측 아님",
+        "position": [
+          6.200204106837045,
+          1.5981462753805369,
+          0.16468100000000002
+        ],
+        "size": [
+          0.6368956913379193,
+          1.103707449238926,
+          0.01999999999999999
+        ],
+        "rotationY": 0.0
+      },
+      {
+        "id": "north-base",
+        "type": "base-cabinet",
+        "roomId": "kitchen",
+        "collision": true,
+        "confidence": "low",
+        "material": {
+          "color": "#e5e4dc",
+          "roughness": 0.8,
+          "metalness": 0
+        },
+        "evidence": "Frame012 diagnosis-only plane back-projection, with explicitly assumed depth.",
+        "dimensionsStatus": "영상 역투영과 표준 폭/깊이 추정; 실측 아님",
+        "position": [
+          6.785185,
+          0.41030938381184806,
+          0.419681
+        ],
+        "size": [
+          2.3589900000000004,
+          0.8206187676236961,
+          0.6
+        ],
+        "rotationY": 0.0
+      },
+      {
+        "id": "north-top",
+        "type": "countertop",
+        "roomId": "kitchen",
+        "collision": false,
+        "confidence": "low",
+        "material": {
+          "color": "#99968c",
+          "roughness": 0.8,
+          "metalness": 0
+        },
+        "evidence": "Frame012 diagnosis-only plane back-projection, with explicitly assumed depth.",
+        "dimensionsStatus": "영상 역투영과 표준 폭/깊이 추정; 실측 아님",
+        "position": [
+          6.785185,
+          0.8356187676236961,
+          0.42968100000000004
+        ],
+        "size": [
+          2.3889899999999997,
+          0.030000000000000027,
+          0.62
+        ],
+        "rotationY": 0.0
+      },
+      {
+        "id": "oven-front",
+        "type": "appliance",
+        "roomId": "kitchen",
+        "collision": false,
+        "confidence": "low",
+        "material": {
+          "color": "#292d2e",
+          "roughness": 0.8,
+          "metalness": 0
+        },
+        "evidence": "Frame012 diagnosis-only plane back-projection, with explicitly assumed depth.",
+        "dimensionsStatus": "영상 역투영과 표준 폭/깊이 추정; 실측 아님",
+        "position": [
+          7.370597650136409,
+          0.4915405292682337,
+          0.735681
+        ],
+        "size": [
+          0.6117229999999996,
+          0.47053599999999995,
+          0.020000000000000018
+        ],
+        "rotationY": 0.0
+      },
+      {
+        "id": "left-upper",
+        "type": "wall-cabinet",
+        "roomId": "kitchen",
+        "collision": false,
+        "confidence": "low",
+        "material": {
+          "color": "#eeeae1",
+          "roughness": 0.8,
+          "metalness": 0
+        },
+        "evidence": "Frame012 diagnosis-only plane back-projection, with explicitly assumed depth.",
+        "dimensionsStatus": "영상 역투영과 표준 폭/깊이 추정; 실측 아님",
+        "position": [
+          5.7692935,
+          1.8418942454650589,
+          0.2829286023078392
+        ],
+        "size": [
+          0.4492390000000004,
+          1.1162115090698819,
+          0.32649520461567844
+        ],
+        "rotationY": 0.0
+      },
+      {
+        "id": "right-upper",
+        "type": "wall-cabinet",
+        "roomId": "kitchen",
+        "collision": false,
+        "confidence": "low",
+        "material": {
+          "color": "#eeeae1",
+          "roughness": 0.8,
+          "metalness": 0
+        },
+        "evidence": "Frame012 diagnosis-only plane back-projection, with explicitly assumed depth.",
+        "dimensionsStatus": "영상 역투영과 표준 폭/깊이 추정; 실측 아님",
+        "position": [
+          6.7655845,
+          1.8792372799545252,
+          0.2829286023078392
+        ],
+        "size": [
+          0.6082190000000001,
+          1.0415254400909497,
+          0.32649520461567844
+        ],
+        "rotationY": 0.0
+      },
+      {
+        "id": "hood",
+        "type": "hood",
+        "roomId": "kitchen",
+        "collision": false,
+        "confidence": "low",
+        "material": {
+          "color": "#777b7a",
+          "roughness": 0.8,
+          "metalness": 0
+        },
+        "evidence": "Frame012 diagnosis-only plane back-projection, with explicitly assumed depth.",
+        "dimensionsStatus": "영상 역투영과 표준 폭/깊이 추정; 실측 아님",
+        "position": [
+          7.509847000000001,
+          1.497376,
+          0.344681
+        ],
+        "size": [
+          0.880306,
+          0.14000000000000012,
+          0.45
+        ],
+        "rotationY": 0.0
+      },
+      {
+        "id": "hood-upper",
+        "type": "wall-cabinet",
+        "roomId": "kitchen",
+        "collision": false,
+        "confidence": "low",
+        "material": {
+          "color": "#eeeae1",
+          "roughness": 0.8,
+          "metalness": 0
+        },
+        "evidence": "Frame012 diagnosis-only plane back-projection, with explicitly assumed depth.",
+        "dimensionsStatus": "영상 역투영과 표준 폭/깊이 추정; 실측 아님",
+        "position": [
+          7.509847000000001,
+          1.983688,
+          0.284681
+        ],
+        "size": [
+          0.880306,
+          0.8326239999999998,
+          0.33
+        ],
+        "rotationY": 0.0
+      },
+      {
+        "id": "island-base",
+        "type": "base-cabinet",
+        "roomId": "kitchen",
+        "collision": true,
+        "confidence": "low",
+        "material": {
+          "color": "#e1ddd1",
+          "roughness": 0.8,
+          "metalness": 0
+        },
+        "evidence": "Visible right/front countertop corner from frame012; unseen width1.80m and depth0.90m are assumed, not measured.",
+        "dimensionsStatus": "영상 역투영과 표준 폭/깊이 추정; 실측 아님",
+        "position": [
+          5.688561999999999,
+          0.425,
+          1.522987
+        ],
+        "size": [
+          1.7999999999999998,
+          0.85,
+          0.9000000000000001
+        ],
+        "rotationY": 0.0
+      },
+      {
+        "id": "island-top",
+        "type": "countertop",
+        "roomId": "kitchen",
+        "collision": false,
+        "confidence": "low",
+        "material": {
+          "color": "#aaa595",
+          "roughness": 0.8,
+          "metalness": 0
+        },
+        "evidence": "Frame012 diagnosis-only plane back-projection, with explicitly assumed depth.",
+        "dimensionsStatus": "영상 역투영과 표준 폭/깊이 추정; 실측 아님",
+        "position": [
+          5.688562,
+          0.865,
+          1.522987
+        ],
+        "size": [
+          1.8399999999999999,
+          0.030000000000000027,
+          0.9400000000000002
+        ],
+        "rotationY": 0.0
+      },
+      {
+        "id": "north-backsplash-photo",
+        "type": "photo-panel",
+        "collision": false,
+        "confidence": "medium",
+        "material": {
+          "color": "#ffffff",
+          "roughness": 1,
+          "metalness": 0,
+          "textureUrl": "./evidence/woomioryong84a-mesh-v1/textures/north-backsplash-pz.png"
+        },
+        "evidence": "원본 프레임 24장을 이 면에 투영한 사진. 관측 텍셀 18%; 투명한 부분은 어떤 프레임에서도 보이지 않은 면.",
+        "position": [
+          7.002845000000001,
+          1.625309383811848,
+          0.15968100000000002
+        ],
+        "size": [
+          2.7943099999999994,
+          1.5493812323763039,
+          0.01200000000000001
+        ],
+        "rotationY": 0.0
+      },
+      {
+        "id": "kitchen-window-photo",
+        "type": "photo-panel",
+        "collision": false,
+        "confidence": "medium",
+        "material": {
+          "color": "#ffffff",
+          "roughness": 1,
+          "metalness": 0,
+          "textureUrl": "./evidence/woomioryong84a-mesh-v1/textures/kitchen-window-pz.png"
+        },
+        "evidence": "원본 프레임 24장을 이 면에 투영한 사진. 관측 텍셀 80%; 투명한 부분은 어떤 프레임에서도 보이지 않은 면.",
+        "position": [
+          6.200204106837045,
+          1.5981462753805369,
+          0.18268100000000004
+        ],
+        "size": [
+          0.6368956913379193,
+          1.103707449238926,
+          0.01200000000000001
+        ],
+        "rotationY": 0.0
+      },
+      {
+        "id": "north-base-photo",
+        "type": "photo-panel",
+        "collision": false,
+        "confidence": "medium",
+        "material": {
+          "color": "#ffffff",
+          "roughness": 1,
+          "metalness": 0,
+          "textureUrl": "./evidence/woomioryong84a-mesh-v1/textures/north-base-pz.png"
+        },
+        "evidence": "원본 프레임 24장을 이 면에 투영한 사진. 관측 텍셀 15%; 투명한 부분은 어떤 프레임에서도 보이지 않은 면.",
+        "position": [
+          6.785185,
+          0.41030938381184806,
+          0.727681
+        ],
+        "size": [
+          2.3589900000000004,
+          0.8206187676236961,
+          0.01200000000000001
+        ],
+        "rotationY": 0.0
+      },
+      {
+        "id": "oven-front-photo",
+        "type": "photo-panel",
+        "collision": false,
+        "confidence": "medium",
+        "material": {
+          "color": "#ffffff",
+          "roughness": 1,
+          "metalness": 0,
+          "textureUrl": "./evidence/woomioryong84a-mesh-v1/textures/oven-front-pz.png"
+        },
+        "evidence": "원본 프레임 24장을 이 면에 투영한 사진. 관측 텍셀 39%; 투명한 부분은 어떤 프레임에서도 보이지 않은 면.",
+        "position": [
+          7.370597650136409,
+          0.4915405292682337,
+          0.753681
+        ],
+        "size": [
+          0.6117229999999996,
+          0.47053599999999995,
+          0.01200000000000001
+        ],
+        "rotationY": 0.0
+      },
+      {
+        "id": "left-upper-photo",
+        "type": "photo-panel",
+        "collision": false,
+        "confidence": "medium",
+        "material": {
+          "color": "#ffffff",
+          "roughness": 1,
+          "metalness": 0,
+          "textureUrl": "./evidence/woomioryong84a-mesh-v1/textures/left-upper-pz.png"
+        },
+        "evidence": "원본 프레임 24장을 이 면에 투영한 사진. 관측 텍셀 91%; 투명한 부분은 어떤 프레임에서도 보이지 않은 면.",
+        "position": [
+          5.7692935,
+          1.8418942454650589,
+          0.4541762046156784
+        ],
+        "size": [
+          0.4492390000000004,
+          1.116211509069882,
+          0.01200000000000001
+        ],
+        "rotationY": 0.0
+      },
+      {
+        "id": "right-upper-photo",
+        "type": "photo-panel",
+        "collision": false,
+        "confidence": "medium",
+        "material": {
+          "color": "#ffffff",
+          "roughness": 1,
+          "metalness": 0,
+          "textureUrl": "./evidence/woomioryong84a-mesh-v1/textures/right-upper-pz.png"
+        },
+        "evidence": "원본 프레임 24장을 이 면에 투영한 사진. 관측 텍셀 75%; 투명한 부분은 어떤 프레임에서도 보이지 않은 면.",
+        "position": [
+          6.7655845,
+          1.8792372799545252,
+          0.4541762046156784
+        ],
+        "size": [
+          0.6082190000000001,
+          1.0415254400909495,
+          0.01200000000000001
+        ],
+        "rotationY": 0.0
+      },
+      {
+        "id": "hood-photo",
+        "type": "photo-panel",
+        "collision": false,
+        "confidence": "medium",
+        "material": {
+          "color": "#ffffff",
+          "roughness": 1,
+          "metalness": 0,
+          "textureUrl": "./evidence/woomioryong84a-mesh-v1/textures/hood-pz.png"
+        },
+        "evidence": "원본 프레임 24장을 이 면에 투영한 사진. 관측 텍셀 7%; 투명한 부분은 어떤 프레임에서도 보이지 않은 면.",
+        "position": [
+          7.509847000000001,
+          1.497376,
+          0.577681
+        ],
+        "size": [
+          0.8803060000000009,
+          0.14000000000000012,
+          0.01200000000000001
+        ],
+        "rotationY": 0.0
+      },
+      {
+        "id": "hood-upper-photo",
+        "type": "photo-panel",
+        "collision": false,
+        "confidence": "medium",
+        "material": {
+          "color": "#ffffff",
+          "roughness": 1,
+          "metalness": 0,
+          "textureUrl": "./evidence/woomioryong84a-mesh-v1/textures/hood-upper-pz.png"
+        },
+        "evidence": "원본 프레임 24장을 이 면에 투영한 사진. 관측 텍셀 63%; 투명한 부분은 어떤 프레임에서도 보이지 않은 면.",
+        "position": [
+          7.509847000000001,
+          1.983688,
+          0.457681
+        ],
+        "size": [
+          0.8803060000000009,
+          0.832624,
+          0.01200000000000001
+        ],
+        "rotationY": 0.0
+      }
+    ]
+  },
+  "obstacles": [
+    {
+      "id": "obstacle-north-base",
+      "fixtureId": "north-base",
+      "bounds": [
+        5.60569,
+        0.11968100000000004,
+        7.96468,
+        0.719681
+      ],
+      "reason": "모델링한 시설 부피의 평면 외곽과 같은 보행 충돌입니다."
+    },
+    {
+      "id": "obstacle-island-base",
+      "fixtureId": "island-base",
+      "bounds": [
+        4.788561999999999,
+        1.072987,
+        6.588562,
+        1.9729870000000003
+      ],
+      "reason": "모델링한 시설 부피의 평면 외곽과 같은 보행 충돌입니다."
+    }
+  ],
+  "variantProvenance": {
+    "parent": "woomioryong84a-mesh-v1",
+    "tool": "scripts/project_textures.py",
+    "config": "configs/homes/woomioryong84a-mesh-v1-photo.json",
+    "config_sha256": "0755987e474dacf61c5421fe1b6d38f94ec285d577bc024c5116d519a56cebb3"
+  },
+  "sourceVideo": {
+    "initialTimeSeconds": 180.8,
+    "notes": "원본 주방 180.8–193.6초. 집 전체 영상이 아닌 선택 구간입니다."
+  },
+  "publicationNormalization": {
+    "changes": [
+      "unique exclusion id master-balcony-restricted",
+      "existing renderer fixture type vocabulary",
+      "source video start time"
+    ],
+    "geometryChanged": false,
+    "textureChanged": false
+  },
+  "videos": [
+    {
+      "id": "primary",
+      "youtubeId": "or5IGhPkiIA",
+      "title": "무안 오룡 우미린 84A · 작은방 통합 옵션 영상",
+      "sameUnit": "unknown"
+    }
+  ],
+  "roomVideo": [
+    {
+      "room": "entry",
+      "video": "primary",
+      "startSeconds": 32,
+      "endSeconds": 45
+    },
+    {
+      "room": "corridor",
+      "video": "primary",
+      "startSeconds": 88,
+      "endSeconds": 94
+    },
+    {
+      "room": "bedroom1",
+      "video": "primary",
+      "startSeconds": 130,
+      "endSeconds": 155
+    },
+    {
+      "room": "bedroom2",
+      "video": "primary",
+      "startSeconds": 130,
+      "endSeconds": 155
+    },
+    {
+      "room": "kitchen",
+      "video": "primary",
+      "startSeconds": 170,
+      "endSeconds": 176
+    },
+    {
+      "room": "kitchen",
+      "video": "primary",
+      "startSeconds": 181,
+      "endSeconds": 193
+    },
+    {
+      "room": "living",
+      "video": "primary",
+      "startSeconds": 276,
+      "endSeconds": 292
+    },
+    {
+      "room": "master",
+      "video": "primary",
+      "startSeconds": 313,
+      "endSeconds": 322
+    }
+  ]
+}

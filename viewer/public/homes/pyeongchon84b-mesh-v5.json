@@ -1,0 +1,1400 @@
+{
+  "schemaVersion": 1,
+  "id": "pyeongchon84b-mesh-v5",
+  "kind": "floorplan",
+  "title": "평촌84B · 주방 3D 맵 v5 / 외형·재질 개선",
+  "description": "영상73초에서 확인한 빈 냉장고 설치 공간의 높은 프레임을 v4 주방 모형에 추가했습니다. 가전은 없으며, 두 칸의 내부 구성·깊이·높이는 수동 근사입니다. 실제 석재 crop은 모형 좌표 기준으로 반복하고 바닥 접촉음영은 구조에 따른 근사입니다. 도면 구조와 보행 동선은 유지하며 전체 집 실사 복원이나 실측 모형이 아닙니다.",
+  "units": "meters",
+  "floor": {
+    "minX": 0.0,
+    "maxX": 12.0,
+    "minZ": 0.0,
+    "maxZ": 8.19130435,
+    "y": 0,
+    "footprint": [
+      [
+        0.0,
+        0.0
+      ],
+      [
+        7.90434783,
+        0.0
+      ],
+      [
+        7.90434783,
+        2.03478261
+      ],
+      [
+        9.73043478,
+        2.03478261
+      ],
+      [
+        9.73043478,
+        2.34782609
+      ],
+      [
+        12.0,
+        2.34782609
+      ],
+      [
+        12.0,
+        8.19130435
+      ],
+      [
+        0.0,
+        8.19130435
+      ]
+    ]
+  },
+  "eyeHeight": 1.6,
+  "start": {
+    "x": 4.35,
+    "z": 3.12,
+    "yaw": 0,
+    "pitch": -0.08
+  },
+  "rooms": [
+    {
+      "id": "living",
+      "name": "거실",
+      "bounds": [
+        3.36521739,
+        4.74782609,
+        6.91304348,
+        7.87826087
+      ],
+      "spawn": [
+        5.08695652,
+        6.13043478
+      ],
+      "color": "#e7dfd0",
+      "evidence": "도면 중앙 전면 거실, 영상 약95~100초 거실 확인. 모형 재질은 실제 영상과 무관한 구역 색."
+    },
+    {
+      "id": "corridor",
+      "name": "공용 복도",
+      "bounds": [
+        3.36521739,
+        3.75652174,
+        10.48695652,
+        4.66956522
+      ],
+      "spawn": [
+        5.19130435,
+        4.2
+      ],
+      "color": "#e3e1d9",
+      "evidence": "도면에서 안방·주방·현관·두 침실을 잇는 가로 열린 통로. 방 경계 색은 편의상 구분."
+    },
+    {
+      "id": "kitchen",
+      "name": "주방 · 식당",
+      "bounds": [
+        3.39130435,
+        0.31304348,
+        6.10434783,
+        3.65217391
+      ],
+      "spawn": [
+        4.35,
+        2.65
+      ],
+      "color": "#dce4df",
+      "evidence": "도면 상단 중앙 주방·식당. 원본73/79/92초의 L자 하부장, 가로창, 동쪽 벽에 붙은 반도형 조리대를 수동 근사. 기존 방 이동점은 조리대 내부여서 이 버전에서 통로로 옮겼습니다."
+    },
+    {
+      "id": "master",
+      "name": "안방",
+      "bounds": [
+        0.26086957,
+        3.75652174,
+        3.13043478,
+        6.67826087
+      ],
+      "spawn": [
+        1.66956522,
+        5.29565217
+      ],
+      "color": "#dddde5",
+      "evidence": "도면 좌측 안방, 동측 위쪽 문 개구. 영상115초 이후 안방 확인; 창·발코니 세부 미모델링."
+    },
+    {
+      "id": "bedroom1",
+      "name": "침실1",
+      "bounds": [
+        7.2,
+        4.90434783,
+        9.26086957,
+        7.87826087
+      ],
+      "spawn": [
+        8.24347826,
+        6.26086957
+      ],
+      "color": "#e2d9d0",
+      "evidence": "도면 우측 두 방 중 왼쪽 침실1. 북측 왼쪽 여닫이문 표기 확인. 붙박이장 선택품목은 생략."
+    },
+    {
+      "id": "bedroom2",
+      "name": "침실2",
+      "bounds": [
+        9.54782609,
+        4.90434783,
+        11.71304348,
+        7.87826087
+      ],
+      "spawn": [
+        10.66956522,
+        6.26086957
+      ],
+      "color": "#dbe3e4",
+      "evidence": "도면 맨 우측 침실2. 북측 왼쪽 문 표기 확인. 영상의 작은방 번호와 정확한 대응은 미검증."
+    },
+    {
+      "id": "entry",
+      "name": "현관",
+      "bounds": [
+        8.06086957,
+        2.34782609,
+        9.44347826,
+        3.57391304
+      ],
+      "spawn": [
+        8.73913043,
+        2.94782609
+      ],
+      "color": "#dce1e3",
+      "evidence": "도면 상단 오른쪽 현관과 하단 복도의 열린 연결. 외부 공용부는 만들지 않음."
+    }
+  ],
+  "walls": [
+    {
+      "id": "outer-1",
+      "from": [
+        0.13043478,
+        0.13043478
+      ],
+      "to": [
+        7.74782609,
+        0.13043478
+      ],
+      "thickness": 0.22,
+      "height": 2.4
+    },
+    {
+      "id": "outer-2",
+      "from": [
+        7.74782609,
+        0.13043478
+      ],
+      "to": [
+        7.74782609,
+        2.19130435
+      ],
+      "thickness": 0.22,
+      "height": 2.4
+    },
+    {
+      "id": "outer-3",
+      "from": [
+        7.74782609,
+        2.19130435
+      ],
+      "to": [
+        9.57391304,
+        2.19130435
+      ],
+      "thickness": 0.22,
+      "height": 2.4
+    },
+    {
+      "id": "outer-4",
+      "from": [
+        9.57391304,
+        2.19130435
+      ],
+      "to": [
+        9.57391304,
+        2.50434783
+      ],
+      "thickness": 0.22,
+      "height": 2.4
+    },
+    {
+      "id": "outer-5",
+      "from": [
+        9.57391304,
+        2.50434783
+      ],
+      "to": [
+        11.86956522,
+        2.50434783
+      ],
+      "thickness": 0.22,
+      "height": 2.4
+    },
+    {
+      "id": "outer-6",
+      "from": [
+        11.86956522,
+        2.50434783
+      ],
+      "to": [
+        11.86956522,
+        8.03478261
+      ],
+      "thickness": 0.22,
+      "height": 2.4
+    },
+    {
+      "id": "outer-7",
+      "from": [
+        11.86956522,
+        8.03478261
+      ],
+      "to": [
+        0.13043478,
+        8.03478261
+      ],
+      "thickness": 0.22,
+      "height": 2.4
+    },
+    {
+      "id": "outer-8",
+      "from": [
+        0.13043478,
+        8.03478261
+      ],
+      "to": [
+        0.13043478,
+        0.13043478
+      ],
+      "thickness": 0.22,
+      "height": 2.4
+    },
+    {
+      "id": "master-kitchen-divider",
+      "from": [
+        3.23478261,
+        0.13043478
+      ],
+      "to": [
+        3.23478261,
+        3.70434783
+      ],
+      "thickness": 0.16,
+      "height": 2.4
+    },
+    {
+      "id": "master-living-divider",
+      "from": [
+        3.23478261,
+        4.53913043
+      ],
+      "to": [
+        3.23478261,
+        6.88695652
+      ],
+      "thickness": 0.16,
+      "height": 2.4
+    },
+    {
+      "id": "master-service-north-left",
+      "from": [
+        0.13043478,
+        3.65217391
+      ],
+      "to": [
+        1.77391304,
+        3.65217391
+      ],
+      "thickness": 0.16,
+      "height": 2.4
+    },
+    {
+      "id": "master-service-north-right",
+      "from": [
+        2.73913043,
+        3.65217391
+      ],
+      "to": [
+        3.23478261,
+        3.65217391
+      ],
+      "thickness": 0.16,
+      "height": 2.4
+    },
+    {
+      "id": "master-balcony-left",
+      "from": [
+        0.13043478,
+        6.73043478
+      ],
+      "to": [
+        1.30434783,
+        6.73043478
+      ],
+      "thickness": 0.16,
+      "height": 2.4
+    },
+    {
+      "id": "master-balcony-right",
+      "from": [
+        2.84347826,
+        6.73043478
+      ],
+      "to": [
+        3.23478261,
+        6.73043478
+      ],
+      "thickness": 0.16,
+      "height": 2.4
+    },
+    {
+      "id": "kitchen-service-upper",
+      "from": [
+        6.20869565,
+        0.13043478
+      ],
+      "to": [
+        6.20869565,
+        1.0434782608695652
+      ],
+      "thickness": 0.16,
+      "height": 2.4
+    },
+    {
+      "id": "kitchen-service-lower",
+      "from": [
+        6.20869565,
+        1.7739130434782608
+      ],
+      "to": [
+        6.20869565,
+        3.67826087
+      ],
+      "thickness": 0.16,
+      "height": 2.4
+    },
+    {
+      "id": "pantry-south-left",
+      "from": [
+        6.20869565,
+        3.67826087
+      ],
+      "to": [
+        6.65217391,
+        3.67826087
+      ],
+      "thickness": 0.16,
+      "height": 2.4
+    },
+    {
+      "id": "pantry-south-right",
+      "from": [
+        7.3826087,
+        3.67826087
+      ],
+      "to": [
+        7.90434783,
+        3.67826087
+      ],
+      "thickness": 0.16,
+      "height": 2.4
+    },
+    {
+      "id": "entry-west",
+      "from": [
+        7.90434783,
+        2.19130435
+      ],
+      "to": [
+        7.90434783,
+        3.67826087
+      ],
+      "thickness": 0.16,
+      "height": 2.4
+    },
+    {
+      "id": "entry-east",
+      "from": [
+        9.57391304,
+        2.19130435
+      ],
+      "to": [
+        9.57391304,
+        3.67826087
+      ],
+      "thickness": 0.16,
+      "height": 2.4
+    },
+    {
+      "id": "storage-south",
+      "from": [
+        9.57391304,
+        3.67826087
+      ],
+      "to": [
+        10.53913043,
+        3.67826087
+      ],
+      "thickness": 0.16,
+      "height": 2.4
+    },
+    {
+      "id": "bath1-west",
+      "from": [
+        10.53913043,
+        2.50434783
+      ],
+      "to": [
+        10.53913043,
+        3.88695652
+      ],
+      "thickness": 0.16,
+      "height": 2.4
+    },
+    {
+      "id": "bedroom1-west",
+      "from": [
+        7.04347826,
+        4.72173913
+      ],
+      "to": [
+        7.04347826,
+        8.03478261
+      ],
+      "thickness": 0.16,
+      "height": 2.4
+    },
+    {
+      "id": "bedroom1-north",
+      "from": [
+        7.87826087,
+        4.72173913
+      ],
+      "to": [
+        9.39130435,
+        4.72173913
+      ],
+      "thickness": 0.16,
+      "height": 2.4
+    },
+    {
+      "id": "bedroom-divider",
+      "from": [
+        9.39130435,
+        4.72173913
+      ],
+      "to": [
+        9.39130435,
+        8.03478261
+      ],
+      "thickness": 0.16,
+      "height": 2.4
+    },
+    {
+      "id": "bedroom2-north",
+      "from": [
+        10.17391304,
+        4.72173913
+      ],
+      "to": [
+        11.86956522,
+        4.72173913
+      ],
+      "thickness": 0.16,
+      "height": 2.4
+    }
+  ],
+  "openings": [
+    {
+      "id": "living-corridor",
+      "kind": "open-passage",
+      "from": [
+        3.36521739,
+        4.69565217
+      ],
+      "to": [
+        6.91304348,
+        4.69565217
+      ],
+      "connects": [
+        "living",
+        "corridor"
+      ],
+      "evidence": "벽 없이 연결된 도면 중앙 거실·가로 통로."
+    },
+    {
+      "id": "kitchen-corridor",
+      "kind": "open-passage",
+      "from": [
+        3.39130435,
+        3.70434783
+      ],
+      "to": [
+        6.10434783,
+        3.70434783
+      ],
+      "connects": [
+        "kitchen",
+        "corridor"
+      ],
+      "evidence": "기존 도면의 주방·식당 남쪽 열린 통로를 유지했습니다. 반도형 조리대는 이 통로의 북쪽에 배치했습니다."
+    },
+    {
+      "id": "master-corridor",
+      "kind": "doorway",
+      "from": [
+        3.23478261,
+        3.70434783
+      ],
+      "to": [
+        3.23478261,
+        4.53913043
+      ],
+      "connects": [
+        "master",
+        "corridor"
+      ],
+      "evidence": "안방 동측 x220/y242..273에 문이 보임. 정확한 폭·문짝 상태 미검증."
+    },
+    {
+      "id": "bedroom1-corridor",
+      "kind": "doorway",
+      "from": [
+        7.14782609,
+        4.72173913
+      ],
+      "to": [
+        7.87826087,
+        4.72173913
+      ],
+      "connects": [
+        "bedroom1",
+        "corridor"
+      ],
+      "evidence": "침실1 북측 왼쪽 개구와 방 안으로 여는 문 표기."
+    },
+    {
+      "id": "bedroom2-corridor",
+      "kind": "doorway",
+      "from": [
+        9.44347826,
+        4.72173913
+      ],
+      "to": [
+        10.17391304,
+        4.72173913
+      ],
+      "connects": [
+        "bedroom2",
+        "corridor"
+      ],
+      "evidence": "침실2 북측 왼쪽 개구와 방 안으로 여는 문 표기."
+    },
+    {
+      "id": "entry-corridor",
+      "kind": "open-passage",
+      "from": [
+        8.06086957,
+        3.67826087
+      ],
+      "to": [
+        9.44347826,
+        3.67826087
+      ],
+      "connects": [
+        "entry",
+        "corridor"
+      ],
+      "evidence": "현관 하단 경계에서 가로 복도로 이어지는 도면 통로. 중문 세부는 생략."
+    }
+  ],
+  "exclusions": [
+    {
+      "id": "master-service-restricted",
+      "label": "욕실2·드레스룸 제한",
+      "bounds": [
+        0.26086957,
+        0.26086957,
+        3.13043478,
+        3.57391304
+      ],
+      "reason": "욕실·드레스룸 내부 벽과 출입 세부, 촬영 옵션의 정확한 대응을 추적하지 않아 제한."
+    },
+    {
+      "id": "kitchen-service-restricted",
+      "label": "발코니2·팬트리 제한",
+      "bounds": [
+        6.28695652,
+        0.26086957,
+        7.66956522,
+        3.57391304
+      ],
+      "reason": "발코니2와 팬트리의 문·단차·붙박이장 세부가 미모델링되어 제한."
+    },
+    {
+      "id": "bath1-restricted",
+      "label": "욕실1 제한",
+      "bounds": [
+        10.6173913,
+        2.63478261,
+        11.73913043,
+        4.6173913
+      ],
+      "reason": "욕실1 내부 설비와 문 세부·바닥 단차를 모델링하지 않아 제한."
+    },
+    {
+      "id": "storage-restricted",
+      "label": "수납 구역 제한",
+      "bounds": [
+        9.67826087,
+        2.63478261,
+        10.46086957,
+        3.57391304
+      ],
+      "reason": "현관 우측의 붙박이 수납·벽체 표기 구역은 통로로 만들지 않음."
+    },
+    {
+      "id": "balcony1-restricted",
+      "label": "발코니1·대피공간 제한",
+      "bounds": [
+        0.26086957,
+        6.86086957,
+        3.13043478,
+        7.90434783
+      ],
+      "reason": "발코니·대피공간의 단차와 방화문 세부를 확인하지 않아 제한."
+    }
+  ],
+  "sources": {
+    "video": "https://www.youtube.com/watch?v=ISewZ5b_69E",
+    "floorplan": "https://smilesmiletax.tistory.com/706"
+  },
+  "alignment": {
+    "status": "unverified",
+    "metricVerified": false,
+    "notes": "도면 비율과 영상의 가구 배치를 사람이 대응한 수동 모형입니다. 기존 도면 외곽 폭12m 가정만 상속하며 실제 미터 치수·촬영 세대·옵션 일치는 검증하지 않았습니다. Gaussian/SfM 정합 자산은 사용하지 않습니다."
+  },
+  "scaleEstimation": {
+    "status": "estimated",
+    "confidence": "low",
+    "metersPerPixel": 0.02608695652173913,
+    "referenceLengthMeters": 12,
+    "referencePixels": 460,
+    "evidence": "도면에 선형 치수가 없습니다. 표시 외곽 폭460px를 탐색용12m로 임시 설정한 가정이며 실측·영상 치수 근거가 아닙니다. 도면 비율만 보존하고 축척 신뢰도 낮음을 표시합니다.",
+    "assumptions": [
+      "외곽 폭460px를12m로 두는 기존 도면 비율 가정이며 실측값이 아닙니다.",
+      "벽 높이2.4m, 외벽 두께0.22m, 내벽0.16m는 기존 모형 가정입니다.",
+      "이 메시 버전의 눈높이1.6m는 일반 보행을 위한 모델링 가정이며 촬영자의 실제 키나 카메라 높이가 아닙니다.",
+      "조리대 상단0.9m, 상부장·창·후드·조명 높이와 문짝 분할, 표면 PBR 값은 영상에서 측정하지 않은 모델링 가정입니다.",
+      "도면과 영상의 동일 호실·옵션·좌우 방향 전체 일치는 미검증입니다. 관측되지 않은 가구 후면은 단순 닫힌 면입니다.",
+      "욕실·드레스룸·팬트리·발코니·붙박이 수납의 기존 출입 제한을 유지합니다."
+    ]
+  },
+  "splat": null,
+  "metrics": {
+    "gpuSeconds": null,
+    "manualMinutes": null,
+    "costAmount": null,
+    "currency": null
+  },
+  "uncertainties": [
+    "수동 배치 메시이며 사진측량으로 복원한 정밀 메시나 전체 집 실사 완성본이 아닙니다.",
+    "도면12m 축척과 가구 높이·깊이, 눈높이1.6m는 미실측 가정입니다.",
+    "관측된 가구 종류와 상대 배치를 사용하지만 문짝 수·손잡이·싱크 내부·가구 후면의 세부 형상은 단순화했습니다.",
+    "석재 무늬는 실제92초 영상의260×260 crop을 반복한 시각 재질입니다. 정확한 상판 무늬·반사율·무조명 색이 아니며 이음새가 보일 수 있습니다.",
+    "다른 방은 단순 도면 구조입니다. 공통 바닥과 벽 마감은 관측 재질을 참고한 표현으로 모든 방의 실제 마감을 확인한 것은 아닙니다.",
+    "회전해도 같은 메시 표면이 보이는 성질은 관측되지 않은 후면이 정확하다는 뜻이 아닙니다.",
+    "냉장고 설치 자리는 영상에서 비어 있어 냉장고·식탁·소파·TV를 추가하지 않았습니다.",
+    "발코니2 서비스문은 기존v2의 도면 y140..168 개구를 그대로 유지하며 그 너머는 기존 출입 제한입니다.",
+    "v5 니치의 존재와 비어 있음은 영상에서 확인했지만 두 칸의 분할·뒷판 단차·중앙판 깊이는 명확하지 않아 단순 근사입니다.",
+    "니치 높이2.30m, 깊이0.60m, 폭1.78m는 기존 임시 도면 축척의 모델링 수치이며 실측값이 아닙니다.",
+    "빈 니치 내부는 보행 영역으로 개방하지 않습니다. 충돌은 설치 외곽 전체에 적용한 보수적 근사입니다.",
+    "석재 crop 한 번의 반복 크기0.30m는 가정입니다. 원본 사진의 재질 실물 크기나 정확한 무조명 색을 복원한 것은 아닙니다.",
+    "바닥 접촉음영은 벽·가구 외곽에 따른 고정 근사이며 실제 조명이나 영상에서 복원한 그림자가 아닙니다."
+  ],
+  "traceProvenance": {
+    "path": "data/research/pyeongchon84b-manual-trace-v1.json",
+    "sha256": "9b5c10c0aa5f9ea4357790c4957dba502931e9a48e540151ca85290e69983c8e",
+    "sourcePlanSha256": "626bba558127407e7728ab5a5718121f3a8da1d76494b076d3cfe28f846991c9",
+    "method": "Manual source-pixel tracing; source plan and video contact sheet visually reviewed; no metric registration or image-based reconstruction"
+  },
+  "initialMode": "walk",
+  "variantProvenance": {
+    "baseHomeId": "pyeongchon84b-mesh-v4",
+    "baseHomeSha256": "5db2cdebc1a7e035cb40d65b18720371df4f471e54d8802fffc4bb5d0db8efce",
+    "method": "Manual observed empty-appliance niche addition plus approximate world-space texture scale; no training or inference",
+    "sourceVideoSha256": "0375ecfeec7f26a32c6c744e3d2b68d72104838ad8a13ac14b2d2284e85d339e",
+    "sourcePlanSha256": "626bba558127407e7728ab5a5718121f3a8da1d76494b076d3cfe28f846991c9",
+    "geometryObservationsPath": "data/research/pyeongchon-mesh-v01/geometry-observations.json",
+    "geometryObservationsSha256": "133a961e3d4cec8b30160e2f735af65f12af0849b4f702d1223430b172088510",
+    "evidenceUrl": "./evidence/pyeongchon84b-mesh-v5/index.json",
+    "preservation": "All v4 floor/walls/openings/room bounds/spawns/start/exclusions and existing fixture geometry retained.",
+    "eyeHeightInterpretation": "1.6 is a navigation modeling assumption; not measured capture height",
+    "startInterpretation": "Manual aisle viewpoint to see the kitchen layout; not a source camera pose or measured viewpoint.",
+    "nicheObserved": "Empty tall recess, light side/header panels near west counter; no refrigerator present.",
+    "nicheAssumed": "Two-bay simplified interior, exact divider depth, heights and bounds.",
+    "textureMetersInterpretation": "0.30 model metres per repeated crop, an appearance assumption, not measured texture size."
+  },
+  "meshInterior": {
+    "schemaVersion": 1,
+    "status": "manual-approximation",
+    "metricVerified": false,
+    "roomIds": [
+      "kitchen"
+    ],
+    "evidenceUrl": "./evidence/pyeongchon84b-mesh-v5/index.json",
+    "description": "v4 주방에 관측된 빈 가전 설치 프레임을 추가한 수동 모형. 가구 뒤판·두 칸 분할과 세계좌표 재질 크기는 추정이며 냉장고·사진측량 복원물은 아닙니다.",
+    "surfaces": {
+      "floor": {
+        "color": "#b3a18b",
+        "roughness": 0.82,
+        "metalness": 0
+      },
+      "wall": {
+        "color": "#c4c1bb",
+        "roughness": 0.9,
+        "metalness": 0
+      },
+      "roomFloors": [
+        {
+          "roomId": "kitchen",
+          "pattern": "tile",
+          "tileSize": 0.6,
+          "color": "#827b75",
+          "roughness": 0.85,
+          "metalness": 0
+        }
+      ]
+    },
+    "fixtures": [
+      {
+        "id": "north-base",
+        "type": "base-cabinet",
+        "position": [
+          4.760869565217391,
+          0.43,
+          0.5478260869565217
+        ],
+        "size": [
+          2.7391304347826084,
+          0.86,
+          0.4695652173913043
+        ],
+        "rotationY": 0,
+        "material": {
+          "color": "#333941",
+          "roughness": 0.75,
+          "metalness": 0
+        },
+        "evidence": "Video confirms continuous dark sink-wall base cabinetry. Plan bounds approximated by reading sink run. Height, dimensions, rear faces and PBR are unmeasured modeling estimates.",
+        "confidence": "low",
+        "sourcePlanBoundsPixels": [
+          225,
+          112,
+          330,
+          130
+        ],
+        "sourcePtsSeconds": [
+          73,
+          79,
+          81
+        ],
+        "dimensionsStatus": "Plan-ratio estimate in existing arbitrary12m world; vertical values are explicit modeling assumptions, not measurements",
+        "collision": true
+      },
+      {
+        "id": "west-base",
+        "type": "base-cabinet",
+        "position": [
+          3.6391304347826083,
+          0.43,
+          1.317391304347826
+        ],
+        "size": [
+          1.0695652173913044,
+          0.86,
+          0.49565217391304345
+        ],
+        "rotationY": 1.5707963267948966,
+        "material": {
+          "color": "#333941",
+          "roughness": 0.75,
+          "metalness": 0
+        },
+        "evidence": "Video confirms left cooktop/oven return; joins north run. Height, dimensions, rear faces and PBR are unmeasured modeling estimates.",
+        "confidence": "low",
+        "sourcePlanBoundsPixels": [
+          225,
+          130,
+          244,
+          171
+        ],
+        "sourcePtsSeconds": [
+          73,
+          79
+        ],
+        "dimensionsStatus": "Plan-ratio estimate in existing arbitrary12m world; vertical values are explicit modeling assumptions, not measurements",
+        "collision": true
+      },
+      {
+        "id": "peninsula-base",
+        "type": "island",
+        "position": [
+          5.439130434782609,
+          0.43,
+          2.0478260869565217
+        ],
+        "size": [
+          1.382608695652174,
+          0.86,
+          0.5478260869565217
+        ],
+        "rotationY": 0,
+        "material": {
+          "color": "#333941",
+          "roughness": 0.75,
+          "metalness": 0
+        },
+        "evidence": "Video confirms dark front and attached wall end; not a free-standing island. Height, dimensions, rear faces and PBR are unmeasured modeling estimates.",
+        "confidence": "low",
+        "sourcePlanBoundsPixels": [
+          277,
+          168,
+          330,
+          189
+        ],
+        "sourcePtsSeconds": [
+          73,
+          94
+        ],
+        "dimensionsStatus": "Plan-ratio estimate in existing arbitrary12m world; vertical values are explicit modeling assumptions, not measurements",
+        "collision": true
+      },
+      {
+        "id": "north-top",
+        "type": "countertop",
+        "position": [
+          4.760869565217391,
+          0.88,
+          0.5478260869565217
+        ],
+        "size": [
+          2.7391304347826084,
+          0.04,
+          0.4695652173913043
+        ],
+        "rotationY": 0,
+        "material": {
+          "color": "#ffffff",
+          "roughness": 0.5,
+          "metalness": 0,
+          "textureUrl": "./evidence/pyeongchon84b-mesh-v5/textures/stone-backsplash.png",
+          "textureMeters": 0.3
+        },
+        "evidence": "Matching light mottled stone-like surface is visible. The backsplash crop is a visual representative, not a measured countertop albedo. Height, dimensions, rear faces and PBR are unmeasured modeling estimates.",
+        "confidence": "low",
+        "sourcePlanBoundsPixels": [
+          225,
+          112,
+          330,
+          130
+        ],
+        "sourcePtsSeconds": [
+          79,
+          81
+        ],
+        "dimensionsStatus": "Plan-ratio estimate in existing arbitrary12m world; vertical values are explicit modeling assumptions, not measurements",
+        "collision": false
+      },
+      {
+        "id": "west-top",
+        "type": "countertop",
+        "position": [
+          3.6391304347826083,
+          0.88,
+          1.317391304347826
+        ],
+        "size": [
+          1.0695652173913044,
+          0.04,
+          0.49565217391304345
+        ],
+        "rotationY": 1.5707963267948966,
+        "material": {
+          "color": "#ffffff",
+          "roughness": 0.5,
+          "metalness": 0,
+          "textureUrl": "./evidence/pyeongchon84b-mesh-v5/textures/stone-backsplash.png",
+          "textureMeters": 0.3
+        },
+        "evidence": "Matching light mottled stone-like surface is visible. The backsplash crop is a visual representative, not a measured countertop albedo. Height, dimensions, rear faces and PBR are unmeasured modeling estimates.",
+        "confidence": "low",
+        "sourcePlanBoundsPixels": [
+          225,
+          130,
+          244,
+          171
+        ],
+        "sourcePtsSeconds": [
+          79
+        ],
+        "dimensionsStatus": "Plan-ratio estimate in existing arbitrary12m world; vertical values are explicit modeling assumptions, not measurements",
+        "collision": false
+      },
+      {
+        "id": "peninsula-top",
+        "type": "countertop",
+        "position": [
+          5.439130434782609,
+          0.88,
+          2.0478260869565217
+        ],
+        "size": [
+          1.382608695652174,
+          0.04,
+          0.5478260869565217
+        ],
+        "rotationY": 0,
+        "material": {
+          "color": "#ffffff",
+          "roughness": 0.5,
+          "metalness": 0,
+          "textureUrl": "./evidence/pyeongchon84b-mesh-v5/textures/stone-backsplash.png",
+          "textureMeters": 0.3
+        },
+        "evidence": "Matching light mottled stone-like surface is visible. The backsplash crop is a visual representative, not a measured countertop albedo. Height, dimensions, rear faces and PBR are unmeasured modeling estimates.",
+        "confidence": "low",
+        "sourcePlanBoundsPixels": [
+          277,
+          168,
+          330,
+          189
+        ],
+        "sourcePtsSeconds": [
+          73,
+          94
+        ],
+        "dimensionsStatus": "Plan-ratio estimate in existing arbitrary12m world; vertical values are explicit modeling assumptions, not measurements",
+        "collision": false
+      },
+      {
+        "id": "north-upper",
+        "type": "wall-cabinet",
+        "position": [
+          4.760869565217391,
+          1.99,
+          0.45652173913043476
+        ],
+        "size": [
+          2.7391304347826084,
+          0.72,
+          0.28695652173913044
+        ],
+        "rotationY": 0,
+        "material": {
+          "color": "#b2b3b0",
+          "roughness": 0.75,
+          "metalness": 0
+        },
+        "evidence": "White/very light-gray full-width upper cabinetry, above horizontal kitchen window. Height, dimensions, rear faces and PBR are unmeasured modeling estimates.",
+        "confidence": "low",
+        "sourcePlanBoundsPixels": [
+          225,
+          112,
+          330,
+          123
+        ],
+        "sourcePtsSeconds": [
+          73,
+          79,
+          81
+        ],
+        "dimensionsStatus": "Plan-ratio estimate in existing arbitrary12m world; vertical values are explicit modeling assumptions, not measurements",
+        "collision": false
+      },
+      {
+        "id": "west-upper",
+        "type": "wall-cabinet",
+        "position": [
+          3.5478260869565217,
+          1.99,
+          1.317391304347826
+        ],
+        "size": [
+          1.0695652173913044,
+          0.72,
+          0.31304347826086953
+        ],
+        "rotationY": 1.5707963267948966,
+        "material": {
+          "color": "#b2b3b0",
+          "roughness": 0.75,
+          "metalness": 0
+        },
+        "evidence": "Light upper return over left hob/hood; exact doors and depth unmeasured. Height, dimensions, rear faces and PBR are unmeasured modeling estimates.",
+        "confidence": "low",
+        "sourcePlanBoundsPixels": [
+          225,
+          130,
+          237,
+          171
+        ],
+        "sourcePtsSeconds": [
+          73,
+          79
+        ],
+        "dimensionsStatus": "Plan-ratio estimate in existing arbitrary12m world; vertical values are explicit modeling assumptions, not measurements",
+        "collision": false
+      },
+      {
+        "id": "peninsula-wall-upper",
+        "type": "wall-cabinet",
+        "position": [
+          5.973913043478261,
+          2.05,
+          2.0478260869565217
+        ],
+        "size": [
+          0.5478260869565217,
+          0.56,
+          0.31304347826086953
+        ],
+        "rotationY": -1.5707963267948966,
+        "material": {
+          "color": "#b2b3b0",
+          "roughness": 0.75,
+          "metalness": 0
+        },
+        "evidence": "Small upper unit on wall above peninsula recess; do not fill the socket niche below it. Height, dimensions, rear faces and PBR are unmeasured modeling estimates.",
+        "confidence": "low",
+        "sourcePlanBoundsPixels": [
+          318,
+          168,
+          330,
+          189
+        ],
+        "sourcePtsSeconds": [
+          82,
+          92,
+          94
+        ],
+        "dimensionsStatus": "Plan-ratio estimate in existing arbitrary12m world; vertical values are explicit modeling assumptions, not measurements",
+        "collision": false
+      },
+      {
+        "id": "cooktop",
+        "type": "cooktop",
+        "position": [
+          3.7,
+          0.911,
+          1.29
+        ],
+        "size": [
+          0.54,
+          0.022,
+          0.4
+        ],
+        "rotationY": 1.5707963267948966,
+        "material": {
+          "color": "#17191b",
+          "roughness": 0.25,
+          "metalness": 0.05
+        },
+        "sourcePtsSeconds": [
+          79
+        ],
+        "evidence": "Black flat electric cooktop on west return; fine controls unmodeled. Height, dimensions, rear faces and PBR are unmeasured modeling estimates.",
+        "confidence": "low",
+        "dimensionsStatus": "Explicit shape-placement estimate; no metric calibration",
+        "collision": false
+      },
+      {
+        "id": "hood",
+        "type": "hood",
+        "position": [
+          3.54,
+          1.6,
+          1.29
+        ],
+        "size": [
+          0.6,
+          0.13,
+          0.38
+        ],
+        "rotationY": 1.5707963267948966,
+        "material": {
+          "color": "#373a3d",
+          "roughness": 0.42,
+          "metalness": 0.4
+        },
+        "sourcePtsSeconds": [
+          79
+        ],
+        "evidence": "Dark slim hood projects from west upper cabinetry above cooktop. Height, dimensions, rear faces and PBR are unmeasured modeling estimates.",
+        "confidence": "low",
+        "dimensionsStatus": "Explicit shape-placement estimate; no metric calibration",
+        "collision": false
+      },
+      {
+        "id": "sink",
+        "type": "sink",
+        "position": [
+          4.77,
+          0.81,
+          0.55
+        ],
+        "size": [
+          0.66,
+          0.18,
+          0.34
+        ],
+        "rotationY": 0,
+        "material": {
+          "color": "#8c9293",
+          "roughness": 0.3,
+          "metalness": 0.8
+        },
+        "sourcePtsSeconds": [
+          79,
+          81,
+          82
+        ],
+        "evidence": "Rectangular metal sink and metal faucet visible under horizontal window. Box is placement envelope; bowl should remain recessed if modeled. Height, dimensions, rear faces and PBR are unmeasured modeling estimates.",
+        "confidence": "low",
+        "dimensionsStatus": "Explicit shape-placement estimate; no metric calibration",
+        "collision": false
+      },
+      {
+        "id": "north-backsplash",
+        "type": "backsplash",
+        "position": [
+          4.76087,
+          1.265,
+          0.274
+        ],
+        "size": [
+          2.73913,
+          0.73,
+          0.025
+        ],
+        "rotationY": 0,
+        "material": {
+          "color": "#ffffff",
+          "roughness": 0.5,
+          "metalness": 0,
+          "textureUrl": "./evidence/pyeongchon84b-mesh-v5/textures/stone-backsplash.png",
+          "textureMeters": 0.3
+        },
+        "collision": false,
+        "evidence": "79/81초 북측 창 주변 석재형 벽. 창이 이 면보다 실내 쪽에 놓이며 높이·두께·무늬 반복은 추정.",
+        "confidence": "low"
+      },
+      {
+        "id": "west-backsplash",
+        "type": "backsplash",
+        "position": [
+          3.338,
+          1.265,
+          1.317391
+        ],
+        "size": [
+          1.069565,
+          0.73,
+          0.025
+        ],
+        "rotationY": 1.5707963267948966,
+        "material": {
+          "color": "#ffffff",
+          "roughness": 0.5,
+          "metalness": 0,
+          "textureUrl": "./evidence/pyeongchon84b-mesh-v5/textures/stone-backsplash.png",
+          "textureMeters": 0.3
+        },
+        "collision": false,
+        "evidence": "79초 서측 인덕션 뒤의 석재형 벽. 두께와 반복 간격은 추정.",
+        "confidence": "low"
+      },
+      {
+        "id": "peninsula-backsplash",
+        "type": "backsplash",
+        "position": [
+          6.108,
+          1.335,
+          2.047826
+        ],
+        "size": [
+          0.547826,
+          0.87,
+          0.025
+        ],
+        "rotationY": -1.5707963267948966,
+        "material": {
+          "color": "#ffffff",
+          "roughness": 0.5,
+          "metalness": 0,
+          "textureUrl": "./evidence/pyeongchon84b-mesh-v5/textures/stone-backsplash.png",
+          "textureMeters": 0.3
+        },
+        "collision": false,
+        "evidence": "92초 조리대 끝의 콘센트 홈 주변 석재형 벽. 콘센트 세부는 생략.",
+        "confidence": "low"
+      },
+      {
+        "id": "kitchen-window",
+        "type": "window",
+        "position": [
+          4.773913,
+          1.3,
+          0.305
+        ],
+        "size": [
+          0.93913,
+          0.38,
+          0.035
+        ],
+        "rotationY": 0,
+        "material": {
+          "color": "#8e908b",
+          "roughness": 0.55,
+          "metalness": 0
+        },
+        "collision": false,
+        "evidence": "79/81초 싱크 위 가로창과 도면x260..296. 높이·창틀 두께·외부 색은 추정이며 외부 사진이나 출구가 아닙니다.",
+        "confidence": "low"
+      },
+      {
+        "id": "utility-door-frame",
+        "type": "door-frame",
+        "position": [
+          6.108,
+          1.05,
+          1.408695652175
+        ],
+        "size": [
+          0.7304347826099999,
+          2.1,
+          0.04
+        ],
+        "rotationY": -1.5707963267948966,
+        "material": {
+          "color": "#c2c2bb",
+          "roughness": 0.7,
+          "metalness": 0
+        },
+        "collision": false,
+        "evidence": "82/92초 세탁실·발코니2 출입구. 기존v2 개구를 유지하며 문틀 높이2.1m는 가정, 너머는 출입 제한.",
+        "confidence": "low"
+      },
+      {
+        "id": "kitchen-ceiling-light",
+        "type": "ceiling-light",
+        "position": [
+          4.72,
+          2.365,
+          1.25
+        ],
+        "size": [
+          0.58,
+          0.04,
+          0.24
+        ],
+        "rotationY": 0,
+        "material": {
+          "color": "#e4e2d9",
+          "roughness": 0.5,
+          "metalness": 0
+        },
+        "collision": false,
+        "evidence": "73/79초 천장 직사각형 조명 관측. 크기·정확한 평면 위치·높이 및 발광 세기는 미측정 근사.",
+        "confidence": "low"
+      },
+      {
+        "id": "empty-refrigerator-niche",
+        "type": "tall-niche",
+        "position": [
+          3.63,
+          1.15,
+          2.76
+        ],
+        "size": [
+          1.78,
+          2.3,
+          0.6
+        ],
+        "rotationY": 1.5707963267948966,
+        "panels": 2,
+        "panelThickness": 0.04,
+        "headerHeight": 0.28,
+        "collision": true,
+        "confidence": "low",
+        "label": "빈 냉장고 설치 공간 · 내부 구성 추정",
+        "material": {
+          "color": "#babbb7",
+          "roughness": 0.78,
+          "metalness": 0
+        },
+        "evidence": "원본73초의 빈 설치 공간과 밝은 측판·상단 프레임,79초의 조리대 옆 높은 측면을 확인했습니다. 도면 서측 긴 가구 영역과 대응하되 두 칸의 구분·깊이·높이는 미측정 근사입니다. 냉장고는 추가하지 않았습니다.",
+        "sourcePtsSeconds": [
+          73,
+          79
+        ],
+        "dimensionsStatus": "Manual estimate in inherited12m floorplan world; no measured dimensions",
+        "collisionPolicy": "Conservative full installation footprint. The visibly empty bays are not navigable interior spaces."
+      }
+    ],
+    "contactOcclusion": true
+  },
+  "obstacles": [
+    {
+      "id": "obstacle-north-base",
+      "fixtureId": "north-base",
+      "bounds": [
+        3.3913043478260865,
+        0.31304347826086953,
+        6.130434782608695,
+        0.7826086956521738
+      ],
+      "reason": "관측된 하부장·조리대의 수동 근사 부피. 렌더 박스의 평면 외곽과 동일한 보행 충돌입니다."
+    },
+    {
+      "id": "obstacle-west-base",
+      "fixtureId": "west-base",
+      "bounds": [
+        3.3913043478260865,
+        0.7826086956521738,
+        3.88695652173913,
+        1.8521739130434782
+      ],
+      "reason": "관측된 하부장·조리대의 수동 근사 부피. 렌더 박스의 평면 외곽과 동일한 보행 충돌입니다."
+    },
+    {
+      "id": "obstacle-peninsula-base",
+      "fixtureId": "peninsula-base",
+      "bounds": [
+        4.747826086956522,
+        1.7739130434782608,
+        6.130434782608695,
+        2.3217391304347825
+      ],
+      "reason": "관측된 하부장·조리대의 수동 근사 부피. 렌더 박스의 평면 외곽과 동일한 보행 충돌입니다."
+    },
+    {
+      "id": "obstacle-empty-refrigerator-niche",
+      "fixtureId": "empty-refrigerator-niche",
+      "bounds": [
+        3.33,
+        1.8699999999999997,
+        3.9299999999999997,
+        3.65
+      ],
+      "reason": "빈 설치 공간도 가구 설치 외곽 전체를 보수적으로 보행 제한합니다. 니치 내부로 들어가는 기능은 제공하지 않으며 측판을 관통하지 않습니다."
+    }
+  ],
+  "sourceVideo": {
+    "initialTimeSeconds": 73,
+    "notes": "73초는 주방 형태를 확인할 공통 원본 영상 관측 시점입니다. 수동 보행 시작점과 보정된 동일 카메라라는 뜻이 아닙니다."
+  }
+}

@@ -1,0 +1,256 @@
+{
+  "base": "viewer/public/homes/suwon84aot-mesh-v1.json",
+  "id": "suwon84aot-mesh-v2",
+  "title": "수원84A OT · 예시 가구 + 방별 영상",
+  "description": "도면 구조와 기존 사진 모형을 보존하고 공용 예시 가구를 추가했습니다. 가구는 일반 입주 배치이며 영상 실물을 복원한 것이 아닙니다.",
+  "furnishings": [
+    {
+      "id": "master-bed",
+      "kind": "bed-queen",
+      "room": "master",
+      "x": 11.8,
+      "z": 6.85,
+      "rotation": -1.5707963267948966,
+      "source": "typical",
+      "evidence": {
+        "note": "원본 도면의 안방 범위와 출입구를 참고한 일반 입주 예시. 실제 영상에서 이 가구·위치를 확인한 것은 아니며 실물 복원이 아닙니다."
+      }
+    },
+    {
+      "id": "master-storage",
+      "kind": "wardrobe",
+      "room": "master",
+      "x": 12.25,
+      "z": 5.4,
+      "rotation": 0.0,
+      "source": "typical",
+      "evidence": {
+        "note": "원본 도면의 안방 범위와 출입구를 참고한 일반 입주 예시. 실제 영상에서 이 가구·위치를 확인한 것은 아니며 실물 복원이 아닙니다."
+      }
+    },
+    {
+      "id": "merged-bed",
+      "kind": "bed-single",
+      "room": "merged-bedroom",
+      "x": 0.95,
+      "z": 7.9,
+      "rotation": 0.0,
+      "source": "typical",
+      "evidence": {
+        "note": "원본 도면의 침실 1·2 통합 옵션 범위와 출입구를 참고한 일반 입주 예시. 실제 영상에서 이 가구·위치를 확인한 것은 아니며 실물 복원이 아닙니다."
+      }
+    },
+    {
+      "id": "merged-desk",
+      "kind": "desk",
+      "room": "merged-bedroom",
+      "x": 4.7,
+      "z": 8.6,
+      "rotation": 0.0,
+      "source": "typical",
+      "evidence": {
+        "note": "원본 도면의 침실 1·2 통합 옵션 범위와 출입구를 참고한 일반 입주 예시. 실제 영상에서 이 가구·위치를 확인한 것은 아니며 실물 복원이 아닙니다."
+      }
+    },
+    {
+      "id": "merged-storage",
+      "kind": "wardrobe",
+      "room": "merged-bedroom",
+      "x": 3.3,
+      "z": 8.85,
+      "rotation": 3.141592653589793,
+      "source": "typical",
+      "evidence": {
+        "note": "원본 도면의 침실 1·2 통합 옵션 범위와 출입구를 참고한 일반 입주 예시. 실제 영상에서 이 가구·위치를 확인한 것은 아니며 실물 복원이 아닙니다."
+      }
+    },
+    {
+      "id": "entry-door-example",
+      "kind": "entry-door",
+      "room": "entry",
+      "x": 3.8,
+      "z": 3.5,
+      "rotation": 0.0,
+      "source": "typical",
+      "evidence": {
+        "note": "원본 도면의 현관 범위와 출입구를 참고한 일반 입주 예시. 실제 영상에서 이 가구·위치를 확인한 것은 아니며 실물 복원이 아닙니다."
+      }
+    },
+    {
+      "id": "entry-shoes-example",
+      "kind": "shoe-cabinet",
+      "room": "entry",
+      "x": 5.15,
+      "z": 4.0,
+      "rotation": -1.5707963267948966,
+      "source": "typical",
+      "evidence": {
+        "note": "원본 도면의 현관 범위와 출입구를 참고한 일반 입주 예시. 실제 영상에서 이 가구·위치를 확인한 것은 아니며 실물 복원이 아닙니다."
+      }
+    },
+    {
+      "id": "kitchen-sink",
+      "kind": "sink-unit",
+      "room": "kitchen",
+      "x": 6.95,
+      "z": 0.6,
+      "rotation": 0.0,
+      "source": "typical",
+      "evidence": {
+        "note": "원본 도면의 주방 · 식당 범위와 출입구를 참고한 일반 입주 예시. 실제 영상에서 이 가구·위치를 확인한 것은 아니며 실물 복원이 아닙니다."
+      }
+    },
+    {
+      "id": "kitchen-base",
+      "kind": "base-cabinet",
+      "room": "kitchen",
+      "x": 7.7,
+      "z": 0.6,
+      "rotation": 0.0,
+      "source": "typical",
+      "evidence": {
+        "note": "원본 도면의 주방 · 식당 범위와 출입구를 참고한 일반 입주 예시. 실제 영상에서 이 가구·위치를 확인한 것은 아니며 실물 복원이 아닙니다."
+      }
+    },
+    {
+      "id": "kitchen-top",
+      "kind": "countertop",
+      "room": "kitchen",
+      "x": 7.7,
+      "z": 0.6,
+      "rotation": 0.0,
+      "source": "typical",
+      "evidence": {
+        "note": "원본 도면의 주방 · 식당 범위와 출입구를 참고한 일반 입주 예시. 실제 영상에서 이 가구·위치를 확인한 것은 아니며 실물 복원이 아닙니다."
+      }
+    },
+    {
+      "id": "kitchen-cook",
+      "kind": "cooktop-unit",
+      "room": "kitchen",
+      "x": 6.2,
+      "z": 1.25,
+      "rotation": 1.5707963267948966,
+      "source": "typical",
+      "evidence": {
+        "note": "원본 도면의 주방 · 식당 범위와 출입구를 참고한 일반 입주 예시. 실제 영상에서 이 가구·위치를 확인한 것은 아니며 실물 복원이 아닙니다."
+      }
+    },
+    {
+      "id": "kitchen-fridge",
+      "kind": "fridge",
+      "room": "kitchen",
+      "x": 8.65,
+      "z": 3.0,
+      "rotation": -1.5707963267948966,
+      "source": "typical",
+      "evidence": {
+        "note": "원본 도면의 주방 · 식당 범위와 출입구를 참고한 일반 입주 예시. 실제 영상에서 이 가구·위치를 확인한 것은 아니며 실물 복원이 아닙니다."
+      }
+    },
+    {
+      "id": "kitchen-table",
+      "kind": "dining-four",
+      "room": "kitchen",
+      "x": 7.0,
+      "z": 3.65,
+      "rotation": 0.0,
+      "source": "typical",
+      "evidence": {
+        "note": "원본 도면의 주방 · 식당 범위와 출입구를 참고한 일반 입주 예시. 실제 영상에서 이 가구·위치를 확인한 것은 아니며 실물 복원이 아닙니다."
+      }
+    },
+    {
+      "id": "kitchen-corner",
+      "kind": "base-cabinet",
+      "room": "kitchen",
+      "x": 6.2,
+      "z": 0.6,
+      "rotation": 0.0,
+      "source": "typical",
+      "evidence": {
+        "note": "원본 도면의 주방 · 식당 범위와 출입구를 참고한 일반 입주 예시. 실제 영상에서 이 가구·위치를 확인한 것은 아니며 실물 복원이 아닙니다."
+      }
+    },
+    {
+      "id": "kitchen-corner-top",
+      "kind": "countertop",
+      "room": "kitchen",
+      "x": 6.2,
+      "z": 0.6,
+      "rotation": 0.0,
+      "source": "typical",
+      "evidence": {
+        "note": "원본 도면의 주방 · 식당 범위와 출입구를 참고한 일반 입주 예시. 실제 영상에서 이 가구·위치를 확인한 것은 아니며 실물 복원이 아닙니다."
+      }
+    }
+  ],
+  "roomViews": {
+    "living": {
+      "spawn": [
+        6.4,
+        6.7
+      ],
+      "yaw": -1.9247937636267927,
+      "pitch": -0.04
+    },
+    "master": {
+      "spawn": [
+        10.25,
+        5.7
+      ],
+      "yaw": -2.1995926132103296,
+      "pitch": -0.04
+    },
+    "merged-bedroom": {
+      "spawn": [
+        4.4,
+        6.6
+      ],
+      "yaw": 2.1486982637571423,
+      "pitch": -0.04
+    },
+    "entry": {
+      "spawn": [
+        3.8,
+        4.15
+      ],
+      "yaw": -2.90604767286893,
+      "pitch": -0.04
+    },
+    "corridor": {
+      "spawn": [
+        3.0,
+        5.3
+      ],
+      "yaw": -1.5707963267948966,
+      "pitch": -0.04
+    },
+    "kitchen": {
+      "spawn": [
+        8.0,
+        4.35
+      ],
+      "yaw": 0.34396911972336136,
+      "pitch": -0.04
+    }
+  },
+  "start": {
+    "x": 6.4,
+    "z": 6.7,
+    "yaw": -1.9247937636267927,
+    "pitch": -0.04
+  },
+  "roomBounds": {
+    "kitchen": [
+      5.85,
+      0.25,
+      9.1,
+      4.73055556
+    ]
+  },
+  "omitWindowPhotoPanels": [
+    "living-south-window-photo"
+  ],
+  "windowPhotoOmissionReason": "WO-54: 실내 가구·커튼이 투영된 불투명 사진이 남쪽 창을 가림. 창틀·유리·TV 벽 사진은 보존하고 창 사진 오버레이만 제외."
+}

@@ -1,0 +1,350 @@
+{
+  "radius": 36,
+  "feather": 0.16,
+  "homes": {
+    "foreon84a-mesh-v2": {
+      "photos": {
+        "living-plan-window": {
+          "url": "/visual/outside/foreon-living-e840185f9f5c.webp",
+          "source": "https://www.youtube.com/watch?v=SrjaZkqmGyY",
+          "sameUnit": "unknown",
+          "tanHorizontal": 0.7124611701283797,
+          "tanVertical": 1.1613598465775106,
+          "horizonUV": 0.533678756476684,
+          "radius": 36,
+          "feather": 0.16,
+          "sourceAsset": "foreon-living"
+        },
+        "balcony1-plan-window": {
+          "url": "/visual/outside/foreon-balcony-ef995e859839.webp",
+          "source": "https://www.youtube.com/watch?v=SrjaZkqmGyY",
+          "sameUnit": "unknown",
+          "tanHorizontal": 0.7479638804641687,
+          "tanVertical": 0.8695155328002605,
+          "horizonUV": 0.34878892733564015,
+          "radius": 36,
+          "feather": 0.16,
+          "sourceAsset": "foreon-balcony"
+        },
+        "kitchen-plan-window": {
+          "url": "/visual/outside/foreon-kitchen-8d15d71610b8.webp",
+          "source": "https://www.youtube.com/watch?v=SrjaZkqmGyY",
+          "sameUnit": "unknown",
+          "tanHorizontal": 0.6306244141001197,
+          "tanVertical": 0.5114797251766239,
+          "horizonUV": 0.7058823529411765,
+          "radius": 36,
+          "feather": 0.16,
+          "sourceAsset": "foreon-kitchen"
+        },
+        "dressing-plan-window": {
+          "url": "/visual/outside/foreon-dressing-d5cf6413ea89.webp",
+          "source": "https://www.youtube.com/watch?v=SrjaZkqmGyY",
+          "sameUnit": "unknown",
+          "tanHorizontal": 0.3670619204208712,
+          "tanVertical": 0.995881111961544,
+          "horizonUV": 0.5075528700906344,
+          "radius": 36,
+          "feather": 0.16,
+          "sourceAsset": "foreon-dressing"
+        },
+        "utility-plan-window": {
+          "url": "/visual/outside/foreon-dressing-d5cf6413ea89.webp",
+          "source": "https://www.youtube.com/watch?v=SrjaZkqmGyY",
+          "sameUnit": "unknown",
+          "tanHorizontal": 0.3670619204208712,
+          "tanVertical": 0.995881111961544,
+          "horizonUV": 0.5075528700906344,
+          "radius": 36,
+          "feather": 0.16,
+          "sourceAsset": "foreon-dressing",
+          "anchor": [
+            0.92,
+            0.149
+          ],
+          "sharedFrom": "dressing-plan-window"
+        },
+        "bedroom3-plan-window": {
+          "url": "/visual/outside/foreon-living-e840185f9f5c.webp",
+          "source": "https://www.youtube.com/watch?v=SrjaZkqmGyY",
+          "sameUnit": "unknown",
+          "tanHorizontal": 0.7124611701283797,
+          "tanVertical": 1.1613598465775106,
+          "horizonUV": 0.533678756476684,
+          "radius": 36,
+          "feather": 0.16,
+          "sourceAsset": "foreon-living",
+          "anchor": [
+            5.71,
+            10.329
+          ],
+          "sharedFrom": "living-plan-window"
+        },
+        "bedroom2-plan-window": {
+          "url": "/visual/outside/foreon-living-e840185f9f5c.webp",
+          "source": "https://www.youtube.com/watch?v=SrjaZkqmGyY",
+          "sameUnit": "unknown",
+          "tanHorizontal": 0.7124611701283797,
+          "tanVertical": 1.1613598465775106,
+          "horizonUV": 0.533678756476684,
+          "radius": 36,
+          "feather": 0.16,
+          "sourceAsset": "foreon-living",
+          "anchor": [
+            5.71,
+            10.329
+          ],
+          "sharedFrom": "living-plan-window"
+        }
+      },
+      "skyTop": "#c0cbcf",
+      "skyHorizon": "#e5e9e9",
+      "groundBelowFloor": 30,
+      "heightAssumption": "Approximate 10-storey eye level from source street/facade view; not independently measured",
+      "masks": []
+    },
+    "bangbae84a-mesh-v2": {
+      "photos": {
+        "living-photo-left": {
+          "url": "/visual/outside/bangbae-living-bcb69c573a99.webp",
+          "source": "https://www.youtube.com/watch?v=PwfLoA6u53s",
+          "sameUnit": "unknown",
+          "tanHorizontal": 1.0150578027866453,
+          "tanVertical": 0.5105679966112466,
+          "horizonUV": 0.7095238095238096,
+          "radius": 36,
+          "feather": 0.16,
+          "sourceAsset": "bangbae-living"
+        },
+        "living-photo-middle": {
+          "url": "/visual/outside/bangbae-living-bcb69c573a99.webp",
+          "source": "https://www.youtube.com/watch?v=PwfLoA6u53s",
+          "sameUnit": "unknown",
+          "tanHorizontal": 1.0150578027866453,
+          "tanVertical": 0.5105679966112466,
+          "horizonUV": 0.7095238095238096,
+          "radius": 36,
+          "feather": 0.16,
+          "sourceAsset": "bangbae-living"
+        },
+        "living-photo-right": {
+          "url": "/visual/outside/bangbae-living-bcb69c573a99.webp",
+          "source": "https://www.youtube.com/watch?v=PwfLoA6u53s",
+          "sameUnit": "unknown",
+          "tanHorizontal": 1.0150578027866453,
+          "tanVertical": 0.5105679966112466,
+          "horizonUV": 0.7095238095238096,
+          "radius": 36,
+          "feather": 0.16,
+          "sourceAsset": "bangbae-living"
+        }
+      },
+      "skyTop": "#84bce9",
+      "skyHorizon": "#d9edf4",
+      "groundBelowFloor": 30,
+      "heightAssumption": "Approximate 10-storey eye level from source street/facade view; not independently measured",
+      "masks": [
+        {
+          "id": "living-photo-left",
+          "fixture": "south-window-plane-photo",
+          "texturePixels": [
+            844,
+            480
+          ],
+          "rectPixels": [
+            154,
+            20,
+            276,
+            430
+          ],
+          "backing": "south-window-plane"
+        },
+        {
+          "id": "living-photo-middle",
+          "fixture": "south-window-plane-photo",
+          "texturePixels": [
+            844,
+            480
+          ],
+          "rectPixels": [
+            324,
+            18,
+            578,
+            430
+          ],
+          "backing": "south-window-plane"
+        },
+        {
+          "id": "living-photo-right",
+          "fixture": "south-window-plane-photo",
+          "texturePixels": [
+            844,
+            480
+          ],
+          "rectPixels": [
+            615,
+            18,
+            819,
+            430
+          ],
+          "backing": "south-window-plane"
+        }
+      ]
+    },
+    "raycounty84a-mesh-v1": {
+      "photos": {
+        "living-plan-window": {
+          "url": "/visual/outside/raycounty-living-09446b7371b8.webp",
+          "source": "https://www.youtube.com/watch?v=GqRxUGlr9Ao",
+          "sameUnit": true,
+          "tanHorizontal": 1.3553878416706564,
+          "tanVertical": 0.7889977440965799,
+          "horizonUV": 0.9292493528904228,
+          "radius": 36,
+          "feather": 0.18,
+          "sourceAsset": "raycounty-living",
+          "unitScope": "Same primary walkthrough; mirrored type matched by room adjacency, actual unit/floor not independently verified",
+          "sourceTimes": [
+            905.0,
+            907.0
+          ]
+        },
+        "bedroom2-plan-window": {
+          "url": "/visual/outside/raycounty-bedroom2-f80445ec243d.webp",
+          "source": "https://www.youtube.com/watch?v=GqRxUGlr9Ao",
+          "sameUnit": true,
+          "tanHorizontal": 0.754279120327015,
+          "tanVertical": 0.4520228663331571,
+          "horizonUV": 1.0045180722891567,
+          "radius": 36,
+          "feather": 0.18,
+          "sourceAsset": "raycounty-bedroom2",
+          "unitScope": "Same primary walkthrough; mirrored type matched by room adjacency, actual unit/floor not independently verified",
+          "sourceTimes": [
+            1349.0,
+            1350.0
+          ]
+        }
+      },
+      "skyTop": "#b9d4e5",
+      "skyHorizon": "#dce4df",
+      "groundBelowFloor": 30,
+      "heightAssumption": "Illustrative eye level30m; floor and absolute orientation not independently measured",
+      "masks": [],
+      "sourceConfig": "configs/visual/raycounty-exterior-sources.json",
+      "groundColor": "#b5afa0"
+    },
+    "onebailey84a-mesh-v1": {
+      "photos": {
+        "living-plan-window": {
+          "url": "/visual/outside/onebailey-living-5dfacbae20f6.webp",
+          "source": "https://www.youtube.com/watch?v=j2iXHXIzFbQ",
+          "sameUnit": true,
+          "radius": 36,
+          "feather": 0.18,
+          "sourceAsset": "onebailey-living",
+          "unitScope": "Same primary walkthrough; plan-room order matched, actual floor and unit identity not independently verified",
+          "tanHorizontal": 0.4084543972889974,
+          "tanVertical": 0.40505061064492237,
+          "horizonUV": 0.5378151260504201,
+          "sourceTimes": [
+            75.0,
+            76.0
+          ]
+        },
+        "bedroom3-plan-window": {
+          "url": "/visual/outside/onebailey-bedroom3-72107514236f.webp",
+          "source": "https://www.youtube.com/watch?v=j2iXHXIzFbQ",
+          "sameUnit": true,
+          "radius": 36,
+          "feather": 0.18,
+          "sourceAsset": "onebailey-bedroom3",
+          "unitScope": "Same primary walkthrough; plan-room order matched, actual floor and unit identity not independently verified",
+          "tanHorizontal": 0.12321707651551421,
+          "tanVertical": 0.2552839983056233,
+          "horizonUV": 0.21333333333333335,
+          "sourceTimes": [
+            30.0
+          ]
+        },
+        "balcony-plan-window": {
+          "url": "/visual/outside/onebailey-balcony-d19b23e0cc6a.webp",
+          "source": "https://www.youtube.com/watch?v=j2iXHXIzFbQ",
+          "sameUnit": true,
+          "radius": 36,
+          "feather": 0.18,
+          "sourceAsset": "onebailey-balcony",
+          "unitScope": "Same primary walkthrough; plan-room order matched, actual floor and unit identity not independently verified",
+          "tanHorizontal": 0.2845565634446682,
+          "tanVertical": 0.4213887865364823,
+          "horizonUV": 0.27948303715670436,
+          "sourceTimes": [
+            111.0,
+            110.0
+          ]
+        },
+        "openbalcony-view": {
+          "url": "/visual/outside/onebailey-openbalcony-386d73d74834.webp",
+          "source": "https://www.youtube.com/watch?v=j2iXHXIzFbQ",
+          "sameUnit": true,
+          "radius": 36,
+          "feather": 0.18,
+          "sourceAsset": "onebailey-openbalcony",
+          "unitScope": "Same primary walkthrough; plan-room order matched, actual floor and unit identity not independently verified",
+          "tanHorizontal": 1.6181601705932445,
+          "tanVertical": 1.093296270076883,
+          "horizonUV": 0.31569115815691157,
+          "sourceTimes": [
+            55.0,
+            57.0
+          ]
+        }
+      },
+      "skyTop": "#d6dde7",
+      "skyHorizon": "#e3e6e6",
+      "groundBelowFloor": 9,
+      "heightAssumption": "Illustrative elevation9m; actual floor not measured",
+      "groundColor": "#879482",
+      "masks": [],
+      "sourceConfig": "configs/visual/onebailey-exterior-sources.json",
+      "windowRooms": {
+        "balcony-plan-window": "balcony1",
+        "ac-left-window": "ac",
+        "ac-right-window": "ac",
+        "openbalcony-view": "openbalcony"
+      },
+      "additionalWindows": [
+        {
+          "id": "openbalcony-view",
+          "type": "window",
+          "roomId": "openbalcony",
+          "position": [
+            9.80597015,
+            2.25,
+            10.97761194
+          ],
+          "size": [
+            2.78,
+            4,
+            0.02
+          ],
+          "rotationY": 3.141592653589793,
+          "frame": false,
+          "basis": "Open-air balcony viewing aperture, not glazing; source51/55seconds. Rail and base remain in the mesh, dimensions illustrative."
+        }
+      ]
+    }
+  },
+  "city": {
+    "radius": 58,
+    "heightMin": 18,
+    "heightMax": 32,
+    "widthMin": 6,
+    "widthMax": 9,
+    "wallColor": "#aebbc2",
+    "windowColor": "#9aaab3",
+    "bandColor": "#d4dcdf",
+    "note": "Distant low-contrast illustrative city. Tall dense C2 backdrop rejected after near-window review. Dimensions are not surveyed."
+  },
+  "description": "Published WO-30/32 exterior baseline retained while WO-33 window-context remains an explicit comparison. Original values from commit9404e175ab56b16992672e2f26e660072a876448."
+}

@@ -1,0 +1,12 @@
+import test from 'node:test';import assert from 'node:assert/strict';
+import {inspectRoomBoundaries} from '../src/room-boundaries.js';
+import settings from '../../configs/automation/draft-screening.json' with {type:'json'};
+const house=()=>({floor:{minX:0,maxX:8,minZ:0,maxZ:6,footprint:[[0,0],[8,0],[8,6],[0,6]]},start:{x:2,z:3},walls:[],furnishings:[],rooms:[{id:'bed',name:'침실',autoKind:'bedroom',bounds:[0,0,4,6],spawn:[2,3]},{id:'living',name:'거실',autoKind:'living',bounds:[4,0,8,6],spawn:[6,3]}]});
+const wall=(a,b)=>({id:String(a),from:[4,a],to:[4,b],thickness:.16,height:2.4});
+test('whole missing shared wall is not a doorway, even if traversable',()=>{const r=inspectRoomBoundaries(house(),settings);assert.equal(r.missing_walls.length,1);assert.equal(r.missing_walls[0].width_m,6);assert.equal(r.openings[0].passed,false);});
+test('physical one metre doorway without a declaration passes with a swept crossing',()=>{const h=house();h.walls=[wall(0,2.5),wall(3.5,6)];const r=inspectRoomBoundaries(h,settings);assert.equal(r.missing_walls.length,0);assert.equal(r.openings[0].passed,true);assert.ok(r.openings[0].inferred_gaps.some(x=>x.crossing.passed));});
+test('an obstacle blocking a door gap cannot manufacture a valid door',()=>{const h=house();h.walls=[wall(0,2.5),wall(3.5,6)];h.obstacles=[{bounds:[3.8,2.5,4.2,3.5]}];assert.equal(inspectRoomBoundaries(h,settings).openings[0].passed,false);});
+test('balcony shared edge is not an internal missing partition',()=>{const h=house();h.rooms[1].autoKind='balcony';assert.equal(inspectRoomBoundaries(h,settings).missing_walls.length,0);});
+test('explicit concave room polygon overrides its loose bounding rectangle',()=>{const h=house();h.rooms[0].polygon=[[0,0],[4,0],[4,2],[3,2],[3,6],[0,6]];h.walls=[wall(0,2)];const r=inspectRoomBoundaries(h,settings);assert.equal(r.missing_walls.length,0);});
+test('floor vertices do not fragment an otherwise continuous missing wall',()=>{const h=house();h.floor.footprint=[[0,0],[8,0],[8,1],[7,1],[7,2],[8,2],[8,3],[7,3],[7,4],[8,4],[8,6],[0,6]];assert.equal(inspectRoomBoundaries(h,settings).missing_walls[0].width_m,6);});
+test('observed offset wall corrects a stale room cell without editing home data',()=>{const h=house();h.walls=[{...wall(0,2.5),from:[4.3,0],to:[4.3,2.5]},{...wall(3.5,6),from:[4.3,3.5],to:[4.3,6]}];const before=JSON.stringify(h),r=inspectRoomBoundaries(h,settings);assert.equal(r.missing_walls.length,0);assert.equal(JSON.stringify(h),before);assert.ok(r.room_polygons.some(p=>p.adjustments.length));});

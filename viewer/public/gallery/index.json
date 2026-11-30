@@ -1,0 +1,77 @@
+{
+  "version": 1,
+  "homes": {
+    "jamsilraemianipark84a-full-auto-v1": {
+      "automatic": true,
+      "synthetic": false,
+      "videos": 1,
+      "hasFurnishings": true,
+      "image": "./gallery/jamsilraemianipark84a-full-auto-v1-5f95d070ac57.webp",
+      "hasOutsidePhoto": false
+    },
+    "dunsanxiipark84a-full-auto-v2": {
+      "automatic": true,
+      "synthetic": false,
+      "videos": 1,
+      "hasFurnishings": true,
+      "image": "./gallery/dunsanxiipark84a-full-auto-v2-93946078d34b.webp",
+      "hasOutsidePhoto": false
+    },
+    "juanparkxiplatinum84b-full-auto-v2": {
+      "automatic": true,
+      "synthetic": false,
+      "videos": 1,
+      "hasFurnishings": true,
+      "image": "./gallery/juanparkxiplatinum84b-full-auto-v2-2258cfbd10bb.webp",
+      "hasOutsidePhoto": false
+    },
+    "beomeoxi84a-full-auto-v1": {
+      "automatic": true,
+      "synthetic": false,
+      "videos": 1,
+      "hasFurnishings": true,
+      "image": "./gallery/beomeoxi84a-full-auto-v1-d69f4b7c8a6c.webp",
+      "hasOutsidePhoto": false
+    },
+    "raemianlagrande84a-full-auto-v2": {
+      "automatic": true,
+      "synthetic": false,
+      "videos": 1,
+      "hasFurnishings": true,
+      "image": "./gallery/raemianlagrande84a-full-auto-v2-a5fbe6c9640c.webp",
+      "hasOutsidePhoto": false
+    },
+    "foreon84a-full-auto-v2": {
+      "automatic": true,
+      "synthetic": false,
+      "videos": 2,
+      "hasFurnishings": true,
+      "image": "./gallery/foreon84a-full-auto-v2-9dae5d3c8cf3.webp",
+      "hasOutsidePhoto": false
+    },
+    "onebailey84a-full-auto-v2": {
+      "automatic": true,
+      "synthetic": false,
+      "videos": 2,
+      "hasFurnishings": true,
+      "image": "./gallery/onebailey84a-full-auto-v2-94ce2b00a6cc.webp",
+      "hasOutsidePhoto": false
+    },
+    "ujeonghanyang84-full-auto-v5": {
+      "automatic": true,
+      "synthetic": false,
+      "videos": 1,
+      "hasFurnishings": true,
+      "image": "./gallery/ujeonghanyang84-full-auto-v5-5a791873bfca.webp",
+      "hasOutsidePhoto": false
+    },
+    "cheongjugreenity84a-full-auto-v4": {
+      "automatic": true,
+      "synthetic": false,
+      "videos": 1,
+      "hasFurnishings": true,
+      "image": "./gallery/cheongjugreenity84a-full-auto-v4-81029e9f3958.webp",
+      "hasOutsidePhoto": false
+    }
+  }
+}

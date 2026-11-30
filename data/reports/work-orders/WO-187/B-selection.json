@@ -1,0 +1,507 @@
+{
+  "work_order": "WO-187",
+  "frozen_plan_sha256": "b067ec6bd8eb6061fda091c30316cb98361e2ddc51566a84f6882b7d502c1a7a",
+  "measurements": "measurements.jsonl",
+  "details": {
+    "window": {
+      "control": {
+        "right": 23,
+        "wrong": 0,
+        "unknown": 2,
+        "total": 25
+      },
+      "candidates": {
+        "high": {
+          "passed": false,
+          "trials": [
+            "view-type-gpt-6.2-sol-high-1",
+            "view-type-gpt-6.2-sol-high-2"
+          ],
+          "score_triplets": [
+            {
+              "right": 21,
+              "wrong": 0,
+              "unknown": 4,
+              "total": 25
+            },
+            {
+              "right": 22,
+              "wrong": 0,
+              "unknown": 3,
+              "total": 25
+            }
+          ],
+          "video_scores": null
+        },
+        "xhigh": {
+          "passed": false,
+          "trials": [
+            "view-type-gpt-6.2-sol-xhigh-1",
+            "view-type-gpt-6.2-sol-xhigh-2"
+          ],
+          "score_triplets": [
+            {
+              "right": 21,
+              "wrong": 0,
+              "unknown": 4,
+              "total": 25
+            },
+            {
+              "right": 22,
+              "wrong": 0,
+              "unknown": 3,
+              "total": 25
+            }
+          ],
+          "video_scores": null
+        }
+      },
+      "ranked_passing_mean_usd": [],
+      "b4_candidate": null
+    },
+    "input_card": {
+      "control": {
+        "right": 176,
+        "wrong": 0,
+        "unknown": 12,
+        "truth_total": 188,
+        "bathrooms": {
+          "right": 17,
+          "unknown": 3,
+          "matched_names": 20,
+          "truth_total": 22,
+          "unmatched_names": 2
+        }
+      },
+      "candidates": {
+        "high": {
+          "passed": true,
+          "trials": [
+            "card-writer-gpt-6.2-sol-high-1",
+            "card-writer-gpt-6.2-sol-high-2"
+          ],
+          "score_triplets": [
+            {
+              "right": 188,
+              "wrong": 0,
+              "unknown": 0,
+              "truth_total": 188,
+              "bathrooms": {
+                "right": 22,
+                "matched_names": 22,
+                "truth_total": 22,
+                "unmatched_names": 0
+              }
+            },
+            {
+              "right": 188,
+              "wrong": 0,
+              "unknown": 0,
+              "truth_total": 188,
+              "bathrooms": {
+                "right": 22,
+                "matched_names": 22,
+                "truth_total": 22,
+                "unmatched_names": 0
+              }
+            }
+          ],
+          "video_scores": null
+        },
+        "xhigh": {
+          "passed": true,
+          "trials": [
+            "card-writer-gpt-6.2-sol-xhigh-1",
+            "card-writer-gpt-6.2-sol-xhigh-2"
+          ],
+          "score_triplets": [
+            {
+              "right": 188,
+              "wrong": 0,
+              "unknown": 0,
+              "truth_total": 188,
+              "bathrooms": {
+                "right": 22,
+                "matched_names": 22,
+                "truth_total": 22,
+                "unmatched_names": 0
+              }
+            },
+            {
+              "right": 188,
+              "wrong": 0,
+              "unknown": 0,
+              "truth_total": 188,
+              "bathrooms": {
+                "right": 22,
+                "matched_names": 22,
+                "truth_total": 22,
+                "unmatched_names": 0
+              }
+            }
+          ],
+          "video_scores": null
+        }
+      },
+      "ranked_passing_mean_usd": [
+        [
+          0.10694,
+          "high"
+        ],
+        [
+          0.1598,
+          "xhigh"
+        ]
+      ],
+      "b4_candidate": "high"
+    },
+    "video": {
+      "control": {
+        "right": 89,
+        "wrong": 14,
+        "unknown": 79,
+        "total": 182
+      },
+      "candidates": {
+        "high": {
+          "passed": true,
+          "trials": [
+            "video-room-gpt-6.2-sol-high-1",
+            "video-room-gpt-6.2-sol-high-2"
+          ],
+          "score_triplets": [
+            {
+              "right": 110,
+              "wrong": 18,
+              "unknown": 54,
+              "total": 182
+            },
+            {
+              "right": 112,
+              "wrong": 18,
+              "unknown": 52,
+              "total": 182
+            }
+          ],
+          "video_scores": [
+            74,
+            76
+          ]
+        },
+        "xhigh": {
+          "passed": false,
+          "trials": [
+            "video-room-gpt-6.2-sol-xhigh-1"
+          ],
+          "score_triplets": [
+            {
+              "right": 108,
+              "wrong": 18,
+              "unknown": 56,
+              "total": 182
+            }
+          ],
+          "video_scores": [
+            72
+          ]
+        }
+      },
+      "ranked_passing_mean_usd": [
+        [
+          1.509933,
+          "high"
+        ]
+      ],
+      "b4_candidate": "high"
+    },
+    "plan_captions": {
+      "profiles": {
+        "none": {
+          "eligible": true,
+          "measured": 30,
+          "median_px": 38.56317932951071,
+          "distances_found": 25,
+          "correct": 20,
+          "unpaired": 6,
+          "wrong_figure": 4,
+          "errors": 10,
+          "actual_usd": 0.0546449,
+          "seconds": 157.30847047665156
+        },
+        "low": {
+          "eligible": true,
+          "measured": 30,
+          "median_px": 0.6711929677820452,
+          "distances_found": 25,
+          "correct": 25,
+          "unpaired": 5,
+          "wrong_figure": 0,
+          "errors": 5,
+          "actual_usd": 0.1066027,
+          "seconds": 146.52358045405708
+        },
+        "high": {
+          "eligible": true,
+          "measured": 30,
+          "median_px": 0.6084315902383828,
+          "distances_found": 25,
+          "correct": 25,
+          "unpaired": 5,
+          "wrong_figure": 0,
+          "errors": 5,
+          "actual_usd": 0.1552527,
+          "seconds": 189.8859074668726
+        }
+      },
+      "b4_candidate": "low"
+    },
+    "remaining_10_text": {
+      "profiles": [
+        {
+          "model": "gpt-6.1-terra",
+          "effort": "none",
+          "trial": 1,
+          "eligible": true,
+          "measured": 6,
+          "correct": 38,
+          "invented": 0,
+          "per_home": [
+            {
+              "home": "cheolsanxiheritage84a",
+              "correct": 13,
+              "printed": 13,
+              "invented": [],
+              "status": "input-stage-evaluated",
+              "observed": true,
+              "run_eligible": true,
+              "error": null,
+              "other_cache_hits": 0
+            },
+            {
+              "home": "dunsanxiipark84a",
+              "correct": 0,
+              "printed": 15,
+              "invented": [],
+              "status": "failed",
+              "observed": true,
+              "run_eligible": false,
+              "error": "ValueError: One figure has contradictory original printed variant labels",
+              "other_cache_hits": 0
+            },
+            {
+              "home": "beomeoxi84a",
+              "correct": 13,
+              "printed": 13,
+              "invented": [],
+              "status": "input-stage-evaluated",
+              "observed": true,
+              "run_eligible": true,
+              "error": null,
+              "other_cache_hits": 0
+            },
+            {
+              "home": "raemianlagrande84a",
+              "correct": 0,
+              "printed": 9,
+              "invented": [],
+              "status": "failed",
+              "observed": true,
+              "run_eligible": false,
+              "error": "ValueError: One figure has contradictory original printed variant labels",
+              "other_cache_hits": 0
+            },
+            {
+              "home": "jamsilraemianipark84a",
+              "correct": 12,
+              "printed": 12,
+              "invented": [],
+              "status": "input-stage-evaluated",
+              "observed": true,
+              "run_eligible": true,
+              "error": null,
+              "other_cache_hits": 0
+            },
+            {
+              "home": "juanparkxiplatinum84b",
+              "correct": 0,
+              "printed": 13,
+              "invented": [],
+              "status": "input-stage-evaluated",
+              "observed": true,
+              "run_eligible": true,
+              "error": null,
+              "other_cache_hits": 0
+            }
+          ]
+        },
+        {
+          "model": "gpt-6.2-sol",
+          "effort": "low",
+          "trial": 1,
+          "eligible": true,
+          "measured": 6,
+          "correct": 60,
+          "invented": 0,
+          "per_home": [
+            {
+              "home": "cheolsanxiheritage84a",
+              "correct": 13,
+              "printed": 13,
+              "invented": [],
+              "status": "input-stage-evaluated",
+              "observed": true,
+              "run_eligible": true,
+              "error": null,
+              "other_cache_hits": 0
+            },
+            {
+              "home": "dunsanxiipark84a",
+              "correct": 13,
+              "printed": 15,
+              "invented": [],
+              "status": "input-stage-evaluated",
+              "observed": true,
+              "run_eligible": true,
+              "error": null,
+              "other_cache_hits": 0
+            },
+            {
+              "home": "beomeoxi84a",
+              "correct": 13,
+              "printed": 13,
+              "invented": [],
+              "status": "input-stage-evaluated",
+              "observed": true,
+              "run_eligible": true,
+              "error": null,
+              "other_cache_hits": 0
+            },
+            {
+              "home": "raemianlagrande84a",
+              "correct": 9,
+              "printed": 9,
+              "invented": [],
+              "status": "input-stage-evaluated",
+              "observed": true,
+              "run_eligible": true,
+              "error": null,
+              "other_cache_hits": 0
+            },
+            {
+              "home": "jamsilraemianipark84a",
+              "correct": 12,
+              "printed": 12,
+              "invented": [],
+              "status": "input-stage-evaluated",
+              "observed": true,
+              "run_eligible": true,
+              "error": null,
+              "other_cache_hits": 0
+            },
+            {
+              "home": "juanparkxiplatinum84b",
+              "correct": 0,
+              "printed": 13,
+              "invented": [],
+              "status": "input-stage-evaluated",
+              "observed": true,
+              "run_eligible": true,
+              "error": null,
+              "other_cache_hits": 0
+            }
+          ]
+        },
+        {
+          "model": "gpt-6.2-sol",
+          "effort": "low",
+          "trial": 2,
+          "eligible": true,
+          "measured": 6,
+          "correct": 60,
+          "invented": 0,
+          "per_home": [
+            {
+              "home": "cheolsanxiheritage84a",
+              "correct": 13,
+              "printed": 13,
+              "invented": [],
+              "status": "input-stage-evaluated",
+              "observed": true,
+              "run_eligible": true,
+              "error": null,
+              "other_cache_hits": 0
+            },
+            {
+              "home": "dunsanxiipark84a",
+              "correct": 13,
+              "printed": 15,
+              "invented": [],
+              "status": "input-stage-evaluated",
+              "observed": true,
+              "run_eligible": true,
+              "error": null,
+              "other_cache_hits": 0
+            },
+            {
+              "home": "beomeoxi84a",
+              "correct": 13,
+              "printed": 13,
+              "invented": [],
+              "status": "input-stage-evaluated",
+              "observed": true,
+              "run_eligible": true,
+              "error": null,
+              "other_cache_hits": 0
+            },
+            {
+              "home": "raemianlagrande84a",
+              "correct": 9,
+              "printed": 9,
+              "invented": [],
+              "status": "input-stage-evaluated",
+              "observed": true,
+              "run_eligible": true,
+              "error": null,
+              "other_cache_hits": 0
+            },
+            {
+              "home": "jamsilraemianipark84a",
+              "correct": 12,
+              "printed": 12,
+              "invented": [],
+              "status": "input-stage-evaluated",
+              "observed": true,
+              "run_eligible": true,
+              "error": null,
+              "other_cache_hits": 0
+            },
+            {
+              "home": "juanparkxiplatinum84b",
+              "correct": 0,
+              "printed": 13,
+              "invented": [],
+              "status": "input-stage-evaluated",
+              "observed": true,
+              "run_eligible": true,
+              "error": null,
+              "other_cache_hits": 0
+            }
+          ]
+        }
+      ],
+      "b4_candidate": null
+    }
+  },
+  "B4_candidates": {
+    "window": null,
+    "input_card": "high",
+    "video": "high",
+    "plan_captions": "low",
+    "remaining_10_text": null
+  },
+  "historical_sources": [
+    "WO-186/B-selection.json",
+    "WO-184/C2-cheolsan.json"
+  ],
+  "development_only": true
+}

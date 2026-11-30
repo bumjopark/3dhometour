@@ -1,0 +1,95 @@
+{
+  "version": 1,
+  "settings_sha256": "c7a5b357a0f7ce2d02008816a886d77dc1fc7bc5643897efab75dfecd0bfc608",
+  "assets": {
+    "/visual/outside/bangbae-living-bcb69c573a99.webp": {
+      "classification": "cropped-or-illustrative",
+      "action": "fill unobserved sky only",
+      "sha256": "bcb69c573a9935a554b9c6a96e8a1f21a6ea8452fed881d95e8fed2425ba9cbd",
+      "observed_sky_fraction": 0.0031401059592404967,
+      "blue_fraction_of_sky": 0.9568965517241379
+    },
+    "/visual/outside/foreon-balcony-ef995e859839.webp": {
+      "classification": "cropped-or-illustrative",
+      "action": "fill unobserved sky only",
+      "sha256": "ef995e85983904424eafc662b575ddd715af832c96101e39348f75f27a16c358",
+      "observed_sky_fraction": 1.10954665033414e-06,
+      "blue_fraction_of_sky": 0.0
+    },
+    "/visual/outside/foreon-dressing-d5cf6413ea89.webp": {
+      "classification": "observed-blue",
+      "action": "preserve all photographed sky pixels",
+      "sha256": "d5cf6413ea890d25dd98fdb8dd9dd620fe57a10627bfb3e7ecf121b4aaf5de85",
+      "observed_sky_fraction": 0.25283319424472167,
+      "blue_fraction_of_sky": 0.6031233200731104
+    },
+    "/visual/outside/foreon-kitchen-8d15d71610b8.webp": {
+      "classification": "cropped-or-illustrative",
+      "action": "fill unobserved sky only",
+      "sha256": "8d15d71610b8ae973deb26520dc3ff0f4b981ff423e71bafb872212e146500d6",
+      "observed_sky_fraction": 0.0013746014044232653,
+      "blue_fraction_of_sky": 0.0
+    },
+    "/visual/outside/foreon-living-e840185f9f5c.webp": {
+      "classification": "cropped-or-illustrative",
+      "action": "fill unobserved sky only",
+      "sha256": "e840185f9f5c9e90dd0f2b962a02179bc542de66ec7ec7b50e79f0bfcea30222",
+      "observed_sky_fraction": 0.0004810269237641044,
+      "blue_fraction_of_sky": 0.07346938775510205
+    },
+    "/visual/outside/onebailey84a-face-2-4c9a63912419.webp": {
+      "classification": "observed-overcast",
+      "action": "replace sky mask only",
+      "sha256": "4c9a6391241984d361b8d69562d8480d2e613850716faf68207f75422f9c27fa",
+      "observed_sky_fraction": 0.33606039930763953,
+      "blue_fraction_of_sky": 0.0015712649145242991,
+      "maskUrl": "/visual/outside/sky-mask-a757f892ea225aa9.webp",
+      "maskSha256": "a757f892ea225aa94d77977b7404913c560bc3f709488b944ebe27bd83d0577a",
+      "bytes": 4706
+    },
+    "/visual/outside/onebailey84a-south-layer-0-27b9e7de2ef4.webp": {
+      "classification": "observed-overcast",
+      "action": "replace sky mask only",
+      "sha256": "27b9e7de2ef49af3175880bec5e81f82a0a85d47ae2fe9d72f03d26dc990605c",
+      "observed_sky_fraction": 0.9810056510946189,
+      "blue_fraction_of_sky": 0.0016346514726902047,
+      "maskUrl": "/visual/outside/sky-mask-fd0df130daf53310.webp",
+      "maskSha256": "fd0df130daf53310eb7c5b0b1e57fa1fab8ce25bcf2af7238df4d954f2b75bc0",
+      "bytes": 5020
+    },
+    "/visual/outside/onebailey84a-south-layer-1-99fb9192fc5a.webp": {
+      "classification": "observed-overcast",
+      "action": "replace sky mask only",
+      "sha256": "99fb9192fc5afa51b79821fdf64d92635605644c0dc2a14fcdf7bda3fc872e08",
+      "observed_sky_fraction": 0.02319954172714192,
+      "blue_fraction_of_sky": 0.017810560402986418,
+      "maskUrl": "/visual/outside/sky-mask-36f256e30196daa1.webp",
+      "maskSha256": "36f256e30196daa14e4044e7d3bcee3a9b74874fc00132e330ff535d9419f550",
+      "bytes": 1572
+    },
+    "/visual/outside/onebailey84a-south-layer-2-52b567b7753b.webp": {
+      "classification": "cropped-or-illustrative",
+      "action": "fill unobserved sky only",
+      "sha256": "52b567b7753bc9a457d56bf5b6d1fa7622024b2583600eb660dd64cb7cf067a5",
+      "observed_sky_fraction": 0.0006869301268765816,
+      "blue_fraction_of_sky": 0.5085470085470085
+    },
+    "/visual/outside/raycounty-bedroom2-f80445ec243d.webp": {
+      "classification": "observed-overcast",
+      "action": "replace sky mask only",
+      "sha256": "f80445ec243d7affd8230eda9a009052fc7e46d448238d43b9ee051dc7279540",
+      "observed_sky_fraction": 0.015363487632811713,
+      "blue_fraction_of_sky": 0.0,
+      "maskUrl": "/visual/outside/sky-mask-4a350a33359ce06a.webp",
+      "maskSha256": "4a350a33359ce06af5638330c8baedb88a9f6e66df408f7e1171160d6a801f54",
+      "bytes": 422
+    },
+    "/visual/outside/raycounty-living-09446b7371b8.webp": {
+      "classification": "observed-blue",
+      "action": "preserve all photographed sky pixels",
+      "sha256": "09446b7371b86afe8fdddea0f1741cd5615f93f959a2a51529c3bb938e091248",
+      "observed_sky_fraction": 0.03485162278310056,
+      "blue_fraction_of_sky": 0.6508715038508309
+    }
+  }
+}

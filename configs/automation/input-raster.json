@@ -1,0 +1,30 @@
+{
+  "version": 1,
+  "accepted_suffixes": [
+    ".jpg",
+    ".jpeg",
+    ".png",
+    ".webp",
+    ".bmp",
+    ".tif",
+    ".tiff"
+  ],
+  "accepted_formats": [
+    "JPEG",
+    "PNG",
+    "WEBP",
+    "BMP",
+    "TIFF"
+  ],
+  "passthrough_formats": [
+    "JPEG",
+    "PNG"
+  ],
+  "maximum_frames": 1,
+  "canonical_modes": [
+    "RGB",
+    "RGBA"
+  ],
+  "normalization_format": "PNG",
+  "scope": "Lossless decoded original raster intake; no resize, geometry, EXIF rotation or generative image operation. Originals unchanged."
+}

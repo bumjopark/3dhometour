@@ -1,0 +1,10 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Roomtour</title>
+<link rel="stylesheet" href="/app/app.css"><link rel="stylesheet" href="/app/live.css"></head>
+<body><div class="frame live-frame"><header><a id="brand" href="/app/">Roomtour</a><div class="langs"><button id="ko">한국어</button><button id="en">English</button></div></header>
+<main><a id="back" href="/app/#queue"></a><div class="heading"><h1 id="title"></h1><span id="status"></span></div>
+<div class="live-grid"><section class="drawing"><div id="drawing"><div id="sheet"><img id="plan-image" alt="" hidden><svg id="boxes" aria-hidden="true"></svg></div><div id="world" hidden></div><p id="waiting"></p></div>
+<div id="stage-info"><strong id="now"></strong><p id="description"></p></div><section id="progress" hidden><p id="counts"></p><div id="frames"></div></section></section>
+<aside><h2 id="stage-heading"></h2><dl><dt id="current-label"></dt><dd id="current-stage"></dd><dt id="elapsed-label"></dt><dd id="elapsed"></dd><dt id="total-label"></dt><dd id="total"></dd><dt id="cost-label"></dt><dd id="cost"></dd></dl><ol id="stages"></ol>
+<p id="reason"></p><div class="actions"><button id="cancel" hidden></button><a class="primary" id="tour" hidden></a><a class="action" id="replay" hidden></a></div><p id="cancel-note" hidden></p></aside></div><p id="network" role="status"></p></main></div>
+<script type="module" src="/assets/live.js"></script></body></html>

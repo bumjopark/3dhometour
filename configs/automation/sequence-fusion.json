@@ -1,0 +1,20 @@
+{
+  "minimum_type_confidence": 0.85,
+  "minimum_anchor_samples": 2,
+  "anchor_horizon_seconds": 24,
+  "minimum_graph_margin": 1,
+  "context_vote_fraction": 0.75,
+  "description": "Frozen per run. Separate type evidence from plan identity; no annotated room intervals or per-home settings.",
+  "scene_scope": {
+    "enabled": true,
+    "allowed_scopes": [
+      "private-home-interior"
+    ],
+    "allowed_shots": [
+      "room-view"
+    ],
+    "require_repeated_context_agreement": true,
+    "caption_conflict_veto": true,
+    "missing_policy": "omit; a room type alone does not establish a private dwelling scene"
+  }
+}

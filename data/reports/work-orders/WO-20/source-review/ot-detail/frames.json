@@ -1,0 +1,80 @@
+{
+  "video": "data/raw/suwon84aot/CN65QHSaWDE.mp4",
+  "frames": [
+    {
+      "seconds": 30.0,
+      "file": "000-30s.jpg",
+      "sha256": "d5ea6f4ce2bee6f1c673ea392acaaaac7c523ea70366bd9c5df2c81fef092ed2"
+    },
+    {
+      "seconds": 38.0,
+      "file": "001-38s.jpg",
+      "sha256": "a9c8ea63b2da8fd91be10186a781df89d8e4dc328dba316127041480e6ea73b5"
+    },
+    {
+      "seconds": 51.0,
+      "file": "002-51s.jpg",
+      "sha256": "19c158551b70b778af68325bc366e6e03aff5893b6181499854ec0f6fe2517d8"
+    },
+    {
+      "seconds": 55.0,
+      "file": "003-55s.jpg",
+      "sha256": "6ba4f6eafd22168f9728d5064cf315ab21aa4b06f9a516a44ba7c20834038e96"
+    },
+    {
+      "seconds": 91.0,
+      "file": "004-91s.jpg",
+      "sha256": "e3c70f76ba64694e629f18fe1815486ed5a760a06574dacfb6b060e4c1aa6d1c"
+    },
+    {
+      "seconds": 98.0,
+      "file": "005-98s.jpg",
+      "sha256": "b36a16b2a36ff670b4b4ce6247cd21e0b3a5cc8534c042742598ec025bb5f932"
+    },
+    {
+      "seconds": 107.0,
+      "file": "006-107s.jpg",
+      "sha256": "4b8b7e4cc38d68acb62294c31020554b00f4cd1c4415e9344297322f17df3e54"
+    },
+    {
+      "seconds": 113.0,
+      "file": "007-113s.jpg",
+      "sha256": "b61620dfe65a05226bf74a15de0da751e45cab415ef0449ef6f8e051ca8478a8"
+    },
+    {
+      "seconds": 132.0,
+      "file": "008-132s.jpg",
+      "sha256": "64d5f09ed45cb57357a60daf31eb6c0047cb5cd2988de34b8df8886ac6024698"
+    },
+    {
+      "seconds": 140.0,
+      "file": "009-140s.jpg",
+      "sha256": "66f284b70c29c5b2aefffb1cb41f818081119808af4ceb121473cd293ef5b51b"
+    },
+    {
+      "seconds": 187.0,
+      "file": "010-187s.jpg",
+      "sha256": "f70bb3cfbcc2d9d5ff038baa12e7b295e2a36056ac61149e2ead3a938e901c98"
+    },
+    {
+      "seconds": 195.0,
+      "file": "011-195s.jpg",
+      "sha256": "35d3b9cde8c2357ea420de002981bab23643ccd30c6d60e3432ba85e2177a434"
+    },
+    {
+      "seconds": 207.0,
+      "file": "012-207s.jpg",
+      "sha256": "e48a9883203111e251354aba2d3f9098dc06faf5ed57dc9b22e2d783716c1b35"
+    },
+    {
+      "seconds": 214.0,
+      "file": "013-214s.jpg",
+      "sha256": "f4ad8ace297e83636aca5cd0d5488d82f8762bd57bfd2c4b95a4cce1f367b718"
+    },
+    {
+      "seconds": 220.0,
+      "file": "014-220s.jpg",
+      "sha256": "bdcddfe7ff383036b2bb2f195600d7675cb9ad4af2e011079509a9319867f5fe"
+    }
+  ]
+}

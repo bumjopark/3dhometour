@@ -1,0 +1,448 @@
+{
+  "home": "raycounty84a",
+  "source_youtube": "GqRxUGlr9Ao",
+  "sameUnit": true,
+  "max_bytes": 1000000,
+  "max_dimension": 1600,
+  "quality": 80,
+  "mask_feather_px": 18,
+  "assets": [
+    {
+      "id": "raycounty-living",
+      "reference": 0,
+      "sources": [
+        {
+          "path": "data/experiments/wo-34/raycounty84a/exterior-frames-02/000-905s.jpg",
+          "include": [
+            [
+              [
+                3,
+                3
+              ],
+              [
+                1917,
+                3
+              ],
+              [
+                1917,
+                1077
+              ],
+              [
+                3,
+                1077
+              ]
+            ]
+          ],
+          "exclude": [],
+          "blur_regions": [],
+          "removed": [
+            "관측 마스크 밖의 실내·창틀·촬영자 손·영상 자막 제외",
+            "선택된 창밖 영역에는 식별 가능한 얼굴·전화번호가 없음; 아파트 외벽 표식은 환경의 일부로 남김"
+          ],
+          "same_window": true
+        },
+        {
+          "path": "data/experiments/wo-34/raycounty84a/exterior-frames-02/001-907s.jpg",
+          "include": [
+            [
+              [
+                3,
+                3
+              ],
+              [
+                1917,
+                3
+              ],
+              [
+                1917,
+                500
+              ],
+              [
+                3,
+                500
+              ]
+            ]
+          ],
+          "exclude": [
+            [
+              [
+                520,
+                955
+              ],
+              [
+                1385,
+                955
+              ],
+              [
+                1385,
+                1056
+              ],
+              [
+                520,
+                1056
+              ]
+            ]
+          ],
+          "blur_regions": [],
+          "removed": [
+            "관측 마스크 밖의 실내·창틀·촬영자 손·영상 자막 제외",
+            "선택된 창밖 영역에는 식별 가능한 얼굴·전화번호가 없음; 아파트 외벽 표식은 환경의 일부로 남김",
+            "움직이는 차량·행인의 이중상이 생기지 않게 두 번째 프레임은 상단 고정 건물만 사용"
+          ],
+          "same_window": true
+        }
+      ]
+    },
+    {
+      "id": "raycounty-bedroom2",
+      "reference": 0,
+      "sources": [
+        {
+          "path": "data/experiments/wo-34/raycounty84a/exterior-frames-02/005-1349s.jpg",
+          "include": [
+            [
+              [
+                365,
+                3
+              ],
+              [
+                1180,
+                3
+              ],
+              [
+                1180,
+                420
+              ],
+              [
+                477,
+                535
+              ]
+            ]
+          ],
+          "exclude": [],
+          "blur_regions": [],
+          "removed": [
+            "관측 마스크 밖의 실내·창틀·촬영자 손·영상 자막 제외",
+            "선택된 창밖 영역에는 식별 가능한 얼굴·전화번호가 없음; 아파트 외벽 표식은 환경의 일부로 남김",
+            "난간 아래 도로도 제외하여 수평 관측 구멍을 만들지 않음"
+          ],
+          "same_window": true
+        },
+        {
+          "path": "data/experiments/wo-34/raycounty84a/exterior-frames-02/006-1350s.jpg",
+          "include": [
+            [
+              [
+                4,
+                3
+              ],
+              [
+                1130,
+                3
+              ],
+              [
+                1130,
+                405
+              ],
+              [
+                65,
+                615
+              ]
+            ]
+          ],
+          "exclude": [],
+          "blur_regions": [],
+          "removed": [
+            "관측 마스크 밖의 실내·창틀·촬영자 손·영상 자막 제외",
+            "선택된 창밖 영역에는 식별 가능한 얼굴·전화번호가 없음; 아파트 외벽 표식은 환경의 일부로 남김",
+            "난간 아래 도로도 제외하여 수평 관측 구멍을 만들지 않음"
+          ],
+          "same_window": true
+        }
+      ]
+    },
+    {
+      "id": "raycounty-balcony",
+      "reference": 0,
+      "sources": [
+        {
+          "path": "data/experiments/wo-34/raycounty84a/exterior-frames-02/007-1140s.jpg",
+          "include": [
+            [
+              [
+                185,
+                195
+              ],
+              [
+                410,
+                215
+              ],
+              [
+                453,
+                605
+              ],
+              [
+                257,
+                635
+              ]
+            ]
+          ],
+          "exclude": [
+            [
+              [
+                348,
+                420
+              ],
+              [
+                390,
+                420
+              ],
+              [
+                390,
+                605
+              ],
+              [
+                348,
+                605
+              ]
+            ]
+          ],
+          "blur_regions": [],
+          "removed": [
+            "관측 마스크 밖의 실내·창틀·촬영자 손·영상 자막 제외",
+            "선택된 창밖 영역에는 식별 가능한 얼굴·전화번호가 없음; 아파트 외벽 표식은 환경의 일부로 남김"
+          ],
+          "same_window": true
+        },
+        {
+          "path": "data/experiments/wo-34/raycounty84a/exterior-frames-02/008-1141s.jpg",
+          "include": [
+            [
+              [
+                235,
+                255
+              ],
+              [
+                445,
+                280
+              ],
+              [
+                479,
+                660
+              ],
+              [
+                270,
+                685
+              ]
+            ]
+          ],
+          "exclude": [
+            [
+              [
+                382,
+                485
+              ],
+              [
+                421,
+                485
+              ],
+              [
+                421,
+                657
+              ],
+              [
+                382,
+                657
+              ]
+            ]
+          ],
+          "blur_regions": [],
+          "removed": [
+            "관측 마스크 밖의 실내·창틀·촬영자 손·영상 자막 제외",
+            "선택된 창밖 영역에는 식별 가능한 얼굴·전화번호가 없음; 아파트 외벽 표식은 환경의 일부로 남김"
+          ],
+          "same_window": true
+        }
+      ]
+    },
+    {
+      "id": "raycounty-bedroom3",
+      "reference": 0,
+      "sources": [
+        {
+          "path": "data/experiments/wo-34/raycounty84a/exterior-frames-02/003-1280s.jpg",
+          "include": [
+            [
+              [
+                255,
+                3
+              ],
+              [
+                505,
+                3
+              ],
+              [
+                580,
+                488
+              ],
+              [
+                363,
+                515
+              ]
+            ]
+          ],
+          "exclude": [],
+          "blur_regions": [],
+          "removed": [
+            "관측 마스크 밖의 실내·창틀·촬영자 손·영상 자막 제외",
+            "선택된 창밖 영역에는 식별 가능한 얼굴·전화번호가 없음; 아파트 외벽 표식은 환경의 일부로 남김"
+          ],
+          "same_window": true
+        },
+        {
+          "path": "data/experiments/wo-34/raycounty84a/exterior-frames-02/004-1281s.jpg",
+          "include": [
+            [
+              [
+                577,
+                3
+              ],
+              [
+                791,
+                3
+              ],
+              [
+                826,
+                505
+              ],
+              [
+                630,
+                525
+              ]
+            ]
+          ],
+          "exclude": [],
+          "blur_regions": [],
+          "removed": [
+            "관측 마스크 밖의 실내·창틀·촬영자 손·영상 자막 제외",
+            "선택된 창밖 영역에는 식별 가능한 얼굴·전화번호가 없음; 아파트 외벽 표식은 환경의 일부로 남김"
+          ],
+          "same_window": true
+        }
+      ]
+    },
+    {
+      "id": "raycounty-kitchen",
+      "reference": 0,
+      "sources": [
+        {
+          "path": "data/experiments/wo-34/raycounty84a/exterior-frames-02/010-970s.jpg",
+          "include": [
+            [
+              [
+                1169,
+                70
+              ],
+              [
+                1265,
+                42
+              ],
+              [
+                1260,
+                425
+              ],
+              [
+                1174,
+                427
+              ]
+            ],
+            [
+              [
+                1335,
+                26
+              ],
+              [
+                1465,
+                5
+              ],
+              [
+                1450,
+                425
+              ],
+              [
+                1350,
+                425
+              ]
+            ]
+          ],
+          "exclude": [
+            [
+              [
+                1330,
+                45
+              ],
+              [
+                1360,
+                45
+              ],
+              [
+                1360,
+                100
+              ],
+              [
+                1330,
+                100
+              ]
+            ],
+            [
+              [
+                1325,
+                260
+              ],
+              [
+                1365,
+                260
+              ],
+              [
+                1365,
+                320
+              ],
+              [
+                1325,
+                320
+              ]
+            ],
+            [
+              [
+                1325,
+                355
+              ],
+              [
+                1455,
+                355
+              ],
+              [
+                1455,
+                383
+              ],
+              [
+                1325,
+                383
+              ]
+            ]
+          ],
+          "blur_regions": [],
+          "removed": [
+            "관측 마스크 밖의 실내·창틀·촬영자 손·영상 자막 제외",
+            "선택된 창밖 영역에는 식별 가능한 얼굴·전화번호가 없음; 아파트 외벽 표식은 환경의 일부로 남김"
+          ],
+          "same_window": true
+        }
+      ]
+    }
+  ],
+  "limitations": [
+    "작은 창은 유리색·과노출·좁은 촬영범위가 남음. 실제 입체 전망이 아니며 인접 프레임 합성.",
+    "공식 도면 좌우반전형의 같은 방 창에 대응. 호수·실제 방위는 독립 검증하지 않음."
+  ]
+}

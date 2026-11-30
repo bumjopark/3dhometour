@@ -1,0 +1,98 @@
+{
+  "schema_version": 1,
+  "enabled": true,
+  "calibration": {
+    "report": "data/reports/work-orders/WO-59/manual-calibration.json",
+    "sha256": "292a97ec5221705e6d562764f40f962953ce50724e24611941f3254e19e9cb08",
+    "cases_inspected": 10,
+    "published_homes": 8,
+    "bathroom_fixture_reference_homes": 4,
+    "note": "Measurements calibrate common examples only. Generation never reads manual homes.",
+    "joint_layout_report": "data/reports/work-orders/WO-64/manual-measurements.json",
+    "joint_layout_sha256": "c446354a893f184bdd7cabd9bbf0a275d8f1adcc3c9122b71e13a8242fd84a20"
+  },
+  "door": {
+    "minimum_width": 0.7,
+    "maximum_width": 1.1,
+    "collinear_tolerance": 0.1,
+    "minimum_flank_length": 0.25,
+    "probe_distances": [
+      0.35,
+      0.6,
+      0.9,
+      1.2
+    ],
+    "maximum_room_edge_distance": 0.6,
+    "neighbor_search_distance": 2.5,
+    "frame_height": 2.2,
+    "frame_post_width": 0.06,
+    "closed_kinds": [
+      "bedroom",
+      "bath",
+      "dress",
+      "utility",
+      "alpha",
+      "balcony"
+    ]
+  },
+  "bath": {
+    "bathtub_minimum_long_side": 2.3,
+    "bathtub_minimum_short_side": 1.4,
+    "wall_gap": 0.03,
+    "wall_end_margin": 0.08,
+    "allow_shower_fallback": true,
+    "joint_layout": true,
+    "templates": [
+      "tub-with-side-sanitary",
+      "linear-shower",
+      "corner-shower"
+    ],
+    "door_clearance": 0.6,
+    "door_edge_tolerance": 0.2,
+    "spawn_radius": 0.22,
+    "fixture_gap": 0.02,
+    "sample_step": 0.12,
+    "maximum_anchors_per_kind": 100,
+    "maximum_navigation_attempts": 60,
+    "boundary": {
+      "minimum_trim": 0.6,
+      "minimum_remaining_side": 1.2,
+      "minimum_cross_section_coverage": 0.85,
+      "plane_tolerance": 0.1
+    },
+    "maximum_back_gap": 0.05,
+    "allow_compact_tub_fallback": true,
+    "navigation_basis": "Preserve all actual22cm routes and room spawns. Preferred34cm routes are still measured and reported. Start view3m and centre weight0.65 unchanged.",
+    "view": {
+      "enabled": true,
+      "grid_step": 0.12,
+      "camera_radius": 0.22,
+      "minimum_target_distance": 0.85,
+      "preferred_target_distance": 2.2,
+      "entry_weight": 0.65
+    },
+    "wall_boundary_snap": 0.35,
+    "wall_ledge": {"maximum_face_gap": 0.05, "minimum_overlap": 0.5, "minimum_backing_fraction": 0.98},
+    "allow_view_relocation": true,
+    "allow_compact_shower": true,
+    "same_compartment": true,
+    "score_tie_band": 0.03,
+    "type_decision_step": 0.01,
+    "anchor_edge_snap": 0.01,
+    "nudge_maximum": 0.15,
+    "nudge_step": 0.03,
+    "require_water_for_polygon": true,
+    "front_clearance": {"enabled": true, "width": 0.4, "depth": 0.45}
+  },
+  "entry": {
+    "minimum_width": 0.9,
+    "maximum_width": 1.1,
+    "allow_observed_gap_closure": true,
+    "wall_gap": 0.03
+  },
+  "navigation": {
+    "grid_step": 0.15,
+    "actual_radius": 0.22,
+    "preferred_radius": 0.34
+  }
+}

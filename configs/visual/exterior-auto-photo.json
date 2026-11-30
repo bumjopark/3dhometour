@@ -1,0 +1,593 @@
+{
+  "schema_version": 1,
+  "comparisonOnly": true,
+  "homes": {
+    "foreon84a-auto-v1": {
+      "photos": {
+        "auto-window-0-32": {
+          "tanHorizontal": 0.3191049978820291,
+          "tanVertical": 0.33916302632032813,
+          "horizonUV": 0.5,
+          "sameUnit": "unknown",
+          "url": "/visual/outside/foreon84a-auto-v1-face-0-d63d8d24ef98.webp",
+          "source": "https://www.youtube.com/watch?v=SrjaZkqmGyY",
+          "sourceSeconds": [
+            114.0
+          ],
+          "anchor": [
+            4.949374075,
+            0.06
+          ],
+          "radius": 36,
+          "feather": 0.12,
+          "comparisonOnly": true,
+          "skyMask": {
+            "maskUrl": "/visual/outside/foreon84a-auto-v1-face-0-d63d8d24ef98-mask.webp",
+            "classification": "cropped-or-illustrative"
+          }
+        },
+        "auto-window-0-173": {
+          "tanHorizontal": 0.3191049978820291,
+          "tanVertical": 0.33916302632032813,
+          "horizonUV": 0.5,
+          "sameUnit": "unknown",
+          "url": "/visual/outside/foreon84a-auto-v1-face-0-d63d8d24ef98.webp",
+          "source": "https://www.youtube.com/watch?v=SrjaZkqmGyY",
+          "sourceSeconds": [
+            114.0
+          ],
+          "anchor": [
+            4.949374075,
+            0.06
+          ],
+          "radius": 36,
+          "feather": 0.12,
+          "comparisonOnly": true,
+          "skyMask": {
+            "maskUrl": "/visual/outside/foreon84a-auto-v1-face-0-d63d8d24ef98-mask.webp",
+            "classification": "cropped-or-illustrative"
+          }
+        },
+        "auto-window-0-255": {
+          "tanHorizontal": 0.3191049978820291,
+          "tanVertical": 0.33916302632032813,
+          "horizonUV": 0.5,
+          "sameUnit": "unknown",
+          "url": "/visual/outside/foreon84a-auto-v1-face-0-d63d8d24ef98.webp",
+          "source": "https://www.youtube.com/watch?v=SrjaZkqmGyY",
+          "sourceSeconds": [
+            114.0
+          ],
+          "anchor": [
+            4.949374075,
+            0.06
+          ],
+          "radius": 36,
+          "feather": 0.12,
+          "comparisonOnly": true,
+          "skyMask": {
+            "maskUrl": "/visual/outside/foreon84a-auto-v1-face-0-d63d8d24ef98-mask.webp",
+            "classification": "cropped-or-illustrative"
+          }
+        },
+        "auto-window-0-393": {
+          "tanHorizontal": 0.3191049978820291,
+          "tanVertical": 0.33916302632032813,
+          "horizonUV": 0.5,
+          "sameUnit": "unknown",
+          "url": "/visual/outside/foreon84a-auto-v1-face-0-d63d8d24ef98.webp",
+          "source": "https://www.youtube.com/watch?v=SrjaZkqmGyY",
+          "sourceSeconds": [
+            114.0
+          ],
+          "anchor": [
+            4.949374075,
+            0.06
+          ],
+          "radius": 36,
+          "feather": 0.12,
+          "comparisonOnly": true,
+          "skyMask": {
+            "maskUrl": "/visual/outside/foreon84a-auto-v1-face-0-d63d8d24ef98-mask.webp",
+            "classification": "cropped-or-illustrative"
+          }
+        },
+        "auto-window-4-101": {
+          "tanHorizontal": 0.18088694737084168,
+          "tanVertical": 0.1322614238840563,
+          "horizonUV": 0.5,
+          "sameUnit": "unknown",
+          "url": "/visual/outside/foreon84a-auto-v1-face-2-74ed7c8c4981.webp",
+          "source": "https://www.youtube.com/watch?v=0tx5gg9Vjco",
+          "sourceSeconds": [
+            628.0
+          ],
+          "anchor": [
+            7.937233075,
+            10.3576623
+          ],
+          "radius": 36,
+          "feather": 0.12,
+          "comparisonOnly": true,
+          "skyMask": {
+            "maskUrl": "/visual/outside/foreon84a-auto-v1-face-2-74ed7c8c4981-mask.webp",
+            "classification": "cropped-or-illustrative"
+          }
+        },
+        "auto-window-4-214": {
+          "tanHorizontal": 0.18088694737084168,
+          "tanVertical": 0.1322614238840563,
+          "horizonUV": 0.5,
+          "sameUnit": "unknown",
+          "url": "/visual/outside/foreon84a-auto-v1-face-2-74ed7c8c4981.webp",
+          "source": "https://www.youtube.com/watch?v=0tx5gg9Vjco",
+          "sourceSeconds": [
+            628.0
+          ],
+          "anchor": [
+            7.937233075,
+            10.3576623
+          ],
+          "radius": 36,
+          "feather": 0.12,
+          "comparisonOnly": true,
+          "skyMask": {
+            "maskUrl": "/visual/outside/foreon84a-auto-v1-face-2-74ed7c8c4981-mask.webp",
+            "classification": "cropped-or-illustrative"
+          }
+        },
+        "auto-window-4-431": {
+          "tanHorizontal": 0.18088694737084168,
+          "tanVertical": 0.1322614238840563,
+          "horizonUV": 0.5,
+          "sameUnit": "unknown",
+          "url": "/visual/outside/foreon84a-auto-v1-face-2-74ed7c8c4981.webp",
+          "source": "https://www.youtube.com/watch?v=0tx5gg9Vjco",
+          "sourceSeconds": [
+            628.0
+          ],
+          "anchor": [
+            7.937233075,
+            10.3576623
+          ],
+          "radius": 36,
+          "feather": 0.12,
+          "comparisonOnly": true,
+          "skyMask": {
+            "maskUrl": "/visual/outside/foreon84a-auto-v1-face-2-74ed7c8c4981-mask.webp",
+            "classification": "cropped-or-illustrative"
+          }
+        },
+        "auto-window-4-568": {
+          "tanHorizontal": 0.18088694737084168,
+          "tanVertical": 0.1322614238840563,
+          "horizonUV": 0.5,
+          "sameUnit": "unknown",
+          "url": "/visual/outside/foreon84a-auto-v1-face-2-74ed7c8c4981.webp",
+          "source": "https://www.youtube.com/watch?v=0tx5gg9Vjco",
+          "sourceSeconds": [
+            628.0
+          ],
+          "anchor": [
+            7.937233075,
+            10.3576623
+          ],
+          "radius": 36,
+          "feather": 0.12,
+          "comparisonOnly": true,
+          "skyMask": {
+            "maskUrl": "/visual/outside/foreon84a-auto-v1-face-2-74ed7c8c4981-mask.webp",
+            "classification": "cropped-or-illustrative"
+          }
+        }
+      },
+      "groundBelowFloor": 18,
+      "windowRooms": {
+        "auto-window-0-32": "dress1",
+        "auto-window-0-173": "balcony1",
+        "auto-window-0-255": "kitchen1",
+        "auto-window-0-393": "alpha1",
+        "auto-window-4-101": "balcony2",
+        "auto-window-4-214": "living1",
+        "auto-window-4-431": "bedroom2",
+        "auto-window-4-568": "bedroom3"
+      },
+      "comparisonOnly": true
+    },
+    "onebailey84a-auto-v1": {
+      "photos": {
+        "auto-window-4-81": {
+          "tanHorizontal": 0.39678427165216884,
+          "tanVertical": 0.2334025127365699,
+          "horizonUV": 0.5,
+          "sameUnit": "unknown",
+          "url": "/visual/outside/onebailey84a-auto-v1-face-2-e55de221adbf.webp",
+          "source": "https://www.youtube.com/watch?v=sCIYGN3TH7g",
+          "sourceSeconds": [
+            72.0
+          ],
+          "anchor": [
+            8.1717033,
+            10.0366102
+          ],
+          "radius": 36,
+          "feather": 0.12,
+          "comparisonOnly": true,
+          "skyMask": {
+            "maskUrl": "/visual/outside/onebailey84a-auto-v1-face-2-e55de221adbf-mask.webp",
+            "classification": "cropped-or-illustrative"
+          }
+        },
+        "auto-window-4-236": {
+          "tanHorizontal": 0.39678427165216884,
+          "tanVertical": 0.2334025127365699,
+          "horizonUV": 0.5,
+          "sameUnit": "unknown",
+          "url": "/visual/outside/onebailey84a-auto-v1-face-2-e55de221adbf.webp",
+          "source": "https://www.youtube.com/watch?v=sCIYGN3TH7g",
+          "sourceSeconds": [
+            72.0
+          ],
+          "anchor": [
+            8.1717033,
+            10.0366102
+          ],
+          "radius": 36,
+          "feather": 0.12,
+          "comparisonOnly": true,
+          "skyMask": {
+            "maskUrl": "/visual/outside/onebailey84a-auto-v1-face-2-e55de221adbf-mask.webp",
+            "classification": "cropped-or-illustrative"
+          }
+        },
+        "auto-window-4-481": {
+          "tanHorizontal": 0.39678427165216884,
+          "tanVertical": 0.2334025127365699,
+          "horizonUV": 0.5,
+          "sameUnit": "unknown",
+          "url": "/visual/outside/onebailey84a-auto-v1-face-2-e55de221adbf.webp",
+          "source": "https://www.youtube.com/watch?v=sCIYGN3TH7g",
+          "sourceSeconds": [
+            72.0
+          ],
+          "anchor": [
+            8.1717033,
+            10.0366102
+          ],
+          "radius": 36,
+          "feather": 0.12,
+          "comparisonOnly": true,
+          "skyMask": {
+            "maskUrl": "/visual/outside/onebailey84a-auto-v1-face-2-e55de221adbf-mask.webp",
+            "classification": "cropped-or-illustrative"
+          }
+        },
+        "auto-window-4-632": {
+          "tanHorizontal": 0.39678427165216884,
+          "tanVertical": 0.2334025127365699,
+          "horizonUV": 0.5,
+          "sameUnit": "unknown",
+          "url": "/visual/outside/onebailey84a-auto-v1-face-2-e55de221adbf.webp",
+          "source": "https://www.youtube.com/watch?v=sCIYGN3TH7g",
+          "sourceSeconds": [
+            72.0
+          ],
+          "anchor": [
+            8.1717033,
+            10.0366102
+          ],
+          "radius": 36,
+          "feather": 0.12,
+          "comparisonOnly": true,
+          "skyMask": {
+            "maskUrl": "/visual/outside/onebailey84a-auto-v1-face-2-e55de221adbf-mask.webp",
+            "classification": "cropped-or-illustrative"
+          }
+        }
+      },
+      "groundBelowFloor": 18,
+      "windowRooms": {
+        "auto-window-0-263": "kitchen1",
+        "auto-window-4-81": "balcony1",
+        "auto-window-4-236": "living1",
+        "auto-window-4-481": "bedroom2",
+        "auto-window-4-632": "bedroom3"
+      },
+      "comparisonOnly": true
+    },
+    "ujeonghanyang84-auto-v1": {
+      "photos": {
+        "auto-window-6-5": {
+          "tanHorizontal": 0.09481977079923153,
+          "tanVertical": 0.16484052462020252,
+          "horizonUV": 0.5,
+          "sameUnit": "unknown",
+          "url": "/visual/outside/ujeonghanyang84-auto-v1-face-0-3d61ee74f178.webp",
+          "source": "https://www.youtube.com/watch?v=Pew9zdC-cnM",
+          "sourceSeconds": [
+            369.0
+          ],
+          "anchor": [
+            6.4110374,
+            0.0943755
+          ],
+          "radius": 36,
+          "feather": 0.12,
+          "comparisonOnly": true,
+          "skyMask": {
+            "maskUrl": "/visual/outside/ujeonghanyang84-auto-v1-face-0-3d61ee74f178-mask.webp",
+            "classification": "observed-blue"
+          }
+        },
+        "auto-window-36-5": {
+          "tanHorizontal": 1.1349197181815711,
+          "tanVertical": 0.6389393786163601,
+          "horizonUV": 0.5,
+          "sameUnit": "unknown",
+          "url": "/visual/outside/ujeonghanyang84-auto-v1-face-2-f354d8b3ebd0.webp",
+          "source": "https://www.youtube.com/watch?v=Pew9zdC-cnM",
+          "sourceSeconds": [
+            1085.0
+          ],
+          "anchor": [
+            6.342286316666666,
+            9.86880055
+          ],
+          "radius": 36,
+          "feather": 0.12,
+          "comparisonOnly": true,
+          "skyMask": {
+            "maskUrl": "/visual/outside/ujeonghanyang84-auto-v1-face-2-f354d8b3ebd0-mask.webp",
+            "classification": "cropped-or-illustrative"
+          }
+        },
+        "auto-window-40-5": {
+          "tanHorizontal": 1.1349197181815711,
+          "tanVertical": 0.6389393786163601,
+          "horizonUV": 0.5,
+          "sameUnit": "unknown",
+          "url": "/visual/outside/ujeonghanyang84-auto-v1-face-2-f354d8b3ebd0.webp",
+          "source": "https://www.youtube.com/watch?v=Pew9zdC-cnM",
+          "sourceSeconds": [
+            1085.0
+          ],
+          "anchor": [
+            6.342286316666666,
+            9.86880055
+          ],
+          "radius": 36,
+          "feather": 0.12,
+          "comparisonOnly": true,
+          "skyMask": {
+            "maskUrl": "/visual/outside/ujeonghanyang84-auto-v1-face-2-f354d8b3ebd0-mask.webp",
+            "classification": "cropped-or-illustrative"
+          }
+        },
+        "auto-window-44-5": {
+          "tanHorizontal": 1.1349197181815711,
+          "tanVertical": 0.6389393786163601,
+          "horizonUV": 0.5,
+          "sameUnit": "unknown",
+          "url": "/visual/outside/ujeonghanyang84-auto-v1-face-2-f354d8b3ebd0.webp",
+          "source": "https://www.youtube.com/watch?v=Pew9zdC-cnM",
+          "sourceSeconds": [
+            1085.0
+          ],
+          "anchor": [
+            6.342286316666666,
+            9.86880055
+          ],
+          "radius": 36,
+          "feather": 0.12,
+          "comparisonOnly": true,
+          "skyMask": {
+            "maskUrl": "/visual/outside/ujeonghanyang84-auto-v1-face-2-f354d8b3ebd0-mask.webp",
+            "classification": "cropped-or-illustrative"
+          }
+        },
+        "auto-window-48-5": {
+          "tanHorizontal": 1.1349197181815711,
+          "tanVertical": 0.6389393786163601,
+          "horizonUV": 0.5,
+          "sameUnit": "unknown",
+          "url": "/visual/outside/ujeonghanyang84-auto-v1-face-2-f354d8b3ebd0.webp",
+          "source": "https://www.youtube.com/watch?v=Pew9zdC-cnM",
+          "sourceSeconds": [
+            1085.0
+          ],
+          "anchor": [
+            6.342286316666666,
+            9.86880055
+          ],
+          "radius": 36,
+          "feather": 0.12,
+          "comparisonOnly": true,
+          "skyMask": {
+            "maskUrl": "/visual/outside/ujeonghanyang84-auto-v1-face-2-f354d8b3ebd0-mask.webp",
+            "classification": "cropped-or-illustrative"
+          }
+        },
+        "auto-window-50-5": {
+          "tanHorizontal": 1.1349197181815711,
+          "tanVertical": 0.6389393786163601,
+          "horizonUV": 0.5,
+          "sameUnit": "unknown",
+          "url": "/visual/outside/ujeonghanyang84-auto-v1-face-2-f354d8b3ebd0.webp",
+          "source": "https://www.youtube.com/watch?v=Pew9zdC-cnM",
+          "sourceSeconds": [
+            1085.0
+          ],
+          "anchor": [
+            6.342286316666666,
+            9.86880055
+          ],
+          "radius": 36,
+          "feather": 0.12,
+          "comparisonOnly": true,
+          "skyMask": {
+            "maskUrl": "/visual/outside/ujeonghanyang84-auto-v1-face-2-f354d8b3ebd0-mask.webp",
+            "classification": "cropped-or-illustrative"
+          }
+        },
+        "auto-window-56-5": {
+          "tanHorizontal": 1.1349197181815711,
+          "tanVertical": 0.6389393786163601,
+          "horizonUV": 0.5,
+          "sameUnit": "unknown",
+          "url": "/visual/outside/ujeonghanyang84-auto-v1-face-2-f354d8b3ebd0.webp",
+          "source": "https://www.youtube.com/watch?v=Pew9zdC-cnM",
+          "sourceSeconds": [
+            1085.0
+          ],
+          "anchor": [
+            6.342286316666666,
+            9.86880055
+          ],
+          "radius": 36,
+          "feather": 0.12,
+          "comparisonOnly": true,
+          "skyMask": {
+            "maskUrl": "/visual/outside/ujeonghanyang84-auto-v1-face-2-f354d8b3ebd0-mask.webp",
+            "classification": "cropped-or-illustrative"
+          }
+        }
+      },
+      "groundBelowFloor": 18,
+      "windowRooms": {
+        "auto-window-6-5": "kitchen1",
+        "auto-window-36-5": "bedroom3",
+        "auto-window-40-5": "bedroom2",
+        "auto-window-44-5": "living1",
+        "auto-window-48-5": "balcony2",
+        "auto-window-50-5": "balcony2",
+        "auto-window-56-5": "balcony2"
+      },
+      "comparisonOnly": true
+    },
+    "woomioryong84a-auto-v1": {
+      "photos": {
+        "auto-window-4-31": {
+          "tanHorizontal": 0.9530602603409938,
+          "tanVertical": 0.3189834340733122,
+          "horizonUV": 0.5,
+          "sameUnit": "unknown",
+          "url": "/visual/outside/woomioryong84a-auto-v1-face-2-86df4361e11a.webp",
+          "source": "https://www.youtube.com/watch?v=or5IGhPkiIA",
+          "sourceSeconds": [
+            284.0
+          ],
+          "anchor": [
+            6.56,
+            9.3752941
+          ],
+          "radius": 36,
+          "feather": 0.12,
+          "comparisonOnly": true,
+          "skyMask": {
+            "maskUrl": "/visual/outside/woomioryong84a-auto-v1-face-2-86df4361e11a-mask.webp",
+            "classification": "cropped-or-illustrative"
+          }
+        },
+        "auto-window-4-86": {
+          "tanHorizontal": 0.9530602603409938,
+          "tanVertical": 0.3189834340733122,
+          "horizonUV": 0.5,
+          "sameUnit": "unknown",
+          "url": "/visual/outside/woomioryong84a-auto-v1-face-2-86df4361e11a.webp",
+          "source": "https://www.youtube.com/watch?v=or5IGhPkiIA",
+          "sourceSeconds": [
+            284.0
+          ],
+          "anchor": [
+            6.56,
+            9.3752941
+          ],
+          "radius": 36,
+          "feather": 0.12,
+          "comparisonOnly": true,
+          "skyMask": {
+            "maskUrl": "/visual/outside/woomioryong84a-auto-v1-face-2-86df4361e11a-mask.webp",
+            "classification": "cropped-or-illustrative"
+          }
+        },
+        "auto-window-4-193": {
+          "tanHorizontal": 0.9530602603409938,
+          "tanVertical": 0.3189834340733122,
+          "horizonUV": 0.5,
+          "sameUnit": "unknown",
+          "url": "/visual/outside/woomioryong84a-auto-v1-face-2-86df4361e11a.webp",
+          "source": "https://www.youtube.com/watch?v=or5IGhPkiIA",
+          "sourceSeconds": [
+            284.0
+          ],
+          "anchor": [
+            6.56,
+            9.3752941
+          ],
+          "radius": 36,
+          "feather": 0.12,
+          "comparisonOnly": true,
+          "skyMask": {
+            "maskUrl": "/visual/outside/woomioryong84a-auto-v1-face-2-86df4361e11a-mask.webp",
+            "classification": "cropped-or-illustrative"
+          }
+        },
+        "auto-window-4-376": {
+          "tanHorizontal": 0.9530602603409938,
+          "tanVertical": 0.3189834340733122,
+          "horizonUV": 0.5,
+          "sameUnit": "unknown",
+          "url": "/visual/outside/woomioryong84a-auto-v1-face-2-86df4361e11a.webp",
+          "source": "https://www.youtube.com/watch?v=or5IGhPkiIA",
+          "sourceSeconds": [
+            284.0
+          ],
+          "anchor": [
+            6.56,
+            9.3752941
+          ],
+          "radius": 36,
+          "feather": 0.12,
+          "comparisonOnly": true,
+          "skyMask": {
+            "maskUrl": "/visual/outside/woomioryong84a-auto-v1-face-2-86df4361e11a-mask.webp",
+            "classification": "cropped-or-illustrative"
+          }
+        },
+        "auto-window-4-496": {
+          "tanHorizontal": 0.9530602603409938,
+          "tanVertical": 0.3189834340733122,
+          "horizonUV": 0.5,
+          "sameUnit": "unknown",
+          "url": "/visual/outside/woomioryong84a-auto-v1-face-2-86df4361e11a.webp",
+          "source": "https://www.youtube.com/watch?v=or5IGhPkiIA",
+          "sourceSeconds": [
+            284.0
+          ],
+          "anchor": [
+            6.56,
+            9.3752941
+          ],
+          "radius": 36,
+          "feather": 0.12,
+          "comparisonOnly": true,
+          "skyMask": {
+            "maskUrl": "/visual/outside/woomioryong84a-auto-v1-face-2-86df4361e11a-mask.webp",
+            "classification": "cropped-or-illustrative"
+          }
+        }
+      },
+      "groundBelowFloor": 18,
+      "windowRooms": {
+        "auto-window-0-235": "kitchen1",
+        "auto-window-0-364": "kitchen1",
+        "auto-window-4-31": "bedroom1",
+        "auto-window-4-86": "bedroom1",
+        "auto-window-4-193": "living1",
+        "auto-window-4-376": "bedroom2",
+        "auto-window-4-496": "bedroom3"
+      },
+      "comparisonOnly": true
+    }
+  }
+}

@@ -1,0 +1,510 @@
+{
+  "version": 1,
+  "method": "Manual visual tracing of source pixels; no automated metric reconstruction or registration",
+  "sourcePlan": "data/research/suwon84aot-plan-rehosted.jpg",
+  "imageSize": [
+    470,
+    440
+  ],
+  "sourcePage": "https://azmicx.tistory.com/2269",
+  "officialVideo": "https://www.youtube.com/watch?v=CN65QHSaWDE",
+  "officialVideoPage": "https://www.i-park.com/suwoncity/pr",
+  "videoFile": "data/raw/suwon84aot/CN65QHSaWDE.mp4",
+  "videoPlanEvidence": "data/research/suwon84aot-overview-frames/frame-000003.jpg",
+  "optionEvidence": "data/research/suwon84aot-overview-frames/frame-000012.jpg",
+  "widthEvidence": "data/research/suwon84aot-overview-frames/frame-000010.jpg",
+  "originPixel": [
+    48,
+    102
+  ],
+  "axisConvention": "Image x increases world x; image y increases world z; y=0 is an assumed level floor",
+  "scaleReference": {
+    "pixelFrom": [
+      57,
+      315
+    ],
+    "pixelTo": [
+      201,
+      315
+    ],
+    "approximateMeters": 5.2,
+    "confidence": "low",
+    "evidence": "영상 약 90초: 현관 맞은편에는 가로 길이 약 5.2m. 침실1·침실2 챕터 및 위치도. 치수 양 끝점은 영상에 표시되지 않음.",
+    "assumption": "약 5.2m를 통합 침실의 도면상 내측 폭 144px에 대응시킨 임시 가정. 실측 치수, 정확한 경계 대응, 전체 면적 일치를 검증하지 않음."
+  },
+  "footprintPixels": [
+    [
+      48,
+      188
+    ],
+    [
+      201,
+      188
+    ],
+    [
+      201,
+      102
+    ],
+    [
+      356,
+      102
+    ],
+    [
+      356,
+      155
+    ],
+    [
+      417,
+      155
+    ],
+    [
+      417,
+      367
+    ],
+    [
+      48,
+      367
+    ]
+  ],
+  "footprintEvidence": "재배포 도면의 검은 외벽 바깥 선을 단순화한 직교 외곽. 세부 요철 및 창 프레임 돌출은 생략.",
+  "outerWallCenterlinePixels": [
+    [
+      52,
+      193
+    ],
+    [
+      205,
+      193
+    ],
+    [
+      205,
+      106
+    ],
+    [
+      352,
+      106
+    ],
+    [
+      352,
+      160
+    ],
+    [
+      413,
+      160
+    ],
+    [
+      413,
+      363
+    ],
+    [
+      52,
+      363
+    ]
+  ],
+  "walls": [
+    {
+      "id": "entry-east",
+      "from": [
+        205,
+        193
+      ],
+      "to": [
+        205,
+        232
+      ]
+    },
+    {
+      "id": "entry-south-left",
+      "from": [
+        113,
+        232
+      ],
+      "to": [
+        133,
+        232
+      ]
+    },
+    {
+      "id": "entry-south-right",
+      "from": [
+        174,
+        232
+      ],
+      "to": [
+        205,
+        232
+      ]
+    },
+    {
+      "id": "bath1-east",
+      "from": [
+        109,
+        193
+      ],
+      "to": [
+        109,
+        237
+      ]
+    },
+    {
+      "id": "bath1-south",
+      "from": [
+        52,
+        263
+      ],
+      "to": [
+        99,
+        263
+      ]
+    },
+    {
+      "id": "merged-north-left",
+      "from": [
+        52,
+        265
+      ],
+      "to": [
+        104,
+        265
+      ]
+    },
+    {
+      "id": "merged-east",
+      "from": [
+        205,
+        265
+      ],
+      "to": [
+        205,
+        363
+      ]
+    },
+    {
+      "id": "master-west",
+      "from": [
+        310,
+        265
+      ],
+      "to": [
+        310,
+        363
+      ]
+    },
+    {
+      "id": "utility1-west",
+      "from": [
+        280,
+        106
+      ],
+      "to": [
+        280,
+        128
+      ]
+    },
+    {
+      "id": "utility1-south",
+      "from": [
+        280,
+        160
+      ],
+      "to": [
+        352,
+        160
+      ]
+    },
+    {
+      "id": "suite-west",
+      "from": [
+        307,
+        160
+      ],
+      "to": [
+        307,
+        235
+      ]
+    },
+    {
+      "id": "suite-south-left",
+      "from": [
+        307,
+        235
+      ],
+      "to": [
+        357,
+        235
+      ]
+    },
+    {
+      "id": "suite-south-right",
+      "from": [
+        391,
+        235
+      ],
+      "to": [
+        413,
+        235
+      ]
+    },
+    {
+      "id": "utility2-north-left",
+      "from": [
+        310,
+        327
+      ],
+      "to": [
+        324,
+        327
+      ]
+    },
+    {
+      "id": "utility2-north-right",
+      "from": [
+        348,
+        327
+      ],
+      "to": [
+        413,
+        327
+      ]
+    }
+  ],
+  "rooms": [
+    {
+      "id": "living",
+      "name": "거실",
+      "bounds": [
+        210,
+        267,
+        305,
+        357
+      ],
+      "spawn": [
+        255,
+        320
+      ],
+      "color": "#e7dfd0",
+      "evidence": "기본 도면과 공식 영상 20초 도면에서 중앙 전면 거실 위치 및 주방·복도 연결을 확인. 경계 색은 실제 바닥 재질이 아닌 영역 표시."
+    },
+    {
+      "id": "corridor",
+      "name": "공용 복도",
+      "bounds": [
+        111,
+        236,
+        309,
+        264
+      ],
+      "spawn": [
+        248,
+        250
+      ],
+      "color": "#e2e1da",
+      "evidence": "공식 영상 도면의 현관·통합 침실·거실·안방을 잇는 가로 통로. 벽으로 분리된 방이 아닌 이동 영역."
+    },
+    {
+      "id": "kitchen",
+      "name": "주방 · 식당",
+      "bounds": [
+        210,
+        165,
+        300,
+        233
+      ],
+      "spawn": [
+        248,
+        202
+      ],
+      "color": "#dce4df",
+      "evidence": "두 도면의 중앙 후면 주방 위치. 주방 후면까지 바닥은 연속되며 가구·아일랜드는 추정 생성하지 않음."
+    },
+    {
+      "id": "merged-bedroom",
+      "name": "침실 1·2 통합 옵션",
+      "bounds": [
+        57,
+        270,
+        200,
+        357
+      ],
+      "spawn": [
+        120,
+        315
+      ],
+      "color": "#e2d9d0",
+      "evidence": "공식 영상 20초 도면 및 약110초 유상옵션 자막: 침실1,2 통합 & 슬라이딩도어. 기본형의 중앙 분리벽을 제거. 출입구 폭과 위치는 도면 판독 근사."
+    },
+    {
+      "id": "master",
+      "name": "안방",
+      "bounds": [
+        316,
+        241,
+        407,
+        323
+      ],
+      "spawn": [
+        365,
+        286
+      ],
+      "color": "#dddde5",
+      "evidence": "두 도면의 우측 전면 안방과 복도쪽 개구 위치. 욕실·드레스룸 및 다용도실 연결은 확인 부족으로 제한."
+    },
+    {
+      "id": "entry",
+      "name": "현관",
+      "bounds": [
+        114,
+        197,
+        198,
+        231
+      ],
+      "spawn": [
+        154,
+        213
+      ],
+      "color": "#dce1e3",
+      "evidence": "두 도면에서 좌측 후면 현관과 공용 복도 연결을 확인. 외부 공용부는 자료 범위 밖이므로 외부 현관문은 보행 출구로 만들지 않음."
+    }
+  ],
+  "openings": [
+    {
+      "id": "entry-to-corridor",
+      "kind": "doorway",
+      "from": [
+        133,
+        232
+      ],
+      "to": [
+        174,
+        232
+      ],
+      "connects": [
+        "entry",
+        "corridor"
+      ],
+      "evidence": "현관 하단의 복도측 개구; 도면과 영상 도면에서 연결 확인, 정확한 폭·문짝 상태는 미검증."
+    },
+    {
+      "id": "merged-to-corridor",
+      "kind": "doorway",
+      "from": [
+        104,
+        265
+      ],
+      "to": [
+        205,
+        265
+      ],
+      "connects": [
+        "merged-bedroom",
+        "corridor"
+      ],
+      "evidence": "공식 영상 옵션형 도면에서 욕실1 하단부터 거실측 분리벽까지의 넓은 복도측 개구 및 유리 슬라이딩문 장면을 확인. 개구 폭은 근사이며 문짝은 열린 상태로 생략. 기본형의 북측 벽·개별 방문 2개를 복제하지 않음."
+    },
+    {
+      "id": "living-to-corridor",
+      "kind": "open-passage",
+      "from": [
+        210,
+        265
+      ],
+      "to": [
+        305,
+        265
+      ],
+      "connects": [
+        "living",
+        "corridor"
+      ],
+      "evidence": "도면에서 벽 없이 열린 거실·복도 연결. 편의상 영역 경계를 표시한 선이며 실제 문이 아님."
+    },
+    {
+      "id": "kitchen-to-corridor",
+      "kind": "open-passage",
+      "from": [
+        210,
+        235
+      ],
+      "to": [
+        300,
+        235
+      ],
+      "connects": [
+        "kitchen",
+        "corridor"
+      ],
+      "evidence": "도면에서 벽 없이 열린 주방·복도 연결. 편의상 영역 경계를 표시한 선이며 실제 문이 아님."
+    },
+    {
+      "id": "master-to-corridor",
+      "kind": "doorway",
+      "from": [
+        310,
+        238
+      ],
+      "to": [
+        310,
+        265
+      ],
+      "connects": [
+        "master",
+        "corridor"
+      ],
+      "evidence": "안방 좌측 상단과 복도 연결 개구를 두 도면에서 확인. 개구 폭은 저해상도 도면 판독 근사."
+    }
+  ],
+  "exclusions": [
+    {
+      "id": "bath1-restricted",
+      "label": "욕실1 · 출입 제한",
+      "bounds": [
+        56,
+        197,
+        109,
+        261
+      ],
+      "reason": "욕실1 위치는 확인되지만 출입구 세부·문 상태·위생기구 충돌을 모델링하지 않아 출입 제한."
+    },
+    {
+      "id": "utility1-restricted",
+      "label": "다용도실1 · 출입 제한",
+      "bounds": [
+        280,
+        111,
+        350,
+        159
+      ],
+      "reason": "후면 다용도실1의 출입문과 바닥 단차를 확인하지 못해 출입 제한."
+    },
+    {
+      "id": "suite-restricted",
+      "label": "욕실2·드레스룸 제한",
+      "bounds": [
+        304,
+        163,
+        410,
+        235
+      ],
+      "reason": "욕실2·드레스룸 내부 경계와 출입 동선의 세부 일치를 확인하지 못해 묶어서 출입 제한."
+    },
+    {
+      "id": "utility2-restricted",
+      "label": "다용도실2·실외기실 제한",
+      "bounds": [
+        312,
+        329,
+        410,
+        360
+      ],
+      "reason": "전면 다용도실2·실외기실의 분리벽·문·높이차를 확인하지 못해 출입 제한."
+    }
+  ],
+  "assumptions": [
+    "도면 비율 기반 / 미터 축척 추정. 축척 신뢰도 낮음; 영상의 약 5.2m 자막과 도면 끝점 대응은 가정이다.",
+    "벽 높이 2.4m, 외벽 두께 0.24m, 내벽 두께 0.16m, 눈높이 1.6m, 수평 바닥은 실측값이 아닌 탐색용 가정이다.",
+    "84.9479㎡ 전용면적에 맞춰 축척을 보정하지 않았다. 단순화 외곽 면적과 전용면적은 산정 범위가 다를 수 있다.",
+    "기본형 도면의 침실 분리벽을 공식 영상의 통합 옵션에 맞춰 제거했다. 통합방 출입구는 영상 도면으로 근사해 정확한 폭 검증이 남았다.",
+    "창문의 정확한 높이·개구 크기는 미검증이므로 벽을 창 위치에서 뚫지 않았다. 문짝·문틀·상인방·재질·가구는 재현하지 않았다.",
+    "호박색 영역은 미확인 세부 때문에 보행을 제한한 실제 실내 영역이다. 건물 외부의 빈 공간은 바닥을 만들지 않는다."
+  ]
+}

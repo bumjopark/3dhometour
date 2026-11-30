@@ -1,0 +1,313 @@
+{
+  "schema_version": 1,
+  "plan": {
+    "minimum_wall_length_px": 35,
+    "minimum_wall_thickness_px": 4,
+    "structural_wall_gray_max": 125,
+    "fuzzy_room_labels": true,
+    "partition_room_bounds": true,
+    "omit_short_thin_strips": true,
+    "short_strip_max_thickness_px": 5,
+    "short_strip_min_m": 0.45,
+    "short_strip_max_m": 1.35,
+    "exclude_entry_service_glazing": true,
+    "close_window_backing": true,
+    "remove_page_background": true,
+    "page_background_tolerance": 2,
+    "page_background_minimum": 180,
+    "page_background_pale": {
+      "minimum_channel": 220,
+      "maximum_chroma": 20,
+      "minimum_edge_fraction": 0.1,
+      "color_tolerance": 6
+    },
+    "retain_tick_like_ocr": true,
+    "tick_ocr_minimum_aspect": 1.8,
+    "merge_multiline_room_labels": true,
+    "adapt_structural_wall_tone": true,
+    "structural_wall_gray_min": 64,
+    "structural_wall_tone_margin": 32,
+    "region_selection": {
+      "enabled": true,
+      "analysis_max_side": 2000,
+      "minimum_side": 60,
+      "wall_gray_max": 135,
+      "wall_run_fraction": 0.08,
+      "minimum_orthogonality": 0.32,
+      "minimum_axis_balance": 0.12,
+      "room_label_weight": 0.6,
+      "crop_padding_native_pixels": 20,
+      "maximum_aspect_ratio": 3.2,
+      "maximum_dark_fraction": 0.65,
+      "area_score_power": 0.25,
+      "prefer_expanded_variants": true,
+      "remove_page_background": true,
+      "page_background_tolerance": 2,
+      "page_background_minimum": 180,
+      "page_background_pale": {
+        "minimum_channel": 220,
+        "maximum_chroma": 20,
+        "minimum_edge_fraction": 0.1,
+        "color_tolerance": 6
+      },
+      "minimum_duplicate_room_labels": 3,
+      "minimum_duplicate_label_fraction": 0.5
+    },
+    "adaptive_printed_ticks": true,
+    "maximum_meters_per_pixel": 0.2,
+    "recover_thin_room_partitions": true,
+    "partition_recovery_minimum_length_m": 1.3,
+    "footprint_vertex_limit": 128,
+    "footprint_simplification_maximum_error": 0.005,
+    "door_side_partition_recovery": {
+      "enabled": true,
+      "minimum_length_m": 0.2,
+      "maximum_length_m": 1.3,
+      "minimum_thickness_px": 2,
+      "maximum_thickness_m": 0.3,
+      "minimum_boundary_m": 1.3,
+      "boundary_distance_m": 0.4,
+      "line_distance_m": 0.15,
+      "minimum_door_m": 0.6,
+      "maximum_door_m": 1.3
+    },
+    "observed_partition_recovery": {
+      "enabled": true,
+      "ink": {
+        "gray_max": 185,
+        "neutral_spread_max": 18,
+        "maximum_thickness_m": 0.3,
+        "minimum_flank_contrast": 18
+      },
+      "boundary_search_distance_m": 0.4,
+      "minimum_model_confidence": 0.95,
+      "model_role": "classify fixed source strokes only; reject any span containing doorway/glazing, furniture or uncertain evidence",
+      "paired_jambs": {
+        "enabled": true,
+        "maximum_line_offset_m": 0.04,
+        "anchor_slack_m": 0.12,
+        "maximum_source_extension_m": 0.5,
+        "minimum_source_extension_m": 0.15,
+        "minimum_cross_support": 0.75
+      },
+      "shared_boundary_support": {
+        "enabled": true,
+        "minimum_shared_length_m": 0.5,
+        "maximum_boundary_separation_m": 0.4,
+        "maximum_line_distance_m": 0.5,
+        "maximum_endpoint_overhang_m": 0.15
+      }
+    },
+    "source_door_symbols": {
+      "enabled": true,
+      "ink_gray_max": 185,
+      "neutral_spread_max": 32,
+      "ink_tolerance_px": 1.2,
+      "minimum_width_m": 0.6,
+      "maximum_width_m": 1.3,
+      "minimum_arc_support": 0.85,
+      "maximum_arc_flank_support": 0.4,
+      "minimum_leaf_support": 0.8,
+      "allow_paired_angled_leaf": true,
+      "sliding_maximum_stroke_thickness_m": 0.07,
+      "sliding_local_contrast": {
+        "enabled": true,
+        "flank_offsets_m": [
+          0.04,
+          0.06,
+          0.09
+        ],
+        "minimum_contrast": 18
+      }
+    },
+    "boundary_overlap_recovery": {
+      "enabled": true,
+      "minimum_length_m": 0.15
+    },
+    "core_endpoint_recovery": {
+      "enabled": true,
+      "minimum_core_length_m": 1.3,
+      "minimum_dark_core_fraction": 0.8,
+      "maximum_thickness_m": 0.35,
+      "minimum_extension_m": 0.1,
+      "maximum_extension_m": 0.5
+    },
+    "refresh_room_cells": {
+      "enabled": true,
+      "door_closure_width_pixels": 3,
+      "method": "same label rays against final accepted recovered walls, with source-certified doorway closure only in semantic mask"
+    }
+  },
+  "furniture": {
+    "grid_step": 0.15,
+    "wall_margin": 0.18,
+    "spawn_clearance": 0.24,
+    "by_room": {
+      "living": [
+        "sofa",
+        "tv-console"
+      ],
+      "kitchen": [
+        "sink-unit",
+        "cooktop-unit",
+        "fridge",
+        "dining-four"
+      ],
+      "bedroom": [
+        "bed-single",
+        "wardrobe",
+        "desk"
+      ],
+      "bath": [
+        "toilet",
+        "basin"
+      ],
+      "dress": [
+        "wardrobe",
+        "wardrobe"
+      ],
+      "entry": [
+        "shoe-cabinet"
+      ],
+      "balcony": [
+        "washer"
+      ],
+      "alpha": [
+        "desk",
+        "wardrobe"
+      ],
+      "utility": []
+    },
+    "navigation_radius": 0.34,
+    "view": {
+      "directions": 32,
+      "maximum": 8,
+      "step": 0.1
+    },
+    "wall_anchored_kinds": [
+      "fridge",
+      "washer"
+    ],
+    "minimum_view_distance": 1.5,
+    "view_spawn_search_radius": 1.2,
+    "start_view": {
+      "grid_step": 0.25,
+      "directions": 64,
+      "sector_degrees": 60,
+      "minimum_distance": 3,
+      "centre_weight": 0.65,
+      "maximum": 8,
+      "navigation_radius": 0.34,
+      "room_margin": 0.35,
+      "pitch": -0.04
+    },
+    "living_pair": {
+      "wall_gap": 0.03,
+      "maximum_back_gap": 0.10,
+      "maximum_back_gap_basis": "벽에 붙었다고 보는 틈의 한계. 본 집 8채를 보고 정한 개발용 값이며 필요한 최대 틈은 0.0575m. 방 경계를 벽 쪽으로 넘은 후보만 안쪽으로 당긴 뒤 실제 틈으로 검사한다.",
+      "wall_end_margin": 0.08,
+      "window_clearance": 0.6,
+      "minimum_distance": 2,
+      "maximum_distance": 4,
+      "target_distance": 2.75,
+      "distance_step": 0.25,
+      "maximum_lateral_offset": 0.15
+    },
+    "storage": {
+      "maximum_back_gap": 0.03,
+      "numeric_tolerance": 1e-06,
+      "wall_end_margin": 0.08,
+      "sample_step": 0.12
+    }
+  },
+  "video": {
+    "sample_seconds": 4,
+    "minimum_confidence": 0.85,
+    "adjacent_sample_consensus": true,
+    "temporal_plan_context": true,
+    "visual_cut_threshold": 0.65,
+    "anchor_window_samples": 4,
+    "max_direct_graph_hops": 1
+  },
+  "description": "House-independent draft parameters. Area fallback and required fixtures are enabled. Optional exterior stage uses per-facade mask/projection adoption; full exterior extraction remains explicitly opt-in and never promotes public defaults.",
+  "exterior": {
+    "enabled": false,
+    "gpu": 1,
+    "settings": "configs/automation/exterior-rules.json",
+    "mode": "single-photo",
+    "selection_policy": "configs/automation/single-photo-policy.json",
+    "adoption_policy": "configs/automation/photo-adoption.json"
+  },
+  "navigation": {
+    "planning_radius": 0.22,
+    "preferred_clearance": 0.34,
+    "clearance_penalty": 4
+  },
+  "area_scale_activation": "configs/automation/area-scale-activation.json",
+  "required_fixtures": {
+    "enabled": true,
+    "settings": "configs/automation/required-fixtures.json",
+    "bath_name_rule": "configs/automation/bath-kind-names.json"
+  },
+  "area_scale_shadow": {
+    "enabled": true,
+    "activation": "configs/automation/area-scale-activation.json",
+    "purpose": "Independent area estimate recorded alongside printed-dimension geometry"
+  },
+  "plan_input_triage": {
+    "enabled": true,
+    "minimum_heading_height_ratio": 0.6
+  },
+  "plan_text_refinement": {
+    "enabled": true,
+    "trigger": "Neither reliable printed dimensions nor a unique source-read exclusive area is available; preserve reliable original readings"
+  },
+  "ocr": {
+    "small_plan_max_side": 1000,
+    "small_plan_image_scale": 4,
+    "tile_size": 512,
+    "tile_overlap": 128
+  },
+  "area_sum_check": {
+    "enabled": true,
+    "tolerance_m2": 0.01,
+    "retry_scale": 4,
+    "missing_policy": "합 검사 불가: retain original behavior only if no complete table was observed",
+    "on_mismatch": "automatic labeled table crop GPU OCR once; reject unresolved",
+    "inline_table_languages": [
+      "ko",
+      "en"
+    ],
+    "source_row_review": {
+      "enabled": true,
+      "minimum_confidence": 0.95,
+      "horizontal_padding_heights": 0.4,
+      "vertical_padding_heights": 0.25,
+      "interpolation_scale": 4
+    },
+    "retry_missing_exclusive_label_value": true
+  },
+  "footprint_excess": {
+    "enabled": true,
+    "analysis_max_side": 600,
+    "minimum_cross_score": 0.7,
+    "minimum_stair_score": 0.53,
+    "on_detection": "reject ambiguous common-core boundary",
+    "sha256": "acbfab11f299a24886b30a01fd2976ab05c9be8328afd93eeb3c0c6eb582020f",
+    "reject_unsupported_background": true
+  },
+  "card_cell_reread": {
+    "enabled": true,
+    "purpose": "WO-145: a still-missing input-card room name is looked for only in an enclosed empty cell, by rereading that cell's printed text (Qwen reading only). Enabled after the development check (9 homes): 1 correct cell, 0 wrong cells.",
+    "door_gap_m": 1.2,
+    "minimum_area_m2": 0.6,
+    "maximum_area_m2": 15,
+    "room_cover_fraction": 0.25,
+    "margin_px": 10,
+    "interpolation_scale": 3
+  },
+  "input_evidence": {
+    "enabled": true,
+    "rules_path": "configs/automation/input-evidence.json"
+  }
+}

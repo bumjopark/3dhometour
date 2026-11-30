@@ -1,0 +1,40 @@
+{
+  "version": 2,
+  "purpose": "WO-96 source reading only: diagram variant, printed room coverage and assigned clip scene types",
+  "minimum_figure_area_fraction": 0.2,
+  "maximum_figures": 4,
+  "minimum_variant_confidence": 0.85,
+  "minimum_expanded_long_side_pixels": 512,
+  "minimum_label_confidence": 0.9,
+  "minimum_bounded_label_confidence": 0.85,
+  "missing_label_ocr_scale": 6,
+  "minimum_clip_confidence": 0.85,
+  "clip_scene_types": [
+    "bedroom",
+    "living",
+    "bath",
+    "kitchen",
+    "dress",
+    "utility",
+    "entry",
+    "balcony",
+    "alpha",
+    "unknown"
+  ],
+  "printed_heading_reading": {
+    "enabled": true,
+    "left_margin_fraction": 0.4,
+    "right_margin_fraction": 0.05,
+    "outside_vertical_fraction": 0.35,
+    "inside_vertical_fraction": 0.12,
+    "minimum_unique_margin": 0.08,
+    "minimum_confidence": 0.9,
+    "view_long_side": 1600,
+    "maximum_interpolation_scale": 4,
+    "duplicate_radius_pixels": 8
+  },
+  "retain_initial_room_reads": {
+    "enabled": true,
+    "purpose": "Preserve exact high-confidence initial source names lost by an unreadable retry; never replace overlapping recognized later names."
+  }
+}

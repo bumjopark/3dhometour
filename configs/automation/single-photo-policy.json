@@ -1,0 +1,50 @@
+{
+  "schema_version": 1,
+  "work_order": "WO-60",
+  "created_at": "2026-10-28T12:20:46.880796+00:00",
+  "scope": "development comparison only; no default promotion",
+  "processing_mode": "single-photo",
+  "exterior_rules": "configs/automation/exterior-rules.json",
+  "exterior_rules_sha256": "14b22f3821c7208d596745875a6f0c07d425445de05d97a709fe2632e26654e2",
+  "clear_sky_settings": "configs/visual/clear-sky-settings.json",
+  "clear_sky_settings_sha256": "68c2a38014f58859a5fefb703d105fa4aac97b9d00c939ca2f4099a763b76efa",
+  "source_policy": {
+    "confirmed_different_unit": "exclude",
+    "unknown_unit": "allow comparison only, preserve unknown metadata",
+    "manual_home_lookup": false
+  },
+  "candidate_pool": {
+    "scan": "Existing full-video 1-second semantic scan and fixed direction propagation",
+    "native_privacy_pool": "Existing choose_frames temporal/room bins, at most 48 per facade per video, using existing preliminary quality. Counts distinguish all scan frames from native privacy-examined frames.",
+    "minimum_clean_pixels": 1000,
+    "masks_and_privacy": "Exact existing exterior-rules processing, including static overlays; no new masks or thresholds"
+  },
+  "selection": {
+    "score": "clean_mask_pixel_count * sqrt(variance(Laplacian(gray_image)[clean_mask > 0]))",
+    "rank": "descending score, then ascending video id, then ascending source seconds",
+    "per_facade": 1,
+    "quality_threshold": null,
+    "diagnosis_frozen_before_asset_selection": true
+  },
+  "projection": {
+    "method": "Existing fixed-world photo projection behind windows",
+    "crop": "Tight nonzero clean-mask bounds; unobserved RGB is zeroed before encoding",
+    "assumed_vertical_fov_degrees": 70,
+    "horizon_uv": 0.5,
+    "radius_m": 36,
+    "horizon_status": "unmeasured; common level-camera illustration",
+    "feather": "Existing internal_mask_feather_pixels and edge feather settings"
+  },
+  "runtime": {
+    "maximum_worker_seconds": 1800,
+    "maximum_concurrent_gpu_jobs": 2,
+    "gpus": [
+      0,
+      1
+    ]
+  },
+  "promotion": {
+    "automatic": false,
+    "user_rule": "Per facade, photo wins or tie -> eligible for later promotion; example wins or inconsistent repeated answers -> keep example. No promotion during this batch."
+  }
+}

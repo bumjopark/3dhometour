@@ -1,0 +1,34 @@
+{
+ "work_order": "WO-153",
+ "committed_before": "integrating the step into rebuild_candidate.py / generate_home.py and before any comparison run on the public or development homes; after stage A (strips.json) and one scratch probe on the two target homes (Greenity bedroom1 applied, Bongdam bedroom1 still held: the bed moves next to the door)",
+ "change_to_wo_text": "WO-153 B said: give the owner a room polygon. Replaced by moving the open shared boundary to the strip's wall line, because validateHome keeps every spawn inside its rectangular bounds and room lookup, furniture and floors read bounds (a polygon would need a viewer refactor and a guarded bundle publish).",
+ "strip_definition": "scripts/find_entrance_strips.mjs STRIP: depth 0.55-1.0 m between a closed room side and a parallel observed wall, length >= 0.6 m, covered by no room, observed door (both flanks, 0.6-1.3 m, crossable) on the owner's perpendicular side line (within 0.4 m) reaching at least 0.275 m into the strip",
+ "assignment": "The owner's side next to the strip moves to the strip's wall line. Each room that then overlaps the owner must open onto the strip; its shared side moves back to the same wall line.",
+ "guards": {
+  "single_owner": "refuse when two closed rooms carry the door on their side lines",
+  "neighbour_open_cover_max": 0.2,
+  "neighbour_minimum_size_m": 1.0,
+  "refuse_neighbour_kinds": [
+   "bath"
+  ],
+  "neighbour_label_inside": "the plan-stage spawn (= printed label position) must stay inside the new bounds",
+  "no_overlap_after": true
+ },
+ "guard_reasons": "0.2 wall cover = 'no wall' with the same 0.15 m line tolerance as the strip finder; 1.0 m keeps a usable room (a powder or dress nook is about 1.3-1.7 m); baths are refused because fixtures depend on bath bounds; the label check makes the new line defensible where no wall is drawn inside the suite.",
+ "placement": "after the plan stage and the card-cell second pass, before furniture; written to plan-strips/ only when a strip is assigned, so homes without strips keep byte-identical outputs",
+ "no_hand_coordinates": true,
+ "post_result_fixes": [
+  {
+   "date": "2026-11-06",
+   "what": "door must sit at an end of the strip (within 0.15 m) - STRIP.door_end_tolerance_m",
+   "why": "the first comparison showed the Greenity 케어룸 strip was entrance-hall storage; its door was 0.94 m past the strip end. The committed text already said the door reaches into the strip; the code did not check the strip length direction.",
+   "effect": "removes the 케어룸 strip; the three master-suite strips are unchanged"
+  },
+  {
+   "date": "2026-11-06",
+   "what": "refuse a bath as the strip owner (GUARDS.refuse_owner_kinds)",
+   "why": "closed_room_kinds includes bath and fixtures read bath bounds from the plan audit; the neighbour guard already refused baths",
+   "effect": "none on the 15 homes (no bath owner)"
+  }
+ ]
+}

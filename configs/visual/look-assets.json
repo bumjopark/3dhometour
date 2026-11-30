@@ -1,0 +1,11 @@
+{
+  "ceiling": {"color":"#ffffff", "emissive":"#ffffff", "intensity":0.48},
+  "wall": {"color":"#faf8f3", "emissive":"#fffdfa", "intensity":0.12},
+  "exposure_gain_without_photos":1.08,
+  "window_fill": {"intensity":0.45, "distance":4, "maximum":2},
+  "wood": {"pixels":[256,512], "meters":[0.9,2.4], "planks":5, "seed":27023, "base_rgb":[190,168,137]},
+  "wall_grain": {"pixels":128, "bump_scale":0.0025, "seed":27024},
+  "ao": {"pixels":512, "blur":6, "intensity":0.6, "shade":"#a0a0a0"},
+  "lamp": {"width":0.72,"depth":0.30,"height":0.025},
+  "notes":"Original procedural illustrative materials; no source-photo modification or light baking. All numerical choices are estimates, not measured finishes."
+}

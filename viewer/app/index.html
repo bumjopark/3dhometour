@@ -1,0 +1,15 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Roomtour</title><link rel="icon" href="/favicon.svg"><link rel="stylesheet" href="./app.css"></head>
+<body><div class="frame"><header><a href="./" id="brand"></a><div class="header-tools"><a id="about-link" data-t="about" href="./about.html"></a><div class="langs" role="group" data-language><button id="ko" lang="ko"></button><button id="en" lang="en"></button></div></div></header>
+<nav><button data-tab="library"></button><button data-tab="build"></button><button data-tab="queue"></button></nav>
+<main><section id="library"><h1 class="visually-hidden" data-t="library"></h1>
+<p class="build-invite" data-t="browseOnly" hidden></p><p class="build-invite" id="build-invite"><a href="#build" data-t="buildInvite"></a></p><div id="cards"></div></section>
+<section id="build" hidden><h1 data-t="build"></h1><div class="build-grid"><form id="form" novalidate>
+<label for="title" data-t="title"></label><input id="title" maxlength="80" required>
+<label for="plan" data-t="plan"></label><div class="file-picker"><input id="plan" type="file" accept=".png,.jpg,.jpeg,.webp,.bmp,.tif,.tiff" required><label for="plan" data-t="chooseFile"></label><span id="filename" data-user-text></span></div><small data-t="fileHint"></small>
+<label for="videos" data-t="videos"></label><textarea id="videos" rows="2"></textarea><small data-t="videoHint"></small>
+<label for="video-files" data-t="videoFiles"></label>
+<div class="file-picker"><input id="video-files" type="file" multiple accept=".mp4,.m4v,.mov,.webm,.mkv"><label for="video-files" data-t="chooseVideos"></label></div>
+<small data-t="conversionHint"></small><ul id="upload-list" aria-live="polite"></ul>
+<div class="actions"><button type="submit" id="submit" class="primary" data-t="start"></button><button type="button" id="check" data-t="check"></button></div><p id="feedback" aria-live="polite"></p></form>
+<aside><h2 data-t="before"></h2><dl><dt data-t="scope"></dt><dd data-t="scopeValue"></dd><dt data-t="time"></dt><dd data-t="timeValue"></dd><dt data-t="cost"></dt><dd data-t="costValue"></dd></dl><p data-t="rights"></p></aside></div></section>
+<section id="queue" hidden><h1 data-t="queue"></h1><div id="jobs"></div></section><p id="network" role="status"></p></main></div><script type="module" src="./app.js"></script></body></html>

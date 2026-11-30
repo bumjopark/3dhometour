@@ -1,0 +1,83 @@
+{
+  "work_order": "WO-159",
+  "status": "frozen before the first automatic run (WO-159); amended by WO-160 before its rerun: download at most 480p and measure frames at most 854 px wide (the calibration condition)",
+  "runs_in": "scripts/build_home_full.py after scripts/generate_home.py, in the same output folder",
+  "sources": {
+    "order": [
+      "the manifest videos (the home own videos, unit unknown)",
+      "same-complex videos from the search below"
+    ],
+    "search": {
+      "queries": [
+        "{complex} 사전점검",
+        "{complex} 입주",
+        "{complex} 84 집들이"
+      ],
+      "tool": "yt-dlp ytsearch8 flat metadata",
+      "per_query": 8,
+      "selection": {
+        "title_or_description_contains_any_token": true,
+        "interior_only": "exclude 분양 광고·모델하우스·단지 소개·조감도 by title words",
+        "minimum_seconds": 60,
+        "maximum_seconds": 2400,
+        "exclude_existing_source_video_ids": true,
+        "prefer_same_type": "title contains 84",
+        "per_complex_max": 3,
+        "total_max": 27,
+        "excluded_title_words": [
+          "모델하우스",
+          "견본주택",
+          "분양",
+          "청약",
+          "조감도",
+          "단지소개",
+          "유니트",
+          "UNIT",
+          "unit",
+          "홍보",
+          "shorts",
+          "#shorts"
+        ]
+      },
+      "complex_name": "the manifest title before the first \" · \", with a trailing type such as 84A or 84 removed",
+      "name_match": "title or description contains the complex name without spaces, or at least two of its words with 3 or more characters"
+    },
+    "download": "yt-dlp best mp4 at most 480p into data/research/wo-159/<home>/<youtubeId>/<youtubeId>-480p.mp4 (untrusted data; nothing executed from it; never public)",
+    "download_max_height": 480
+  },
+  "frames": {
+    "scan": "scripts/scan_window_frames.py --gpu (0 or 1) --prefilter-fill 0.55 --scan-max-dimension 854",
+    "criterion": "configs/automation/photo-frame-fill.json (unchanged)",
+    "order": "frame_fill x sharpness, at most one frame per 5 s of the same video",
+    "maximum_passing": 10,
+    "decode_check": "saved+examined samples against video duration at 1 s sampling; a video with fewer than half the expected samples is recorded as an input defect (decode), not as no window view",
+    "scan_max_dimension": 854
+  },
+  "room": {
+    "rule": "data/reports/work-orders/WO-143/room-rule.json (unchanged)",
+    "tool": "scripts/neighbor_room_type.py",
+    "neighbor_scan": "scripts/scan_window_frames.py --times-json with the neighbour times and the passing frames own times (separate masks)"
+  },
+  "photo": {
+    "window": "the largest window of the living room in this run home",
+    "holes": "WO-143 mask_hole_rule: closing radius 1.5% of frame width, own pixels only, privacy stays removed, no generative fill",
+    "projection": {
+      "assumed_vertical_fov_degrees": 70,
+      "horizon_uv": 0.5,
+      "radius_m": 36,
+      "feather": 0.12
+    },
+    "poses": "living-room start (room spawn) and 1 m in front of the window"
+  },
+  "adoption": {
+    "policy": "configs/automation/auto-window-adoption.json",
+    "policy_sha256": "e51fc9cc64a1616948a295165cb134ae9e310ce4bf6b8a50023a23417a811162"
+  },
+  "fallback": "clear sky and example buildings (the viewer default); disclosure says the view is an example",
+  "disclosure": {
+    "own-video": "이 집 타입 영상 장면 · 같은 세대인지·층·방향 미확인",
+    "same-complex": "같은 단지 다른 세대 영상 · 세대·층·방향 미확인",
+    "fallback": "창밖은 예시 건물입니다(맞는 영상 장면을 찾지 못함)"
+  },
+  "publication": "the pipeline itself writes the window photo entry for the run home id; there is no approval step; user blind checks only evaluate automatic results"
+}

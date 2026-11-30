@@ -1,0 +1,42 @@
+{
+  "work_order": "WO-143",
+  "status": "frozen before any neighbor frame is extracted or read",
+  "scope": "development (the ten passing frames were already seen in WO-139)",
+  "neighbor_offsets_seconds": [
+    -8,
+    -6,
+    -4,
+    -2,
+    2,
+    4,
+    6,
+    8
+  ],
+  "neighbor_note": "WO-143 text said t-10..t+10 every 2 s, at most 8: the 8 nearest offsets are +-2,+-4,+-6,+-8. Times outside the video are skipped.",
+  "extraction": "same GPU detector as WO-139 (exterior_panorama Detector: outdoor segmentation, privacy removal), every requested neighbor time saved with its fill; videos from data/research/wo-139/videos (not in git, not public)",
+  "qwen_input_filter": {
+    "metric": "frame_fill (privacy-clean outdoor pixels / frame pixels), same definition as WO-139",
+    "maximum": 0.3
+  },
+  "qwen_prompt": {
+    "path": "data/reports/work-orders/WO-143/prompts/room-type.txt",
+    "sha256": "7618465f0723a58c2dffa81a5e6d59752176ffc11e3c702f3f14259241cf5380"
+  },
+  "qwen_answers": [
+    "거실",
+    "침실",
+    "주방",
+    "그 밖",
+    "모름"
+  ],
+  "living_judgement": "per passing frame: count(거실) >= 2 and no other answer except 모름 has a larger count than 거실",
+  "failed_reads": "a failed or unparsable Qwen read is retried once; if it still fails it counts as 모름 and is listed",
+  "selection": "among passing frames judged 거실, the first in WO-139 order (frame_fill x sharpness, descending); none judged 거실 -> stop and record",
+  "mask_hole_rule": {
+    "segmentation_holes": "closed with the original frame pixels by a morphological closing of the outdoor mask, radius 1.5% of the frame width (13 px at 854 px)",
+    "privacy": "people, faces, text and frame-border exclusions are never filled",
+    "generative_fill": "not used"
+  },
+  "disclosure": "같은 단지 다른 세대 영상 · 세대·층·방향 미확인",
+  "adoption_metrics": "WO-65 configs/automation/photo-adoption.json measured and recorded; not a gate (the user decides by blind, v9 R5 O)"
+}

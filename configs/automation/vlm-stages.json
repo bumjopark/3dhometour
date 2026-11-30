@@ -1,0 +1,126 @@
+{
+  "version": 1,
+  "provider": "openai",
+  "selection_evidence": [
+    "data/reports/work-orders/WO-179/B-selection.json",
+    "data/reports/work-orders/WO-187/B-selection.json"
+  ],
+  "reasoning_max_output_tokens": 25000,
+  "notes": [
+    "Only OpenAI requests use this policy. Qwen provider and unstaged historical evaluators retain their existing settings.",
+    "video_frames and video_sequence share the fixed benchmark selection. Related video readers inherit it but have not been independently benchmarked.",
+    "window_scene is benchmarked. Window candidate and exterior comparison readers inherit its setting, with their existing distinct questions."
+  ],
+  "stages": {
+    "card_label_reread": {
+      "model": "gpt-6.1-terra",
+      "reasoning_effort": "none",
+      "family": "text"
+    },
+    "card_stacked_text": {
+      "model": "gpt-6.2-sol",
+      "reasoning_effort": "low",
+      "family": "text"
+    },
+    "plan_labels": {
+      "model": "gpt-6.1-terra",
+      "reasoning_effort": "none",
+      "family": "text"
+    },
+    "plan_figure": {
+      "model": "gpt-6.1-terra",
+      "reasoning_effort": "none",
+      "family": "text"
+    },
+    "plan_inventory": {
+      "model": "gpt-6.1-terra",
+      "reasoning_effort": "none",
+      "family": "text"
+    },
+    "plan_captions": {
+      "model": "gpt-6.2-sol",
+      "reasoning_effort": "low",
+      "family": "text"
+    },
+    "area_source": {
+      "model": "gpt-6.1-terra",
+      "reasoning_effort": "none",
+      "family": "text"
+    },
+    "area_value": {
+      "model": "gpt-6.1-terra",
+      "reasoning_effort": "none",
+      "family": "text"
+    },
+    "plan_dimensions": {
+      "model": "gpt-6.1-terra",
+      "reasoning_effort": "none",
+      "family": "text"
+    },
+    "plan_partition": {
+      "model": "gpt-6.1-terra",
+      "reasoning_effort": "none",
+      "family": "text"
+    },
+    "plan_room_cell": {
+      "model": "gpt-6.1-terra",
+      "reasoning_effort": "none",
+      "family": "text"
+    },
+    "neighbor_type": {
+      "model": "gpt-6.1-terra",
+      "reasoning_effort": "none",
+      "family": "text"
+    },
+    "input_card": {
+      "model": "gpt-6.2-sol",
+      "reasoning_effort": "high",
+      "family": "card"
+    },
+    "video_frames": {
+      "model": "gpt-6.2-sol",
+      "reasoning_effort": "high",
+      "family": "video"
+    },
+    "video_sequence": {
+      "model": "gpt-6.2-sol",
+      "reasoning_effort": "high",
+      "family": "video"
+    },
+    "clip_scene": {
+      "model": "gpt-6.2-sol",
+      "reasoning_effort": "high",
+      "family": "video"
+    },
+    "plan_video_state": {
+      "model": "gpt-6.2-sol",
+      "reasoning_effort": "high",
+      "family": "video"
+    },
+    "candidate_video": {
+      "model": "gpt-6.2-sol",
+      "reasoning_effort": "high",
+      "family": "video"
+    },
+    "interval_review": {
+      "model": "gpt-6.2-sol",
+      "reasoning_effort": "high",
+      "family": "video"
+    },
+    "window_scene": {
+      "model": "gpt-6.1-sol",
+      "reasoning_effort": "high",
+      "family": "window"
+    },
+    "window_candidate": {
+      "model": "gpt-6.1-sol",
+      "reasoning_effort": "high",
+      "family": "window"
+    },
+    "exterior_review": {
+      "model": "gpt-6.1-sol",
+      "reasoning_effort": "high",
+      "family": "window"
+    }
+  }
+}

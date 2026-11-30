@@ -1,0 +1,20 @@
+{
+  "work_order": 73,
+  "scope": "URL comparison only; automatic houses without approved photos",
+  "source": "Original procedural geometry and canvas textures authored in this repository",
+  "license": "CC0-1.0",
+  "seed_salt": "wo73-apartments",
+  "grid_spacing_m": 92,
+  "position_jitter_m": 4,
+  "floor_height_m": 2.9,
+  "storeys": [
+    21,
+    25,
+    29
+  ],
+  "ground_below_floor_m": 18,
+  "far_clip_m": 750,
+  "disclosure": "창밖은 예시 풍경입니다. 건물·층수·거리·조경은 실제 단지 복원이 아닙니다.",
+  "ground_extent_m": 1000,
+  "tree_detail": 1
+}

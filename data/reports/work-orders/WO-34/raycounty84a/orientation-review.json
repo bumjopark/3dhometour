@@ -1,0 +1,41 @@
+{
+  "status": "corrected-before-publication",
+  "evidence": [
+    {
+      "source": "primary",
+      "seconds": [
+        955,
+        965,
+        970,
+        1245,
+        1280,
+        1360
+      ],
+      "observations": [
+        "bedroom3 AC door left of rear window",
+        "kitchen utility door right; cabinets left",
+        "common bathroom fixture orientation differs from official plan"
+      ]
+    },
+    {
+      "source": "secondary",
+      "seconds": [
+        59,
+        63,
+        69,
+        80,
+        86
+      ],
+      "observations": [
+        "same left AC door and right utility relation; kitchen appliance options differ"
+      ]
+    }
+  ],
+  "inset_plan": "Unmirrored official template in primary955/1245; not treated as independent evidence of filmed orientation",
+  "decision": "Mirror whole world X using generic coordinate transform; preserve source-pixel trace and earlier unmirrored experiment. Refine kitchen only where two source frames support placement.",
+  "frozen_input_decision_unchanged": true,
+  "input_limit": "Initial type matcher did not audit mirroring. Zero photo-ready rooms remains; no wall or photo registration promoted.",
+  "user_interventions": 0,
+  "manual_new_coordinate_pairs": 5,
+  "extra_stage_note": "Earlier exterior stage includes source extraction and discovery of orientation mismatch."
+}

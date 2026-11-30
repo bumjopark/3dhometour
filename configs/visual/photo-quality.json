@@ -1,0 +1,89 @@
+{
+  "enabled": true,
+  "limits": {
+    "cos_min": 0.27367861321445236,
+    "cos_fade": 0.04,
+    "stretch_max": 7.541674677176489,
+    "stretch_fade": 0.9836966970230198,
+    "anisotropy_max": 8,
+    "anisotropy_fade": 1,
+    "overlap_std_max": 104.10380636952983,
+    "overlap_std_fade": 10,
+    "support_radius": 3,
+    "support_fade": 0.2,
+    "reprojection_error_max": 9.349432440570332,
+    "reprojection_error_fade": 4,
+    "support_min": 0.7,
+    "face_min_retained": 0.8373027954735575
+  },
+  "homes": {
+    "pyeongchon84b-mesh-v21": {
+      "north-base-photo": "./assets/photo-quality/pyeongchon84b-mesh-v21/north-base-photo.png",
+      "west-base-photo": "./assets/photo-quality/pyeongchon84b-mesh-v21/west-base-photo.png",
+      "peninsula-base-photo": "./assets/photo-quality/pyeongchon84b-mesh-v21/peninsula-base-photo.png",
+      "north-upper-photo": "./assets/photo-quality/pyeongchon84b-mesh-v21/north-upper-photo.png",
+      "west-upper-photo": "./assets/photo-quality/pyeongchon84b-mesh-v21/west-upper-photo.png",
+      "peninsula-wall-upper-photo": "./assets/photo-quality/pyeongchon84b-mesh-v21/peninsula-wall-upper-photo.png",
+      "north-backsplash-photo": "./assets/photo-quality/pyeongchon84b-mesh-v21/north-backsplash-photo.png",
+      "west-backsplash-photo": "./assets/photo-quality/pyeongchon84b-mesh-v21/west-backsplash-photo.png",
+      "peninsula-backsplash-photo": "./assets/photo-quality/pyeongchon84b-mesh-v21/peninsula-backsplash-photo.png",
+      "hood-photo": "./assets/photo-quality/pyeongchon84b-mesh-v21/hood-photo.png",
+      "kitchen-window-photo": "./assets/photo-quality/pyeongchon84b-mesh-v21/kitchen-window-photo.png"
+    },
+    "bangbae84a-mesh-v2": {
+      "west-finish-photo": "./assets/photo-quality/bangbae84a-mesh-v2/west-finish-photo.png",
+      "east-finish-photo": "./assets/photo-quality/bangbae84a-mesh-v2/east-finish-photo.png",
+      "south-window-plane-photo": "./assets/photo-quality/bangbae84a-mesh-v2/south-window-plane-photo.png"
+    },
+    "suwon84aot-mesh-v2": {
+      "tv-wall-panel-photo": "./assets/photo-quality/suwon84aot-mesh-v2/tv-wall-panel-photo.png"
+    },
+    "suwon84a-mesh-v7": {
+      "west-backsplash-photo": "./assets/photo-quality/suwon84a-mesh-v7/west-backsplash-photo.png",
+      "west-upper-photo": "./assets/photo-quality/suwon84a-mesh-v7/west-upper-photo.png",
+      "west-base-photo": "./assets/photo-quality/suwon84a-mesh-v7/west-base-photo.png",
+      "oven-photo": "./assets/photo-quality/suwon84a-mesh-v7/oven-photo.png",
+      "hood-photo": "./assets/photo-quality/suwon84a-mesh-v7/hood-photo.png"
+    },
+    "woomioryong84a-mesh-v2": {
+      "north-backsplash-photo": "./assets/photo-quality/woomioryong84a-mesh-v2/north-backsplash-photo.png",
+      "kitchen-window-photo": "./assets/photo-quality/woomioryong84a-mesh-v2/kitchen-window-photo.png",
+      "north-base-photo": "./assets/photo-quality/woomioryong84a-mesh-v2/north-base-photo.png",
+      "oven-front-photo": "./assets/photo-quality/woomioryong84a-mesh-v2/oven-front-photo.png",
+      "left-upper-photo": "./assets/photo-quality/woomioryong84a-mesh-v2/left-upper-photo.png",
+      "right-upper-photo": "./assets/photo-quality/woomioryong84a-mesh-v2/right-upper-photo.png",
+      "hood-photo": "./assets/photo-quality/woomioryong84a-mesh-v2/hood-photo.png",
+      "hood-upper-photo": "./assets/photo-quality/woomioryong84a-mesh-v2/hood-upper-photo.png"
+    }
+  },
+  "hashes": {
+    "./assets/photo-quality/pyeongchon84b-mesh-v21/north-base-photo.png": "4de76f60a8d0b2a3d716c2fce09dab0f8ae8197d566177b9095550476d72aa98",
+    "./assets/photo-quality/pyeongchon84b-mesh-v21/west-base-photo.png": "1ad4fce233bda8408fef884b4d0e765434ea25b8d0127506b4a0bfbacaf386da",
+    "./assets/photo-quality/pyeongchon84b-mesh-v21/peninsula-base-photo.png": "e70b6c227de6915397d46bce9bbb9638a40542c63291bdeb48e00d1cf9082174",
+    "./assets/photo-quality/pyeongchon84b-mesh-v21/north-upper-photo.png": "89ec512bd78f6218f22c0f13779af926921fa2a977e267b7fb3efac7d8755b88",
+    "./assets/photo-quality/pyeongchon84b-mesh-v21/west-upper-photo.png": "67a786b83f5683af3b54d42f28bd4ad1ba1a2c8367fca61818cdaccdfb1bdbe2",
+    "./assets/photo-quality/pyeongchon84b-mesh-v21/peninsula-wall-upper-photo.png": "d60610513b4aa6760367625064dddfa01d4b269a96ec5611c5cb45d265266e52",
+    "./assets/photo-quality/pyeongchon84b-mesh-v21/north-backsplash-photo.png": "dd29ac9c89074f7dec8d0d0de42f7f6840d63b01ca84513168cc23295c3bb946",
+    "./assets/photo-quality/pyeongchon84b-mesh-v21/west-backsplash-photo.png": "d474cabde11d1cb4f7ed3cb126eed8d57cc4e6968b283c762e7613851bd06a86",
+    "./assets/photo-quality/pyeongchon84b-mesh-v21/peninsula-backsplash-photo.png": "881840cce674d99593480f32acc70f3e0c0406f053e6c93b3aa41f9388efd9b2",
+    "./assets/photo-quality/pyeongchon84b-mesh-v21/hood-photo.png": "1cc6f5b98e3c54fc125d4be9d1b24710121da1abab99ef61aae6c8c9bae9e33d",
+    "./assets/photo-quality/pyeongchon84b-mesh-v21/kitchen-window-photo.png": "5a171bc2e9aea6a11ad978ec05077fd0014248a9bb27f041a2772bbf81bd23ea",
+    "./assets/photo-quality/bangbae84a-mesh-v2/west-finish-photo.png": "4e796631941869277e402b3cb5d1a3258ef81521dd9ccdb5b52f80c0f1cfbd6e",
+    "./assets/photo-quality/bangbae84a-mesh-v2/east-finish-photo.png": "ebd5933eb50869d7fcf2fba51fd76cc05f9d494534ee623d43fd114bed3725c8",
+    "./assets/photo-quality/bangbae84a-mesh-v2/south-window-plane-photo.png": "f6a3b7a555b19fdef6eb0f2411313b703e7b729514cca4a2b16d2a43b180cfca",
+    "./assets/photo-quality/suwon84aot-mesh-v2/tv-wall-panel-photo.png": "49da4165c0b8395932167173e84634c760c3afd992a7b58e6db2fa4bde2893a6",
+    "./assets/photo-quality/suwon84a-mesh-v7/west-backsplash-photo.png": "98f1b3329a08676a851b57bf18ad36aeecc877e86398c13c500e533d18460f57",
+    "./assets/photo-quality/suwon84a-mesh-v7/west-upper-photo.png": "b3cb989cf81426bbabbc3ed330b90e1736dc2d7fc7a205c0e30ee618384b72ba",
+    "./assets/photo-quality/suwon84a-mesh-v7/west-base-photo.png": "fb9b31f13c7c5fd8937c374b68b721b35120d848d4ded1dc24a4131f8c6cd694",
+    "./assets/photo-quality/suwon84a-mesh-v7/oven-photo.png": "7e5eb386b7cb9ae372de644dd8816d804939b643e2864aa2173845027f68f94c",
+    "./assets/photo-quality/suwon84a-mesh-v7/hood-photo.png": "626c844e582cb685596a74f3a480fad8e677469c094ad9e0e21c70d913f28d8c",
+    "./assets/photo-quality/woomioryong84a-mesh-v2/north-backsplash-photo.png": "dc5f672fd9faa13366ab0d2bd40d39c46cdfbe778d57c3a7e03f4b357456af84",
+    "./assets/photo-quality/woomioryong84a-mesh-v2/kitchen-window-photo.png": "d4b76a5203d18f58d6c8a95d2d67420b1c8df68a8e297816d31f7fad0322f1b8",
+    "./assets/photo-quality/woomioryong84a-mesh-v2/north-base-photo.png": "35b84a850aadcc9a987cad6193d86223b7030759e449a608abafb7cbd976c427",
+    "./assets/photo-quality/woomioryong84a-mesh-v2/oven-front-photo.png": "e7b8824bdc67eb69e2a28b140b265686878474bda0d806bc78f71771788e0c51",
+    "./assets/photo-quality/woomioryong84a-mesh-v2/left-upper-photo.png": "7d53a1aabb661504fcf3fbd800b4bb0d903a72ad3fa62839fd7f7d0983b55284",
+    "./assets/photo-quality/woomioryong84a-mesh-v2/right-upper-photo.png": "7fc713aa03669100026b942bb6552dcea6dd85cf3c1309d01b9619594cfbd1d6",
+    "./assets/photo-quality/woomioryong84a-mesh-v2/hood-photo.png": "f401033ba18884712e6aa0d990b147613e782dbfac798f16d21cb0886913f478",
+    "./assets/photo-quality/woomioryong84a-mesh-v2/hood-upper-photo.png": "8ad8bf1b482d75dbe2a2ef4a32ca8991525eb405db822c0bab05bb92b6f17a01"
+  }
+}

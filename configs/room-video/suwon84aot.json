@@ -1,0 +1,79 @@
+{
+  "home_path": "viewer/public/homes/suwon84aot-mesh-v1.json",
+  "video_path": "data/raw/suwon84aot/CN65QHSaWDE.mp4",
+  "videos": [
+    {
+      "id": "primary",
+      "youtubeId": "CN65QHSaWDE",
+      "title": "수원 아이파크시티 84A OT 공식 소개",
+      "sameUnit": "unknown"
+    }
+  ],
+  "segments": [
+    {
+      "room": "entry",
+      "video": "primary",
+      "startSeconds": 35,
+      "endSeconds": 44,
+      "basis": "현관 신발장·수납장",
+      "method": "agent_visual_review"
+    },
+    {
+      "room": "corridor",
+      "video": "primary",
+      "startSeconds": 51,
+      "endSeconds": 56,
+      "basis": "중문을 지난 공용 복도·욕실 입구",
+      "method": "agent_visual_review"
+    },
+    {
+      "room": "merged-bedroom",
+      "video": "primary",
+      "startSeconds": 98,
+      "endSeconds": 114,
+      "basis": "침실1·2 연결 옵션과 침대·책상",
+      "method": "agent_visual_review"
+    },
+    {
+      "room": "living",
+      "video": "primary",
+      "startSeconds": 134,
+      "endSeconds": 137,
+      "basis": "거실 소파·TV·유리문, 기존 거실 정합 대상",
+      "method": "agent_visual_review"
+    },
+    {
+      "room": "living",
+      "video": "primary",
+      "startSeconds": 263,
+      "endSeconds": 267,
+      "basis": "마지막 요약 장면의 같은 거실 소파와 TV",
+      "method": "agent_visual_review"
+    },
+    {
+      "room": "kitchen",
+      "video": "primary",
+      "startSeconds": 187,
+      "endSeconds": 196,
+      "basis": "조리대·식탁·가로창",
+      "method": "agent_visual_review"
+    },
+    {
+      "room": "master",
+      "video": "primary",
+      "startSeconds": 214,
+      "endSeconds": 218,
+      "basis": "안방 침대·발코니 문; 210초 다용도실 컷 제외, 214초 침대부터",
+      "method": "agent_visual_review"
+    }
+  ],
+  "unmapped": [
+    "욕실·드레스룸·발코니: 기존 도면에서 보행 제외되어 rooms 항목 없음"
+  ],
+  "source_review": [
+    "data/research/suwon84aot-contact.jpg",
+    "data/reports/work-orders/WO-20/source-review/ot-detail/frames.json",
+    "data/reports/work-orders/WO-20/source-review/ot-living/frames.json"
+  ],
+  "uncertainty": "동일 타입과 통합 침실 옵션을 확인했으나 실제 세대 식별은 없음."
+}

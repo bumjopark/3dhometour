@@ -1,0 +1,336 @@
+{
+  "home_path": "data/experiments/wo-21/production-02/foreon84a-mesh-v1.json",
+  "videos": [
+    {
+      "id": "primary",
+      "youtubeId": "SrjaZkqmGyY",
+      "title": "포레온84A · 사전점검 내부구조 (세로 영상)",
+      "sameUnit": "unknown"
+    },
+    {
+      "id": "secondary",
+      "youtubeId": "0tx5gg9Vjco",
+      "title": "포레온84A · 사전점검 방문기 (좌우 반전형·여러 세대)",
+      "sameUnit": false
+    }
+  ],
+  "segments": [
+    {
+      "room": "entry",
+      "video": "primary",
+      "startSeconds": 34,
+      "endSeconds": 38,
+      "basis": "현관 신발장과 출입문을 복도에서 바라봄",
+      "method": "agent_visual_review",
+      "unit_scope": "primary-unit"
+    },
+    {
+      "room": "corridor",
+      "video": "primary",
+      "startSeconds": 0,
+      "endSeconds": 3,
+      "basis": "방 사이 공용 통로",
+      "method": "agent_visual_review",
+      "unit_scope": "primary-unit"
+    },
+    {
+      "room": "corridor",
+      "video": "primary",
+      "startSeconds": 48,
+      "endSeconds": 52,
+      "basis": "방 사이 공용 통로",
+      "method": "agent_visual_review",
+      "unit_scope": "primary-unit"
+    },
+    {
+      "room": "corridor",
+      "video": "primary",
+      "startSeconds": 74,
+      "endSeconds": 79,
+      "basis": "방 사이 공용 통로",
+      "method": "agent_visual_review",
+      "unit_scope": "primary-unit"
+    },
+    {
+      "room": "bedroom3",
+      "video": "primary",
+      "startSeconds": 3,
+      "endSeconds": 19,
+      "basis": "현관 가까운 오른쪽 작은 방과 붙박이장",
+      "method": "agent_visual_review",
+      "unit_scope": "primary-unit"
+    },
+    {
+      "room": "bedroom3",
+      "video": "primary",
+      "startSeconds": 22,
+      "endSeconds": 31,
+      "basis": "현관 가까운 오른쪽 작은 방과 붙박이장",
+      "method": "agent_visual_review",
+      "unit_scope": "primary-unit"
+    },
+    {
+      "room": "bedroom2",
+      "video": "primary",
+      "startSeconds": 53,
+      "endSeconds": 64,
+      "basis": "거실 옆 작은 방과 전면 창",
+      "method": "agent_visual_review",
+      "unit_scope": "primary-unit"
+    },
+    {
+      "room": "bedroom2",
+      "video": "primary",
+      "startSeconds": 67,
+      "endSeconds": 73,
+      "basis": "거실 옆 작은 방과 전면 창",
+      "method": "agent_visual_review",
+      "unit_scope": "primary-unit"
+    },
+    {
+      "room": "living",
+      "video": "primary",
+      "startSeconds": 79,
+      "endSeconds": 89,
+      "basis": "거실 전면 창·아트월·넓은 바닥",
+      "method": "agent_visual_review",
+      "unit_scope": "primary-unit"
+    },
+    {
+      "room": "living",
+      "video": "primary",
+      "startSeconds": 102,
+      "endSeconds": 106,
+      "basis": "거실 전면 창·아트월·넓은 바닥",
+      "method": "agent_visual_review",
+      "unit_scope": "primary-unit"
+    },
+    {
+      "room": "kitchen",
+      "video": "primary",
+      "startSeconds": 106,
+      "endSeconds": 128,
+      "basis": "싱크대·아일랜드·후드·주방 창",
+      "method": "agent_visual_review",
+      "unit_scope": "primary-unit"
+    },
+    {
+      "room": "master",
+      "video": "primary",
+      "startSeconds": 140,
+      "endSeconds": 151,
+      "basis": "안방 큰 창과 붙박이장·발코니 문",
+      "method": "agent_visual_review",
+      "unit_scope": "primary-unit"
+    },
+    {
+      "room": "master",
+      "video": "primary",
+      "startSeconds": 165,
+      "endSeconds": 171,
+      "basis": "안방 큰 창과 붙박이장·발코니 문",
+      "method": "agent_visual_review",
+      "unit_scope": "primary-unit"
+    },
+    {
+      "room": "dressing",
+      "video": "primary",
+      "startSeconds": 183,
+      "endSeconds": 194,
+      "basis": "안방 뒤 선반·옷장과 뒤쪽 창",
+      "method": "agent_visual_review",
+      "unit_scope": "primary-unit"
+    },
+    {
+      "room": "bathroom1",
+      "video": "primary",
+      "startSeconds": 39,
+      "endSeconds": 47,
+      "basis": "공용 욕조·세면대",
+      "method": "agent_visual_review",
+      "unit_scope": "primary-unit"
+    },
+    {
+      "room": "bathroom2",
+      "video": "primary",
+      "startSeconds": 173,
+      "endSeconds": 181,
+      "basis": "안방 샤워부스·세면대",
+      "method": "agent_visual_review",
+      "unit_scope": "primary-unit"
+    },
+    {
+      "room": "balcony1",
+      "video": "primary",
+      "startSeconds": 152,
+      "endSeconds": 157,
+      "basis": "안방 옆 타일 발코니",
+      "method": "agent_visual_review",
+      "unit_scope": "primary-unit"
+    },
+    {
+      "room": "utility",
+      "video": "primary",
+      "startSeconds": 129,
+      "endSeconds": 138,
+      "basis": "주방 옆 타일 다용도실·작은 창",
+      "method": "agent_visual_review",
+      "unit_scope": "primary-unit"
+    },
+    {
+      "room": "corridor",
+      "video": "secondary",
+      "startSeconds": 599,
+      "endSeconds": 602,
+      "basis": "방 사이 공용 통로",
+      "method": "agent_visual_review",
+      "unit_scope": "secondary-unit-B"
+    },
+    {
+      "room": "bedroom3",
+      "video": "secondary",
+      "startSeconds": 603,
+      "endSeconds": 610,
+      "basis": "현관 가까운 오른쪽 작은 방과 붙박이장",
+      "method": "agent_visual_review",
+      "unit_scope": "secondary-unit-B"
+    },
+    {
+      "room": "bedroom2",
+      "video": "secondary",
+      "startSeconds": 529,
+      "endSeconds": 543,
+      "basis": "거실 옆 작은 방과 전면 창",
+      "method": "agent_visual_review",
+      "unit_scope": "secondary-unit-A"
+    },
+    {
+      "room": "living",
+      "video": "secondary",
+      "startSeconds": 424,
+      "endSeconds": 434,
+      "basis": "거실 전면 창·아트월·넓은 바닥",
+      "method": "agent_visual_review",
+      "unit_scope": "secondary-unit-A"
+    },
+    {
+      "room": "living",
+      "video": "secondary",
+      "startSeconds": 458,
+      "endSeconds": 467,
+      "basis": "거실 전면 창·아트월·넓은 바닥",
+      "method": "agent_visual_review",
+      "unit_scope": "secondary-unit-A"
+    },
+    {
+      "room": "living",
+      "video": "secondary",
+      "startSeconds": 483,
+      "endSeconds": 490,
+      "basis": "거실 전면 창·아트월·넓은 바닥",
+      "method": "agent_visual_review",
+      "unit_scope": "secondary-unit-A"
+    },
+    {
+      "room": "kitchen",
+      "video": "secondary",
+      "startSeconds": 471,
+      "endSeconds": 480,
+      "basis": "싱크대·아일랜드·후드·주방 창",
+      "method": "agent_visual_review",
+      "unit_scope": "secondary-unit-A"
+    },
+    {
+      "room": "alpha",
+      "video": "secondary",
+      "startSeconds": 468,
+      "endSeconds": 471,
+      "basis": "주방 옆 빈 알파공간·작은 뒤쪽 창",
+      "method": "agent_visual_review",
+      "unit_scope": "secondary-unit-A"
+    },
+    {
+      "room": "master",
+      "video": "secondary",
+      "startSeconds": 490,
+      "endSeconds": 496,
+      "basis": "안방 큰 창과 붙박이장·발코니 문",
+      "method": "agent_visual_review",
+      "unit_scope": "secondary-unit-A"
+    },
+    {
+      "room": "master",
+      "video": "secondary",
+      "startSeconds": 518,
+      "endSeconds": 522,
+      "basis": "안방 큰 창과 붙박이장·발코니 문",
+      "method": "agent_visual_review",
+      "unit_scope": "secondary-unit-A"
+    },
+    {
+      "room": "dressing",
+      "video": "secondary",
+      "startSeconds": 501,
+      "endSeconds": 518,
+      "basis": "안방 뒤 선반·옷장과 뒤쪽 창",
+      "method": "agent_visual_review",
+      "unit_scope": "secondary-unit-A"
+    },
+    {
+      "room": "bathroom1",
+      "video": "secondary",
+      "startSeconds": 595,
+      "endSeconds": 599,
+      "basis": "공용 욕조·세면대",
+      "method": "agent_visual_review",
+      "unit_scope": "secondary-unit-B"
+    },
+    {
+      "room": "bathroom2",
+      "video": "secondary",
+      "startSeconds": 523,
+      "endSeconds": 528,
+      "basis": "안방 샤워부스·세면대",
+      "method": "agent_visual_review",
+      "unit_scope": "secondary-unit-A"
+    },
+    {
+      "room": "balcony1",
+      "video": "secondary",
+      "startSeconds": 496,
+      "endSeconds": 501,
+      "basis": "안방 옆 타일 발코니",
+      "method": "agent_visual_review",
+      "unit_scope": "secondary-unit-A"
+    },
+    {
+      "room": "utility",
+      "video": "secondary",
+      "startSeconds": 480,
+      "endSeconds": 483,
+      "basis": "주방 옆 타일 다용도실·작은 창",
+      "method": "agent_visual_review",
+      "unit_scope": "secondary-unit-A"
+    },
+    {
+      "room": "ac",
+      "video": "secondary",
+      "startSeconds": 658,
+      "endSeconds": 662,
+      "basis": "발코니 실외기와 설치 공간",
+      "method": "agent_visual_review",
+      "unit_scope": "secondary-unit-B"
+    }
+  ],
+  "same_unit_basis": {
+    "primary": "주 영상 자체는 연속 한 세대; 도면의 특정 동·호와 동일성은 미확인.",
+    "secondary": "Kitchen alpha is left and utility/fridge is right when looking from living, opposite to provided floorplan and primary video. Multiple84A units appear within video. Separate mirrored type/option; links only, no geometry/photo pooling."
+  },
+  "unmapped": [],
+  "source_review": [
+    "data/experiments/wo-21/prepare-primary/contact-00.jpg",
+    "data/experiments/wo-21/prepare-secondary/contact-02.jpg",
+    "data/experiments/wo-21/prepare-secondary/contact-03.jpg",
+    "data/experiments/wo-21/prepare-secondary/contact-04.jpg"
+  ]
+}

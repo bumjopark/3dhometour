@@ -1,0 +1,11 @@
+{
+  "default_style": "detailed",
+  "body": "#ae9e88",
+  "door": "#e2d9c9",
+  "inset": "#cec2ae",
+  "plinth": "#6e6559",
+  "handle": "#625c51",
+  "door_gap": 0.014,
+  "handle_height": 0.25,
+  "crown_height": 0.045
+}

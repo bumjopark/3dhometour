@@ -1,0 +1,2119 @@
+{
+  "description": "Self-made illustrative facades approximately matched to observed source photograph UV boundaries, facade colors, apparent storeys and roof shapes. No recovered/surveyed complex geometry. UV guides are appearance annotations, not metric measurements.",
+  "homes": {
+    "foreon84a-mesh-v2": {
+      "replaceGenericCity": true,
+      "windows": {
+        "living-plan-window": {
+          "sky": {
+            "top": "#c0cbcf",
+            "horizon": "#e5e9e9"
+          },
+          "buildings": [
+            {
+              "left": -0.45,
+              "right": 0.22,
+              "top": 1.3,
+              "distance": 48,
+              "depth": 8,
+              "wall": "#829495",
+              "windows": "#677f85",
+              "bands": "#b4c4c2",
+              "floors": 21,
+              "columns": 13,
+              "roof": "flat",
+              "facadeTileId": "foreon-street",
+              "facadeTile": {
+                "repeat": [
+                  6.281671890739461,
+                  7.068533890763369
+                ],
+                "offset": [
+                  -4.819617490211739,
+                  -0.5533435697856369
+                ],
+                "basis": "Repeated observed facade pattern; phase aligned to source photo coordinates",
+                "url": "/visual/outside/facade-foreon-street-cb0b05af58e4.webp"
+              }
+            },
+            {
+              "left": 0.45,
+              "right": 0.78,
+              "top": 0.67,
+              "distance": 48,
+              "depth": 8,
+              "wall": "#aebdbd",
+              "windows": "#8d9fa3",
+              "bands": "#cfdddd",
+              "floors": 28,
+              "columns": 8,
+              "roof": "flat",
+              "facadeTileId": "foreon-mid",
+              "facadeTile": {
+                "repeat": [
+                  2.0907096774193548,
+                  5.555407726356823
+                ],
+                "offset": [
+                  -0.5683870967741935,
+                  -3.4687056933608713
+                ],
+                "basis": "Repeated observed facade pattern; phase aligned to source photo coordinates",
+                "url": "/visual/outside/facade-foreon-mid-09d080c1ec06.webp"
+              }
+            },
+            {
+              "left": 0.82,
+              "right": 1.42,
+              "top": 0.75,
+              "distance": 48,
+              "depth": 8,
+              "wall": "#b3c1c2",
+              "windows": "#829aa4",
+              "bands": "#cfdddd",
+              "floors": 26,
+              "columns": 21,
+              "roof": "flat",
+              "facadeTileId": "foreon-office",
+              "facadeTile": {
+                "repeat": [
+                  7.8056898893848246,
+                  3.680275627385288
+                ],
+                "offset": [
+                  -0.5823798758005049,
+                  -1.5858048754389613
+                ],
+                "basis": "Repeated observed facade pattern; phase aligned to source photo coordinates",
+                "url": "/visual/outside/facade-foreon-office-d9da3e6ed8c9.webp"
+              }
+            }
+          ],
+          "basis": {
+            "kind": "approximate-photo-matched",
+            "video": "https://www.youtube.com/watch?v=SrjaZkqmGyY",
+            "seconds": [
+              93.0,
+              97.0
+            ],
+            "measured": false
+          }
+        },
+        "bedroom2-plan-window": {
+          "sky": {
+            "top": "#c0cbcf",
+            "horizon": "#e5e9e9"
+          },
+          "buildings": [
+            {
+              "left": -1.5,
+              "right": 2.5,
+              "top": 1.6,
+              "distance": 48,
+              "depth": 8,
+              "wall": "#80b8c4",
+              "windows": "#5c91a6",
+              "bands": "#b2dce1",
+              "floors": 20,
+              "columns": 32,
+              "roof": "flat",
+              "facadeTileId": "foreon-blue",
+              "facadeTile": {
+                "offset": [
+                  0,
+                  0
+                ],
+                "basis": "Observed pattern transferred using assumed 3.2m window-module and 3.1m floor pitch. Appearance only; dimensions not surveyed.",
+                "url": "/visual/outside/facade-foreon-blue-a01191b2abac.webp",
+                "physicalPitch": [
+                  3.2,
+                  3.1
+                ],
+                "patternCells": [
+                  2,
+                  4
+                ]
+              }
+            }
+          ],
+          "basis": {
+            "kind": "approximate-photo-matched",
+            "video": "https://www.youtube.com/watch?v=SrjaZkqmGyY",
+            "seconds": [
+              59.0
+            ],
+            "measured": false
+          }
+        },
+        "bedroom3-plan-window": {
+          "sky": {
+            "top": "#c0cbcf",
+            "horizon": "#e5e9e9"
+          },
+          "buildings": [
+            {
+              "left": -1.5,
+              "right": 2.5,
+              "top": 1.6,
+              "distance": 48,
+              "depth": 8,
+              "wall": "#86b3b9",
+              "windows": "#648f9d",
+              "bands": "#bcdbdb",
+              "floors": 25,
+              "columns": 31,
+              "roof": "flat",
+              "facadeTileId": "foreon-blue",
+              "facadeTile": {
+                "repeat": [
+                  15.347357458341078,
+                  6.159937251105791
+                ],
+                "offset": [
+                  -5.98125190544025,
+                  -2.2847961222844546
+                ],
+                "basis": "Repeated observed facade pattern; phase aligned to source photo coordinates",
+                "url": "/visual/outside/facade-foreon-blue-a01191b2abac.webp"
+              }
+            }
+          ],
+          "basis": {
+            "kind": "approximate-photo-matched",
+            "video": "https://www.youtube.com/watch?v=SrjaZkqmGyY",
+            "seconds": [
+              8.0,
+              9.0
+            ],
+            "measured": false
+          }
+        },
+        "balcony1-plan-window": {
+          "sky": {
+            "top": "#c0cbcf",
+            "horizon": "#e5e9e9"
+          },
+          "buildings": [
+            {
+              "left": -0.48,
+              "right": 0.16,
+              "top": 1.35,
+              "distance": 48,
+              "depth": 8,
+              "wall": "#95a8b0",
+              "windows": "#7e9fae",
+              "bands": "#cfdddd",
+              "floors": 37,
+              "columns": 14,
+              "roof": "flat",
+              "facadeTileId": "foreon-street",
+              "facadeTile": {
+                "offset": [
+                  0,
+                  0
+                ],
+                "basis": "Observed pattern transferred using assumed 3.2m window-module and 3.1m floor pitch. Appearance only; dimensions not surveyed.",
+                "url": "/visual/outside/facade-foreon-street-cb0b05af58e4.webp",
+                "physicalPitch": [
+                  3.2,
+                  3.1
+                ],
+                "patternCells": [
+                  2,
+                  3
+                ]
+              }
+            },
+            {
+              "left": 0.43,
+              "right": 0.78,
+              "top": 0.71,
+              "distance": 48,
+              "depth": 8,
+              "wall": "#b6cbd0",
+              "windows": "#7e9fae",
+              "bands": "#cfdddd",
+              "floors": 20,
+              "columns": 8,
+              "roof": "flat",
+              "facadeTileId": "foreon-mid",
+              "facadeTile": {
+                "offset": [
+                  0,
+                  0
+                ],
+                "basis": "Observed pattern transferred using assumed 3.2m window-module and 3.1m floor pitch. Appearance only; dimensions not surveyed.",
+                "url": "/visual/outside/facade-foreon-mid-09d080c1ec06.webp",
+                "physicalPitch": [
+                  3.2,
+                  3.1
+                ],
+                "patternCells": [
+                  4,
+                  5
+                ]
+              }
+            },
+            {
+              "left": 0.83,
+              "right": 1.55,
+              "top": 0.83,
+              "distance": 48,
+              "depth": 8,
+              "wall": "#b6cbd0",
+              "windows": "#7e9fae",
+              "bands": "#cfdddd",
+              "floors": 23,
+              "columns": 16,
+              "roof": "flat",
+              "facadeTileId": "foreon-office",
+              "facadeTile": {
+                "offset": [
+                  0,
+                  0
+                ],
+                "basis": "Observed pattern transferred using assumed 3.2m window-module and 3.1m floor pitch. Appearance only; dimensions not surveyed.",
+                "url": "/visual/outside/facade-foreon-office-d9da3e6ed8c9.webp",
+                "physicalPitch": [
+                  3.2,
+                  3.1
+                ],
+                "patternCells": [
+                  2.7,
+                  7
+                ]
+              }
+            }
+          ],
+          "basis": {
+            "kind": "approximate-photo-matched",
+            "video": "https://www.youtube.com/watch?v=SrjaZkqmGyY",
+            "seconds": [
+              159.0,
+              161.0
+            ],
+            "measured": false
+          }
+        },
+        "dressing-plan-window": {
+          "sky": {
+            "top": "#c8e5e9",
+            "horizon": "#e8f4f0"
+          },
+          "buildings": [
+            {
+              "left": -0.6,
+              "right": 0.09,
+              "top": 0.68,
+              "distance": 48,
+              "depth": 8,
+              "wall": "#b6cbd0",
+              "windows": "#7e9fae",
+              "bands": "#cfdddd",
+              "floors": 16,
+              "columns": 8,
+              "roof": "flat",
+              "facadeTileId": "foreon-blue",
+              "facadeTile": {
+                "offset": [
+                  0,
+                  0
+                ],
+                "basis": "Observed pattern transferred using assumed 3.2m window-module and 3.1m floor pitch. Appearance only; dimensions not surveyed.",
+                "url": "/visual/outside/facade-foreon-blue-a01191b2abac.webp",
+                "physicalPitch": [
+                  3.2,
+                  3.1
+                ],
+                "patternCells": [
+                  2,
+                  4
+                ]
+              }
+            },
+            {
+              "left": 0.09,
+              "right": 0.3,
+              "top": 0.6,
+              "distance": 48,
+              "depth": 8,
+              "wall": "#b6cbd0",
+              "windows": "#7e9fae",
+              "bands": "#cfdddd",
+              "floors": 13,
+              "columns": 2,
+              "roof": "flat",
+              "facadeTileId": "foreon-blue",
+              "facadeTile": {
+                "offset": [
+                  0,
+                  0
+                ],
+                "basis": "Observed pattern transferred using assumed 3.2m window-module and 3.1m floor pitch. Appearance only; dimensions not surveyed.",
+                "url": "/visual/outside/facade-foreon-blue-a01191b2abac.webp",
+                "physicalPitch": [
+                  3.2,
+                  3.1
+                ],
+                "patternCells": [
+                  2,
+                  4
+                ]
+              }
+            },
+            {
+              "left": 0.3,
+              "right": 0.52,
+              "top": 0.49,
+              "distance": 48,
+              "depth": 8,
+              "wall": "#b6cbd0",
+              "windows": "#7e9fae",
+              "bands": "#cfdddd",
+              "floors": 10,
+              "columns": 2,
+              "roof": "flat",
+              "facadeTileId": "foreon-blue",
+              "facadeTile": {
+                "offset": [
+                  0,
+                  0
+                ],
+                "basis": "Observed pattern transferred using assumed 3.2m window-module and 3.1m floor pitch. Appearance only; dimensions not surveyed.",
+                "url": "/visual/outside/facade-foreon-blue-a01191b2abac.webp",
+                "physicalPitch": [
+                  3.2,
+                  3.1
+                ],
+                "patternCells": [
+                  2,
+                  4
+                ]
+              }
+            },
+            {
+              "left": 0.65,
+              "right": 1.9,
+              "top": 1.25,
+              "distance": 48,
+              "depth": 8,
+              "wall": "#b6cbd0",
+              "windows": "#7e9fae",
+              "bands": "#cfdddd",
+              "floors": 33,
+              "columns": 14,
+              "roof": "flat",
+              "facadeTileId": "foreon-blue",
+              "facadeTile": {
+                "offset": [
+                  0,
+                  0
+                ],
+                "basis": "Observed pattern transferred using assumed 3.2m window-module and 3.1m floor pitch. Appearance only; dimensions not surveyed.",
+                "url": "/visual/outside/facade-foreon-blue-a01191b2abac.webp",
+                "physicalPitch": [
+                  3.2,
+                  3.1
+                ],
+                "patternCells": [
+                  2,
+                  4
+                ]
+              }
+            }
+          ],
+          "basis": {
+            "kind": "approximate-photo-matched",
+            "video": "https://www.youtube.com/watch?v=SrjaZkqmGyY",
+            "seconds": [
+              193.0
+            ],
+            "measured": false
+          }
+        },
+        "utility-plan-window": {
+          "sky": {
+            "top": "#e5f4f1",
+            "horizon": "#eff8f3"
+          },
+          "buildings": [
+            {
+              "left": -0.8,
+              "right": 0.29,
+              "top": 0.51,
+              "distance": 48,
+              "depth": 8,
+              "wall": "#a8c8d9",
+              "windows": "#7b9cae",
+              "bands": "#d1e7ed",
+              "floors": 28,
+              "columns": 16,
+              "roof": "flat",
+              "facadeTileId": "foreon-pale",
+              "facadeTile": {
+                "repeat": [
+                  9.838972392242242,
+                  5.567816976092797
+                ],
+                "offset": [
+                  -7.844625432333058,
+                  -3.0729115032809102
+                ],
+                "basis": "Repeated observed facade pattern; phase aligned to source photo coordinates",
+                "url": "/visual/outside/facade-foreon-pale-b25b12ee3b70.webp"
+              }
+            },
+            {
+              "left": 0.49,
+              "right": 0.71,
+              "top": 0.35,
+              "distance": 48,
+              "depth": 8,
+              "wall": "#bfd6e1",
+              "windows": "#7e9fae",
+              "bands": "#cfdddd",
+              "floors": 23,
+              "columns": 3,
+              "roof": "flat",
+              "facadeTileId": "foreon-pale",
+              "facadeTile": {
+                "repeat": [
+                  1.985847638801186,
+                  4.504419002017518
+                ],
+                "offset": [
+                  3.799662995182989,
+                  -3.0729115032809102
+                ],
+                "basis": "Repeated observed facade pattern; phase aligned to source photo coordinates",
+                "url": "/visual/outside/facade-foreon-pale-b25b12ee3b70.webp"
+              }
+            },
+            {
+              "left": 0.72,
+              "right": 0.91,
+              "top": 0.28,
+              "distance": 48,
+              "depth": 8,
+              "wall": "#bdd4e0",
+              "windows": "#7e9fae",
+              "bands": "#cfdddd",
+              "floors": 20,
+              "columns": 3,
+              "roof": "flat",
+              "facadeTileId": "foreon-pale",
+              "facadeTile": {
+                "repeat": [
+                  1.715050233510116,
+                  4.039182388359583
+                ],
+                "offset": [
+                  5.875776435747866,
+                  -3.0729115032809102
+                ],
+                "basis": "Repeated observed facade pattern; phase aligned to source photo coordinates",
+                "url": "/visual/outside/facade-foreon-pale-b25b12ee3b70.webp"
+              }
+            },
+            {
+              "left": 0.92,
+              "right": 1.8,
+              "top": 0.22,
+              "distance": 48,
+              "depth": 8,
+              "wall": "#d1e0e5",
+              "windows": "#7e9fae",
+              "bands": "#cfdddd",
+              "floors": 18,
+              "columns": 13,
+              "roof": "flat",
+              "facadeTileId": "foreon-pale",
+              "facadeTile": {
+                "repeat": [
+                  7.943390555204745,
+                  3.640408148081353
+                ],
+                "offset": [
+                  7.681092471021673,
+                  -3.0729115032809102
+                ],
+                "basis": "Repeated observed facade pattern; phase aligned to source photo coordinates",
+                "url": "/visual/outside/facade-foreon-pale-b25b12ee3b70.webp"
+              }
+            }
+          ],
+          "basis": {
+            "kind": "approximate-photo-matched",
+            "video": "https://www.youtube.com/watch?v=SrjaZkqmGyY",
+            "seconds": [
+              133.0,
+              134.0
+            ],
+            "measured": false
+          }
+        },
+        "kitchen-plan-window": {
+          "sky": {
+            "top": "#c8e5e9",
+            "horizon": "#e8f4f0"
+          },
+          "buildings": [
+            {
+              "left": -0.6,
+              "right": 0.14,
+              "top": 1.22,
+              "distance": 48,
+              "depth": 8,
+              "wall": "#b6cbd0",
+              "windows": "#7e9fae",
+              "bands": "#cfdddd",
+              "floors": 18,
+              "columns": 14,
+              "roof": "flat",
+              "facadeTileId": "foreon-blue",
+              "facadeTile": {
+                "offset": [
+                  0,
+                  0
+                ],
+                "basis": "Observed pattern transferred using assumed 3.2m window-module and 3.1m floor pitch. Appearance only; dimensions not surveyed.",
+                "url": "/visual/outside/facade-foreon-blue-a01191b2abac.webp",
+                "physicalPitch": [
+                  3.2,
+                  3.1
+                ],
+                "patternCells": [
+                  2,
+                  4
+                ]
+              }
+            },
+            {
+              "left": 0.18,
+              "right": 0.35,
+              "top": 0.87,
+              "distance": 48,
+              "depth": 8,
+              "wall": "#b6cbd0",
+              "windows": "#7e9fae",
+              "bands": "#cfdddd",
+              "floors": 13,
+              "columns": 3,
+              "roof": "flat",
+              "facadeTileId": "foreon-blue",
+              "facadeTile": {
+                "offset": [
+                  0,
+                  0
+                ],
+                "basis": "Observed pattern transferred using assumed 3.2m window-module and 3.1m floor pitch. Appearance only; dimensions not surveyed.",
+                "url": "/visual/outside/facade-foreon-blue-a01191b2abac.webp",
+                "physicalPitch": [
+                  3.2,
+                  3.1
+                ],
+                "patternCells": [
+                  2,
+                  4
+                ]
+              }
+            },
+            {
+              "left": 0.4,
+              "right": 0.57,
+              "top": 0.7,
+              "distance": 48,
+              "depth": 8,
+              "wall": "#b6cbd0",
+              "windows": "#7e9fae",
+              "bands": "#cfdddd",
+              "floors": 10,
+              "columns": 3,
+              "roof": "flat",
+              "facadeTileId": "foreon-blue",
+              "facadeTile": {
+                "offset": [
+                  0,
+                  0
+                ],
+                "basis": "Observed pattern transferred using assumed 3.2m window-module and 3.1m floor pitch. Appearance only; dimensions not surveyed.",
+                "url": "/visual/outside/facade-foreon-blue-a01191b2abac.webp",
+                "physicalPitch": [
+                  3.2,
+                  3.1
+                ],
+                "patternCells": [
+                  2,
+                  4
+                ]
+              }
+            },
+            {
+              "left": 0.64,
+              "right": 1.55,
+              "top": 1.32,
+              "distance": 48,
+              "depth": 8,
+              "wall": "#b6cbd0",
+              "windows": "#7e9fae",
+              "bands": "#cfdddd",
+              "floors": 20,
+              "columns": 17,
+              "roof": "flat",
+              "facadeTileId": "foreon-blue",
+              "facadeTile": {
+                "offset": [
+                  0,
+                  0
+                ],
+                "basis": "Observed pattern transferred using assumed 3.2m window-module and 3.1m floor pitch. Appearance only; dimensions not surveyed.",
+                "url": "/visual/outside/facade-foreon-blue-a01191b2abac.webp",
+                "physicalPitch": [
+                  3.2,
+                  3.1
+                ],
+                "patternCells": [
+                  2,
+                  4
+                ]
+              }
+            }
+          ],
+          "basis": {
+            "kind": "approximate-photo-matched",
+            "video": "https://www.youtube.com/watch?v=SrjaZkqmGyY",
+            "seconds": [
+              123.0
+            ],
+            "measured": false
+          }
+        },
+        "alpha-plan-window": {
+          "sky": {
+            "top": "#c0cbcf",
+            "horizon": "#e5e9e9"
+          },
+          "projection": {
+            "tanHorizontal": 0.65,
+            "tanVertical": 0.65,
+            "horizonUV": 0.5
+          },
+          "buildings": [
+            {
+              "left": -0.5,
+              "right": 0.05,
+              "top": 0.85,
+              "distance": 48,
+              "depth": 8,
+              "wall": "#b6cbd0",
+              "windows": "#7e9fae",
+              "bands": "#cfdddd",
+              "floors": 25,
+              "columns": 5,
+              "roof": "flat"
+            },
+            {
+              "left": 0.3,
+              "right": 0.65,
+              "top": 0.75,
+              "distance": 48,
+              "depth": 8,
+              "wall": "#b6cbd0",
+              "windows": "#7e9fae",
+              "bands": "#cfdddd",
+              "floors": 25,
+              "columns": 5,
+              "roof": "flat"
+            },
+            {
+              "left": 0.9,
+              "right": 1.4,
+              "top": 0.95,
+              "distance": 48,
+              "depth": 8,
+              "wall": "#b6cbd0",
+              "windows": "#7e9fae",
+              "bands": "#cfdddd",
+              "floors": 25,
+              "columns": 5,
+              "roof": "flat"
+            }
+          ],
+          "basis": {
+            "kind": "unobserved-primary-direction",
+            "consideredVideo": "https://www.youtube.com/watch?v=0tx5gg9Vjco",
+            "seconds": [
+              630,
+              631,
+              632
+            ],
+            "note": "Secondary video contains narrow views from a different/mirrored unit; not adopted as this unit exterior. Approximate context only."
+          }
+        }
+      }
+    },
+    "bangbae84a-mesh-v2": {
+      "replaceGenericCity": true,
+      "windows": {
+        "living-photo-left": {
+          "sky": {
+            "top": "#84bce9",
+            "horizon": "#d9edf4"
+          },
+          "buildings": [
+            {
+              "left": -0.38,
+              "right": 0.13,
+              "top": 0.67,
+              "distance": 24,
+              "depth": 8,
+              "wall": "#bdc2bd",
+              "windows": "#96a1a3",
+              "bands": "#cfdddd",
+              "floors": 16,
+              "columns": 5,
+              "roof": "stepped"
+            },
+            {
+              "left": 0.23,
+              "right": 0.47,
+              "top": 0.48,
+              "distance": 27,
+              "depth": 8,
+              "wall": "#b0b2ac",
+              "windows": "#959e9d",
+              "bands": "#cfdddd",
+              "floors": 9,
+              "columns": 5,
+              "roof": "flat"
+            },
+            {
+              "left": 0.52,
+              "right": 0.67,
+              "top": 0.58,
+              "distance": 26,
+              "depth": 8,
+              "wall": "#b6b8b7",
+              "windows": "#7b898e",
+              "bands": "#cfdddd",
+              "floors": 13,
+              "columns": 5,
+              "roof": "flat"
+            },
+            {
+              "left": 0.7,
+              "right": 1.25,
+              "top": 0.98,
+              "distance": 28,
+              "depth": 8,
+              "wall": "#bbc0c5",
+              "windows": "#687982",
+              "bands": "#d3d6d8",
+              "floors": 27,
+              "columns": 10,
+              "roof": "flat",
+              "facadeTileId": "bangbae-wall",
+              "facadeTile": {
+                "repeat": [
+                  4.885638297872342,
+                  3.388206924607998
+                ],
+                "offset": [
+                  -0.8457446808510647,
+                  -1.503350061819915
+                ],
+                "basis": "Repeated observed facade pattern; phase aligned to source photo coordinates",
+                "url": "/visual/outside/facade-bangbae-wall-3780fbd95cf8.webp"
+              }
+            }
+          ],
+          "basis": {
+            "kind": "approximate-photo-matched",
+            "video": "https://www.youtube.com/watch?v=PwfLoA6u53s",
+            "seconds": [
+              360.0,
+              358.0
+            ],
+            "measured": false
+          }
+        },
+        "living-photo-middle": {
+          "sky": {
+            "top": "#84bce9",
+            "horizon": "#d9edf4"
+          },
+          "buildings": [
+            {
+              "left": -0.38,
+              "right": 0.13,
+              "top": 0.67,
+              "distance": 24,
+              "depth": 8,
+              "wall": "#bdc2bd",
+              "windows": "#96a1a3",
+              "bands": "#cfdddd",
+              "floors": 16,
+              "columns": 5,
+              "roof": "stepped"
+            },
+            {
+              "left": 0.23,
+              "right": 0.47,
+              "top": 0.48,
+              "distance": 27,
+              "depth": 8,
+              "wall": "#b0b2ac",
+              "windows": "#959e9d",
+              "bands": "#cfdddd",
+              "floors": 9,
+              "columns": 5,
+              "roof": "flat"
+            },
+            {
+              "left": 0.52,
+              "right": 0.67,
+              "top": 0.58,
+              "distance": 26,
+              "depth": 8,
+              "wall": "#b6b8b7",
+              "windows": "#7b898e",
+              "bands": "#cfdddd",
+              "floors": 13,
+              "columns": 5,
+              "roof": "flat"
+            },
+            {
+              "left": 0.7,
+              "right": 1.25,
+              "top": 0.98,
+              "distance": 28,
+              "depth": 8,
+              "wall": "#bbc0c5",
+              "windows": "#687982",
+              "bands": "#d3d6d8",
+              "floors": 27,
+              "columns": 10,
+              "roof": "flat",
+              "facadeTileId": "bangbae-wall",
+              "facadeTile": {
+                "repeat": [
+                  4.885638297872342,
+                  3.388206924607998
+                ],
+                "offset": [
+                  -0.8457446808510647,
+                  -1.503350061819915
+                ],
+                "basis": "Repeated observed facade pattern; phase aligned to source photo coordinates",
+                "url": "/visual/outside/facade-bangbae-wall-3780fbd95cf8.webp"
+              }
+            }
+          ],
+          "basis": {
+            "kind": "approximate-photo-matched",
+            "video": "https://www.youtube.com/watch?v=PwfLoA6u53s",
+            "seconds": [
+              360.0,
+              358.0
+            ],
+            "measured": false
+          }
+        },
+        "living-photo-right": {
+          "sky": {
+            "top": "#84bce9",
+            "horizon": "#d9edf4"
+          },
+          "buildings": [
+            {
+              "left": -0.38,
+              "right": 0.13,
+              "top": 0.67,
+              "distance": 24,
+              "depth": 8,
+              "wall": "#bdc2bd",
+              "windows": "#96a1a3",
+              "bands": "#cfdddd",
+              "floors": 16,
+              "columns": 5,
+              "roof": "stepped"
+            },
+            {
+              "left": 0.23,
+              "right": 0.47,
+              "top": 0.48,
+              "distance": 27,
+              "depth": 8,
+              "wall": "#b0b2ac",
+              "windows": "#959e9d",
+              "bands": "#cfdddd",
+              "floors": 9,
+              "columns": 5,
+              "roof": "flat"
+            },
+            {
+              "left": 0.52,
+              "right": 0.67,
+              "top": 0.58,
+              "distance": 26,
+              "depth": 8,
+              "wall": "#b6b8b7",
+              "windows": "#7b898e",
+              "bands": "#cfdddd",
+              "floors": 13,
+              "columns": 5,
+              "roof": "flat"
+            },
+            {
+              "left": 0.7,
+              "right": 1.25,
+              "top": 0.98,
+              "distance": 28,
+              "depth": 8,
+              "wall": "#bbc0c5",
+              "windows": "#687982",
+              "bands": "#d3d6d8",
+              "floors": 27,
+              "columns": 10,
+              "roof": "flat",
+              "facadeTileId": "bangbae-wall",
+              "facadeTile": {
+                "repeat": [
+                  4.885638297872342,
+                  3.388206924607998
+                ],
+                "offset": [
+                  -0.8457446808510647,
+                  -1.503350061819915
+                ],
+                "basis": "Repeated observed facade pattern; phase aligned to source photo coordinates",
+                "url": "/visual/outside/facade-bangbae-wall-3780fbd95cf8.webp"
+              }
+            }
+          ],
+          "basis": {
+            "kind": "approximate-photo-matched",
+            "video": "https://www.youtube.com/watch?v=PwfLoA6u53s",
+            "seconds": [
+              360.0,
+              358.0
+            ],
+            "measured": false
+          }
+        }
+      }
+    },
+    "pyeongchon84b-mesh-v21": {
+      "replaceGenericCity": true,
+      "windows": {
+        "kitchen-window": {
+          "sky": {
+            "top": "#ddebf0",
+            "horizon": "#eff3f3"
+          },
+          "projection": {
+            "tanHorizontal": 0.65,
+            "tanVertical": 0.65,
+            "horizonUV": 0.5
+          },
+          "buildings": [
+            {
+              "left": -0.5,
+              "right": 0.05,
+              "top": 0.85,
+              "distance": 48,
+              "depth": 8,
+              "wall": "#b6cbd0",
+              "windows": "#7e9fae",
+              "bands": "#cfdddd",
+              "floors": 25,
+              "columns": 5,
+              "roof": "flat"
+            },
+            {
+              "left": 0.3,
+              "right": 0.65,
+              "top": 0.75,
+              "distance": 48,
+              "depth": 8,
+              "wall": "#b6cbd0",
+              "windows": "#7e9fae",
+              "bands": "#cfdddd",
+              "floors": 25,
+              "columns": 5,
+              "roof": "flat"
+            },
+            {
+              "left": 0.9,
+              "right": 1.4,
+              "top": 0.95,
+              "distance": 48,
+              "depth": 8,
+              "wall": "#b6cbd0",
+              "windows": "#7e9fae",
+              "bands": "#cfdddd",
+              "floors": 25,
+              "columns": 5,
+              "roof": "flat"
+            }
+          ],
+          "basis": {
+            "kind": "existing-window-photo-preserved",
+            "video": "https://www.youtube.com/watch?v=ISewZ5b_69E",
+            "note": "Existing kitchen-window-photo projection retains original RGB. No separate exterior panorama extracted; source frame range belongs to existing v18 evidence and is not newly measured."
+          }
+        },
+        "living-window": {
+          "sky": {
+            "top": "#ddebf0",
+            "horizon": "#eff3f3"
+          },
+          "buildings": [
+            {
+              "left": -0.8,
+              "right": 0.28,
+              "top": 1.3,
+              "distance": 35,
+              "depth": 8,
+              "wall": "#d0d9e4",
+              "windows": "#8da2b7",
+              "bands": "#e5e9ee",
+              "floors": 11,
+              "columns": 13,
+              "roof": "flat",
+              "facadeTileId": "pyeongchon-white",
+              "facadeTile": {
+                "offset": [
+                  0,
+                  0
+                ],
+                "basis": "Observed pattern transferred using assumed 3.2m window-module and 3.1m floor pitch. Appearance only; dimensions not surveyed.",
+                "url": "/visual/outside/facade-pyeongchon-white-c31e65126e90.webp",
+                "physicalPitch": [
+                  3.2,
+                  3.1
+                ],
+                "patternCells": [
+                  2,
+                  4
+                ]
+              }
+            },
+            {
+              "left": 0.77,
+              "right": 1.7,
+              "top": 1.6,
+              "distance": 36,
+              "depth": 8,
+              "wall": "#b1c5c7",
+              "windows": "#6f969b",
+              "bands": "#d3dfde",
+              "floors": 28,
+              "columns": 17,
+              "roof": "flat",
+              "facadeTileId": "pyeongchon-cyan",
+              "facadeTile": {
+                "repeat": [
+                  10.380203274231087,
+                  7.109439135741979
+                ],
+                "offset": [
+                  -0.7466133685309628,
+                  -2.325608271754552
+                ],
+                "basis": "Repeated observed facade pattern; phase aligned to source photo coordinates",
+                "url": "/visual/outside/facade-pyeongchon-cyan-83bd7e8f5f94.webp"
+              }
+            }
+          ],
+          "basis": {
+            "kind": "approximate-photo-matched",
+            "video": "https://www.youtube.com/watch?v=ISewZ5b_69E",
+            "seconds": [
+              99.0,
+              98.0
+            ],
+            "measured": false
+          }
+        },
+        "bedroom1-window": {
+          "sky": {
+            "top": "#ddebf0",
+            "horizon": "#eff3f3"
+          },
+          "buildings": [
+            {
+              "left": -0.7,
+              "right": 0.43,
+              "top": 0.87,
+              "distance": 40,
+              "depth": 8,
+              "wall": "#7ca8bc",
+              "windows": "#527d96",
+              "bands": "#aac8d5",
+              "floors": 26,
+              "columns": 17,
+              "roof": "stepped",
+              "facadeTileId": "pyeongchon-blue",
+              "facadeTile": {
+                "repeat": [
+                  6.888116959554557,
+                  3.70966118369666
+                ],
+                "offset": [
+                  -4.978394803723239,
+                  -1.790950273263985
+                ],
+                "basis": "Repeated observed facade pattern; phase aligned to source photo coordinates",
+                "url": "/visual/outside/facade-pyeongchon-blue-bb6281761473.webp"
+              }
+            },
+            {
+              "left": 1.05,
+              "right": 1.6,
+              "top": 0.64,
+              "distance": 42,
+              "depth": 8,
+              "wall": "#d6e1e7",
+              "windows": "#aebdc4",
+              "bands": "#cfdddd",
+              "floors": 8,
+              "columns": 9,
+              "roof": "flat",
+              "facadeTileId": "pyeongchon-white",
+              "facadeTile": {
+                "offset": [
+                  0,
+                  0
+                ],
+                "basis": "Observed pattern transferred using assumed 3.2m window-module and 3.1m floor pitch. Appearance only; dimensions not surveyed.",
+                "url": "/visual/outside/facade-pyeongchon-white-c31e65126e90.webp",
+                "physicalPitch": [
+                  3.2,
+                  3.1
+                ],
+                "patternCells": [
+                  2,
+                  4
+                ]
+              }
+            }
+          ],
+          "basis": {
+            "kind": "approximate-photo-matched",
+            "video": "https://www.youtube.com/watch?v=ISewZ5b_69E",
+            "seconds": [
+              52.0,
+              53.0
+            ],
+            "measured": false
+          }
+        },
+        "bedroom2-window": {
+          "sky": {
+            "top": "#ddebf0",
+            "horizon": "#eff3f3"
+          },
+          "buildings": [
+            {
+              "left": -0.8,
+              "right": 0.27,
+              "top": 1.15,
+              "distance": 37,
+              "depth": 8,
+              "wall": "#cadce6",
+              "windows": "#9eafb8",
+              "bands": "#cfdddd",
+              "floors": 15,
+              "columns": 15,
+              "roof": "flat",
+              "facadeTileId": "pyeongchon-white",
+              "facadeTile": {
+                "offset": [
+                  0,
+                  0
+                ],
+                "basis": "Observed pattern transferred using assumed 3.2m window-module and 3.1m floor pitch. Appearance only; dimensions not surveyed.",
+                "url": "/visual/outside/facade-pyeongchon-white-c31e65126e90.webp",
+                "physicalPitch": [
+                  3.2,
+                  3.1
+                ],
+                "patternCells": [
+                  2,
+                  4
+                ]
+              }
+            },
+            {
+              "left": 0.75,
+              "right": 1.8,
+              "top": 1.6,
+              "distance": 36,
+              "depth": 8,
+              "wall": "#e4e4e6",
+              "windows": "#7f929e",
+              "bands": "#f0eeee",
+              "floors": 22,
+              "columns": 14,
+              "roof": "flat",
+              "facadeTileId": "pyeongchon-white",
+              "facadeTile": {
+                "offset": [
+                  0,
+                  0
+                ],
+                "basis": "Observed pattern transferred using assumed 3.2m window-module and 3.1m floor pitch. Appearance only; dimensions not surveyed.",
+                "url": "/visual/outside/facade-pyeongchon-white-c31e65126e90.webp",
+                "physicalPitch": [
+                  3.2,
+                  3.1
+                ],
+                "patternCells": [
+                  2,
+                  4
+                ]
+              }
+            }
+          ],
+          "basis": {
+            "kind": "approximate-photo-matched",
+            "video": "https://www.youtube.com/watch?v=ISewZ5b_69E",
+            "seconds": [
+              29.5,
+              30.5
+            ],
+            "measured": false
+          }
+        },
+        "master-balcony-exterior": {
+          "sky": {
+            "top": "#ddebf0",
+            "horizon": "#eff3f3"
+          },
+          "buildings": [
+            {
+              "left": -0.5,
+              "right": 0.48999999999999994,
+              "top": 1.4500000000000002,
+              "distance": 28,
+              "depth": 8,
+              "wall": "#bcc9dc",
+              "windows": "#738395",
+              "bands": "#dce0e6",
+              "floors": 22,
+              "columns": 16,
+              "roof": "flat",
+              "facadeTileId": "pyeongchon-white",
+              "facadeTile": {
+                "offset": [
+                  0,
+                  0
+                ],
+                "basis": "Observed pattern transferred using assumed 3.2m window-module and 3.1m floor pitch. Appearance only; dimensions not surveyed.",
+                "url": "/visual/outside/facade-pyeongchon-white-c31e65126e90.webp",
+                "physicalPitch": [
+                  3.2,
+                  3.1
+                ],
+                "patternCells": [
+                  2,
+                  4
+                ]
+              }
+            },
+            {
+              "left": 0.61,
+              "right": 1.55,
+              "top": 0.6699999999999999,
+              "distance": 32,
+              "depth": 8,
+              "wall": "#c4c9d4",
+              "windows": "#939da9",
+              "bands": "#e0e3e5",
+              "floors": 8,
+              "columns": 17,
+              "roof": "flat",
+              "facadeTileId": "pyeongchon-white",
+              "facadeTile": {
+                "offset": [
+                  0,
+                  0
+                ],
+                "basis": "Observed pattern transferred using assumed 3.2m window-module and 3.1m floor pitch. Appearance only; dimensions not surveyed.",
+                "url": "/visual/outside/facade-pyeongchon-white-c31e65126e90.webp",
+                "physicalPitch": [
+                  3.2,
+                  3.1
+                ],
+                "patternCells": [
+                  2,
+                  4
+                ]
+              }
+            },
+            {
+              "left": -0.5,
+              "right": 1.5,
+              "top": 0.28,
+              "distance": 18,
+              "depth": 12,
+              "wall": "#8f9797",
+              "windows": "#6f7777",
+              "bands": "#b2b9b7",
+              "floors": 1,
+              "columns": 3,
+              "roofColor": "#bac2c2",
+              "note": "Low courtyard pavilion-like context from observed roof appearance; width and location approximate, not measured."
+            }
+          ],
+          "basis": {
+            "kind": "approximate-photo-matched",
+            "video": "https://www.youtube.com/watch?v=ISewZ5b_69E",
+            "seconds": [
+              111.0,
+              112.0
+            ],
+            "measured": false
+          }
+        }
+      }
+    },
+    "raycounty84a-mesh-v1": {
+      "replaceGenericCity": true,
+      "windows": {
+        "living-plan-window": {
+          "sky": {
+            "top": "#b9d4e5",
+            "horizon": "#dce4df"
+          },
+          "basis": {
+            "kind": "approximate-photo-matched",
+            "video": "https://www.youtube.com/watch?v=GqRxUGlr9Ao",
+            "seconds": [
+              905,
+              907
+            ],
+            "measured": false,
+            "note": "건물의 색과 상대 폭을 참고한 예시. 실제 동 배치·거리·층수는 복원하지 않음."
+          },
+          "buildings": [
+            {
+              "left": -0.3,
+              "right": 0.18,
+              "top": 1.6,
+              "distance": 48,
+              "depth": 8,
+              "wall": "#d1d2cb",
+              "windows": "#6d7b83",
+              "bands": "#e1e0d9",
+              "floors": 28,
+              "columns": 8,
+              "roof": "flat"
+            },
+            {
+              "left": 0.2,
+              "right": 0.48,
+              "top": 1.1,
+              "distance": 48,
+              "depth": 8,
+              "wall": "#bdc5c7",
+              "windows": "#6d7b83",
+              "bands": "#e1e0d9",
+              "floors": 28,
+              "columns": 8,
+              "roof": "flat"
+            },
+            {
+              "left": 0.72,
+              "right": 1.3,
+              "top": 1.5,
+              "distance": 48,
+              "depth": 8,
+              "wall": "#d1d2cb",
+              "windows": "#6d7b83",
+              "bands": "#e1e0d9",
+              "floors": 28,
+              "columns": 8,
+              "roof": "flat"
+            }
+          ]
+        },
+        "bedroom2-plan-window": {
+          "sky": {
+            "top": "#b9d4e5",
+            "horizon": "#dce4df"
+          },
+          "basis": {
+            "kind": "approximate-photo-matched",
+            "video": "https://www.youtube.com/watch?v=GqRxUGlr9Ao",
+            "seconds": [
+              1349,
+              1350
+            ],
+            "measured": false,
+            "note": "건물의 색과 상대 폭을 참고한 예시. 실제 동 배치·거리·층수는 복원하지 않음."
+          },
+          "buildings": [
+            {
+              "left": -0.3,
+              "right": 0.35,
+              "top": 1.5,
+              "distance": 48,
+              "depth": 8,
+              "wall": "#ced6d8",
+              "windows": "#6d7b83",
+              "bands": "#e1e0d9",
+              "floors": 28,
+              "columns": 8,
+              "roof": "flat"
+            },
+            {
+              "left": 0.8,
+              "right": 1.4,
+              "top": 1.6,
+              "distance": 48,
+              "depth": 8,
+              "wall": "#d1d2cb",
+              "windows": "#6d7b83",
+              "bands": "#e1e0d9",
+              "floors": 28,
+              "columns": 8,
+              "roof": "flat"
+            }
+          ]
+        },
+        "bedroom3-plan-window": {
+          "sky": {
+            "top": "#b9d4e5",
+            "horizon": "#dce4df"
+          },
+          "basis": {
+            "kind": "approximate-photo-matched",
+            "video": "https://www.youtube.com/watch?v=GqRxUGlr9Ao",
+            "seconds": [
+              1280,
+              1281
+            ],
+            "measured": false,
+            "note": "건물의 색과 상대 폭을 참고한 예시. 실제 동 배치·거리·층수는 복원하지 않음."
+          },
+          "buildings": [
+            {
+              "left": -0.9,
+              "right": 0.4,
+              "top": 1.6,
+              "distance": 48,
+              "depth": 8,
+              "wall": "#c3d9e0",
+              "windows": "#597b8c",
+              "bands": "#e1e0d9",
+              "floors": 28,
+              "columns": 8,
+              "roof": "flat"
+            },
+            {
+              "left": 0.67,
+              "right": 1.7,
+              "top": 1.5,
+              "distance": 48,
+              "depth": 8,
+              "wall": "#d2dce0",
+              "windows": "#678a9e",
+              "bands": "#e1e0d9",
+              "floors": 28,
+              "columns": 8,
+              "roof": "flat"
+            }
+          ],
+          "projection": {
+            "tanHorizontal": 0.65,
+            "tanVertical": 0.65,
+            "horizonUV": 0.7,
+            "radius": 36,
+            "feather": 0.18
+          }
+        },
+        "balcony1-plan-window": {
+          "sky": {
+            "top": "#b9d4e5",
+            "horizon": "#dce4df"
+          },
+          "basis": {
+            "kind": "illustrative-unmeasured",
+            "video": "https://www.youtube.com/watch?v=GqRxUGlr9Ao",
+            "seconds": [
+              1140,
+              1141
+            ],
+            "measured": false,
+            "note": "건물의 색과 상대 폭을 참고한 예시. 실제 동 배치·거리·층수는 복원하지 않음."
+          },
+          "buildings": [
+            {
+              "left": -1.5,
+              "right": -0.2,
+              "top": 1.5,
+              "distance": 48,
+              "depth": 8,
+              "wall": "#d1d2cb",
+              "windows": "#6d7b83",
+              "bands": "#e1e0d9",
+              "floors": 28,
+              "columns": 8,
+              "roof": "flat"
+            },
+            {
+              "left": 1.2,
+              "right": 2.3,
+              "top": 1.5,
+              "distance": 48,
+              "depth": 8,
+              "wall": "#d1d2cb",
+              "windows": "#6d7b83",
+              "bands": "#e1e0d9",
+              "floors": 28,
+              "columns": 8,
+              "roof": "flat"
+            }
+          ],
+          "projection": {
+            "tanHorizontal": 0.65,
+            "tanVertical": 0.65,
+            "horizonUV": 0.7,
+            "radius": 36,
+            "feather": 0.18
+          }
+        },
+        "kitchen-plan-window": {
+          "sky": {
+            "top": "#b9d4e5",
+            "horizon": "#dce4df"
+          },
+          "basis": {
+            "kind": "approximate-photo-matched",
+            "video": "https://www.youtube.com/watch?v=GqRxUGlr9Ao",
+            "seconds": [
+              965,
+              970
+            ],
+            "measured": false,
+            "note": "건물의 색과 상대 폭을 참고한 예시. 실제 동 배치·거리·층수는 복원하지 않음."
+          },
+          "buildings": [
+            {
+              "left": -0.9,
+              "right": 0.4,
+              "top": 1.6,
+              "distance": 48,
+              "depth": 8,
+              "wall": "#c3d9e0",
+              "windows": "#597b8c",
+              "bands": "#e1e0d9",
+              "floors": 28,
+              "columns": 8,
+              "roof": "flat"
+            },
+            {
+              "left": 0.67,
+              "right": 1.7,
+              "top": 1.5,
+              "distance": 48,
+              "depth": 8,
+              "wall": "#d2dce0",
+              "windows": "#678a9e",
+              "bands": "#e1e0d9",
+              "floors": 28,
+              "columns": 8,
+              "roof": "flat"
+            }
+          ],
+          "projection": {
+            "tanHorizontal": 0.65,
+            "tanVertical": 0.65,
+            "horizonUV": 0.7,
+            "radius": 36,
+            "feather": 0.18
+          }
+        },
+        "utility-plan-window": {
+          "sky": {
+            "top": "#b9d4e5",
+            "horizon": "#dce4df"
+          },
+          "basis": {
+            "kind": "illustrative-unmeasured",
+            "video": "https://www.youtube.com/watch?v=GqRxUGlr9Ao",
+            "seconds": [],
+            "measured": false,
+            "note": "건물의 색과 상대 폭을 참고한 예시. 실제 동 배치·거리·층수는 복원하지 않음."
+          },
+          "buildings": [
+            {
+              "left": -1.5,
+              "right": -0.2,
+              "top": 1.5,
+              "distance": 48,
+              "depth": 8,
+              "wall": "#d1d2cb",
+              "windows": "#6d7b83",
+              "bands": "#e1e0d9",
+              "floors": 28,
+              "columns": 8,
+              "roof": "flat"
+            },
+            {
+              "left": 1.2,
+              "right": 2.3,
+              "top": 1.5,
+              "distance": 48,
+              "depth": 8,
+              "wall": "#d1d2cb",
+              "windows": "#6d7b83",
+              "bands": "#e1e0d9",
+              "floors": 28,
+              "columns": 8,
+              "roof": "flat"
+            }
+          ],
+          "projection": {
+            "tanHorizontal": 0.65,
+            "tanVertical": 0.65,
+            "horizonUV": 0.7,
+            "radius": 36,
+            "feather": 0.18
+          }
+        },
+        "ac-plan-window": {
+          "sky": {
+            "top": "#b9d4e5",
+            "horizon": "#dce4df"
+          },
+          "basis": {
+            "kind": "approximate-photo-matched",
+            "video": "https://www.youtube.com/watch?v=GqRxUGlr9Ao",
+            "seconds": [
+              1305,
+              1306
+            ],
+            "measured": false,
+            "note": "건물의 색과 상대 폭을 참고한 예시. 실제 동 배치·거리·층수는 복원하지 않음."
+          },
+          "buildings": [
+            {
+              "left": -0.9,
+              "right": 0.4,
+              "top": 1.6,
+              "distance": 48,
+              "depth": 8,
+              "wall": "#c3d9e0",
+              "windows": "#597b8c",
+              "bands": "#e1e0d9",
+              "floors": 28,
+              "columns": 8,
+              "roof": "flat"
+            },
+            {
+              "left": 0.67,
+              "right": 1.7,
+              "top": 1.5,
+              "distance": 48,
+              "depth": 8,
+              "wall": "#d2dce0",
+              "windows": "#678a9e",
+              "bands": "#e1e0d9",
+              "floors": 28,
+              "columns": 8,
+              "roof": "flat"
+            }
+          ],
+          "projection": {
+            "tanHorizontal": 0.65,
+            "tanVertical": 0.65,
+            "horizonUV": 0.7,
+            "radius": 36,
+            "feather": 0.18
+          }
+        }
+      }
+    },
+    "onebailey84a-mesh-v1": {
+      "replaceGenericCity": true,
+      "windows": {
+        "living-plan-window": {
+          "sky": {
+            "top": "#d6dde7",
+            "horizon": "#e3e6e6"
+          },
+          "basis": {
+            "kind": "approximate-photo-matched",
+            "video": "https://www.youtube.com/watch?v=j2iXHXIzFbQ",
+            "seconds": [
+              75,
+              76
+            ],
+            "measured": false,
+            "note": "창별 관측의 밝은 외벽·청색 창을 참고한 예시. 실제 동·높이·거리는 복원하지 않음."
+          },
+          "buildings": [
+            {
+              "left": -0.9,
+              "right": 0.05,
+              "top": 1.5,
+              "distance": 40,
+              "depth": 8,
+              "wall": "#e1e1db",
+              "windows": "#657f8c",
+              "bands": "#e5e5df",
+              "floors": 25,
+              "columns": 7,
+              "roof": "flat"
+            },
+            {
+              "left": 0.25,
+              "right": 0.9,
+              "top": 1.25,
+              "distance": 48,
+              "depth": 8,
+              "wall": "#dce0e2",
+              "windows": "#73929c",
+              "bands": "#dedfda",
+              "floors": 20,
+              "columns": 6,
+              "roof": "stepped"
+            }
+          ]
+        },
+        "bedroom3-plan-window": {
+          "sky": {
+            "top": "#d6dde7",
+            "horizon": "#e3e6e6"
+          },
+          "basis": {
+            "kind": "approximate-photo-matched",
+            "video": "https://www.youtube.com/watch?v=j2iXHXIzFbQ",
+            "seconds": [
+              30
+            ],
+            "measured": false,
+            "note": "창별 관측의 밝은 외벽·청색 창을 참고한 예시. 실제 동·높이·거리는 복원하지 않음."
+          },
+          "buildings": [
+            {
+              "left": -0.9,
+              "right": 0.05,
+              "top": 1.5,
+              "distance": 40,
+              "depth": 8,
+              "wall": "#e1e1db",
+              "windows": "#657f8c",
+              "bands": "#e5e5df",
+              "floors": 25,
+              "columns": 7,
+              "roof": "flat"
+            },
+            {
+              "left": 0.25,
+              "right": 0.9,
+              "top": 1.25,
+              "distance": 48,
+              "depth": 8,
+              "wall": "#dce0e2",
+              "windows": "#73929c",
+              "bands": "#dedfda",
+              "floors": 20,
+              "columns": 6,
+              "roof": "stepped"
+            }
+          ]
+        },
+        "balcony-plan-window": {
+          "sky": {
+            "top": "#d6dde7",
+            "horizon": "#e3e6e6"
+          },
+          "basis": {
+            "kind": "approximate-photo-matched",
+            "video": "https://www.youtube.com/watch?v=j2iXHXIzFbQ",
+            "seconds": [
+              110,
+              111
+            ],
+            "measured": false,
+            "note": "창별 관측의 밝은 외벽·청색 창을 참고한 예시. 실제 동·높이·거리는 복원하지 않음."
+          },
+          "buildings": [
+            {
+              "left": -0.9,
+              "right": 0.05,
+              "top": 1.5,
+              "distance": 40,
+              "depth": 8,
+              "wall": "#e1e1db",
+              "windows": "#657f8c",
+              "bands": "#e5e5df",
+              "floors": 25,
+              "columns": 7,
+              "roof": "flat"
+            },
+            {
+              "left": 0.25,
+              "right": 0.9,
+              "top": 1.25,
+              "distance": 48,
+              "depth": 8,
+              "wall": "#dce0e2",
+              "windows": "#73929c",
+              "bands": "#dedfda",
+              "floors": 20,
+              "columns": 6,
+              "roof": "stepped"
+            }
+          ]
+        },
+        "kitchen-plan-window": {
+          "sky": {
+            "top": "#d6dde7",
+            "horizon": "#e3e6e6"
+          },
+          "basis": {
+            "kind": "illustrative-unmeasured",
+            "video": "https://www.youtube.com/watch?v=j2iXHXIzFbQ",
+            "seconds": [
+              90
+            ],
+            "measured": false,
+            "note": "창별 관측의 밝은 외벽·청색 창을 참고한 예시. 실제 동·높이·거리는 복원하지 않음."
+          },
+          "buildings": [
+            {
+              "left": -0.9,
+              "right": 0.05,
+              "top": 1.5,
+              "distance": 40,
+              "depth": 8,
+              "wall": "#e1e1db",
+              "windows": "#657f8c",
+              "bands": "#e5e5df",
+              "floors": 25,
+              "columns": 7,
+              "roof": "flat"
+            },
+            {
+              "left": 0.25,
+              "right": 0.9,
+              "top": 1.25,
+              "distance": 48,
+              "depth": 8,
+              "wall": "#dce0e2",
+              "windows": "#73929c",
+              "bands": "#dedfda",
+              "floors": 20,
+              "columns": 6,
+              "roof": "stepped"
+            }
+          ],
+          "projection": {
+            "tanHorizontal": 0.65,
+            "tanVertical": 0.65,
+            "horizonUV": 0.5,
+            "radius": 36,
+            "feather": 0.18
+          }
+        },
+        "utility-plan-window": {
+          "sky": {
+            "top": "#d6dde7",
+            "horizon": "#e3e6e6"
+          },
+          "basis": {
+            "kind": "illustrative-unmeasured",
+            "video": "https://www.youtube.com/watch?v=j2iXHXIzFbQ",
+            "seconds": [],
+            "measured": false,
+            "note": "창별 관측의 밝은 외벽·청색 창을 참고한 예시. 실제 동·높이·거리는 복원하지 않음."
+          },
+          "buildings": [
+            {
+              "left": -0.9,
+              "right": 0.05,
+              "top": 1.5,
+              "distance": 40,
+              "depth": 8,
+              "wall": "#e1e1db",
+              "windows": "#657f8c",
+              "bands": "#e5e5df",
+              "floors": 25,
+              "columns": 7,
+              "roof": "flat"
+            },
+            {
+              "left": 0.25,
+              "right": 0.9,
+              "top": 1.25,
+              "distance": 48,
+              "depth": 8,
+              "wall": "#dce0e2",
+              "windows": "#73929c",
+              "bands": "#dedfda",
+              "floors": 20,
+              "columns": 6,
+              "roof": "stepped"
+            }
+          ],
+          "projection": {
+            "tanHorizontal": 0.65,
+            "tanVertical": 0.65,
+            "horizonUV": 0.5,
+            "radius": 36,
+            "feather": 0.18
+          }
+        },
+        "ac-left-window": {
+          "sky": {
+            "top": "#d6dde7",
+            "horizon": "#e3e6e6"
+          },
+          "basis": {
+            "kind": "illustrative-unmeasured",
+            "video": "https://www.youtube.com/watch?v=j2iXHXIzFbQ",
+            "seconds": [
+              137
+            ],
+            "measured": false,
+            "note": "창별 관측의 밝은 외벽·청색 창을 참고한 예시. 실제 동·높이·거리는 복원하지 않음."
+          },
+          "buildings": [
+            {
+              "left": -0.9,
+              "right": 0.05,
+              "top": 1.5,
+              "distance": 40,
+              "depth": 8,
+              "wall": "#e1e1db",
+              "windows": "#657f8c",
+              "bands": "#e5e5df",
+              "floors": 25,
+              "columns": 7,
+              "roof": "flat"
+            },
+            {
+              "left": 0.25,
+              "right": 0.9,
+              "top": 1.25,
+              "distance": 48,
+              "depth": 8,
+              "wall": "#dce0e2",
+              "windows": "#73929c",
+              "bands": "#dedfda",
+              "floors": 20,
+              "columns": 6,
+              "roof": "stepped"
+            }
+          ],
+          "projection": {
+            "tanHorizontal": 0.65,
+            "tanVertical": 0.65,
+            "horizonUV": 0.5,
+            "radius": 36,
+            "feather": 0.18
+          }
+        },
+        "ac-right-window": {
+          "sky": {
+            "top": "#d6dde7",
+            "horizon": "#e3e6e6"
+          },
+          "basis": {
+            "kind": "illustrative-unmeasured",
+            "video": "https://www.youtube.com/watch?v=j2iXHXIzFbQ",
+            "seconds": [
+              139
+            ],
+            "measured": false,
+            "note": "창별 관측의 밝은 외벽·청색 창을 참고한 예시. 실제 동·높이·거리는 복원하지 않음."
+          },
+          "buildings": [
+            {
+              "left": -0.9,
+              "right": 0.05,
+              "top": 1.5,
+              "distance": 40,
+              "depth": 8,
+              "wall": "#e1e1db",
+              "windows": "#657f8c",
+              "bands": "#e5e5df",
+              "floors": 25,
+              "columns": 7,
+              "roof": "flat"
+            },
+            {
+              "left": 0.25,
+              "right": 0.9,
+              "top": 1.25,
+              "distance": 48,
+              "depth": 8,
+              "wall": "#dce0e2",
+              "windows": "#73929c",
+              "bands": "#dedfda",
+              "floors": 20,
+              "columns": 6,
+              "roof": "stepped"
+            }
+          ],
+          "projection": {
+            "tanHorizontal": 0.65,
+            "tanVertical": 0.65,
+            "horizonUV": 0.5,
+            "radius": 36,
+            "feather": 0.18
+          }
+        },
+        "openbalcony-view": {
+          "sky": {
+            "top": "#d6dde7",
+            "horizon": "#e3e6e6"
+          },
+          "basis": {
+            "kind": "approximate-photo-matched",
+            "video": "https://www.youtube.com/watch?v=j2iXHXIzFbQ",
+            "seconds": [
+              55,
+              57
+            ],
+            "measured": false,
+            "note": "창별 관측의 밝은 외벽·청색 창을 참고한 예시. 실제 동·높이·거리는 복원하지 않음."
+          },
+          "buildings": [
+            {
+              "left": -0.9,
+              "right": 0.05,
+              "top": 1.5,
+              "distance": 40,
+              "depth": 8,
+              "wall": "#e1e1db",
+              "windows": "#657f8c",
+              "bands": "#e5e5df",
+              "floors": 25,
+              "columns": 7,
+              "roof": "flat"
+            },
+            {
+              "left": 0.25,
+              "right": 0.9,
+              "top": 1.25,
+              "distance": 48,
+              "depth": 8,
+              "wall": "#dce0e2",
+              "windows": "#73929c",
+              "bands": "#dedfda",
+              "floors": 20,
+              "columns": 6,
+              "roof": "stepped"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

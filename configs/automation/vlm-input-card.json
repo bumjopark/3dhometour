@@ -1,0 +1,8 @@
+{
+  "prompt": "configs/evaluation/vlm-card-writer-question.txt",
+  "prompt_sha256": "b5f5e25bbe1187f1d8061207463819519b28fabb11c401d21b0c9247fa3b9fb6",
+  "reasoning_effort": "xhigh",
+  "max_output_tokens": 25000,
+  "image_mode": "native-png",
+  "invalid_answer_retries": 1
+}

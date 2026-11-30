@@ -1,0 +1,51 @@
+{
+  "schema_version": 1,
+  "purpose": "WO-36 exterior panorama promotion gates, fixed before processing new source frames",
+  "home_ids": ["foreon84a-mesh-v2", "bangbae84a-mesh-v2", "pyeongchon84b-mesh-v21", "suwon84a-mesh-v7", "suwon84aot-mesh-v2", "woomioryong84a-mesh-v2", "raycounty84a-mesh-v1", "onebailey84a-mesh-v1"],
+  "sizes": [[1920, 1080, 1], [2735, 977, 1.25]],
+  "capture_views": ["one-metre", "half-metre", "oblique"],
+  "seam": {
+    "measurement": "Rendered candidate/fallback comparison at the projected observation-mask boundary; RGB and luminance values normalized to 0..1; finite-difference gradients per pixel. Also report geometric/photo-edge visual inspection independently.",
+    "boundary_alpha_interval": [0.05, 0.95],
+    "rgb_difference_p95_max": 0.12,
+    "luminance_difference_p95_max": 0.08,
+    "gradient_difference_p95_max": 0.08,
+    "minimum_boundary_samples": 32,
+    "unmeasured_is_pass": false,
+    "visible_photo_ends_max": 0,
+    "visual_review_required": true
+  },
+  "registration": {
+    "minimum_source_frames": 2,
+    "minimum_ransac_inliers": 24,
+    "median_inlier_error_px_max": 3.0,
+    "maximum_angular_span_degrees": 180,
+    "minimum_observed_angular_span_degrees": 20,
+    "cross_video_unit_pooling": false,
+    "disconnected_components": "Keep separate; use the largest supported component per facade, record omissions. Never invent an alignment."
+  },
+  "coverage": {
+    "all_source_videos_scanned": true,
+    "all_windows_three_accessible_positions": true,
+    "all_captures_two_sizes": true,
+    "at_least_one_supported_photo_facade": true,
+    "missing_photo": "Explicit illustrative sky/ground/buildings; no photo cloning or generative filling",
+    "insufficient_access": "Record actual distance and fail requested-distance gate if error exceeds 0.20m"
+  },
+  "provenance": {
+    "manual_pixel_coordinates_allowed": false,
+    "all_sources_and_masks_hashed": true,
+    "automatic_text_person_overlay_removal": true,
+    "visible_people_text_phone_logos_max": 0,
+    "uncertain_facade_assignment": "needs_review; do not silently pool",
+    "prior_room_video_and_window_annotations": "May be used as existing inputs for WO-36; count them as prior manual dependencies, not input-only automation"
+  },
+  "budgets": {"per_home_exterior_bytes_max": 1000000, "new_shared_bytes_max": 6000000},
+  "promotion": "All measured gates AND visual inspection must pass per home. Missing metrics are null, never zero or success. Otherwise keep the published default and provide an explicit comparison URL only.",
+  "hypothesis_limit": 3,
+  "notes": [
+    "Seam metrics alone cannot certify truthful geometry or remove human visual review.",
+    "Registration residuals are neighbouring-frame fit, not independent geometric accuracy.",
+    "This gate file must be committed before the first WO-36 video scan or new candidate render."
+  ]
+}

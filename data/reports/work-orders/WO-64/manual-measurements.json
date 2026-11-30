@@ -1,0 +1,627 @@
+{
+  "scope": "Calibration only. No home IDs or manual coordinates enter generation rules.",
+  "cases": [
+    {
+      "home": "pyeongchon84b",
+      "path": "viewer/public/homes/pyeongchon84b-mesh-v21.json",
+      "sha256": "7105adb9094f845e096e10ce21e9de890dbd51c290a16b06709644290de2e476",
+      "status": "inspected",
+      "bathrooms": []
+    },
+    {
+      "home": "suwon84a",
+      "path": "viewer/public/homes/suwon84a-mesh-v7.json",
+      "sha256": "d5e98972f243ca6ee0036b1cb0501329e15aac939fcf3db4aecdfaf8497663f6",
+      "status": "inspected",
+      "bathrooms": []
+    },
+    {
+      "home": "suwon84aot",
+      "path": "viewer/public/homes/suwon84aot-mesh-v2.json",
+      "sha256": "a015b9aae6667420c99d41c1860b81d70f45885cfe832bb5284ea6f03e08c43d",
+      "status": "inspected",
+      "bathrooms": []
+    },
+    {
+      "home": "woomioryong84a",
+      "path": "viewer/public/homes/woomioryong84a-mesh-v2.json",
+      "sha256": "2c19e9d4d7b9019554bd002e2591b13a47144ad78a114b9019abd96f21cb67d3",
+      "status": "inspected",
+      "bathrooms": []
+    },
+    {
+      "home": "bangbae84a",
+      "path": "viewer/public/homes/bangbae84a-mesh-v2.json",
+      "sha256": "64ad37148e8234b721dc60438c5a042c047cd991f4d0960062eb4ee9ef9e79a5",
+      "status": "inspected",
+      "bathrooms": [
+        {
+          "room": "bathroom1",
+          "bounds": [
+            13.1175,
+            3.2175,
+            14.58,
+            5.6475
+          ],
+          "spawn": [
+            13.45,
+            5.05
+          ],
+          "size": [
+            1.4625000000000004,
+            2.43
+          ],
+          "furnishings": [
+            {
+              "id": "bath1-tub",
+              "kind": "bathtub",
+              "room": "bathroom1",
+              "x": 13.86,
+              "z": 3.65,
+              "rotation": 0,
+              "source": "typical",
+              "evidence": {
+                "note": "원본 도면의 욕실1 범위와 출입구를 참고한 일반 입주 예시. 실제 영상에서 이 가구·위치를 확인한 것은 아니며 실물 복원이 아닙니다."
+              }
+            },
+            {
+              "id": "bath1-basin",
+              "kind": "basin",
+              "room": "bathroom1",
+              "x": 14.27,
+              "z": 4.55,
+              "rotation": -1.5707963267948966,
+              "source": "typical",
+              "evidence": {
+                "note": "원본 도면의 욕실1 범위와 출입구를 참고한 일반 입주 예시. 실제 영상에서 이 가구·위치를 확인한 것은 아니며 실물 복원이 아닙니다."
+              }
+            },
+            {
+              "id": "bath1-toilet",
+              "kind": "toilet",
+              "room": "bathroom1",
+              "x": 14.1,
+              "z": 5.2,
+              "rotation": -1.5707963267948966,
+              "source": "typical",
+              "evidence": {
+                "note": "원본 도면의 욕실1 범위와 출입구를 참고한 일반 입주 예시. 실제 영상에서 이 가구·위치를 확인한 것은 아니며 실물 복원이 아닙니다."
+              }
+            }
+          ]
+        },
+        {
+          "room": "bathroom2",
+          "bounds": [
+            0.4275,
+            1.1925,
+            2.0475,
+            3.0825
+          ],
+          "spawn": [
+            0.85,
+            2.7
+          ],
+          "size": [
+            1.6199999999999999,
+            1.8900000000000001
+          ],
+          "furnishings": [
+            {
+              "id": "bath2-shower",
+              "kind": "shower",
+              "room": "bathroom2",
+              "x": 0.95,
+              "z": 1.7,
+              "rotation": 0,
+              "source": "typical",
+              "evidence": {
+                "note": "원본 도면의 욕실2 범위와 출입구를 참고한 일반 입주 예시. 실제 영상에서 이 가구·위치를 확인한 것은 아니며 실물 복원이 아닙니다."
+              }
+            },
+            {
+              "id": "bath2-toilet",
+              "kind": "toilet",
+              "room": "bathroom2",
+              "x": 1.62,
+              "z": 2.5,
+              "rotation": -1.5707963267948966,
+              "source": "typical",
+              "evidence": {
+                "note": "원본 도면의 욕실2 범위와 출입구를 참고한 일반 입주 예시. 실제 영상에서 이 가구·위치를 확인한 것은 아니며 실물 복원이 아닙니다."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "home": "foreon84a",
+      "path": "viewer/public/homes/foreon84a-mesh-v2.json",
+      "sha256": "02c0c4890a87a224f1a67df0c9aac647c970c9f4bb5a7f0150d93db320910779",
+      "status": "inspected",
+      "bathrooms": [
+        {
+          "room": "bathroom2",
+          "bounds": [
+            1.88,
+            2.38,
+            3.32,
+            4.84
+          ],
+          "spawn": [
+            2.2,
+            4.2
+          ],
+          "size": [
+            1.44,
+            2.46
+          ],
+          "furnishings": [
+            {
+              "id": "bath2-leaf",
+              "kind": "interior-door",
+              "room": "bathroom2",
+              "x": 2.32,
+              "z": 4.75,
+              "rotation": 0,
+              "source": "plan",
+              "evidence": {
+                "note": "도면 문 개구 옆에 열린 문짝을 배치. 실제 여닫이 방향·치수는 미확인, 통행 여유를 우선한 예시.",
+                "pixel": [
+                  479,
+                  604
+                ]
+              }
+            },
+            {
+              "id": "bath2-shower",
+              "kind": "shower",
+              "room": "bathroom2",
+              "x": 2.76,
+              "z": 2.88,
+              "rotation": 0,
+              "source": "plan",
+              "evidence": {
+                "note": "도면 기호 위치를 참고한 공용 예시 모형. 크기·상세는 실측 아님.",
+                "pixel": [
+                  515,
+                  525
+                ]
+              }
+            },
+            {
+              "id": "bath2-basin",
+              "kind": "basin",
+              "room": "bathroom2",
+              "x": 3.07,
+              "z": 3.82,
+              "rotation": -1.5707963267948966,
+              "source": "video",
+              "evidence": {
+                "video": "primary",
+                "seconds": 174,
+                "frames": [
+                  {
+                    "seconds": 174,
+                    "wall": "east"
+                  },
+                  {
+                    "seconds": 177,
+                    "wall": "east"
+                  }
+                ],
+                "note": "174초 남서 출입구에서 북쪽 샤워칸을 봄: 세면대는 오른쪽. 177초 같은 출입구에서 북동쪽으로 회전: 샤워칸 왼쪽·세면대 정면·변기 오른쪽, 도면 동벽에 대응. 위치만 참고; 모듈 수·치수·형상은 예시."
+              }
+            },
+            {
+              "id": "bath2-toilet",
+              "kind": "toilet",
+              "room": "bathroom2",
+              "x": 2.91,
+              "z": 4.5,
+              "rotation": -1.5707963267948966,
+              "source": "plan",
+              "evidence": {
+                "note": "도면 기호 위치를 참고한 공용 예시 모형. 크기·상세는 실측 아님.",
+                "pixel": [
+                  539,
+                  601
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "room": "bathroom1",
+          "bounds": [
+            11.92,
+            3.38,
+            13.38,
+            6.26
+          ],
+          "spawn": [
+            12.35,
+            5.6
+          ],
+          "size": [
+            1.4600000000000009,
+            2.88
+          ],
+          "furnishings": [
+            {
+              "id": "bath1-leaf",
+              "kind": "interior-door",
+              "room": "bathroom1",
+              "x": 12.03,
+              "z": 5.02,
+              "rotation": 1.5707963267948966,
+              "source": "plan",
+              "evidence": {
+                "note": "도면 문 개구 옆에 열린 문짝을 배치. 실제 여닫이 방향·치수는 미확인, 통행 여유를 우선한 예시.",
+                "pixel": [
+                  981,
+                  678
+                ]
+              }
+            },
+            {
+              "id": "bath1-tub",
+              "kind": "bathtub",
+              "room": "bathroom1",
+              "x": 12.65,
+              "z": 3.85,
+              "rotation": 0,
+              "source": "plan",
+              "evidence": {
+                "note": "도면 기호 위치를 참고한 공용 예시 모형. 크기·상세는 실측 아님.",
+                "pixel": [
+                  1024,
+                  603
+                ]
+              }
+            },
+            {
+              "id": "bath1-basin",
+              "kind": "basin",
+              "room": "bathroom1",
+              "x": 13.12,
+              "z": 4.73,
+              "rotation": -1.5707963267948966,
+              "source": "video",
+              "evidence": {
+                "video": "primary",
+                "seconds": 40,
+                "frames": [
+                  {
+                    "seconds": 40,
+                    "wall": "east"
+                  },
+                  {
+                    "seconds": 44,
+                    "wall": "east"
+                  }
+                ],
+                "note": "40초 서쪽 출입구에서 북동쪽을 봄: 욕조는 왼쪽 북벽, 세면대는 오른쪽 동벽. 44초 욕조 앞에서 북동쪽을 봄: 북벽 욕조 끝과 오른쪽 세면대 일부가 연결됨. 반전 추가영상은 방향 근거에서 제외. 위치만 참고; 모듈 수·치수·형상은 예시."
+              }
+            },
+            {
+              "id": "bath1-toilet",
+              "kind": "toilet",
+              "room": "bathroom1",
+              "x": 12.99,
+              "z": 5.57,
+              "rotation": -1.5707963267948966,
+              "source": "plan",
+              "evidence": {
+                "note": "도면 기호 위치를 참고한 공용 예시 모형. 크기·상세는 실측 아님.",
+                "pixel": [
+                  1044,
+                  675
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "home": "raycounty84a",
+      "path": "viewer/public/homes/raycounty84a-mesh-v1.json",
+      "sha256": "0c47fa57e12e74b68939d06d232e7679f28bee94505cf84b0745dc9b62fde4eb",
+      "status": "inspected",
+      "bathrooms": [
+        {
+          "room": "bathroom2",
+          "bounds": [
+            8.16441006,
+            2.28046422,
+            9.57446809,
+            4.3172147
+          ],
+          "spawn": [
+            8.52998065,
+            3.72533849
+          ],
+          "size": [
+            1.41005803,
+            2.0367504800000003
+          ],
+          "furnishings": [
+            {
+              "id": "bath2-tub",
+              "kind": "bathtub",
+              "room": "bathroom2",
+              "x": 8.87085106,
+              "z": 2.64,
+              "rotation": 0,
+              "source": "plan",
+              "evidence": {
+                "note": "공식 확장형 도면의 시설 기호 위치를 참고한 공용 예시. 제품·모듈 수·크기와 실제 옵션 배치는 복원하지 않았습니다.",
+                "pixel": [
+                  430.42,
+                  1257.65
+                ]
+              }
+            },
+            {
+              "id": "bath2-basin",
+              "kind": "basin",
+              "room": "bathroom2",
+              "x": 9.32085106,
+              "z": 3.38,
+              "rotation": -1.5707963267948966,
+              "source": "plan",
+              "evidence": {
+                "note": "공식 확장형 도면의 시설 기호 위치를 참고한 공용 예시. 제품·모듈 수·크기와 실제 옵션 배치는 복원하지 않았습니다.",
+                "pixel": [
+                  404.57,
+                  1300.16
+                ]
+              }
+            },
+            {
+              "id": "bath2-toilet",
+              "kind": "toilet",
+              "room": "bathroom2",
+              "x": 9.20085106,
+              "z": 3.98,
+              "rotation": -1.5707963267948966,
+              "source": "plan",
+              "evidence": {
+                "note": "공식 확장형 도면의 시설 기호 위치를 참고한 공용 예시. 제품·모듈 수·크기와 실제 옵션 배치는 복원하지 않았습니다.",
+                "pixel": [
+                  411.46,
+                  1334.63
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "room": "bathroom1",
+          "bounds": [
+            0.26112186,
+            2.28046422,
+            1.86266925,
+            4.29980658
+          ],
+          "spawn": [
+            1.56673114,
+            3.63829787
+          ],
+          "size": [
+            1.60154739,
+            2.0193423600000004
+          ],
+          "furnishings": [
+            {
+              "id": "bath1-shower",
+              "kind": "shower",
+              "room": "bathroom1",
+              "x": 1.40085106,
+              "z": 2.74,
+              "rotation": 0,
+              "source": "plan",
+              "evidence": {
+                "note": "공식 확장형 도면의 시설 기호 위치를 참고한 공용 예시. 제품·모듈 수·크기와 실제 옵션 배치는 복원하지 않았습니다.",
+                "pixel": [
+                  859.53,
+                  1263.4
+                ]
+              }
+            },
+            {
+              "id": "bath1-basin",
+              "kind": "basin",
+              "room": "bathroom1",
+              "x": 0.55085106,
+              "z": 3.42,
+              "rotation": 1.5707963267948966,
+              "source": "plan",
+              "evidence": {
+                "note": "공식 확장형 도면의 시설 기호 위치를 참고한 공용 예시. 제품·모듈 수·크기와 실제 옵션 배치는 복원하지 않았습니다.",
+                "pixel": [
+                  908.36,
+                  1302.46
+                ]
+              }
+            },
+            {
+              "id": "bath1-toilet",
+              "kind": "toilet",
+              "room": "bathroom1",
+              "x": 0.63085106,
+              "z": 4,
+              "rotation": 1.5707963267948966,
+              "source": "plan",
+              "evidence": {
+                "note": "공식 확장형 도면의 시설 기호 위치를 참고한 공용 예시. 제품·모듈 수·크기와 실제 옵션 배치는 복원하지 않았습니다.",
+                "pixel": [
+                  903.76,
+                  1335.78
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "home": "onebailey84a",
+      "path": "viewer/public/homes/onebailey84a-mesh-v1.json",
+      "sha256": "2071c87987dbee0ccf0ed41524cf96e356cd5967e3ddab6b45b9dec8747f07f1",
+      "status": "inspected",
+      "bathrooms": [
+        {
+          "room": "bathroom2",
+          "bounds": [
+            2.13006397,
+            2.07249467,
+            3.81876333,
+            4.47121535
+          ],
+          "spawn": [
+            2.65,
+            3.7
+          ],
+          "size": [
+            1.6886993599999998,
+            2.3987206799999994
+          ],
+          "furnishings": [
+            {
+              "id": "bath2-shower",
+              "kind": "shower",
+              "room": "bathroom2",
+              "x": 2.975,
+              "z": 2.7,
+              "rotation": 0,
+              "source": "plan",
+              "evidence": {
+                "note": "도면 시설 기호를 참고한 공용 예시. 제품·치수·모듈 수는 복원하지 않았습니다.",
+                "pixel": [
+                  263.53,
+                  439.7
+                ]
+              }
+            },
+            {
+              "id": "bath2-basin",
+              "kind": "basin",
+              "room": "bathroom2",
+              "x": 3.46,
+              "z": 3.55,
+              "rotation": -1.5707963267948966,
+              "source": "plan",
+              "evidence": {
+                "note": "도면 시설 기호를 참고한 공용 예시. 제품·치수·모듈 수는 복원하지 않았습니다.",
+                "pixel": [
+                  288.8,
+                  483.99
+                ]
+              }
+            },
+            {
+              "id": "bath2-toilet",
+              "kind": "toilet",
+              "room": "bathroom2",
+              "x": 3.38,
+              "z": 4.18,
+              "rotation": -1.5707963267948966,
+              "source": "plan",
+              "evidence": {
+                "note": "도면 시설 기호를 참고한 공용 예시. 제품·치수·모듈 수는 복원하지 않았습니다.",
+                "pixel": [
+                  284.64,
+                  516.82
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "room": "bathroom1",
+          "bounds": [
+            12.59808102,
+            3.41577825,
+            14.2771855,
+            5.8336887
+          ],
+          "spawn": [
+            13.18,
+            4.65
+          ],
+          "size": [
+            1.6791044799999995,
+            2.41791045
+          ],
+          "furnishings": [
+            {
+              "id": "bath1-tub",
+              "kind": "bathtub",
+              "room": "bathroom1",
+              "x": 13.44,
+              "z": 3.91,
+              "rotation": 0,
+              "source": "plan",
+              "evidence": {
+                "note": "도면 시설 기호를 참고한 공용 예시. 제품·치수·모듈 수는 복원하지 않았습니다.",
+                "pixel": [
+                  808.87,
+                  502.75
+                ]
+              }
+            },
+            {
+              "id": "bath1-basin",
+              "kind": "basin",
+              "room": "bathroom1",
+              "x": 13.88,
+              "z": 4.75,
+              "rotation": -1.5707963267948966,
+              "source": "plan",
+              "evidence": {
+                "note": "도면 시설 기호를 참고한 공용 예시. 제품·치수·모듈 수는 복원하지 않았습니다.",
+                "pixel": [
+                  831.8,
+                  546.53
+                ]
+              }
+            },
+            {
+              "id": "bath1-toilet",
+              "kind": "toilet",
+              "room": "bathroom1",
+              "x": 13.8,
+              "z": 5.5,
+              "rotation": -1.5707963267948966,
+              "source": "plan",
+              "evidence": {
+                "note": "도면 시설 기호를 참고한 공용 예시. 제품·치수·모듈 수는 복원하지 않았습니다.",
+                "pixel": [
+                  827.63,
+                  585.61
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "home": "bupyeongcastle84a",
+      "path": "data/reports/work-orders/WO-12/bupyeongcastle84a/confirmed/trace.json",
+      "sha256": "6a72d421b9d5658e7c9086d720df8a1da3217171df231e207a16ce3e2a23324e",
+      "status": "inspected",
+      "bathrooms": []
+    },
+    {
+      "home": "dmcgajaeul59b",
+      "path": "data/reports/work-orders/WO-12/dmcgajaeul59b/confirmed/trace.json",
+      "sha256": "55e886ca2c161624c968b62936af00aecb6132c334ce991bfbb1b53535b8d68a",
+      "status": "inspected",
+      "bathrooms": []
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "projection": "fixed-window-plane",
+  "distance_m": 36,
+  "scope": "automaticPhotoApproved + explicit exterior=window-plane-study only",
+  "source_images": "unchanged",
+  "measured_geometry": false,
+  "preserve_anchor_within_half_window_width": true,
+  "source_verticals": {
+    "/visual/outside/ujeonghanyang84-auto-v1-face-2-f354d8b3ebd0.webp": {
+      "up": [
+        0.0004540765661435998,
+        0.9817780857871408,
+        -0.19003048198278588
+      ],
+      "source_sha256": "f354d8b3ebd04af78119664ceb1e5c0825b92db6dd26353501f13d8d87b939dc",
+      "calibration": "data/reports/work-orders/WO-74/source-calibration-01/report.json"
+    }
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "videos": {
+    "SrjaZkqmGyY": {
+      "relation": "same",
+      "reference": "SrjaZkqmGyY",
+      "evidence": "기준 영상 자체와 동일. 도면의 특정 동·호와 일치하는지는 미확인."
+    },
+    "0tx5gg9Vjco": {
+      "relation": "mirrored",
+      "reference": "SrjaZkqmGyY",
+      "evidence": "주방에서 알파공간과 다용도실·냉장고의 좌우가 기준 영상과 반대. 추가 영상에는 여러 세대가 등장함."
+    },
+    "PwfLoA6u53s": {
+      "relation": "same",
+      "reference": "PwfLoA6u53s",
+      "evidence": "기준 영상 자체와 동일. 도면의 특정 동·호와 일치하는지는 미확인."
+    },
+    "ISewZ5b_69E": {
+      "relation": "same",
+      "reference": "ISewZ5b_69E",
+      "evidence": "기준 영상 자체와 동일. 도면의 특정 동·호와 일치하는지는 미확인."
+    },
+    "-jvetwGNUi8": {
+      "relation": "same",
+      "reference": "-jvetwGNUi8",
+      "evidence": "기준 영상 자체와 동일. 도면의 특정 동·호와 일치하는지는 미확인."
+    },
+    "CN65QHSaWDE": {
+      "relation": "same",
+      "reference": "CN65QHSaWDE",
+      "evidence": "기준 영상 자체와 동일. 도면의 특정 동·호와 일치하는지는 미확인."
+    },
+    "or5IGhPkiIA": {
+      "relation": "same",
+      "reference": "or5IGhPkiIA",
+      "evidence": "기준 영상 자체와 동일. 도면의 특정 동·호와 일치하는지는 미확인."
+    },
+    "GqRxUGlr9Ao": {
+      "relation": "same",
+      "reference": "GqRxUGlr9Ao",
+      "evidence": "기준 영상 자체와 동일. 도면의 특정 동·호와 일치하는지는 미확인."
+    },
+    "lZ7nA4E3rfg": {
+      "relation": "different",
+      "reference": "GqRxUGlr9Ao",
+      "evidence": "주방 상부장 회색/흰색과 수납 옵션이 다름. 같은 타입 다른 세대로 판정하며 동·호 글자는 독립 확인되지 않음."
+    },
+    "j2iXHXIzFbQ": {
+      "relation": "same",
+      "reference": "j2iXHXIzFbQ",
+      "evidence": "기준 영상 자체와 동일. 도면의 특정 동·호와 일치하는지는 미확인."
+    },
+    "sCIYGN3TH7g": {
+      "relation": "unknown",
+      "reference": "j2iXHXIzFbQ",
+      "evidence": "기존 검토는 다른 세대로 분리했으나, 이번 주방 표본의 후드 포장 상태·마감 차이만으로 동일 동·호나 반전을 확정할 수 없어 모름으로 유지."
+    }
+  }
+}

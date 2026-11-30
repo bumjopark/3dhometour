@@ -1,0 +1,92 @@
+[
+  {
+    "id": "jamsilraemianipark84a-full-auto-v1",
+    "kind": "auto",
+    "label": "잠실 래미안아이파크84A · 사람 손 없는 자동 완성 · 자동 생성 초안 · 확인 필요",
+    "url": "./homes/jamsilraemianipark84a-full-auto-v1.json",
+    "videos": 1,
+    "plan": "./gallery/jamsilraemianipark84a-full-auto-v1-5f95d070ac57.webp",
+    "rooms": 12,
+    "replay": true
+  },
+  {
+    "id": "dunsanxiipark84a-full-auto-v2",
+    "kind": "auto",
+    "label": "둔산 자이 아이파크84A · 사람 손 없는 자동 완성 · 자동 생성 초안 · 확인 필요",
+    "url": "./homes/dunsanxiipark84a-full-auto-v2.json",
+    "videos": 1,
+    "plan": "./gallery/dunsanxiipark84a-full-auto-v2-93946078d34b.webp",
+    "rooms": 15,
+    "replay": true
+  },
+  {
+    "id": "juanparkxiplatinum84b-full-auto-v2",
+    "kind": "auto",
+    "label": "주안파크자이더플래티넘84B · 사람 손 없는 자동 완성 · 자동 생성 초안 · 확인 필요",
+    "url": "./homes/juanparkxiplatinum84b-full-auto-v2.json",
+    "videos": 1,
+    "plan": "./gallery/juanparkxiplatinum84b-full-auto-v2-2258cfbd10bb.webp",
+    "rooms": 13,
+    "replay": true
+  },
+  {
+    "id": "beomeoxi84a-full-auto-v1",
+    "kind": "auto",
+    "label": "범어자이84A · 사람 손 없는 자동 완성 · 자동 생성 초안 · 확인 필요",
+    "url": "./homes/beomeoxi84a-full-auto-v1.json",
+    "videos": 1,
+    "plan": "./gallery/beomeoxi84a-full-auto-v1-d69f4b7c8a6c.webp",
+    "rooms": 13,
+    "replay": true
+  },
+  {
+    "id": "raemianlagrande84a-full-auto-v2",
+    "kind": "auto",
+    "label": "래미안 라그란데84A · 사람 손 없는 자동 완성 · 자동 생성 초안 · 확인 필요",
+    "url": "./homes/raemianlagrande84a-full-auto-v2.json",
+    "videos": 1,
+    "plan": "./gallery/raemianlagrande84a-full-auto-v2-a5fbe6c9640c.webp",
+    "rooms": 9,
+    "replay": true
+  },
+  {
+    "id": "foreon84a-full-auto-v2",
+    "kind": "auto",
+    "label": "포레온84A · 사람 손 없는 자동 완성 · 자동 생성 초안 · 확인 필요",
+    "url": "./homes/foreon84a-full-auto-v2.json",
+    "videos": 2,
+    "plan": "./gallery/foreon84a-full-auto-v2-9dae5d3c8cf3.webp",
+    "rooms": 13,
+    "replay": true
+  },
+  {
+    "id": "onebailey84a-full-auto-v2",
+    "kind": "auto",
+    "label": "원베일리84A · 사람 손 없는 자동 완성 · 자동 생성 초안 · 확인 필요",
+    "url": "./homes/onebailey84a-full-auto-v2.json",
+    "videos": 2,
+    "plan": "./gallery/onebailey84a-full-auto-v2-94ce2b00a6cc.webp",
+    "rooms": 12,
+    "replay": true
+  },
+  {
+    "id": "ujeonghanyang84-full-auto-v5",
+    "kind": "auto",
+    "label": "우정동 한양립스 더센트럴84 · 사람 손 없는 자동 완성 · 자동 생성 초안 · 확인 필요",
+    "url": "./homes/ujeonghanyang84-full-auto-v5.json",
+    "videos": 1,
+    "plan": "./gallery/ujeonghanyang84-full-auto-v5-5a791873bfca.webp",
+    "rooms": 12,
+    "replay": true
+  },
+  {
+    "id": "cheongjugreenity84a-full-auto-v4",
+    "kind": "auto",
+    "label": "더샵 청주그리니티84A · 사람 손 없는 자동 완성 · 자동 생성 초안 · 확인 필요",
+    "url": "./homes/cheongjugreenity84a-full-auto-v4.json",
+    "videos": 1,
+    "plan": "./gallery/cheongjugreenity84a-full-auto-v4-81029e9f3958.webp",
+    "rooms": 15,
+    "replay": true
+  }
+]

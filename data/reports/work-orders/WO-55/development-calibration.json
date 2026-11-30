@@ -1,0 +1,592 @@
+{
+  "role": "development only",
+  "created_at": "2026-10-28T04:47:01.518917+00:00",
+  "training": [
+    {
+      "id": "onebailey84a",
+      "axis_factors": {
+        "x": 1.2217026304109004
+      }
+    },
+    {
+      "id": "foreon84a",
+      "axis_factors": {
+        "x": 1.2752766458715927,
+        "z": 1.1656832984935368
+      }
+    },
+    {
+      "id": "woomioryong84a",
+      "axis_factors": {
+        "x": 1.2411290806910633
+      }
+    },
+    {
+      "id": "dongtan-a83-84a1",
+      "axis_factors": {
+        "x": 1.256911110288002,
+        "z": 1.2739798336177959
+      }
+    },
+    {
+      "id": "eastcity-84a1",
+      "axis_factors": {
+        "x": 1.2745395147112126,
+        "z": 1.2740524693533448
+      }
+    },
+    {
+      "id": "chungbuk-innovation-b31-84a",
+      "axis_factors": {
+        "x": 1.2393430038537914,
+        "z": 1.2841848173869275
+      }
+    },
+    {
+      "id": "changneung-s3-84",
+      "axis_factors": {
+        "x": 1.2952601330192046,
+        "z": 1.2939012502957277
+      }
+    },
+    {
+      "id": "changneung-s4-84",
+      "axis_factors": {
+        "x": 1.2804710102579206,
+        "z": 1.2899943105443603
+      }
+    },
+    {
+      "id": "wangsuk2-a3-84",
+      "axis_factors": {
+        "x": 1.2943741199594658,
+        "z": 1.297814570957586
+      }
+    }
+  ],
+  "modes": {
+    "isotropic": {
+      "factors": {
+        "x": 1.265445471952899,
+        "z": 1.265445471952899
+      },
+      "leave_one_out": [
+        {
+          "id": "onebailey84a",
+          "axes": {
+            "x": {
+              "printed_total_m": 13.8,
+              "pixel_span": 744.0,
+              "predicted_total_m": 14.344092961151876,
+              "error_percent": 3.9427026170425705,
+              "whole_house": true
+            }
+          },
+          "completeness": {
+            "boundary_wall_pixels": 2380,
+            "outside_boundary_pixels": 0,
+            "missing_fraction": 0.0,
+            "accepted": true,
+            "status": "measurable",
+            "threshold": 0.02
+          },
+          "status": "passed",
+          "maximum_individual_error_percent": 10.679729638517554
+        },
+        {
+          "id": "foreon84a",
+          "axes": {
+            "x": {
+              "printed_total_m": 13.5,
+              "pixel_span": 678,
+              "predicted_total_m": 13.442773328749643,
+              "error_percent": -0.42390126852116516,
+              "whole_house": true
+            },
+            "z": {
+              "printed_total_m": 9.81,
+              "pixel_span": 539,
+              "predicted_total_m": 10.686806525362917,
+              "error_percent": 8.937885069958362,
+              "whole_house": true
+            }
+          },
+          "completeness": {
+            "boundary_wall_pixels": 2273,
+            "outside_boundary_pixels": 0,
+            "missing_fraction": 0.0,
+            "accepted": true,
+            "status": "measurable",
+            "threshold": 0.02
+          },
+          "status": "passed",
+          "maximum_individual_error_percent": 9.599798935643179
+        },
+        {
+          "id": "woomioryong84a",
+          "axes": {
+            "x": {
+              "printed_total_m": 4.5,
+              "pixel_span": 188,
+              "predicted_total_m": 4.604209491880449,
+              "error_percent": 2.315766486232196,
+              "whole_house": true
+            }
+          },
+          "completeness": {
+            "boundary_wall_pixels": 1892,
+            "outside_boundary_pixels": 0,
+            "missing_fraction": 0.0,
+            "accepted": true,
+            "status": "measurable",
+            "threshold": 0.02
+          },
+          "status": "passed",
+          "maximum_individual_error_percent": 6.805687090016321
+        },
+        {
+          "id": "dongtan-a83-84a1",
+          "axes": {
+            "x": {
+              "printed_total_m": 14.790000000000001,
+              "pixel_span": 1277.0625,
+              "predicted_total_m": 14.920834756420467,
+              "error_percent": 0.8846163382046468,
+              "whole_house": true
+            },
+            "z": {
+              "printed_total_m": 10.1,
+              "pixel_span": 860.4137931034481,
+              "predicted_total_m": 10.05282985683277,
+              "error_percent": -0.4670311204676314,
+              "whole_house": true
+            }
+          },
+          "completeness": {
+            "boundary_wall_pixels": 4024,
+            "outside_boundary_pixels": 0,
+            "missing_fraction": 0.0,
+            "accepted": true,
+            "status": "measurable",
+            "threshold": 0.02
+          },
+          "status": "passed",
+          "maximum_individual_error_percent": 13.084004883100796
+        },
+        {
+          "id": "eastcity-84a1",
+          "axes": {
+            "x": {
+              "printed_total_m": 14.6,
+              "pixel_span": 1292.3739002932552,
+              "predicted_total_m": 14.47474031196664,
+              "error_percent": -0.8579430687216449,
+              "whole_house": true
+            },
+            "z": {
+              "printed_total_m": 9.96,
+              "pixel_span": 881.9838888888887,
+              "predicted_total_m": 9.878323717391874,
+              "error_percent": -0.8200429980735668,
+              "whole_house": true
+            }
+          },
+          "completeness": {
+            "boundary_wall_pixels": 4399,
+            "outside_boundary_pixels": 0,
+            "missing_fraction": 0.0,
+            "accepted": true,
+            "status": "measurable",
+            "threshold": 0.02
+          },
+          "status": "passed",
+          "maximum_individual_error_percent": 4.456291686099889
+        },
+        {
+          "id": "chungbuk-innovation-b31-84a",
+          "axes": {
+            "x": {
+              "printed_total_m": 14.52,
+              "pixel_span": 1071.1555555555556,
+              "predicted_total_m": 14.87765934950776,
+              "error_percent": 2.463218660521771,
+              "whole_house": true
+            },
+            "z": {
+              "printed_total_m": 10.1,
+              "pixel_span": 719.0701992753623,
+              "predicted_total_m": 9.987420984483373,
+              "error_percent": -1.1146437179863966,
+              "whole_house": true
+            }
+          },
+          "completeness": {
+            "boundary_wall_pixels": 3379,
+            "outside_boundary_pixels": 0,
+            "missing_fraction": 0.0,
+            "accepted": true,
+            "status": "measurable",
+            "threshold": 0.02
+          },
+          "status": "passed",
+          "maximum_individual_error_percent": 9.828244001834463
+        },
+        {
+          "id": "changneung-s3-84",
+          "axes": {
+            "x": {
+              "printed_total_m": 14.685,
+              "pixel_span": 1278,
+              "predicted_total_m": 14.32610671671852,
+              "error_percent": -2.443944727827585,
+              "whole_house": true
+            },
+            "z": {
+              "printed_total_m": 10.17,
+              "pixel_span": 886,
+              "predicted_total_m": 9.931870540698442,
+              "error_percent": -2.341489275334885,
+              "whole_house": true
+            }
+          },
+          "completeness": {
+            "boundary_wall_pixels": 4387,
+            "outside_boundary_pixels": 0,
+            "missing_fraction": 0.0,
+            "accepted": true,
+            "status": "measurable",
+            "threshold": 0.02
+          },
+          "status": "passed",
+          "maximum_individual_error_percent": 3.335901925024143
+        },
+        {
+          "id": "changneung-s4-84",
+          "axes": {
+            "x": {
+              "printed_total_m": 14.82,
+              "pixel_span": 1203,
+              "predicted_total_m": 14.624791482858958,
+              "error_percent": -1.3171964719368545,
+              "whole_house": true
+            },
+            "z": {
+              "printed_total_m": 10.09,
+              "pixel_span": 813,
+              "predicted_total_m": 9.883587261483237,
+              "error_percent": -2.0457159416923942,
+              "whole_house": true
+            }
+          },
+          "completeness": {
+            "boundary_wall_pixels": 4118,
+            "outside_boundary_pixels": 0,
+            "missing_fraction": 0.0,
+            "accepted": true,
+            "status": "measurable",
+            "threshold": 0.02
+          },
+          "status": "passed",
+          "maximum_individual_error_percent": 5.7657786375027165
+        },
+        {
+          "id": "wangsuk2-a3-84",
+          "axes": {
+            "x": {
+              "printed_total_m": 14.82,
+              "pixel_span": 1261.0,
+              "predicted_total_m": 14.467703916588105,
+              "error_percent": -2.377166554736132,
+              "whole_house": true
+            },
+            "z": {
+              "printed_total_m": 9.975,
+              "pixel_span": 846.5,
+              "predicted_total_m": 9.71206293845506,
+              "error_percent": -2.6359605167412425,
+              "whole_house": true
+            }
+          },
+          "completeness": {
+            "boundary_wall_pixels": 4312,
+            "outside_boundary_pixels": 0,
+            "missing_fraction": 0.0,
+            "accepted": true,
+            "status": "measurable",
+            "threshold": 0.02
+          },
+          "status": "passed",
+          "maximum_individual_error_percent": 3.1483202799029053
+        }
+      ],
+      "median_absolute_axis_error_percent": 2.1807412139622953,
+      "maximum_absolute_axis_error_percent": 8.937885069958362,
+      "silent_failures": 0
+    },
+    "independent": {
+      "factors": {
+        "x": 1.2745395147112126,
+        "z": 1.2841848173869275
+      },
+      "leave_one_out": [
+        {
+          "id": "onebailey84a",
+          "axes": {
+            "x": {
+              "printed_total_m": 13.8,
+              "pixel_span": 744.0,
+              "predicted_total_m": 14.40099339239696,
+              "error_percent": 4.355024582586675,
+              "whole_house": true
+            }
+          },
+          "completeness": {
+            "boundary_wall_pixels": 2380,
+            "outside_boundary_pixels": 0,
+            "missing_fraction": 0.0,
+            "accepted": true,
+            "status": "measurable",
+            "threshold": 0.02
+          },
+          "status": "passed",
+          "maximum_individual_error_percent": 11.118776175902468
+        },
+        {
+          "id": "foreon84a",
+          "axes": {
+            "x": {
+              "printed_total_m": 13.5,
+              "pixel_span": 678,
+              "predicted_total_m": 13.398890173407295,
+              "error_percent": -0.748961678464477,
+              "whole_house": true
+            },
+            "z": {
+              "printed_total_m": 9.81,
+              "pixel_span": 539,
+              "predicted_total_m": 10.83171444492732,
+              "error_percent": 10.415030019646476,
+              "whole_house": true
+            }
+          },
+          "completeness": {
+            "boundary_wall_pixels": 2273,
+            "outside_boundary_pixels": 0,
+            "missing_fraction": 0.0,
+            "accepted": true,
+            "status": "measurable",
+            "threshold": 0.02
+          },
+          "status": "silent_failure",
+          "maximum_individual_error_percent": 11.085919116704623
+        },
+        {
+          "id": "woomioryong84a",
+          "axes": {
+            "x": {
+              "printed_total_m": 4.5,
+              "pixel_span": 188,
+              "predicted_total_m": 4.622473561023074,
+              "error_percent": 2.721634689401631,
+              "whole_house": true
+            }
+          },
+          "completeness": {
+            "boundary_wall_pixels": 1892,
+            "outside_boundary_pixels": 0,
+            "missing_fraction": 0.0,
+            "accepted": true,
+            "status": "measurable",
+            "threshold": 0.02
+          },
+          "status": "passed",
+          "maximum_individual_error_percent": 7.2293659989099535
+        },
+        {
+          "id": "dongtan-a83-84a1",
+          "axes": {
+            "x": {
+              "printed_total_m": 14.790000000000001,
+              "pixel_span": 1277.0625,
+              "predicted_total_m": 15.001769300288316,
+              "error_percent": 1.4318411108067197,
+              "whole_house": true
+            },
+            "z": {
+              "printed_total_m": 10.1,
+              "pixel_span": 860.4137931034481,
+              "predicted_total_m": 10.203932788431397,
+              "error_percent": 1.0290375092217419,
+              "whole_house": true
+            }
+          },
+          "completeness": {
+            "boundary_wall_pixels": 4024,
+            "outside_boundary_pixels": 0,
+            "missing_fraction": 0.0,
+            "accepted": true,
+            "status": "measurable",
+            "threshold": 0.02
+          },
+          "status": "passed",
+          "maximum_individual_error_percent": 13.697402357395937
+        },
+        {
+          "id": "eastcity-84a1",
+          "axes": {
+            "x": {
+              "printed_total_m": 14.6,
+              "pixel_span": 1292.3739002932552,
+              "predicted_total_m": 14.503254239358284,
+              "error_percent": -0.6626421961761331,
+              "whole_house": true
+            },
+            "z": {
+              "printed_total_m": 9.96,
+              "pixel_span": 881.9838888888887,
+              "predicted_total_m": 10.061918457412045,
+              "error_percent": 1.0232776848598801,
+              "whole_house": true
+            }
+          },
+          "completeness": {
+            "boundary_wall_pixels": 4399,
+            "outside_boundary_pixels": 0,
+            "missing_fraction": 0.0,
+            "accepted": true,
+            "status": "measurable",
+            "threshold": 0.02
+          },
+          "status": "passed",
+          "maximum_individual_error_percent": 3.401912513830796
+        },
+        {
+          "id": "chungbuk-innovation-b31-84a",
+          "axes": {
+            "x": {
+              "printed_total_m": 14.52,
+              "pixel_span": 1071.1555555555556,
+              "predicted_total_m": 14.936676342439773,
+              "error_percent": 2.8696717798882387,
+              "whole_house": true
+            },
+            "z": {
+              "printed_total_m": 10.1,
+              "pixel_span": 719.0701992753623,
+              "predicted_total_m": 10.083000564382175,
+              "error_percent": -0.1683112437408374,
+              "whole_house": true
+            }
+          },
+          "completeness": {
+            "boundary_wall_pixels": 3379,
+            "outside_boundary_pixels": 0,
+            "missing_fraction": 0.0,
+            "accepted": true,
+            "status": "measurable",
+            "threshold": 0.02
+          },
+          "status": "passed",
+          "maximum_individual_error_percent": 10.26391284917947
+        },
+        {
+          "id": "changneung-s3-84",
+          "axes": {
+            "x": {
+              "printed_total_m": 14.685,
+              "pixel_span": 1278,
+              "predicted_total_m": 14.350149240470095,
+              "error_percent": -2.2802230815791913,
+              "whole_house": true
+            },
+            "z": {
+              "printed_total_m": 10.17,
+              "pixel_span": 886,
+              "predicted_total_m": 10.053809438781434,
+              "error_percent": -1.1424833944795099,
+              "whole_house": true
+            }
+          },
+          "completeness": {
+            "boundary_wall_pixels": 4387,
+            "outside_boundary_pixels": 0,
+            "missing_fraction": 0.0,
+            "accepted": true,
+            "status": "measurable",
+            "threshold": 0.02
+          },
+          "status": "passed",
+          "maximum_individual_error_percent": 2.9784307293804435
+        },
+        {
+          "id": "changneung-s4-84",
+          "axes": {
+            "x": {
+              "printed_total_m": 14.82,
+              "pixel_span": 1203,
+              "predicted_total_m": 14.649335268797543,
+              "error_percent": -1.1515838812581447,
+              "whole_house": true
+            },
+            "z": {
+              "printed_total_m": 10.09,
+              "pixel_span": 813,
+              "predicted_total_m": 10.0049333598676,
+              "error_percent": -0.8430786930862189,
+              "whole_house": true
+            }
+          },
+          "completeness": {
+            "boundary_wall_pixels": 4118,
+            "outside_boundary_pixels": 0,
+            "missing_fraction": 0.0,
+            "accepted": true,
+            "status": "measurable",
+            "threshold": 0.02
+          },
+          "status": "passed",
+          "maximum_individual_error_percent": 4.608814592556188
+        },
+        {
+          "id": "wangsuk2-a3-84",
+          "axes": {
+            "x": {
+              "printed_total_m": 14.82,
+              "pixel_span": 1261.0,
+              "predicted_total_m": 14.491984073222662,
+              "error_percent": -2.2133328392532903,
+              "whole_house": true
+            },
+            "z": {
+              "printed_total_m": 9.975,
+              "pixel_span": 846.5,
+              "predicted_total_m": 9.83130314078905,
+              "error_percent": -1.440570017152376,
+              "whole_house": true
+            }
+          },
+          "completeness": {
+            "boundary_wall_pixels": 4312,
+            "outside_boundary_pixels": 0,
+            "missing_fraction": 0.0,
+            "accepted": true,
+            "status": "measurable",
+            "threshold": 0.02
+          },
+          "status": "passed",
+          "maximum_individual_error_percent": 2.8420721454331277
+        }
+      ],
+      "median_absolute_axis_error_percent": 1.2917124960324322,
+      "maximum_absolute_axis_error_percent": 10.415030019646476,
+      "silent_failures": 1
+    }
+  },
+  "chosen_mode": "isotropic",
+  "factors": {
+    "x": 1.265445471952899,
+    "z": 1.265445471952899
+  },
+  "predictions_sha256": "be258fa3687c5cd6b164d82f8a199a9cf800cf65f1f9f2d61de944583c3655a6",
+  "truth_sha256": "274245312b955581c3eaea255b9e76f12746c10c64bec242d98238141566ee59"
+}

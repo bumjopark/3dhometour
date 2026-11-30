@@ -1,0 +1,198 @@
+{
+  "home_path": "viewer/public/homes/bangbae84a-mesh-v1.json",
+  "video_path": "data/experiments/wo-15/videos/PwfLoA6u53s.mp4",
+  "videos": [
+    {
+      "id": "primary",
+      "youtubeId": "PwfLoA6u53s",
+      "title": "디에이치 방배 84A 내부 투어",
+      "sameUnit": "unknown"
+    }
+  ],
+  "segments": [
+    {
+      "room": "corridor",
+      "video": "primary",
+      "startSeconds": 615,
+      "endSeconds": 624,
+      "basis": "615–624초는 현관 자체가 아니라 욕실 밖 복도. WO-15의 현관 주석을 원본으로 정정.",
+      "method": "agent_visual_review_correction"
+    },
+    {
+      "room": "bathroom1",
+      "video": "primary",
+      "startSeconds": 590,
+      "endSeconds": 614,
+      "basis": "공용 욕실 세면대와 욕조",
+      "method": "reused_WO15_agent_visual_review"
+    },
+    {
+      "room": "bedroom3",
+      "video": "primary",
+      "startSeconds": 525,
+      "endSeconds": 533,
+      "basis": "525초부터 침실3 창이 보임. 앞부분 공용 욕실·복도는 제외.",
+      "method": "agent_visual_review_correction"
+    },
+    {
+      "room": "bedroom3",
+      "video": "primary",
+      "startSeconds": 554,
+      "endSeconds": 590,
+      "basis": "복도 끝 세 번째 침실 창·붙박이장",
+      "method": "reused_WO15_agent_visual_review"
+    },
+    {
+      "room": "bedroom2",
+      "video": "primary",
+      "startSeconds": 460,
+      "endSeconds": 468,
+      "basis": "거실 옆 침실 창·붙박이장; 시작 장면 전체 검사로 로고·이전 공간 컷 제외(456→460초)",
+      "method": "agent_visual_review_correction"
+    },
+    {
+      "room": "bedroom2",
+      "video": "primary",
+      "startSeconds": 484,
+      "endSeconds": 514,
+      "basis": "거실 옆 침실 창·붙박이장",
+      "method": "reused_WO15_agent_visual_review"
+    },
+    {
+      "room": "living",
+      "video": "primary",
+      "startSeconds": 160,
+      "endSeconds": 185,
+      "basis": "남쪽 큰 창·거실 아트월; 시작 장면 전체 검사로 로고·이전 공간 컷 제외(153→160초)",
+      "method": "agent_visual_review_correction"
+    },
+    {
+      "room": "living",
+      "video": "primary",
+      "startSeconds": 320,
+      "endSeconds": 354,
+      "basis": "남쪽 큰 창·거실 아트월",
+      "method": "reused_WO15_agent_visual_review"
+    },
+    {
+      "room": "living",
+      "video": "primary",
+      "startSeconds": 374,
+      "endSeconds": 399,
+      "basis": "남쪽 큰 창·거실 아트월",
+      "method": "reused_WO15_agent_visual_review"
+    },
+    {
+      "room": "living",
+      "video": "primary",
+      "startSeconds": 410,
+      "endSeconds": 450,
+      "basis": "남쪽 큰 창·거실 아트월; 시작 장면 전체 검사로 로고·이전 공간 컷 제외(403→410초)",
+      "method": "agent_visual_review_correction"
+    },
+    {
+      "room": "kitchen",
+      "video": "primary",
+      "startSeconds": 20,
+      "endSeconds": 48,
+      "basis": "상부장·오븐·주방 가로창",
+      "method": "reused_WO15_agent_visual_review"
+    },
+    {
+      "room": "kitchen",
+      "video": "primary",
+      "startSeconds": 53,
+      "endSeconds": 116,
+      "basis": "상부장·오븐·주방 가로창",
+      "method": "reused_WO15_agent_visual_review"
+    },
+    {
+      "room": "master",
+      "video": "primary",
+      "startSeconds": 192,
+      "endSeconds": 207,
+      "basis": "안방 창·드레스룸과 부부 욕실 연결; 시작 장면 전체 검사로 로고·이전 공간 컷 제외(185→192초)",
+      "method": "agent_visual_review_correction"
+    },
+    {
+      "room": "master",
+      "video": "primary",
+      "startSeconds": 219,
+      "endSeconds": 235,
+      "basis": "안방 창·드레스룸과 부부 욕실 연결",
+      "method": "reused_WO15_agent_visual_review"
+    },
+    {
+      "room": "master",
+      "video": "primary",
+      "startSeconds": 312,
+      "endSeconds": 320,
+      "basis": "안방 창·드레스룸과 부부 욕실 연결",
+      "method": "reused_WO15_agent_visual_review"
+    },
+    {
+      "room": "bathroom2",
+      "video": "primary",
+      "startSeconds": 242,
+      "endSeconds": 269,
+      "basis": "안방 쪽 부부 욕실 세면대·샤워부스; 시작 장면 전체 검사로 로고·이전 공간 컷 제외(235→242초)",
+      "method": "agent_visual_review_correction"
+    },
+    {
+      "room": "dressing",
+      "video": "primary",
+      "startSeconds": 280,
+      "endSeconds": 312,
+      "basis": "안방 뒤 옷장과 드레스룸; 시작 장면 전체 검사로 로고·이전 공간 컷 제외(273→280초)",
+      "method": "agent_visual_review_correction"
+    },
+    {
+      "room": "balcony1",
+      "video": "primary",
+      "startSeconds": 207,
+      "endSeconds": 209,
+      "basis": "안방 앞 발코니 창",
+      "method": "reused_WO15_agent_visual_review"
+    },
+    {
+      "room": "master",
+      "video": "primary",
+      "startSeconds": 217,
+      "endSeconds": 219,
+      "basis": "발코니에서 되돌아 본 안방 내부. 발코니 구간으로 분류했던 WO-15를 정정.",
+      "method": "agent_visual_review_correction"
+    },
+    {
+      "room": "balcony2",
+      "video": "primary",
+      "startSeconds": 128,
+      "endSeconds": 149,
+      "basis": "주방 뒤 세탁실·발코니; 시작 장면 전체 검사로 로고·이전 공간 컷 제외(116→128초)",
+      "method": "agent_visual_review_correction"
+    },
+    {
+      "room": "corridor",
+      "video": "primary",
+      "startSeconds": 8,
+      "endSeconds": 14,
+      "basis": "현관에서 거실·작은방으로 잇는 복도",
+      "method": "reused_WO15_agent_visual_review"
+    },
+    {
+      "room": "corridor",
+      "video": "primary",
+      "startSeconds": 450,
+      "endSeconds": 456,
+      "basis": "현관에서 거실·작은방으로 잇는 복도",
+      "method": "reused_WO15_agent_visual_review"
+    }
+  ],
+  "unmapped": [
+    "알파룸: 원본 영상에서 해당 공간을 식별하지 못해 버튼 비활성화",
+    "현관 자체: 원본에서 현관 문·신발장 장면을 식별하지 못함; WO-15의 현관 구간은 복도로 정정"
+  ],
+  "source_review": [
+    "data/reports/work-orders/WO-15/input/reviews-interior/PwfLoA6u53s-review.json"
+  ],
+  "uncertainty": "WO-15 시각 주석을 재사용. 경계 ±1초, 도면의 옵션·세대 식별 미검증."
+}

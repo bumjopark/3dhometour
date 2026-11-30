@@ -1,0 +1,752 @@
+{
+  "scope": "10 existing manual cases inspected; 8 published furnished homes measured, 2 pixel-only/unpublished cases have no fixture metrics",
+  "homes": [
+    {
+      "id": "pyeongchon84b",
+      "path": "viewer/public/homes/pyeongchon84b-mesh-v21.json",
+      "sha256": "7105adb9094f845e096e10ce21e9de890dbd51c290a16b06709644290de2e476",
+      "doorways": [
+        {
+          "id": "master-corridor",
+          "width": 1.0603841506075264,
+          "connects": [
+            "master",
+            "corridor"
+          ]
+        },
+        {
+          "id": "bedroom1-corridor",
+          "width": 0.9278361381328448,
+          "connects": [
+            "bedroom1",
+            "corridor"
+          ]
+        },
+        {
+          "id": "bedroom2-corridor",
+          "width": 0.9278361381328466,
+          "connects": [
+            "bedroom2",
+            "corridor"
+          ]
+        }
+      ],
+      "bathrooms": []
+    },
+    {
+      "id": "suwon84a",
+      "path": "viewer/public/homes/suwon84a-mesh-v7.json",
+      "sha256": "d5e98972f243ca6ee0036b1cb0501329e15aac939fcf3db4aecdfaf8497663f6",
+      "doorways": [
+        {
+          "id": "master-corridor",
+          "width": 1.0565957449450005,
+          "connects": [
+            "master",
+            "corridor"
+          ]
+        },
+        {
+          "id": "bedroom1-corridor",
+          "width": 0.9509361617600005,
+          "connects": [
+            "bedroom1",
+            "corridor"
+          ]
+        },
+        {
+          "id": "bedroom2-corridor",
+          "width": 0.9509361617600005,
+          "connects": [
+            "bedroom2",
+            "corridor"
+          ]
+        },
+        {
+          "id": "entry-corridor",
+          "width": 1.1974751809150006,
+          "connects": [
+            "entry",
+            "corridor"
+          ]
+        }
+      ],
+      "bathrooms": []
+    },
+    {
+      "id": "suwon84aot",
+      "path": "viewer/public/homes/suwon84aot-mesh-v2.json",
+      "sha256": "a015b9aae6667420c99d41c1860b81d70f45885cfe832bb5284ea6f03e08c43d",
+      "doorways": [
+        {
+          "id": "entry-to-corridor",
+          "width": 1.48055556,
+          "connects": [
+            "entry",
+            "corridor"
+          ]
+        },
+        {
+          "id": "merged-to-corridor",
+          "width": 3.64722222,
+          "connects": [
+            "merged-bedroom",
+            "corridor"
+          ]
+        },
+        {
+          "id": "master-to-corridor",
+          "width": 0.9749999999999996,
+          "connects": [
+            "master",
+            "corridor"
+          ]
+        }
+      ],
+      "bathrooms": []
+    },
+    {
+      "id": "woomioryong84a",
+      "path": "viewer/public/homes/woomioryong84a-mesh-v2.json",
+      "sha256": "2c19e9d4d7b9019554bd002e2591b13a47144ad78a114b9019abd96f21cb67d3",
+      "doorways": [
+        {
+          "id": "master-corridor",
+          "width": 1.1010638300000002,
+          "connects": [
+            "master",
+            "corridor"
+          ]
+        },
+        {
+          "id": "bedroom2-corridor",
+          "width": 0.8856383000000001,
+          "connects": [
+            "bedroom2",
+            "corridor"
+          ]
+        },
+        {
+          "id": "bedroom1-corridor",
+          "width": 0.909574469999999,
+          "connects": [
+            "bedroom1",
+            "corridor"
+          ]
+        },
+        {
+          "id": "entry-corridor",
+          "width": 1.1489361799999998,
+          "connects": [
+            "entry",
+            "corridor"
+          ]
+        }
+      ],
+      "bathrooms": []
+    },
+    {
+      "id": "bangbae84a",
+      "path": "viewer/public/homes/bangbae84a-mesh-v2.json",
+      "sha256": "64ad37148e8234b721dc60438c5a042c047cd991f4d0960062eb4ee9ef9e79a5",
+      "doorways": [
+        {
+          "id": "master-door",
+          "width": 1.2149999999999999,
+          "connects": [
+            "living",
+            "master"
+          ]
+        },
+        {
+          "id": "bedroom2-door",
+          "width": 0.9675000000000011,
+          "connects": [
+            "corridor",
+            "bedroom2"
+          ]
+        },
+        {
+          "id": "bedroom3-door",
+          "width": 0.9675000000000011,
+          "connects": [
+            "corridor",
+            "bedroom3"
+          ]
+        },
+        {
+          "id": "master-balcony",
+          "width": 1.9125,
+          "connects": [
+            "master",
+            "balcony1"
+          ]
+        },
+        {
+          "id": "bathroom1-door",
+          "width": 0.8774999999999995,
+          "connects": [
+            "corridor",
+            "bathroom1"
+          ]
+        },
+        {
+          "id": "dressing-door",
+          "width": 2.16,
+          "connects": [
+            "master",
+            "dressing"
+          ]
+        },
+        {
+          "id": "bathroom2-door",
+          "width": 1.3050000000000002,
+          "connects": [
+            "dressing",
+            "bathroom2"
+          ]
+        },
+        {
+          "id": "entry-door",
+          "width": 1.17,
+          "connects": [
+            "corridor",
+            "entry"
+          ]
+        }
+      ],
+      "bathrooms": [
+        {
+          "home": "bangbae84a-mesh-v2",
+          "room": "bathroom1",
+          "short": 1.4625000000000004,
+          "long": 2.43,
+          "area": 3.553875000000001,
+          "fixtures": [
+            "bathtub"
+          ]
+        },
+        {
+          "home": "bangbae84a-mesh-v2",
+          "room": "bathroom2",
+          "short": 1.6199999999999999,
+          "long": 1.8900000000000001,
+          "area": 3.0618,
+          "fixtures": [
+            "shower"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "foreon84a",
+      "path": "viewer/public/homes/foreon84a-mesh-v2.json",
+      "sha256": "02c0c4890a87a224f1a67df0c9aac647c970c9f4bb5a7f0150d93db320910779",
+      "doorways": [
+        {
+          "id": "master-door",
+          "width": 1.0199999999999996,
+          "connects": [
+            "master",
+            "corridor"
+          ]
+        },
+        {
+          "id": "bedroom2-door",
+          "width": 0.9400000000000004,
+          "connects": [
+            "bedroom2",
+            "corridor"
+          ]
+        },
+        {
+          "id": "bedroom3-door",
+          "width": 0.9399999999999995,
+          "connects": [
+            "bedroom3",
+            "corridor"
+          ]
+        },
+        {
+          "id": "bathroom1-door",
+          "width": 0.8600000000000003,
+          "connects": [
+            "bathroom1",
+            "corridor"
+          ]
+        },
+        {
+          "id": "bathroom2-door",
+          "width": 0.8799999999999999,
+          "connects": [
+            "bathroom2",
+            "master"
+          ]
+        },
+        {
+          "id": "utility-door",
+          "width": 1.02,
+          "connects": [
+            "utility",
+            "kitchen"
+          ]
+        },
+        {
+          "id": "balcony-door",
+          "width": 1.48,
+          "connects": [
+            "balcony1",
+            "master"
+          ]
+        },
+        {
+          "id": "ac-door",
+          "width": 0.9199999999999999,
+          "connects": [
+            "ac",
+            "balcony1"
+          ]
+        }
+      ],
+      "bathrooms": [
+        {
+          "home": "foreon84a-mesh-v2",
+          "room": "bathroom2",
+          "short": 1.44,
+          "long": 2.46,
+          "area": 3.5423999999999998,
+          "fixtures": [
+            "shower"
+          ]
+        },
+        {
+          "home": "foreon84a-mesh-v2",
+          "room": "bathroom1",
+          "short": 1.4600000000000009,
+          "long": 2.88,
+          "area": 4.204800000000002,
+          "fixtures": [
+            "bathtub"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "raycounty84a",
+      "path": "viewer/public/homes/raycounty84a-mesh-v1.json",
+      "sha256": "0c47fa57e12e74b68939d06d232e7679f28bee94505cf84b0745dc9b62fde4eb",
+      "doorways": [
+        {
+          "id": "bed2-door",
+          "width": 1.0183752399999992,
+          "connects": [
+            "bedroom2",
+            "corridor"
+          ]
+        },
+        {
+          "id": "bath2-door",
+          "width": 0.835589950000001,
+          "connects": [
+            "bathroom2",
+            "corridor"
+          ]
+        },
+        {
+          "id": "bed3-door",
+          "width": 0.9748549300000002,
+          "connects": [
+            "bedroom3",
+            "corridor"
+          ]
+        },
+        {
+          "id": "master-door",
+          "width": 1.0096711799999998,
+          "connects": [
+            "master",
+            "corridor"
+          ]
+        },
+        {
+          "id": "dressing-door",
+          "width": 0.8529980699999999,
+          "connects": [
+            "master",
+            "dressing"
+          ]
+        },
+        {
+          "id": "bath1-door",
+          "width": 0.83558994,
+          "connects": [
+            "dressing",
+            "bathroom1"
+          ]
+        },
+        {
+          "id": "utility-door",
+          "width": 1.13152804,
+          "connects": [
+            "utility",
+            "kitchen"
+          ]
+        },
+        {
+          "id": "ac-door",
+          "width": 0.7311412,
+          "connects": [
+            "bedroom3",
+            "ac"
+          ]
+        },
+        {
+          "id": "balcony-door",
+          "width": 2.01934236,
+          "connects": [
+            "master",
+            "balcony1"
+          ]
+        },
+        {
+          "id": "living-turning-door",
+          "width": 0.92263056,
+          "connects": [
+            "living",
+            "balcony1"
+          ]
+        }
+      ],
+      "bathrooms": [
+        {
+          "home": "raycounty84a-mesh-v1",
+          "room": "bathroom2",
+          "short": 1.41005803,
+          "long": 2.0367504800000003,
+          "area": 2.871936369430355,
+          "fixtures": [
+            "bathtub"
+          ]
+        },
+        {
+          "home": "raycounty84a-mesh-v1",
+          "room": "bathroom1",
+          "short": 1.60154739,
+          "long": 2.0193423600000004,
+          "area": 3.234072486174441,
+          "fixtures": [
+            "shower"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "onebailey84a",
+      "path": "viewer/public/homes/onebailey84a-mesh-v1.json",
+      "sha256": "2071c87987dbee0ccf0ed41524cf96e356cd5967e3ddab6b45b9dec8747f07f1",
+      "doorways": [
+        {
+          "id": "ac-door",
+          "width": 0.7292110900000001,
+          "connects": [
+            "ac",
+            "dressing"
+          ]
+        },
+        {
+          "id": "dressing-door",
+          "width": 0.90191897,
+          "connects": [
+            "dressing",
+            "master"
+          ]
+        },
+        {
+          "id": "bath2-door",
+          "width": 0.8443496799999997,
+          "connects": [
+            "bathroom2",
+            "master"
+          ]
+        },
+        {
+          "id": "master-door",
+          "width": 0.9594882699999996,
+          "connects": [
+            "master",
+            "corridor"
+          ]
+        },
+        {
+          "id": "master-balcony-door",
+          "width": 1.80383796,
+          "connects": [
+            "master",
+            "balcony1"
+          ]
+        },
+        {
+          "id": "utility-door",
+          "width": 1.03624733,
+          "connects": [
+            "utility",
+            "kitchen"
+          ]
+        },
+        {
+          "id": "bath1-door",
+          "width": 0.8827292099999999,
+          "connects": [
+            "bathroom1",
+            "corridor"
+          ]
+        },
+        {
+          "id": "bed2-door",
+          "width": 0.9019189700000005,
+          "connects": [
+            "bedroom2",
+            "corridor"
+          ]
+        },
+        {
+          "id": "bed3-door",
+          "width": 0.8827292100000008,
+          "connects": [
+            "bedroom3",
+            "corridor"
+          ]
+        },
+        {
+          "id": "open-balcony-door",
+          "width": 2.53304904,
+          "connects": [
+            "bedroom2",
+            "openbalcony"
+          ]
+        }
+      ],
+      "bathrooms": [
+        {
+          "home": "onebailey84a-mesh-v1",
+          "room": "bathroom2",
+          "short": 1.6886993599999998,
+          "long": 2.3987206799999994,
+          "area": 4.050718077134763,
+          "fixtures": [
+            "shower"
+          ]
+        },
+        {
+          "home": "onebailey84a-mesh-v1",
+          "room": "bathroom1",
+          "short": 1.6791044799999995,
+          "long": 2.41791045,
+          "area": 4.059924268833814,
+          "fixtures": [
+            "bathtub"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bupyeongcastle84a",
+      "path": "data/reports/work-orders/WO-12/bupyeongcastle84a/confirmed/trace.json",
+      "sha256": "6a72d421b9d5658e7c9086d720df8a1da3217171df231e207a16ce3e2a23324e",
+      "doorways": null,
+      "bathrooms": null,
+      "reason": "No published furnished metric home; retained pixel trace does not provide the requested fixture dimensions."
+    },
+    {
+      "id": "dmcgajaeul59b",
+      "path": "data/reports/work-orders/WO-12/dmcgajaeul59b/confirmed/trace.json",
+      "sha256": "55e886ca2c161624c968b62936af00aecb6132c334ce991bfbb1b53535b8d68a",
+      "doorways": null,
+      "bathrooms": null,
+      "reason": "No published furnished metric home; retained pixel trace does not provide the requested fixture dimensions."
+    }
+  ],
+  "door_widths_all": [
+    1.0603841506075264,
+    0.9278361381328448,
+    0.9278361381328466,
+    1.0565957449450005,
+    0.9509361617600005,
+    0.9509361617600005,
+    1.1974751809150006,
+    1.48055556,
+    3.64722222,
+    0.9749999999999996,
+    1.1010638300000002,
+    0.8856383000000001,
+    0.909574469999999,
+    1.1489361799999998,
+    1.2149999999999999,
+    0.9675000000000011,
+    0.9675000000000011,
+    1.9125,
+    0.8774999999999995,
+    2.16,
+    1.3050000000000002,
+    1.17,
+    1.0199999999999996,
+    0.9400000000000004,
+    0.9399999999999995,
+    0.8600000000000003,
+    0.8799999999999999,
+    1.02,
+    1.48,
+    0.9199999999999999,
+    1.0183752399999992,
+    0.835589950000001,
+    0.9748549300000002,
+    1.0096711799999998,
+    0.8529980699999999,
+    0.83558994,
+    1.13152804,
+    0.7311412,
+    2.01934236,
+    0.92263056,
+    0.7292110900000001,
+    0.90191897,
+    0.8443496799999997,
+    0.9594882699999996,
+    1.80383796,
+    1.03624733,
+    0.8827292099999999,
+    0.9019189700000005,
+    0.8827292100000008,
+    2.53304904
+  ],
+  "ordinary_door_widths": [
+    1.0603841506075264,
+    0.9278361381328448,
+    0.9278361381328466,
+    1.0565957449450005,
+    0.9509361617600005,
+    0.9509361617600005,
+    0.9749999999999996,
+    0.8856383000000001,
+    0.909574469999999,
+    0.9675000000000011,
+    0.9675000000000011,
+    0.8774999999999995,
+    1.0199999999999996,
+    0.9400000000000004,
+    0.9399999999999995,
+    0.8600000000000003,
+    0.8799999999999999,
+    1.02,
+    0.9199999999999999,
+    1.0183752399999992,
+    0.835589950000001,
+    0.9748549300000002,
+    1.0096711799999998,
+    0.8529980699999999,
+    0.83558994,
+    0.7311412,
+    0.92263056,
+    0.7292110900000001,
+    0.90191897,
+    0.8443496799999997,
+    0.9594882699999996,
+    1.03624733,
+    0.8827292099999999,
+    0.9019189700000005,
+    0.8827292100000008
+  ],
+  "ordinary_range": [
+    0.7292110900000001,
+    1.0603841506075264
+  ],
+  "ordinary_percentiles": [
+    0.8390938420000005,
+    0.9278361381328448,
+    1.0199999999999998
+  ],
+  "door_frame_height_median": 2.175,
+  "bathtub_bathrooms": [
+    {
+      "home": "bangbae84a-mesh-v2",
+      "room": "bathroom1",
+      "short": 1.4625000000000004,
+      "long": 2.43,
+      "area": 3.553875000000001,
+      "fixtures": [
+        "bathtub"
+      ]
+    },
+    {
+      "home": "foreon84a-mesh-v2",
+      "room": "bathroom1",
+      "short": 1.4600000000000009,
+      "long": 2.88,
+      "area": 4.204800000000002,
+      "fixtures": [
+        "bathtub"
+      ]
+    },
+    {
+      "home": "raycounty84a-mesh-v1",
+      "room": "bathroom2",
+      "short": 1.41005803,
+      "long": 2.0367504800000003,
+      "area": 2.871936369430355,
+      "fixtures": [
+        "bathtub"
+      ]
+    },
+    {
+      "home": "onebailey84a-mesh-v1",
+      "room": "bathroom1",
+      "short": 1.6791044799999995,
+      "long": 2.41791045,
+      "area": 4.059924268833814,
+      "fixtures": [
+        "bathtub"
+      ]
+    }
+  ],
+  "shower_bathrooms": [
+    {
+      "home": "bangbae84a-mesh-v2",
+      "room": "bathroom2",
+      "short": 1.6199999999999999,
+      "long": 1.8900000000000001,
+      "area": 3.0618,
+      "fixtures": [
+        "shower"
+      ]
+    },
+    {
+      "home": "foreon84a-mesh-v2",
+      "room": "bathroom2",
+      "short": 1.44,
+      "long": 2.46,
+      "area": 3.5423999999999998,
+      "fixtures": [
+        "shower"
+      ]
+    },
+    {
+      "home": "raycounty84a-mesh-v1",
+      "room": "bathroom1",
+      "short": 1.60154739,
+      "long": 2.0193423600000004,
+      "area": 3.234072486174441,
+      "fixtures": [
+        "shower"
+      ]
+    },
+    {
+      "home": "onebailey84a-mesh-v1",
+      "room": "bathroom2",
+      "short": 1.6886993599999998,
+      "long": 2.3987206799999994,
+      "area": 4.050718077134763,
+      "fixtures": [
+        "shower"
+      ]
+    }
+  ]
+}

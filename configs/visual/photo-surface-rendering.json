@@ -1,0 +1,10 @@
+{
+  "wall_panel_polygon_offset": {
+    "factor": -1,
+    "units": -4
+  },
+  "wall_photo_polygon_offset": {
+    "factor": -1,
+    "units": -5
+  }
+}

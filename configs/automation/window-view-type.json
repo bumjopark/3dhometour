@@ -1,0 +1,21 @@
+{
+  "work_order": "WO-163",
+  "purpose": "adopt a window-view frame only when Qwen reads it as taken from inside a home looking out (not a drone, aerial or outside-the-building shot)",
+  "evidence": "WO-161 Ujeong: the adopted frame (Pew9zdC-cnM 1023 s) is a drone insert between living-room frames; the scene-cut detector (threshold 0.35) misses that transition (0.336 + 0.190, a short dissolve)",
+  "enabled": true,
+  "enable_condition": "every frame of data/reports/work-orders/WO-163/frame-labels.json read correctly (inside -> 집 안, outside -> not 집 안)",
+  "qwen_prompt": {
+    "path": "configs/automation/prompts/window-view-type.txt",
+    "sha256": "c6a0fc89740379d21269e6850feebad824b2e9eba4be61696371d15db32ac6bb"
+  },
+  "answers": [
+    "집 안",
+    "바깥",
+    "모름"
+  ],
+  "adopt_answer": "집 안",
+  "max_tokens": 200,
+  "failed_reads": "a failed or unparsable read is retried once; if it still fails it counts as 모름 and the frame is not adopted",
+  "selection": "among passing frames judged living room (WO-143 rule), in the same order, the first one read as 집 안; none -> example view",
+  "validation": "data/reports/work-orders/WO-163/validation.json: 25/25 (inside 11/11, outside 14/14), first attempt each"
+}

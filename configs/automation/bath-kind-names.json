@@ -1,0 +1,16 @@
+{
+  "version": 1,
+  "purpose": "WO-162: bathtub or shower from the printed bathroom names when the input has no bathroom card",
+  "evidence": "data/reports/work-orders/WO-161.json bath_rule_analysis: 25 seen homes (development only), name rule 40/50, size rule 17/38, larger-is-tub 20/38; every truth home has one bathtub and one shower",
+  "applies_when": "no bathroom card and exactly two OCR bathroom labels whose printed readings agree",
+  "decides_only_when": "the two names point to different kinds; otherwise the size rule stays",
+  "words": {
+    "shower": ["부부", "안방", "마스터"],
+    "bathtub": ["공용", "가족"]
+  },
+  "number": {
+    "1": "bathtub",
+    "2": "shower"
+  },
+  "fallback": "a bathroom whose decided kind has no feasible layout keeps the size rule result"
+}

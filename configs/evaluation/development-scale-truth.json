@@ -1,0 +1,2506 @@
+{
+  "homes": [
+    {
+      "id": "woomioryong84a",
+      "plan_sha256": "a78be237921be90f45d8ea83a4f96d6260fe3e79aacd00360bafd0620128a717",
+      "required_axes": [
+        "x"
+      ],
+      "complete_annotation": true,
+      "dimensions": [
+        {
+          "id": "master-printed-3600",
+          "axis": "x",
+          "points": [
+            [
+              254,
+              658
+            ],
+            [
+              411,
+              658
+            ]
+          ],
+          "printed_m": 3.6
+        },
+        {
+          "id": "living-printed-4500",
+          "axis": "x",
+          "points": [
+            [
+              411,
+              658
+            ],
+            [
+              599,
+              658
+            ]
+          ],
+          "printed_m": 4.5
+        },
+        {
+          "id": "bed2-printed-2800",
+          "axis": "x",
+          "points": [
+            [
+              599,
+              658
+            ],
+            [
+              718,
+              658
+            ]
+          ],
+          "printed_m": 2.8
+        },
+        {
+          "id": "bed1-printed-2900",
+          "axis": "x",
+          "points": [
+            [
+              718,
+              658
+            ],
+            [
+              842,
+              658
+            ]
+          ],
+          "printed_m": 2.9
+        }
+      ],
+      "annotation_uncertainty_pixels": 2,
+      "role": "Evaluation only. Every legible length around the main planar drawing; no areas, type IDs or decorative inset repeated geometry counted.",
+      "whole_axis_chains": {
+        "x": {
+          "points": [
+            [
+              411,
+              658
+            ],
+            [
+              599,
+              658
+            ]
+          ],
+          "printed_parts_m": [
+            4.5
+          ],
+          "dimension_ids": [
+            "living-printed-4500"
+          ],
+          "whole_house": false,
+          "reference_scope": "room_width",
+          "reference_label": "거실 방 폭"
+        }
+      }
+    },
+    {
+      "id": "dongtan-a83-84a1",
+      "plan_sha256": "2d60671b8bfa4f7104f61c43ba2ee032534f813363ecfbe3d84e2b6789fe539c",
+      "required_axes": [
+        "x",
+        "z"
+      ],
+      "complete_annotation": true,
+      "dimensions": [
+        {
+          "id": "top-1",
+          "axis": "x",
+          "points": [
+            [
+              812.4375,
+              661.049621530698
+            ],
+            [
+              962.0625,
+              661.049621530698
+            ]
+          ],
+          "printed_m": 1.78
+        },
+        {
+          "id": "top-2",
+          "axis": "x",
+          "points": [
+            [
+              962.0625,
+              661.049621530698
+            ],
+            [
+              1148.4375,
+              661.049621530698
+            ]
+          ],
+          "printed_m": 2.17
+        },
+        {
+          "id": "top-3",
+          "axis": "x",
+          "points": [
+            [
+              1148.4375,
+              661.049621530698
+            ],
+            [
+              1379.4375,
+              661.049621530698
+            ]
+          ],
+          "printed_m": 2.73
+        },
+        {
+          "id": "top-4",
+          "axis": "x",
+          "points": [
+            [
+              1379.4375,
+              661.049621530698
+            ],
+            [
+              1735.125,
+              661.049621530698
+            ]
+          ],
+          "printed_m": 4.19
+        },
+        {
+          "id": "top-5",
+          "axis": "x",
+          "points": [
+            [
+              1735.125,
+              661.049621530698
+            ],
+            [
+              1916.25,
+              661.049621530698
+            ]
+          ],
+          "printed_m": 2.13
+        },
+        {
+          "id": "top-6",
+          "axis": "x",
+          "points": [
+            [
+              1916.25,
+              661.049621530698
+            ],
+            [
+              2089.5,
+              661.049621530698
+            ]
+          ],
+          "printed_m": 1.79
+        },
+        {
+          "id": "bottom-1",
+          "axis": "x",
+          "points": [
+            [
+              812.4375,
+              1726.0740117746004
+            ],
+            [
+              1080.1875,
+              1726.0740117746004
+            ]
+          ],
+          "printed_m": 3.18
+        },
+        {
+          "id": "bottom-2",
+          "axis": "x",
+          "points": [
+            [
+              1080.1875,
+              1726.0740117746004
+            ],
+            [
+              1351.875,
+              1726.0740117746004
+            ]
+          ],
+          "printed_m": 3.18
+        },
+        {
+          "id": "bottom-3",
+          "axis": "x",
+          "points": [
+            [
+              1351.875,
+              1726.0740117746004
+            ],
+            [
+              1735.125,
+              1726.0740117746004
+            ]
+          ],
+          "printed_m": 4.52
+        },
+        {
+          "id": "bottom-4",
+          "axis": "x",
+          "points": [
+            [
+              1735.125,
+              1726.0740117746004
+            ],
+            [
+              2089.5,
+              1726.0740117746004
+            ]
+          ],
+          "printed_m": 3.92
+        },
+        {
+          "id": "left-1",
+          "axis": "z",
+          "points": [
+            [
+              711.375,
+              1110.930613961312
+            ],
+            [
+              711.375,
+              1312.9179983179142
+            ]
+          ],
+          "printed_m": 2.38
+        },
+        {
+          "id": "left-2",
+          "axis": "z",
+          "points": [
+            [
+              711.375,
+              1312.9179983179142
+            ],
+            [
+              711.375,
+              1626.3919259882252
+            ]
+          ],
+          "printed_m": 3.66
+        },
+        {
+          "id": "right-1",
+          "axis": "z",
+          "points": [
+            [
+              2191.875,
+              765.9781328847771
+            ],
+            [
+              2191.875,
+              836.8048780487804
+            ]
+          ],
+          "printed_m": 0.95
+        },
+        {
+          "id": "right-2",
+          "axis": "z",
+          "points": [
+            [
+              2191.875,
+              836.8048780487804
+            ],
+            [
+              2191.875,
+              1059.7779646761985
+            ]
+          ],
+          "printed_m": 2.53
+        },
+        {
+          "id": "right-3",
+          "axis": "z",
+          "points": [
+            [
+              2191.875,
+              1059.7779646761985
+            ],
+            [
+              2191.875,
+              1190.9386038687971
+            ]
+          ],
+          "printed_m": 1.46
+        },
+        {
+          "id": "right-4",
+          "axis": "z",
+          "points": [
+            [
+              2191.875,
+              1190.9386038687971
+            ],
+            [
+              2191.875,
+              1500.4777123633305
+            ]
+          ],
+          "printed_m": 3.66
+        },
+        {
+          "id": "right-5",
+          "axis": "z",
+          "points": [
+            [
+              2191.875,
+              1500.4777123633305
+            ],
+            [
+              2191.875,
+              1626.3919259882252
+            ]
+          ],
+          "printed_m": 1.5
+        }
+      ],
+      "annotation_uncertainty_pixels": 2,
+      "role": "Evaluation only. Every legible length around the main planar drawing; no areas, type IDs or decorative inset repeated geometry counted.",
+      "evaluation_only_rescale": [
+        2.625,
+        2.6232127838519763
+      ],
+      "whole_axis_chains": {
+        "x": {
+          "points": [
+            [
+              812.4375,
+              661.049621530698
+            ],
+            [
+              2089.5,
+              661.049621530698
+            ]
+          ],
+          "printed_parts_m": [
+            1.78,
+            2.17,
+            2.73,
+            4.19,
+            2.13,
+            1.79
+          ],
+          "dimension_ids": [
+            "top-1",
+            "top-2",
+            "top-3",
+            "top-4",
+            "top-5",
+            "top-6"
+          ],
+          "whole_house": true
+        },
+        "z": {
+          "points": [
+            [
+              2191.875,
+              765.9781328847771
+            ],
+            [
+              2191.875,
+              1626.3919259882252
+            ]
+          ],
+          "printed_parts_m": [
+            0.95,
+            2.53,
+            1.46,
+            3.66,
+            1.5
+          ],
+          "dimension_ids": [
+            "right-1",
+            "right-2",
+            "right-3",
+            "right-4",
+            "right-5"
+          ],
+          "whole_house": true
+        }
+      }
+    },
+    {
+      "id": "eastcity-84a1",
+      "plan_sha256": "bcb630f1bd74625e42973cb0ffed065a44c47f431a73d940e8a60e5b302d8c50",
+      "required_axes": [
+        "x",
+        "z"
+      ],
+      "complete_annotation": true,
+      "dimensions": [
+        {
+          "id": "top-1",
+          "axis": "x",
+          "points": [
+            [
+              826.3570381231672,
+              1405.2827777777777
+            ],
+            [
+              1029.0483870967741,
+              1405.2827777777777
+            ]
+          ],
+          "printed_m": 2.295
+        },
+        {
+          "id": "top-2",
+          "axis": "x",
+          "points": [
+            [
+              1029.0483870967741,
+              1405.2827777777777
+            ],
+            [
+              1422.3042521994134,
+              1405.2827777777777
+            ]
+          ],
+          "printed_m": 4.46
+        },
+        {
+          "id": "top-3",
+          "axis": "x",
+          "points": [
+            [
+              1422.3042521994134,
+              1405.2827777777777
+            ],
+            [
+              1569.558651026393,
+              1405.2827777777777
+            ]
+          ],
+          "printed_m": 1.65
+        },
+        {
+          "id": "top-4",
+          "axis": "x",
+          "points": [
+            [
+              1569.558651026393,
+              1405.2827777777777
+            ],
+            [
+              1784.376832844575,
+              1405.2827777777777
+            ]
+          ],
+          "printed_m": 2.43
+        },
+        {
+          "id": "bottom-1",
+          "axis": "x",
+          "points": [
+            [
+              492.00293255131965,
+              2420.6905555555554
+            ],
+            [
+              774.3848973607038,
+              2420.6905555555554
+            ]
+          ],
+          "printed_m": 3.18
+        },
+        {
+          "id": "bottom-2",
+          "axis": "x",
+          "points": [
+            [
+              774.3848973607038,
+              2420.6905555555554
+            ],
+            [
+              1030.7807917888563,
+              2420.6905555555554
+            ]
+          ],
+          "printed_m": 2.88
+        },
+        {
+          "id": "bottom-3",
+          "axis": "x",
+          "points": [
+            [
+              1030.7807917888563,
+              2420.6905555555554
+            ],
+            [
+              1420.5718475073313,
+              2420.6905555555554
+            ]
+          ],
+          "printed_m": 4.42
+        },
+        {
+          "id": "bottom-4",
+          "axis": "x",
+          "points": [
+            [
+              1420.5718475073313,
+              2420.6905555555554
+            ],
+            [
+              1784.376832844575,
+              2420.6905555555554
+            ]
+          ],
+          "printed_m": 4.12
+        },
+        {
+          "id": "left-1",
+          "axis": "z",
+          "points": [
+            [
+              434.83357771260995,
+              1464.1972222222223
+            ],
+            [
+              434.83357771260995,
+              1582.026111111111
+            ]
+          ],
+          "printed_m": 1.3
+        },
+        {
+          "id": "left-2",
+          "axis": "z",
+          "points": [
+            [
+              434.83357771260995,
+              1582.026111111111
+            ],
+            [
+              434.83357771260995,
+              1835.0116666666665
+            ]
+          ],
+          "printed_m": 2.89
+        },
+        {
+          "id": "left-3",
+          "axis": "z",
+          "points": [
+            [
+              434.83357771260995,
+              1835.0116666666665
+            ],
+            [
+              434.83357771260995,
+              1956.306111111111
+            ]
+          ],
+          "printed_m": 1.34
+        },
+        {
+          "id": "left-4",
+          "axis": "z",
+          "points": [
+            [
+              434.83357771260995,
+              1956.306111111111
+            ],
+            [
+              434.83357771260995,
+              2188.4983333333334
+            ]
+          ],
+          "printed_m": 2.64
+        },
+        {
+          "id": "left-5",
+          "axis": "z",
+          "points": [
+            [
+              434.83357771260995,
+              2188.4983333333334
+            ],
+            [
+              434.83357771260995,
+              2290.7322222222224
+            ]
+          ],
+          "printed_m": 1.14
+        },
+        {
+          "id": "left-6",
+          "axis": "z",
+          "points": [
+            [
+              434.83357771260995,
+              2290.7322222222224
+            ],
+            [
+              434.83357771260995,
+              2346.181111111111
+            ]
+          ],
+          "printed_m": 0.65
+        },
+        {
+          "id": "right-1",
+          "axis": "z",
+          "points": [
+            [
+              1860.6026392961876,
+              1464.1972222222223
+            ],
+            [
+              1860.6026392961876,
+              1646.138888888889
+            ]
+          ],
+          "printed_m": 2.03
+        },
+        {
+          "id": "right-2",
+          "axis": "z",
+          "points": [
+            [
+              1860.6026392961876,
+              1646.138888888889
+            ],
+            [
+              1860.6026392961876,
+              1876.5983333333334
+            ]
+          ],
+          "printed_m": 2.63
+        },
+        {
+          "id": "right-3",
+          "axis": "z",
+          "points": [
+            [
+              1860.6026392961876,
+              1876.5983333333334
+            ],
+            [
+              1860.6026392961876,
+              2214.49
+            ]
+          ],
+          "printed_m": 3.81
+        },
+        {
+          "id": "right-4",
+          "axis": "z",
+          "points": [
+            [
+              1860.6026392961876,
+              2214.49
+            ],
+            [
+              1860.6026392961876,
+              2346.181111111111
+            ]
+          ],
+          "printed_m": 1.49
+        }
+      ],
+      "annotation_uncertainty_pixels": 2,
+      "role": "Evaluation only. Every legible length around the main planar drawing; no areas, type IDs or decorative inset repeated geometry counted.",
+      "evaluation_only_rescale": [
+        1.7324046920821115,
+        1.7327777777777778
+      ],
+      "whole_axis_chains": {
+        "x": {
+          "points": [
+            [
+              492.00293255131965,
+              2420.6905555555554
+            ],
+            [
+              1784.376832844575,
+              2420.6905555555554
+            ]
+          ],
+          "printed_parts_m": [
+            3.18,
+            2.88,
+            4.42,
+            4.12
+          ],
+          "dimension_ids": [
+            "bottom-1",
+            "bottom-2",
+            "bottom-3",
+            "bottom-4"
+          ],
+          "whole_house": true
+        },
+        "z": {
+          "points": [
+            [
+              434.83357771260995,
+              1464.1972222222223
+            ],
+            [
+              434.83357771260995,
+              2346.181111111111
+            ]
+          ],
+          "printed_parts_m": [
+            1.3,
+            2.89,
+            1.34,
+            2.64,
+            1.14,
+            0.65
+          ],
+          "dimension_ids": [
+            "left-1",
+            "left-2",
+            "left-3",
+            "left-4",
+            "left-5",
+            "left-6"
+          ],
+          "whole_house": true
+        }
+      }
+    },
+    {
+      "id": "chungbuk-innovation-b31-84a",
+      "plan_sha256": "c3fb107dcacb8c9cee7a0320530551c04631ef55c87ed01d8945d470c8a79b03",
+      "required_axes": [
+        "x",
+        "z"
+      ],
+      "complete_annotation": true,
+      "dimensions": [
+        {
+          "id": "top-1",
+          "axis": "x",
+          "points": [
+            [
+              1018.2933333333334,
+              1285.1467391304348
+            ],
+            [
+              1151.8400000000001,
+              1285.1467391304348
+            ]
+          ],
+          "printed_m": 1.78
+        },
+        {
+          "id": "top-2",
+          "axis": "x",
+          "points": [
+            [
+              1151.8400000000001,
+              1285.1467391304348
+            ],
+            [
+              1367.4622222222224,
+              1285.1467391304348
+            ]
+          ],
+          "printed_m": 3.12
+        },
+        {
+          "id": "top-3",
+          "axis": "x",
+          "points": [
+            [
+              1367.4622222222224,
+              1285.1467391304348
+            ],
+            [
+              1513.528888888889,
+              1285.1467391304348
+            ]
+          ],
+          "printed_m": 1.97
+        },
+        {
+          "id": "top-4",
+          "axis": "x",
+          "points": [
+            [
+              1513.528888888889,
+              1285.1467391304348
+            ],
+            [
+              1788.968888888889,
+              1285.1467391304348
+            ]
+          ],
+          "printed_m": 3.85
+        },
+        {
+          "id": "top-5",
+          "axis": "x",
+          "points": [
+            [
+              1788.968888888889,
+              1285.1467391304348
+            ],
+            [
+              2089.448888888889,
+              1285.1467391304348
+            ]
+          ],
+          "printed_m": 3.8
+        },
+        {
+          "id": "bottom-1",
+          "axis": "x",
+          "points": [
+            [
+              1018.2933333333334,
+              2155.8197463768115
+            ],
+            [
+              1252.0,
+              2155.8197463768115
+            ]
+          ],
+          "printed_m": 3.16
+        },
+        {
+          "id": "bottom-2",
+          "axis": "x",
+          "points": [
+            [
+              1252.0,
+              2155.8197463768115
+            ],
+            [
+              1455.1022222222223,
+              2155.8197463768115
+            ]
+          ],
+          "printed_m": 2.86
+        },
+        {
+          "id": "bottom-3",
+          "axis": "x",
+          "points": [
+            [
+              1455.1022222222223,
+              2155.8197463768115
+            ],
+            [
+              1791.7511111111112,
+              2155.8197463768115
+            ]
+          ],
+          "printed_m": 4.7
+        },
+        {
+          "id": "bottom-4",
+          "axis": "x",
+          "points": [
+            [
+              1791.7511111111112,
+              2155.8197463768115
+            ],
+            [
+              2089.448888888889,
+              2155.8197463768115
+            ]
+          ],
+          "printed_m": 3.8
+        },
+        {
+          "id": "left-1",
+          "axis": "z",
+          "points": [
+            [
+              934.8266666666667,
+              1591.1340579710145
+            ],
+            [
+              934.8266666666667,
+              1785.8532608695652
+            ]
+          ],
+          "printed_m": 2.63
+        },
+        {
+          "id": "left-2",
+          "axis": "z",
+          "points": [
+            [
+              934.8266666666667,
+              1785.8532608695652
+            ],
+            [
+              934.8266666666667,
+              2077.9320652173915
+            ]
+          ],
+          "printed_m": 4.1
+        },
+        {
+          "id": "right-1",
+          "axis": "z",
+          "points": [
+            [
+              2167.351111111111,
+              1367.2069746376812
+            ],
+            [
+              2167.351111111111,
+              1691.2753623188405
+            ]
+          ],
+          "printed_m": 4.55
+        },
+        {
+          "id": "right-2",
+          "axis": "z",
+          "points": [
+            [
+              2167.351111111111,
+              1691.2753623188405
+            ],
+            [
+              2167.351111111111,
+              1980.572463768116
+            ]
+          ],
+          "printed_m": 4.05
+        },
+        {
+          "id": "right-3",
+          "axis": "z",
+          "points": [
+            [
+              2167.351111111111,
+              1980.572463768116
+            ],
+            [
+              2167.351111111111,
+              2086.2771739130435
+            ]
+          ],
+          "printed_m": 1.5
+        }
+      ],
+      "annotation_uncertainty_pixels": 2,
+      "role": "Evaluation only. Every legible length around the main planar drawing; no areas, type IDs or decorative inset repeated geometry counted.",
+      "evaluation_only_rescale": [
+        2.7822222222222224,
+        2.7817028985507246
+      ],
+      "whole_axis_chains": {
+        "x": {
+          "points": [
+            [
+              1018.2933333333334,
+              1285.1467391304348
+            ],
+            [
+              2089.448888888889,
+              1285.1467391304348
+            ]
+          ],
+          "printed_parts_m": [
+            1.78,
+            3.12,
+            1.97,
+            3.85,
+            3.8
+          ],
+          "dimension_ids": [
+            "top-1",
+            "top-2",
+            "top-3",
+            "top-4",
+            "top-5"
+          ],
+          "whole_house": true
+        },
+        "z": {
+          "points": [
+            [
+              2167.351111111111,
+              1367.2069746376812
+            ],
+            [
+              2167.351111111111,
+              2086.2771739130435
+            ]
+          ],
+          "printed_parts_m": [
+            4.55,
+            4.05,
+            1.5
+          ],
+          "dimension_ids": [
+            "right-1",
+            "right-2",
+            "right-3"
+          ],
+          "whole_house": true
+        }
+      }
+    },
+    {
+      "id": "changneung-s3-84",
+      "plan_sha256": "bcf36185bf7519fffd74dfec8586b180555748d18f575da072b3dca786d5ddf6",
+      "complete_annotation": true,
+      "required_axes": [
+        "x",
+        "z"
+      ],
+      "dimensions": [
+        {
+          "id": "top-1",
+          "axis": "x",
+          "printed_m": 1.855,
+          "points": [
+            [
+              385,
+              680
+            ],
+            [
+              546.5,
+              680
+            ]
+          ],
+          "label": "1855",
+          "side": "top"
+        },
+        {
+          "id": "top-2",
+          "axis": "x",
+          "printed_m": 2.22,
+          "points": [
+            [
+              546.5,
+              680
+            ],
+            [
+              740.5,
+              680
+            ]
+          ],
+          "label": "2220",
+          "side": "top"
+        },
+        {
+          "id": "top-3",
+          "axis": "x",
+          "printed_m": 3.485,
+          "points": [
+            [
+              740.5,
+              680
+            ],
+            [
+              1046.5,
+              680
+            ]
+          ],
+          "label": "3485",
+          "side": "top"
+        },
+        {
+          "id": "top-4",
+          "axis": "x",
+          "printed_m": 2.27,
+          "points": [
+            [
+              1046.5,
+              680
+            ],
+            [
+              1243.5,
+              680
+            ]
+          ],
+          "label": "2270",
+          "side": "top"
+        },
+        {
+          "id": "top-5",
+          "axis": "x",
+          "printed_m": 4.855,
+          "points": [
+            [
+              1243.5,
+              680
+            ],
+            [
+              1663,
+              680
+            ]
+          ],
+          "label": "4855",
+          "side": "top"
+        },
+        {
+          "id": "bottom-1",
+          "axis": "x",
+          "printed_m": 3.77,
+          "points": [
+            [
+              385.5,
+              1770
+            ],
+            [
+              714.5,
+              1770
+            ]
+          ],
+          "label": "3770",
+          "side": "bottom"
+        },
+        {
+          "id": "bottom-2",
+          "axis": "x",
+          "printed_m": 4.67,
+          "points": [
+            [
+              714.5,
+              1770
+            ],
+            [
+              1122.5,
+              1770
+            ]
+          ],
+          "label": "4670",
+          "side": "bottom"
+        },
+        {
+          "id": "bottom-3",
+          "axis": "x",
+          "printed_m": 3.045,
+          "points": [
+            [
+              1122.5,
+              1770
+            ],
+            [
+              1388,
+              1770
+            ]
+          ],
+          "label": "3045",
+          "side": "bottom"
+        },
+        {
+          "id": "bottom-4",
+          "axis": "x",
+          "printed_m": 3.145,
+          "points": [
+            [
+              1388,
+              1770
+            ],
+            [
+              1663,
+              1770
+            ]
+          ],
+          "label": "3145",
+          "side": "bottom"
+        },
+        {
+          "id": "left-1",
+          "axis": "z",
+          "printed_m": 0.69,
+          "points": [
+            [
+              235,
+              785
+            ],
+            [
+              235,
+              844.5
+            ]
+          ],
+          "label": "690",
+          "side": "left"
+        },
+        {
+          "id": "left-2",
+          "axis": "z",
+          "printed_m": 1.26,
+          "points": [
+            [
+              235,
+              844.5
+            ],
+            [
+              235,
+              955
+            ]
+          ],
+          "label": "1260",
+          "side": "left"
+        },
+        {
+          "id": "left-3",
+          "axis": "z",
+          "printed_m": 3.005,
+          "points": [
+            [
+              235,
+              955
+            ],
+            [
+              235,
+              1217
+            ]
+          ],
+          "label": "3005",
+          "side": "left"
+        },
+        {
+          "id": "left-4",
+          "axis": "z",
+          "printed_m": 3.56,
+          "points": [
+            [
+              235,
+              1217
+            ],
+            [
+              235,
+              1528
+            ]
+          ],
+          "label": "3560",
+          "side": "left"
+        },
+        {
+          "id": "left-5",
+          "axis": "z",
+          "printed_m": 1.655,
+          "points": [
+            [
+              235,
+              1528
+            ],
+            [
+              235,
+              1671
+            ]
+          ],
+          "label": "1655",
+          "side": "left"
+        },
+        {
+          "id": "right-1",
+          "axis": "z",
+          "printed_m": 1.205,
+          "points": [
+            [
+              1794,
+              793
+            ],
+            [
+              1794,
+              900.5
+            ]
+          ],
+          "label": "1205",
+          "side": "right"
+        },
+        {
+          "id": "right-2",
+          "axis": "z",
+          "printed_m": 1.94,
+          "points": [
+            [
+              1794,
+              900.5
+            ],
+            [
+              1794,
+              1068.5
+            ]
+          ],
+          "label": "1940",
+          "side": "right"
+        },
+        {
+          "id": "right-3",
+          "axis": "z",
+          "printed_m": 0.675,
+          "points": [
+            [
+              1794,
+              1068.5
+            ],
+            [
+              1794,
+              1127
+            ]
+          ],
+          "label": "675",
+          "side": "right"
+        },
+        {
+          "id": "right-4",
+          "axis": "z",
+          "printed_m": 2.465,
+          "points": [
+            [
+              1794,
+              1127
+            ],
+            [
+              1794,
+              1341.5
+            ]
+          ],
+          "label": "2465",
+          "side": "right"
+        },
+        {
+          "id": "right-5",
+          "axis": "z",
+          "printed_m": 2.285,
+          "points": [
+            [
+              1794,
+              1341.5
+            ],
+            [
+              1794,
+              1541
+            ]
+          ],
+          "label": "2285",
+          "side": "right"
+        },
+        {
+          "id": "right-6",
+          "axis": "z",
+          "printed_m": 1.5,
+          "points": [
+            [
+              1794,
+              1541
+            ],
+            [
+              1794,
+              1672.5
+            ]
+          ],
+          "label": "1500",
+          "side": "right"
+        }
+      ],
+      "annotation_start": {
+        "prediction_sha256": "e894a50f5aff33cc8a4c0c24e7fcb18dfc98555c24f81aac9bf4b0fcf435cc9e",
+        "annotation_started_at": "2026-10-28T02:21:53.070829+00:00",
+        "evaluation_only": true,
+        "box": [
+          140,
+          590,
+          1880,
+          1900
+        ]
+      },
+      "primary_type_lengths": 20,
+      "alternate_type_lengths": 0,
+      "excluded_labels": "Area, type, room names and notes only. No in-plane length silently omitted.",
+      "whole_axis_chains": {
+        "x": {
+          "points": [
+            [
+              385,
+              680
+            ],
+            [
+              1663,
+              680
+            ]
+          ],
+          "printed_parts_m": [
+            1.855,
+            2.22,
+            3.485,
+            2.27,
+            4.855
+          ],
+          "dimension_ids": [
+            "top-1",
+            "top-2",
+            "top-3",
+            "top-4",
+            "top-5"
+          ],
+          "whole_house": true
+        },
+        "z": {
+          "points": [
+            [
+              235,
+              785
+            ],
+            [
+              235,
+              1671
+            ]
+          ],
+          "printed_parts_m": [
+            0.69,
+            1.26,
+            3.005,
+            3.56,
+            1.655
+          ],
+          "dimension_ids": [
+            "left-1",
+            "left-2",
+            "left-3",
+            "left-4",
+            "left-5"
+          ],
+          "whole_house": true
+        }
+      }
+    },
+    {
+      "id": "changneung-s4-84",
+      "plan_sha256": "03bdfae86b73920a44bf94558517329bf7836bf36d51f80452f8be0d83d079de",
+      "complete_annotation": true,
+      "required_axes": [
+        "x",
+        "z"
+      ],
+      "dimensions": [
+        {
+          "id": "top-1",
+          "axis": "x",
+          "printed_m": 1.89,
+          "points": [
+            [
+              447,
+              760
+            ],
+            [
+              604,
+              760
+            ]
+          ],
+          "label": "1890",
+          "side": "top"
+        },
+        {
+          "id": "top-2",
+          "axis": "x",
+          "printed_m": 2.35,
+          "points": [
+            [
+              604,
+              760
+            ],
+            [
+              793,
+              760
+            ]
+          ],
+          "label": "2350",
+          "side": "top"
+        },
+        {
+          "id": "top-3",
+          "axis": "x",
+          "printed_m": 3.8,
+          "points": [
+            [
+              793,
+              760
+            ],
+            [
+              1099,
+              760
+            ]
+          ],
+          "label": "3800",
+          "side": "top"
+        },
+        {
+          "id": "top-4",
+          "axis": "x",
+          "printed_m": 2.0,
+          "points": [
+            [
+              1099,
+              760
+            ],
+            [
+              1261,
+              760
+            ]
+          ],
+          "label": "2000",
+          "side": "top"
+        },
+        {
+          "id": "bottom-1",
+          "axis": "x",
+          "printed_m": 3.8,
+          "points": [
+            [
+              448,
+              1790
+            ],
+            [
+              756,
+              1790
+            ]
+          ],
+          "label": "3800",
+          "side": "bottom"
+        },
+        {
+          "id": "bottom-2",
+          "axis": "x",
+          "printed_m": 4.7,
+          "points": [
+            [
+              756,
+              1790
+            ],
+            [
+              1138,
+              1790
+            ]
+          ],
+          "label": "4700",
+          "side": "bottom"
+        },
+        {
+          "id": "bottom-3",
+          "axis": "x",
+          "printed_m": 3.16,
+          "points": [
+            [
+              1138,
+              1790
+            ],
+            [
+              1395,
+              1790
+            ]
+          ],
+          "label": "3160",
+          "side": "bottom"
+        },
+        {
+          "id": "bottom-4",
+          "axis": "x",
+          "printed_m": 3.16,
+          "points": [
+            [
+              1395,
+              1790
+            ],
+            [
+              1651,
+              1790
+            ]
+          ],
+          "label": "3160",
+          "side": "bottom"
+        },
+        {
+          "id": "left-1",
+          "axis": "z",
+          "printed_m": 0.68,
+          "points": [
+            [
+              290,
+              886
+            ],
+            [
+              290,
+              942
+            ]
+          ],
+          "label": "680",
+          "side": "left"
+        },
+        {
+          "id": "left-2",
+          "axis": "z",
+          "printed_m": 1.1,
+          "points": [
+            [
+              290,
+              942
+            ],
+            [
+              290,
+              1029.5
+            ]
+          ],
+          "label": "1100",
+          "side": "left"
+        },
+        {
+          "id": "left-3",
+          "axis": "z",
+          "printed_m": 3.06,
+          "points": [
+            [
+              290,
+              1029.5
+            ],
+            [
+              290,
+              1278.5
+            ]
+          ],
+          "label": "3060",
+          "side": "left"
+        },
+        {
+          "id": "left-4",
+          "axis": "z",
+          "printed_m": 3.56,
+          "points": [
+            [
+              290,
+              1278.5
+            ],
+            [
+              290,
+              1568
+            ]
+          ],
+          "label": "3560",
+          "side": "left"
+        },
+        {
+          "id": "left-5",
+          "axis": "z",
+          "printed_m": 1.69,
+          "points": [
+            [
+              290,
+              1568
+            ],
+            [
+              290,
+              1699
+            ]
+          ],
+          "label": "1690",
+          "side": "left"
+        },
+        {
+          "id": "right-1",
+          "axis": "z",
+          "printed_m": 0.775,
+          "points": [
+            [
+              1775,
+              1132
+            ],
+            [
+              1775,
+              1194
+            ]
+          ],
+          "label": "775",
+          "side": "right"
+        },
+        {
+          "id": "right-2",
+          "axis": "z",
+          "printed_m": 2.48,
+          "points": [
+            [
+              1775,
+              1194
+            ],
+            [
+              1775,
+              1397.5
+            ]
+          ],
+          "label": "2480",
+          "side": "right"
+        },
+        {
+          "id": "right-3",
+          "axis": "z",
+          "printed_m": 2.4,
+          "points": [
+            [
+              1775,
+              1397.5
+            ],
+            [
+              1775,
+              1591
+            ]
+          ],
+          "label": "2400",
+          "side": "right"
+        },
+        {
+          "id": "right-4",
+          "axis": "z",
+          "printed_m": 1.38,
+          "points": [
+            [
+              1775,
+              1591
+            ],
+            [
+              1775,
+              1704
+            ]
+          ],
+          "label": "1380",
+          "side": "right"
+        }
+      ],
+      "annotation_start": {
+        "prediction_sha256": "fcdd7095fc7e8ad89f058f7e2944c721cf926399df9f3448ba916396c1839aff",
+        "annotation_started_at": "2026-10-28T02:23:32.711784+00:00",
+        "evaluation_only": true,
+        "box": [
+          140,
+          650,
+          1880,
+          2000
+        ]
+      },
+      "primary_type_lengths": 17,
+      "alternate_type_lengths": 0,
+      "excluded_labels": "Area, type, room names and notes only. No in-plane length silently omitted.",
+      "whole_axis_chains": {
+        "x": {
+          "points": [
+            [
+              448,
+              1790
+            ],
+            [
+              1651,
+              1790
+            ]
+          ],
+          "printed_parts_m": [
+            3.8,
+            4.7,
+            3.16,
+            3.16
+          ],
+          "dimension_ids": [
+            "bottom-1",
+            "bottom-2",
+            "bottom-3",
+            "bottom-4"
+          ],
+          "whole_house": true
+        },
+        "z": {
+          "points": [
+            [
+              290,
+              886
+            ],
+            [
+              290,
+              1699
+            ]
+          ],
+          "printed_parts_m": [
+            0.68,
+            1.1,
+            3.06,
+            3.56,
+            1.69
+          ],
+          "dimension_ids": [
+            "left-1",
+            "left-2",
+            "left-3",
+            "left-4",
+            "left-5"
+          ],
+          "whole_house": true
+        }
+      }
+    },
+    {
+      "id": "wangsuk2-a3-84",
+      "plan_sha256": "cdab2edb5d6e1d5660fef305a7da1783b75ab1c154ba1fde9f184eb435008009",
+      "complete_annotation": true,
+      "required_axes": [
+        "x",
+        "z"
+      ],
+      "dimensions": [
+        {
+          "id": "top-1",
+          "axis": "x",
+          "printed_m": 1.91,
+          "points": [
+            [
+              535.5,
+              1530
+            ],
+            [
+              697.5,
+              1530
+            ]
+          ],
+          "label": "1910",
+          "side": "top"
+        },
+        {
+          "id": "top-2",
+          "axis": "x",
+          "printed_m": 2.22,
+          "points": [
+            [
+              697.5,
+              1530
+            ],
+            [
+              886.5,
+              1530
+            ]
+          ],
+          "label": "2220",
+          "side": "top"
+        },
+        {
+          "id": "top-3",
+          "axis": "x",
+          "printed_m": 3.91,
+          "points": [
+            [
+              886.5,
+              1530
+            ],
+            [
+              1218.5,
+              1530
+            ]
+          ],
+          "label": "3910",
+          "side": "top"
+        },
+        {
+          "id": "top-4",
+          "axis": "x",
+          "printed_m": 2.2,
+          "points": [
+            [
+              1218.5,
+              1530
+            ],
+            [
+              1405.5,
+              1530
+            ]
+          ],
+          "label": "2200",
+          "side": "top"
+        },
+        {
+          "id": "bottom-1",
+          "axis": "x",
+          "printed_m": 3.8,
+          "points": [
+            [
+              535.5,
+              2630
+            ],
+            [
+              859,
+              2630
+            ]
+          ],
+          "label": "3800",
+          "side": "bottom"
+        },
+        {
+          "id": "bottom-2",
+          "axis": "x",
+          "printed_m": 4.7,
+          "points": [
+            [
+              859,
+              2630
+            ],
+            [
+              1258.5,
+              2630
+            ]
+          ],
+          "label": "4700",
+          "side": "bottom"
+        },
+        {
+          "id": "bottom-3",
+          "axis": "x",
+          "printed_m": 3.16,
+          "points": [
+            [
+              1258.5,
+              2630
+            ],
+            [
+              1526.5,
+              2630
+            ]
+          ],
+          "label": "3160",
+          "side": "bottom"
+        },
+        {
+          "id": "bottom-4",
+          "axis": "x",
+          "printed_m": 3.16,
+          "points": [
+            [
+              1526.5,
+              2630
+            ],
+            [
+              1796.5,
+              2630
+            ]
+          ],
+          "label": "3160",
+          "side": "bottom"
+        },
+        {
+          "id": "left-1",
+          "axis": "z",
+          "printed_m": 0.45,
+          "points": [
+            [
+              355,
+              1653.5
+            ],
+            [
+              355,
+              1691.5
+            ]
+          ],
+          "label": "450",
+          "side": "left"
+        },
+        {
+          "id": "left-2",
+          "axis": "z",
+          "printed_m": 1.42,
+          "points": [
+            [
+              355,
+              1691.5
+            ],
+            [
+              355,
+              1812
+            ]
+          ],
+          "label": "1420",
+          "side": "left"
+        },
+        {
+          "id": "left-3",
+          "axis": "z",
+          "printed_m": 2.99,
+          "points": [
+            [
+              355,
+              1812
+            ],
+            [
+              355,
+              2066.5
+            ]
+          ],
+          "label": "2990",
+          "side": "left"
+        },
+        {
+          "id": "left-4",
+          "axis": "z",
+          "printed_m": 3.57,
+          "points": [
+            [
+              355,
+              2066.5
+            ],
+            [
+              355,
+              2369.5
+            ]
+          ],
+          "label": "3570",
+          "side": "left"
+        },
+        {
+          "id": "left-5",
+          "axis": "z",
+          "printed_m": 1.545,
+          "points": [
+            [
+              355,
+              2369.5
+            ],
+            [
+              355,
+              2500
+            ]
+          ],
+          "label": "1545",
+          "side": "left"
+        },
+        {
+          "id": "right-1",
+          "axis": "z",
+          "printed_m": 0.61,
+          "points": [
+            [
+              1975,
+              1927
+            ],
+            [
+              1975,
+              1979
+            ]
+          ],
+          "label": "610",
+          "side": "right"
+        },
+        {
+          "id": "right-2",
+          "axis": "z",
+          "printed_m": 2.48,
+          "points": [
+            [
+              1975,
+              1979
+            ],
+            [
+              1975,
+              2189.5
+            ]
+          ],
+          "label": "2480",
+          "side": "right"
+        },
+        {
+          "id": "right-3",
+          "axis": "z",
+          "printed_m": 2.31,
+          "points": [
+            [
+              1975,
+              2189.5
+            ],
+            [
+              1975,
+              2384.5
+            ]
+          ],
+          "label": "2310",
+          "side": "right"
+        },
+        {
+          "id": "right-4",
+          "axis": "z",
+          "printed_m": 1.36,
+          "points": [
+            [
+              1975,
+              2384.5
+            ],
+            [
+              1975,
+              2500.5
+            ]
+          ],
+          "label": "1360",
+          "side": "right"
+        },
+        {
+          "id": "left-2-alternative-84A2",
+          "axis": "z",
+          "printed_m": 1.41,
+          "points": [
+            [
+              355,
+              1691.5
+            ],
+            [
+              355,
+              1812
+            ]
+          ],
+          "label": "1410",
+          "side": "left",
+          "alternative_type": "84A2",
+          "note": "Bracketed length for 84A2 on the shared source illustration; included conservatively as a separate printed-length check, not used in prediction."
+        },
+        {
+          "id": "left-5-alternative-84A2",
+          "axis": "z",
+          "printed_m": 1.495,
+          "points": [
+            [
+              355,
+              2369.5
+            ],
+            [
+              355,
+              2500
+            ]
+          ],
+          "label": "1495",
+          "side": "left",
+          "alternative_type": "84A2",
+          "note": "Bracketed length for 84A2 on the shared source illustration; included conservatively as a separate printed-length check, not used in prediction."
+        },
+        {
+          "id": "right-4-alternative-84A2",
+          "axis": "z",
+          "printed_m": 1.31,
+          "points": [
+            [
+              1975,
+              2384.5
+            ],
+            [
+              1975,
+              2500.5
+            ]
+          ],
+          "label": "1310",
+          "side": "right",
+          "alternative_type": "84A2",
+          "note": "Bracketed length for 84A2 on the shared source illustration; included conservatively as a separate printed-length check, not used in prediction."
+        }
+      ],
+      "annotation_start": {
+        "prediction_sha256": "944d8b55403fb72d3e6f60242b6e833548820b0c3924ed4cbdc6e642785acc9b",
+        "annotation_started_at": "2026-10-28T02:24:32.030118+00:00",
+        "evaluation_only": true,
+        "box": [
+          80,
+          1350,
+          2100,
+          2750
+        ]
+      },
+      "primary_type_lengths": 17,
+      "alternate_type_lengths": 3,
+      "excluded_labels": "Area, type, room names and notes only. No in-plane length silently omitted.",
+      "whole_axis_chains": {
+        "x": {
+          "points": [
+            [
+              535.5,
+              2630
+            ],
+            [
+              1796.5,
+              2630
+            ]
+          ],
+          "printed_parts_m": [
+            3.8,
+            4.7,
+            3.16,
+            3.16
+          ],
+          "dimension_ids": [
+            "bottom-1",
+            "bottom-2",
+            "bottom-3",
+            "bottom-4"
+          ],
+          "whole_house": true
+        },
+        "z": {
+          "points": [
+            [
+              355,
+              1653.5
+            ],
+            [
+              355,
+              2500
+            ]
+          ],
+          "printed_parts_m": [
+            0.45,
+            1.42,
+            2.99,
+            3.57,
+            1.545
+          ],
+          "dimension_ids": [
+            "left-1",
+            "left-2",
+            "left-3",
+            "left-4",
+            "left-5"
+          ],
+          "whole_house": true
+        }
+      }
+    },
+    {
+      "id": "onebailey84a",
+      "plan_sha256": "3bb50b7749f39ca208b8384ac495a3278b6dd9b13f1c0a21fb06fca7bf37c58e",
+      "dimensions": [
+        {
+          "id": "living-width",
+          "axis": "x",
+          "points": [
+            [
+              307.5,
+              650
+            ],
+            [
+              542,
+              650
+            ]
+          ],
+          "printed_m": 4.5
+        },
+        {
+          "id": "master-width",
+          "axis": "x",
+          "points": [
+            [
+              108.5,
+              650
+            ],
+            [
+              307.5,
+              650
+            ]
+          ],
+          "printed_m": 3.6
+        },
+        {
+          "id": "bed2-width",
+          "axis": "x",
+          "points": [
+            [
+              542,
+              695
+            ],
+            [
+              697,
+              695
+            ]
+          ],
+          "printed_m": 2.7
+        },
+        {
+          "id": "bed3-width",
+          "axis": "x",
+          "points": [
+            [
+              697,
+              695
+            ],
+            [
+              852.5,
+              695
+            ]
+          ],
+          "printed_m": 3
+        },
+        {
+          "id": "kitchen-width",
+          "axis": "x",
+          "points": [
+            [
+              307.5,
+              320
+            ],
+            [
+              466,
+              320
+            ]
+          ],
+          "printed_m": 2.9
+        }
+      ],
+      "note": "Original printed anchors; whole depth unavailable in prior annotation.",
+      "whole_axis_chains": {
+        "x": {
+          "points": [
+            [
+              108.5,
+              650
+            ],
+            [
+              852.5,
+              695
+            ]
+          ],
+          "printed_parts_m": [
+            4.5,
+            3.6,
+            2.7,
+            3
+          ],
+          "dimension_ids": [
+            "living-width",
+            "master-width",
+            "bed2-width",
+            "bed3-width"
+          ],
+          "whole_house": true
+        }
+      }
+    },
+    {
+      "id": "foreon84a",
+      "plan_sha256": "59f7946d90ee82221a52e8e8e21fc77531fa2a58039ba9632d52e9b002768eb6",
+      "dimensions": [
+        {
+          "id": "width-total",
+          "axis": "x",
+          "points": [
+            [
+              389,
+              903
+            ],
+            [
+              1066,
+              903
+            ]
+          ],
+          "printed_m": 14.15
+        },
+        {
+          "id": "living-width",
+          "axis": "x",
+          "points": [
+            [
+              570,
+              903
+            ],
+            [
+              779,
+              903
+            ]
+          ],
+          "printed_m": 4.2
+        },
+        {
+          "id": "bedroom3-width",
+          "axis": "x",
+          "points": [
+            [
+              913,
+              903
+            ],
+            [
+              1066,
+              903
+            ]
+          ],
+          "printed_m": 3.0
+        },
+        {
+          "id": "master-depth",
+          "axis": "z",
+          "points": [
+            [
+              389,
+              627
+            ],
+            [
+              389,
+              826
+            ]
+          ],
+          "printed_m": 3.6
+        },
+        {
+          "id": "right-total-depth",
+          "axis": "z",
+          "points": [
+            [
+              1066,
+              538
+            ],
+            [
+              1066,
+              903
+            ]
+          ],
+          "printed_m": 7.14
+        }
+      ],
+      "note": "Development truth re-read from original raster for WO55 whole-house chain metric. Prior WO53 partial anchors retained as supplementary lengths.",
+      "whole_axis_chains": {
+        "x": {
+          "points": [
+            [
+              388,
+              1038
+            ],
+            [
+              1066,
+              1038
+            ]
+          ],
+          "printed_parts_m": [
+            3.6,
+            4.2,
+            2.7,
+            3.0
+          ],
+          "whole_house": true,
+          "note": "Bottom exterior chain sum13.50m; separately printed overall14.15m includes unassigned wall/offset allowance and is not substituted for the requested chain sum."
+        },
+        "z": {
+          "points": [
+            [
+              250,
+              371
+            ],
+            [
+              250,
+              910
+            ]
+          ],
+          "printed_parts_m": [
+            1.41,
+            1.7,
+            1.5,
+            3.6,
+            1.6
+          ],
+          "whole_house": true,
+          "note": "Left exterior chain sum9.81m. Separately printed overall10.36m retained as a source inconsistency; full extent is available, replacing the prior partial-right-depth anchor."
+        }
+      }
+    }
+  ],
+  "metadata_correction": {
+    "source": "data/reports/work-orders/WO-55/development-truth.json",
+    "source_sha256": "274245312b955581c3eaea255b9e76f12746c10c64bec242d98238141566ee59",
+    "work_order": "WO-70 C",
+    "numeric_values_changed": false,
+    "calibration_refit": false
+  }
+}

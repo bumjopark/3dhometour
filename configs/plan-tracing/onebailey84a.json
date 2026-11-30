@@ -1,0 +1,21 @@
+{
+  "home": "onebailey84a",
+  "image": "data/experiments/wo-34/onebailey84a/plan-01/source-plan.jpg",
+  "crop": [
+    92,
+    284,
+    865,
+    880
+  ],
+  "selection_coordinate_pairs": 2,
+  "source_page": "https://hwanggum.tistory.com/476",
+  "video": "https://www.youtube.com/watch?v=j2iXHXIzFbQ",
+  "parameters": {
+    "dark_threshold": 45,
+    "minimum_wall_length_px": 24,
+    "minimum_wall_thickness_px": 5,
+    "door_gap_px": 40,
+    "footprint_threshold": 235,
+    "footprint_close_px": 7
+  }
+}

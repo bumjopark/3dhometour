@@ -1,0 +1,1753 @@
+{
+  "schemaVersion": 1,
+  "status": "reviewed-draft-not-navigation-ready",
+  "title": "raycounty84a · 자동 도면 초안",
+  "sourcePlan": "data/experiments/wo-34/raycounty84a/plan-01/source-plan.png",
+  "sourcePage": "https://www.raemian.co.kr/sales/sub/s/reicounty?menuSeq=6412",
+  "video": "https://www.youtube.com/watch?v=GqRxUGlr9Ao",
+  "sourceImageSize": [
+    1200,
+    3567
+  ],
+  "originPixel": [
+    250,
+    1090
+  ],
+  "footprintPixels": [
+    [
+      430,
+      1098
+    ],
+    [
+      714,
+      1098
+    ],
+    [
+      714,
+      1134
+    ],
+    [
+      821,
+      1134
+    ],
+    [
+      821,
+      1107
+    ],
+    [
+      947,
+      1107
+    ],
+    [
+      947,
+      1723
+    ],
+    [
+      433,
+      1723
+    ],
+    [
+      433,
+      1681
+    ],
+    [
+      262,
+      1681
+    ],
+    [
+      262,
+      1250
+    ],
+    [
+      362,
+      1250
+    ],
+    [
+      362,
+      1184
+    ],
+    [
+      430,
+      1184
+    ]
+  ],
+  "outerWallCenterlinePixels": [
+    [
+      437,
+      1106
+    ],
+    [
+      707,
+      1106
+    ],
+    [
+      707,
+      1142
+    ],
+    [
+      827,
+      1142
+    ],
+    [
+      827,
+      1113
+    ],
+    [
+      935,
+      1113
+    ],
+    [
+      935,
+      1714
+    ],
+    [
+      445,
+      1714
+    ],
+    [
+      445,
+      1672
+    ],
+    [
+      269,
+      1672
+    ],
+    [
+      269,
+      1261
+    ],
+    [
+      370,
+      1261
+    ],
+    [
+      370,
+      1192
+    ],
+    [
+      437,
+      1192
+    ]
+  ],
+  "outerWallCenterlineMethod": "uniform inset of detected footprint; not measured at openings",
+  "walls": [
+    {
+      "from": [
+        818.0,
+        1196.5
+      ],
+      "to": [
+        946.0,
+        1196.5
+      ],
+      "thicknessPixels": 16,
+      "axis": "h",
+      "id": "wall-009",
+      "evidence": "image dark strip; confirm wall versus furniture"
+    },
+    {
+      "from": [
+        427.0,
+        1210.5
+      ],
+      "to": [
+        551.0,
+        1210.5
+      ],
+      "thicknessPixels": 12,
+      "axis": "h",
+      "id": "wall-010",
+      "evidence": "image dark strip; confirm wall versus furniture"
+    },
+    {
+      "from": [
+        381,
+        1228.5
+      ],
+      "to": [
+        480,
+        1228.5
+      ],
+      "thicknessPixels": 8,
+      "axis": "h",
+      "id": "wall-011",
+      "evidence": "image dark strip; confirm wall versus furniture"
+    },
+    {
+      "from": [
+        824,
+        1228.5
+      ],
+      "to": [
+        899.5,
+        1228.5
+      ],
+      "thicknessPixels": 8,
+      "axis": "h",
+      "id": "wall-012",
+      "evidence": "image dark strip; confirm wall versus furniture"
+    },
+    {
+      "from": [
+        896.0,
+        1277.5
+      ],
+      "to": [
+        946.0,
+        1277.5
+      ],
+      "thicknessPixels": 8,
+      "axis": "h",
+      "id": "wall-015",
+      "evidence": "image dark strip; confirm wall versus furniture"
+    },
+    {
+      "from": [
+        872.0,
+        1362.0
+      ],
+      "to": [
+        946.0,
+        1362.0
+      ],
+      "thicknessPixels": 9,
+      "axis": "h",
+      "id": "wall-016",
+      "evidence": "image dark strip; confirm wall versus furniture"
+    },
+    {
+      "from": [
+        879.0,
+        1441.5
+      ],
+      "to": [
+        946.0,
+        1441.5
+      ],
+      "thicknessPixels": 8,
+      "axis": "h",
+      "id": "wall-017",
+      "evidence": "image dark strip; confirm wall versus furniture"
+    },
+    {
+      "from": [
+        871.0,
+        1650.5
+      ],
+      "to": [
+        946.0,
+        1650.5
+      ],
+      "thicknessPixels": 18,
+      "axis": "h",
+      "id": "wall-018",
+      "evidence": "image dark strip; confirm wall versus furniture"
+    },
+    {
+      "from": [
+        378.0,
+        1362.5
+      ],
+      "to": [
+        432.0,
+        1362.5
+      ],
+      "thicknessPixels": 8,
+      "axis": "h",
+      "id": "wall-019",
+      "evidence": "image dark strip; confirm wall versus furniture"
+    },
+    {
+      "from": [
+        721.0,
+        1362.5
+      ],
+      "to": [
+        829.0,
+        1362.5
+      ],
+      "thicknessPixels": 8,
+      "axis": "h",
+      "id": "wall-020",
+      "evidence": "image dark strip; confirm wall versus furniture"
+    },
+    {
+      "from": [
+        263.0,
+        1439.5
+      ],
+      "to": [
+        386.0,
+        1439.5
+      ],
+      "thicknessPixels": 10,
+      "axis": "h",
+      "id": "wall-023",
+      "evidence": "image dark strip; confirm wall versus furniture"
+    },
+    {
+      "from": [
+        761.0,
+        1441.0
+      ],
+      "to": [
+        830.0,
+        1441.0
+      ],
+      "thicknessPixels": 9,
+      "axis": "h",
+      "id": "wall-024",
+      "evidence": "image dark strip; confirm wall versus furniture"
+    },
+    {
+      "from": [
+        697.0,
+        1650.0
+      ],
+      "to": [
+        755.0,
+        1650.0
+      ],
+      "thicknessPixels": 17,
+      "axis": "h",
+      "id": "wall-025",
+      "evidence": "image dark strip; confirm wall versus furniture"
+    },
+    {
+      "from": [
+        665,
+        1144.5
+      ],
+      "to": [
+        665.0,
+        1366.0
+      ],
+      "thicknessPixels": 9,
+      "axis": "v",
+      "id": "wall-034",
+      "evidence": "image dark strip; confirm wall versus furniture"
+    },
+    {
+      "from": [
+        381.0,
+        1225.0
+      ],
+      "to": [
+        381.0,
+        1366.0
+      ],
+      "thicknessPixels": 7,
+      "axis": "v",
+      "id": "wall-038",
+      "evidence": "image dark strip; confirm wall versus furniture"
+    },
+    {
+      "from": [
+        824.0,
+        1190.0
+      ],
+      "to": [
+        824.0,
+        1366.0
+      ],
+      "thicknessPixels": 13,
+      "axis": "v",
+      "id": "wall-039",
+      "evidence": "image dark strip; confirm wall versus furniture"
+    },
+    {
+      "from": [
+        480.0,
+        1205.0
+      ],
+      "to": [
+        480.0,
+        1366.0
+      ],
+      "thicknessPixels": 13,
+      "axis": "v",
+      "id": "wall-040",
+      "evidence": "image dark strip; confirm wall versus furniture"
+    },
+    {
+      "from": [
+        899.5,
+        1225.0
+      ],
+      "to": [
+        899.5,
+        1281.0
+      ],
+      "thicknessPixels": 8,
+      "axis": "v",
+      "id": "wall-041",
+      "evidence": "image dark strip; confirm wall versus furniture"
+    },
+    {
+      "from": [
+        764.5,
+        1359.0
+      ],
+      "to": [
+        764.5,
+        1445.0
+      ],
+      "thicknessPixels": 6,
+      "axis": "v",
+      "id": "wall-043",
+      "evidence": "image dark strip; confirm wall versus furniture"
+    },
+    {
+      "from": [
+        444.5,
+        1433.0
+      ],
+      "to": [
+        444.5,
+        1672
+      ],
+      "thicknessPixels": 12,
+      "axis": "v",
+      "id": "wall-044",
+      "evidence": "image dark strip; confirm wall versus furniture"
+    },
+    {
+      "from": [
+        703.0,
+        1438.0
+      ],
+      "to": [
+        703.0,
+        1720.0
+      ],
+      "thicknessPixels": 11,
+      "axis": "v",
+      "id": "wall-045",
+      "evidence": "image dark strip; confirm wall versus furniture"
+    },
+    {
+      "id": "utility-partition",
+      "from": [
+        547,
+        1106.5
+      ],
+      "to": [
+        547,
+        1210.5
+      ],
+      "axis": "v",
+      "thicknessPixels": 7,
+      "evidence": "operator from source image"
+    },
+    {
+      "id": "ac-partition",
+      "from": [
+        824,
+        1142
+      ],
+      "to": [
+        824,
+        1196.5
+      ],
+      "axis": "v",
+      "thicknessPixels": 7,
+      "evidence": "operator from source image"
+    }
+  ],
+  "labelCandidates": [
+    {
+      "bounds": [
+        852,
+        1149,
+        910,
+        1165
+      ],
+      "position": [
+        880.5,
+        1156.5
+      ],
+      "text": null,
+      "id": "label-000",
+      "status": "unconfirmed text position; not OCR"
+    },
+    {
+      "bounds": [
+        706,
+        1170,
+        725,
+        1178
+      ],
+      "position": [
+        715.0,
+        1173.5
+      ],
+      "text": null,
+      "id": "label-001",
+      "status": "unconfirmed text position; not OCR"
+    },
+    {
+      "bounds": [
+        808,
+        1180,
+        818,
+        1189
+      ],
+      "position": [
+        812.5,
+        1184.0
+      ],
+      "text": null,
+      "id": "label-002",
+      "status": "unconfirmed text position; not OCR"
+    },
+    {
+      "bounds": [
+        784,
+        1211,
+        809,
+        1219
+      ],
+      "position": [
+        796.0,
+        1214.5
+      ],
+      "text": null,
+      "id": "label-003",
+      "status": "unconfirmed text position; not OCR"
+    },
+    {
+      "bounds": [
+        885,
+        1236,
+        893,
+        1246
+      ],
+      "position": [
+        888.5,
+        1240.5
+      ],
+      "text": null,
+      "id": "label-004",
+      "status": "unconfirmed text position; not OCR"
+    },
+    {
+      "bounds": [
+        874,
+        1250,
+        893,
+        1265
+      ],
+      "position": [
+        883.0,
+        1257.0
+      ],
+      "text": null,
+      "id": "label-005",
+      "status": "unconfirmed text position; not OCR"
+    },
+    {
+      "bounds": [
+        716,
+        1299,
+        728,
+        1306
+      ],
+      "position": [
+        721.5,
+        1302.0
+      ],
+      "text": null,
+      "id": "label-006",
+      "status": "unconfirmed text position; not OCR"
+    },
+    {
+      "bounds": [
+        560,
+        1303,
+        637,
+        1325
+      ],
+      "position": [
+        598.0,
+        1313.5
+      ],
+      "text": null,
+      "id": "label-007",
+      "status": "unconfirmed text position; not OCR"
+    },
+    {
+      "bounds": [
+        846,
+        1307,
+        879,
+        1324
+      ],
+      "position": [
+        862.0,
+        1315.0
+      ],
+      "text": null,
+      "id": "label-008",
+      "status": "unconfirmed text position; not OCR"
+    },
+    {
+      "bounds": [
+        415,
+        1308,
+        453,
+        1324
+      ],
+      "position": [
+        433.5,
+        1315.5
+      ],
+      "text": null,
+      "id": "label-009",
+      "status": "unconfirmed text position; not OCR"
+    },
+    {
+      "bounds": [
+        784,
+        1322,
+        807,
+        1330
+      ],
+      "position": [
+        795.0,
+        1325.5
+      ],
+      "text": null,
+      "id": "label-010",
+      "status": "unconfirmed text position; not OCR"
+    },
+    {
+      "bounds": [
+        844,
+        1324,
+        856,
+        1340
+      ],
+      "position": [
+        849.5,
+        1331.5
+      ],
+      "text": null,
+      "id": "label-011",
+      "status": "unconfirmed text position; not OCR"
+    },
+    {
+      "bounds": [
+        449,
+        1328,
+        460,
+        1344
+      ],
+      "position": [
+        454.0,
+        1335.5
+      ],
+      "text": null,
+      "id": "label-012",
+      "status": "unconfirmed text position; not OCR"
+    },
+    {
+      "bounds": [
+        588,
+        1344,
+        616,
+        1357
+      ],
+      "position": [
+        601.5,
+        1350.0
+      ],
+      "text": null,
+      "id": "label-013",
+      "status": "unconfirmed text position; not OCR"
+    },
+    {
+      "bounds": [
+        708,
+        1355,
+        723,
+        1362
+      ],
+      "position": [
+        715.0,
+        1358.0
+      ],
+      "text": null,
+      "id": "label-014",
+      "status": "unconfirmed text position; not OCR"
+    },
+    {
+      "bounds": [
+        833,
+        1358,
+        850,
+        1368
+      ],
+      "position": [
+        841.0,
+        1362.5
+      ],
+      "text": null,
+      "id": "label-015",
+      "status": "unconfirmed text position; not OCR"
+    },
+    {
+      "bounds": [
+        859,
+        1360,
+        872,
+        1372
+      ],
+      "position": [
+        865.0,
+        1365.5
+      ],
+      "text": null,
+      "id": "label-016",
+      "status": "unconfirmed text position; not OCR"
+    },
+    {
+      "bounds": [
+        330,
+        1391,
+        352,
+        1398
+      ],
+      "position": [
+        340.5,
+        1394.0
+      ],
+      "text": null,
+      "id": "label-017",
+      "status": "unconfirmed text position; not OCR"
+    },
+    {
+      "bounds": [
+        454,
+        1391,
+        481,
+        1398
+      ],
+      "position": [
+        467.0,
+        1394.0
+      ],
+      "text": null,
+      "id": "label-018",
+      "status": "unconfirmed text position; not OCR"
+    },
+    {
+      "bounds": [
+        667,
+        1391,
+        708,
+        1403
+      ],
+      "position": [
+        687.0,
+        1396.5
+      ],
+      "text": null,
+      "id": "label-019",
+      "status": "unconfirmed text position; not OCR"
+    },
+    {
+      "bounds": [
+        582,
+        1391,
+        623,
+        1407
+      ],
+      "position": [
+        602.0,
+        1398.5
+      ],
+      "text": null,
+      "id": "label-020",
+      "status": "unconfirmed text position; not OCR"
+    },
+    {
+      "bounds": [
+        860,
+        1399,
+        875,
+        1415
+      ],
+      "position": [
+        867.0,
+        1406.5
+      ],
+      "text": null,
+      "id": "label-021",
+      "status": "unconfirmed text position; not OCR"
+    },
+    {
+      "bounds": [
+        380,
+        1403,
+        392,
+        1412
+      ],
+      "position": [
+        385.5,
+        1407.0
+      ],
+      "text": null,
+      "id": "label-022",
+      "status": "unconfirmed text position; not OCR"
+    },
+    {
+      "bounds": [
+        412,
+        1423,
+        436,
+        1431
+      ],
+      "position": [
+        423.5,
+        1426.5
+      ],
+      "text": null,
+      "id": "label-023",
+      "status": "unconfirmed text position; not OCR"
+    },
+    {
+      "bounds": [
+        632,
+        1428,
+        648,
+        1436
+      ],
+      "position": [
+        639.5,
+        1431.5
+      ],
+      "text": null,
+      "id": "label-024",
+      "status": "unconfirmed text position; not OCR"
+    },
+    {
+      "bounds": [
+        386,
+        1437,
+        394,
+        1450
+      ],
+      "position": [
+        389.5,
+        1443.0
+      ],
+      "text": null,
+      "id": "label-025",
+      "status": "unconfirmed text position; not OCR"
+    },
+    {
+      "bounds": [
+        406,
+        1500,
+        429,
+        1505
+      ],
+      "position": [
+        417.0,
+        1502.0
+      ],
+      "text": null,
+      "id": "label-026",
+      "status": "unconfirmed text position; not OCR"
+    },
+    {
+      "bounds": [
+        310,
+        1543,
+        326,
+        1551
+      ],
+      "position": [
+        317.5,
+        1546.5
+      ],
+      "text": null,
+      "id": "label-027",
+      "status": "unconfirmed text position; not OCR"
+    },
+    {
+      "bounds": [
+        564,
+        1543,
+        579,
+        1551
+      ],
+      "position": [
+        571.0,
+        1546.5
+      ],
+      "text": null,
+      "id": "label-028",
+      "status": "unconfirmed text position; not OCR"
+    },
+    {
+      "bounds": [
+        774,
+        1543,
+        791,
+        1551
+      ],
+      "position": [
+        782.0,
+        1546.5
+      ],
+      "text": null,
+      "id": "label-029",
+      "status": "unconfirmed text position; not OCR"
+    },
+    {
+      "bounds": [
+        897,
+        1543,
+        916,
+        1551
+      ],
+      "position": [
+        906.0,
+        1546.5
+      ],
+      "text": null,
+      "id": "label-030",
+      "status": "unconfirmed text position; not OCR"
+    },
+    {
+      "bounds": [
+        633,
+        1544,
+        649,
+        1551
+      ],
+      "position": [
+        640.5,
+        1547.0
+      ],
+      "text": null,
+      "id": "label-031",
+      "status": "unconfirmed text position; not OCR"
+    },
+    {
+      "bounds": [
+        339,
+        1554,
+        384,
+        1570
+      ],
+      "position": [
+        361.0,
+        1561.5
+      ],
+      "text": null,
+      "id": "label-032",
+      "status": "unconfirmed text position; not OCR"
+    },
+    {
+      "bounds": [
+        553,
+        1554,
+        605,
+        1574
+      ],
+      "position": [
+        578.5,
+        1563.5
+      ],
+      "text": null,
+      "id": "label-033",
+      "status": "unconfirmed text position; not OCR"
+    },
+    {
+      "bounds": [
+        803,
+        1554,
+        849,
+        1574
+      ],
+      "position": [
+        825.5,
+        1563.5
+      ],
+      "text": null,
+      "id": "label-034",
+      "status": "unconfirmed text position; not OCR"
+    },
+    {
+      "bounds": [
+        351,
+        1576,
+        376,
+        1583
+      ],
+      "position": [
+        363.0,
+        1579.0
+      ],
+      "text": null,
+      "id": "label-035",
+      "status": "unconfirmed text position; not OCR"
+    },
+    {
+      "bounds": [
+        494,
+        1576,
+        505,
+        1583
+      ],
+      "position": [
+        499.0,
+        1579.0
+      ],
+      "text": null,
+      "id": "label-036",
+      "status": "unconfirmed text position; not OCR"
+    },
+    {
+      "bounds": [
+        714,
+        1608,
+        810,
+        1622
+      ],
+      "position": [
+        761.5,
+        1614.5
+      ],
+      "text": null,
+      "id": "label-037",
+      "status": "unconfirmed text position; not OCR"
+    },
+    {
+      "bounds": [
+        626,
+        1615,
+        694,
+        1622
+      ],
+      "position": [
+        659.5,
+        1618.0
+      ],
+      "text": null,
+      "id": "label-038",
+      "status": "unconfirmed text position; not OCR"
+    },
+    {
+      "bounds": [
+        618,
+        1640,
+        643,
+        1649
+      ],
+      "position": [
+        630.0,
+        1644.0
+      ],
+      "text": null,
+      "id": "label-039",
+      "status": "unconfirmed text position; not OCR"
+    },
+    {
+      "bounds": [
+        479,
+        1677,
+        499,
+        1684
+      ],
+      "position": [
+        488.5,
+        1680.0
+      ],
+      "text": null,
+      "id": "label-040",
+      "status": "unconfirmed text position; not OCR"
+    },
+    {
+      "bounds": [
+        605,
+        1677,
+        630,
+        1688
+      ],
+      "position": [
+        617.0,
+        1682.0
+      ],
+      "text": null,
+      "id": "label-041",
+      "status": "unconfirmed text position; not OCR"
+    }
+  ],
+  "rooms": [
+    {
+      "id": "ac",
+      "name": "실외기실",
+      "bounds": [
+        835,
+        1124,
+        925,
+        1187
+      ],
+      "spawn": [
+        880.5,
+        1156.5
+      ],
+      "labelPosition": [
+        880.5,
+        1156.5
+      ],
+      "labelCandidate": "label-000",
+      "boundaryEvidence": [
+        "operator rectangle from source image",
+        "operator rectangle from source image",
+        "operator rectangle from source image",
+        "operator rectangle from source image"
+      ],
+      "color": "#ded8cb"
+    },
+    {
+      "id": "kitchen",
+      "name": "주방·식당",
+      "bounds": [
+        489,
+        1117,
+        656,
+        1360
+      ],
+      "spawn": [
+        598.0,
+        1313.5
+      ],
+      "labelPosition": [
+        598.0,
+        1313.5
+      ],
+      "labelCandidate": "label-007",
+      "boundaryEvidence": [
+        "operator rectangle from source image",
+        "operator rectangle from source image",
+        "operator rectangle from source image",
+        "operator rectangle from source image"
+      ],
+      "color": "#ded8cb"
+    },
+    {
+      "id": "bathroom2",
+      "name": "공용욕실",
+      "bounds": [
+        390,
+        1237,
+        471,
+        1354
+      ],
+      "spawn": [
+        433.5,
+        1315.5
+      ],
+      "labelPosition": [
+        433.5,
+        1315.5
+      ],
+      "labelCandidate": "label-009",
+      "boundaryEvidence": [
+        "operator rectangle from source image",
+        "operator rectangle from source image",
+        "operator rectangle from source image",
+        "operator rectangle from source image"
+      ],
+      "color": "#ded8cb"
+    },
+    {
+      "id": "bathroom1",
+      "name": "부부욕실",
+      "bounds": [
+        833,
+        1237,
+        925,
+        1353
+      ],
+      "spawn": [
+        862.0,
+        1315.0
+      ],
+      "labelPosition": [
+        862.0,
+        1315.0
+      ],
+      "labelCandidate": "label-008",
+      "boundaryEvidence": [
+        "operator rectangle from source image",
+        "operator rectangle from source image",
+        "operator rectangle from source image",
+        "operator rectangle from source image"
+      ],
+      "color": "#ded8cb"
+    },
+    {
+      "id": "dressing",
+      "name": "드레스룸",
+      "bounds": [
+        774,
+        1373,
+        925,
+        1433
+      ],
+      "spawn": [
+        867.0,
+        1406.5
+      ],
+      "labelPosition": [
+        867.0,
+        1406.5
+      ],
+      "labelCandidate": "label-021",
+      "boundaryEvidence": [
+        "operator rectangle from source image",
+        "operator rectangle from source image",
+        "operator rectangle from source image",
+        "operator rectangle from source image"
+      ],
+      "color": "#ded8cb"
+    },
+    {
+      "id": "bedroom2",
+      "name": "침실2",
+      "bounds": [
+        278,
+        1448,
+        436,
+        1662
+      ],
+      "spawn": [
+        361.0,
+        1561.5
+      ],
+      "labelPosition": [
+        361.0,
+        1561.5
+      ],
+      "labelCandidate": "label-032",
+      "boundaryEvidence": [
+        "operator rectangle from source image",
+        "operator rectangle from source image",
+        "operator rectangle from source image",
+        "operator rectangle from source image"
+      ],
+      "color": "#ded8cb"
+    },
+    {
+      "id": "living",
+      "name": "거실",
+      "bounds": [
+        453,
+        1446,
+        694,
+        1704
+      ],
+      "spawn": [
+        578.5,
+        1563.5
+      ],
+      "labelPosition": [
+        578.5,
+        1563.5
+      ],
+      "labelCandidate": "label-033",
+      "boundaryEvidence": [
+        "operator rectangle from source image",
+        "operator rectangle from source image",
+        "operator rectangle from source image",
+        "operator rectangle from source image"
+      ],
+      "color": "#ded8cb"
+    },
+    {
+      "id": "master",
+      "name": "안방",
+      "bounds": [
+        712,
+        1450,
+        925,
+        1640
+      ],
+      "spawn": [
+        825.5,
+        1563.5
+      ],
+      "labelPosition": [
+        825.5,
+        1563.5
+      ],
+      "labelCandidate": "label-034",
+      "boundaryEvidence": [
+        "operator rectangle from source image",
+        "operator rectangle from source image",
+        "operator rectangle from source image",
+        "operator rectangle from source image"
+      ],
+      "color": "#ded8cb"
+    },
+    {
+      "id": "entry",
+      "name": "현관",
+      "bounds": [
+        277,
+        1270,
+        373,
+        1363
+      ],
+      "spawn": [
+        325,
+        1310
+      ],
+      "labelPosition": [
+        325,
+        1310
+      ],
+      "labelCandidate": "added-label-000",
+      "boundaryEvidence": [
+        "operator rectangle from source image",
+        "operator rectangle from source image",
+        "operator rectangle from source image",
+        "operator rectangle from source image"
+      ],
+      "color": "#ded8cb"
+    },
+    {
+      "id": "corridor",
+      "name": "복도",
+      "bounds": [
+        277,
+        1371,
+        817,
+        1433
+      ],
+      "spawn": [
+        578,
+        1400
+      ],
+      "labelPosition": [
+        578,
+        1400
+      ],
+      "labelCandidate": "added-label-001",
+      "boundaryEvidence": [
+        "operator rectangle from source image",
+        "operator rectangle from source image",
+        "operator rectangle from source image",
+        "operator rectangle from source image"
+      ],
+      "color": "#ded8cb"
+    },
+    {
+      "id": "bedroom3",
+      "name": "침실3",
+      "bounds": [
+        674,
+        1153,
+        815,
+        1354
+      ],
+      "spawn": [
+        748,
+        1280
+      ],
+      "labelPosition": [
+        748,
+        1280
+      ],
+      "labelCandidate": "added-label-002",
+      "boundaryEvidence": [
+        "operator rectangle from source image",
+        "operator rectangle from source image",
+        "operator rectangle from source image",
+        "operator rectangle from source image"
+      ],
+      "color": "#ded8cb"
+    },
+    {
+      "id": "utility",
+      "name": "다용도실",
+      "bounds": [
+        447,
+        1116,
+        536,
+        1201
+      ],
+      "spawn": [
+        495,
+        1170
+      ],
+      "labelPosition": [
+        495,
+        1170
+      ],
+      "labelCandidate": "added-label-003",
+      "boundaryEvidence": [
+        "operator rectangle from source image",
+        "operator rectangle from source image",
+        "operator rectangle from source image",
+        "operator rectangle from source image"
+      ],
+      "color": "#ded8cb"
+    },
+    {
+      "id": "balcony1",
+      "name": "발코니",
+      "bounds": [
+        712,
+        1662,
+        925,
+        1705
+      ],
+      "spawn": [
+        815,
+        1684
+      ],
+      "labelPosition": [
+        815,
+        1684
+      ],
+      "labelCandidate": "added-label-004",
+      "boundaryEvidence": [
+        "operator rectangle from source image",
+        "operator rectangle from source image",
+        "operator rectangle from source image",
+        "operator rectangle from source image"
+      ],
+      "color": "#ded8cb"
+    }
+  ],
+  "exclusions": [],
+  "openings": [],
+  "scaleReference": null,
+  "startPixel": [
+    880.5,
+    1156.5
+  ],
+  "uncertainties": [
+    "No metric scale. Wall/furniture and option review required.",
+    "Labels are image glyph groups, not recognized text.",
+    "Doors, safe navigation, service exclusions and video options are not finalized."
+  ],
+  "review": {
+    "coordinate_pairs": 69,
+    "actions": [
+      {
+        "kind": "select_label",
+        "id": "label-000",
+        "pairs": 0
+      },
+      {
+        "kind": "select_label",
+        "id": "label-007",
+        "pairs": 0
+      },
+      {
+        "kind": "select_label",
+        "id": "label-009",
+        "pairs": 0
+      },
+      {
+        "kind": "select_label",
+        "id": "label-008",
+        "pairs": 0
+      },
+      {
+        "kind": "select_label",
+        "id": "label-021",
+        "pairs": 0
+      },
+      {
+        "kind": "select_label",
+        "id": "label-032",
+        "pairs": 0
+      },
+      {
+        "kind": "select_label",
+        "id": "label-033",
+        "pairs": 0
+      },
+      {
+        "kind": "select_label",
+        "id": "label-034",
+        "pairs": 0
+      },
+      {
+        "kind": "add_label",
+        "id": "added-label-000",
+        "pairs": 1
+      },
+      {
+        "kind": "add_label",
+        "id": "added-label-001",
+        "pairs": 1
+      },
+      {
+        "kind": "add_label",
+        "id": "added-label-002",
+        "pairs": 1
+      },
+      {
+        "kind": "add_label",
+        "id": "added-label-003",
+        "pairs": 1
+      },
+      {
+        "kind": "add_label",
+        "id": "added-label-004",
+        "pairs": 1
+      },
+      {
+        "kind": "reject_wall",
+        "id": "wall-000",
+        "pairs": 0
+      },
+      {
+        "kind": "reject_wall",
+        "id": "wall-001",
+        "pairs": 0
+      },
+      {
+        "kind": "reject_wall",
+        "id": "wall-002",
+        "pairs": 0
+      },
+      {
+        "kind": "reject_wall",
+        "id": "wall-003",
+        "pairs": 0
+      },
+      {
+        "kind": "reject_wall",
+        "id": "wall-004",
+        "pairs": 0
+      },
+      {
+        "kind": "reject_wall",
+        "id": "wall-005",
+        "pairs": 0
+      },
+      {
+        "kind": "reject_wall",
+        "id": "wall-006",
+        "pairs": 0
+      },
+      {
+        "kind": "reject_wall",
+        "id": "wall-007",
+        "pairs": 0
+      },
+      {
+        "kind": "reject_wall",
+        "id": "wall-008",
+        "pairs": 0
+      },
+      {
+        "kind": "reject_wall",
+        "id": "wall-013",
+        "pairs": 0
+      },
+      {
+        "kind": "reject_wall",
+        "id": "wall-014",
+        "pairs": 0
+      },
+      {
+        "kind": "reject_wall",
+        "id": "wall-021",
+        "pairs": 0
+      },
+      {
+        "kind": "reject_wall",
+        "id": "wall-022",
+        "pairs": 0
+      },
+      {
+        "kind": "reject_wall",
+        "id": "wall-026",
+        "pairs": 0
+      },
+      {
+        "kind": "reject_wall",
+        "id": "wall-027",
+        "pairs": 0
+      },
+      {
+        "kind": "reject_wall",
+        "id": "wall-028",
+        "pairs": 0
+      },
+      {
+        "kind": "reject_wall",
+        "id": "wall-029",
+        "pairs": 0
+      },
+      {
+        "kind": "reject_wall",
+        "id": "wall-030",
+        "pairs": 0
+      },
+      {
+        "kind": "reject_wall",
+        "id": "wall-031",
+        "pairs": 0
+      },
+      {
+        "kind": "reject_wall",
+        "id": "wall-032",
+        "pairs": 0
+      },
+      {
+        "kind": "reject_wall",
+        "id": "wall-033",
+        "pairs": 0
+      },
+      {
+        "kind": "reject_wall",
+        "id": "wall-035",
+        "pairs": 0
+      },
+      {
+        "kind": "reject_wall",
+        "id": "wall-036",
+        "pairs": 0
+      },
+      {
+        "kind": "reject_wall",
+        "id": "wall-037",
+        "pairs": 0
+      },
+      {
+        "kind": "reject_wall",
+        "id": "wall-042",
+        "pairs": 0
+      },
+      {
+        "kind": "room_bounds",
+        "id": "entry",
+        "pairs": 2
+      },
+      {
+        "kind": "room_bounds",
+        "id": "corridor",
+        "pairs": 2
+      },
+      {
+        "kind": "room_bounds",
+        "id": "bedroom2",
+        "pairs": 2
+      },
+      {
+        "kind": "room_bounds",
+        "id": "bathroom2",
+        "pairs": 2
+      },
+      {
+        "kind": "room_bounds",
+        "id": "living",
+        "pairs": 2
+      },
+      {
+        "kind": "room_bounds",
+        "id": "kitchen",
+        "pairs": 2
+      },
+      {
+        "kind": "room_bounds",
+        "id": "utility",
+        "pairs": 2
+      },
+      {
+        "kind": "room_bounds",
+        "id": "bedroom3",
+        "pairs": 2
+      },
+      {
+        "kind": "room_bounds",
+        "id": "ac",
+        "pairs": 2
+      },
+      {
+        "kind": "room_bounds",
+        "id": "master",
+        "pairs": 2
+      },
+      {
+        "kind": "room_bounds",
+        "id": "balcony1",
+        "pairs": 2
+      },
+      {
+        "kind": "room_bounds",
+        "id": "dressing",
+        "pairs": 2
+      },
+      {
+        "kind": "room_bounds",
+        "id": "bathroom1",
+        "pairs": 2
+      },
+      {
+        "kind": "wall_endpoint",
+        "id": "wall-034",
+        "pairs": 1
+      },
+      {
+        "kind": "wall_endpoint",
+        "id": "wall-044",
+        "pairs": 1
+      },
+      {
+        "kind": "wall_endpoint",
+        "id": "wall-011",
+        "pairs": 1
+      },
+      {
+        "kind": "wall_endpoint",
+        "id": "wall-011",
+        "pairs": 1
+      },
+      {
+        "kind": "wall_endpoint",
+        "id": "wall-012",
+        "pairs": 1
+      },
+      {
+        "kind": "wall_endpoint",
+        "id": "wall-012",
+        "pairs": 1
+      },
+      {
+        "kind": "add_wall",
+        "id": "utility-partition",
+        "pairs": 2
+      },
+      {
+        "kind": "add_wall",
+        "id": "ac-partition",
+        "pairs": 2
+      },
+      {
+        "kind": "footprintPixels",
+        "pairs": 14
+      },
+      {
+        "kind": "outerWallCenterlinePixels",
+        "pairs": 14
+      }
+    ],
+    "note": "Image-only46wall/42label candidates reviewed against official expanded84A. Outer duplicates, equipment glyphs and structural-shaft edges excluded/replaced explicitly. Blue dotted vestibule callout simplified to its architectural boundary.13spaces include plan-only utility. Metric scale, safe spawns and openings finalized in subsequent stages; standard heights and video options remain estimates.",
+    "human_interventions": 0,
+    "operator": "codex",
+    "metric_scale_verified": false
+  }
+}

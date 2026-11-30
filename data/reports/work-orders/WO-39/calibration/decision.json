@@ -1,0 +1,32 @@
+{
+  "status": "partial-calibration-promotions-locked",
+  "policy_sha256": "95864191341d22aaf4c4e7dffea03b0e020afed8ce4694255c4b19a0aa0d6529",
+  "freeze_scope": "Diagnostic comparison policy; NOT certified for automatic promotion",
+  "automatic_promotion_enabled": false,
+  "exception": "OneBailey south approved directly by user before calibration, WO-39 step0",
+  "attempts": [
+    {
+      "path": "data/reports/work-orders/WO-39/calibration/model-02/report.json",
+      "consistent_preference_matches": 5,
+      "promotion_decision_matches": 7,
+      "total": 7,
+      "policy_sha256": "aac95dd5fad9d1c40311e2400e396fa1709d6935ee1fe9e5b4ec5144c8711ad4"
+    },
+    {
+      "path": "data/reports/work-orders/WO-39/calibration/model-03/report.json",
+      "consistent_preference_matches": 6,
+      "promotion_decision_matches": 7,
+      "total": 7,
+      "policy_sha256": "40afb8bd943cc19836c0e4f23bb1bfb01ff87bda9b168f6a948f6814a6d28f90"
+    },
+    {
+      "path": "data/reports/work-orders/WO-39/calibration/model-04/report.json",
+      "consistent_preference_matches": 6,
+      "promotion_decision_matches": 7,
+      "total": 7,
+      "policy_sha256": "95864191341d22aaf4c4e7dffea03b0e020afed8ce4694255c4b19a0aa0d6529"
+    }
+  ],
+  "limitation": "Promotion decisions reproduce7/7 labels, but strong two-order preference only6/7. RayCounty bedroom2 changes preference with ordering. Do not silently call calibration fully passed. Three completed comparison hypotheses tried; no further prompt tuning in this batch.",
+  "codex_review": "data/reports/work-orders/WO-39/calibration/codex-review.json"
+}

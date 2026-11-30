@@ -1,0 +1,2383 @@
+{
+  "schemaVersion": 1,
+  "id": "foreon84a-mesh-v2",
+  "kind": "floorplan",
+  "title": "포레온84A · 예시 가구·설비 + 방별 영상",
+  "description": "도면 구조에 현관·주방·욕실 설비와 예시 가구를 놓았습니다. 가구·가전은 실물 복원이 아니며 끌 수 있습니다. 14공간의 원본 영상34구간을 함께 확인하세요.",
+  "units": "meters",
+  "floor": {
+    "minX": -0.14,
+    "maxX": 13.68,
+    "minZ": -0.2,
+    "maxZ": 10.64,
+    "y": 0,
+    "footprint": [
+      [
+        -0.14,
+        -0.2
+      ],
+      [
+        9.46,
+        -0.2
+      ],
+      [
+        9.46,
+        2.96
+      ],
+      [
+        13.68,
+        2.96
+      ],
+      [
+        13.68,
+        10.64
+      ],
+      [
+        -0.14,
+        10.64
+      ]
+    ]
+  },
+  "eyeHeight": 1.6,
+  "start": {
+    "x": 4.65,
+    "z": 6.9,
+    "yaw": -2.37111875518243,
+    "pitch": -0.04
+  },
+  "rooms": [
+    {
+      "id": "utility",
+      "name": "발코니2 · 다용도실",
+      "bounds": [
+        2.32,
+        0.18,
+        4.28,
+        1.96
+      ],
+      "spawn": [
+        3.75,
+        1.5
+      ],
+      "labelPosition": [
+        576,
+        428
+      ],
+      "labelCandidate": "label-001",
+      "boundaryEvidence": [
+        "operator rectangle from source image",
+        "operator rectangle from source image",
+        "operator rectangle from source image",
+        "operator rectangle from source image"
+      ],
+      "color": "#d8dddf",
+      "yaw": 0.8097835725701668,
+      "evidence": "재게시 확장형 도면의 방 이름·벽 확인; 실측미검증",
+      "pitch": -0.04
+    },
+    {
+      "id": "dressing",
+      "name": "드레스룸",
+      "bounds": [
+        0.16,
+        0.18,
+        2.08,
+        3.22
+      ],
+      "spawn": [
+        1.3,
+        2.75
+      ],
+      "labelPosition": [
+        442.5,
+        465
+      ],
+      "labelCandidate": "label-002",
+      "boundaryEvidence": [
+        "operator rectangle from source image",
+        "operator rectangle from source image",
+        "operator rectangle from source image",
+        "operator rectangle from source image"
+      ],
+      "color": "#ded8ce",
+      "yaw": 0.10827059086045605,
+      "evidence": "재게시 확장형 도면의 방 이름·벽 확인; 실측미검증",
+      "pitch": -0.04
+    },
+    {
+      "id": "kitchen",
+      "name": "주방·식당",
+      "bounds": [
+        3.76,
+        0.18,
+        7.3,
+        4.96
+      ],
+      "spawn": [
+        4.8,
+        2.75
+      ],
+      "labelPosition": [
+        684.5,
+        466.5
+      ],
+      "labelCandidate": "label-003",
+      "boundaryEvidence": [
+        "operator rectangle from source image",
+        "operator rectangle from source image",
+        "operator rectangle from source image",
+        "operator rectangle from source image"
+      ],
+      "color": "#e3dbcd",
+      "yaw": -0.5937496667107713,
+      "evidence": "재게시 확장형 도면의 방 이름·벽 확인; 실측미검증",
+      "pitch": -0.04
+    },
+    {
+      "id": "bathroom2",
+      "name": "부부욕실",
+      "bounds": [
+        1.88,
+        2.38,
+        3.32,
+        4.84
+      ],
+      "spawn": [
+        2.2,
+        4.2
+      ],
+      "labelPosition": [
+        521.5,
+        560.5
+      ],
+      "labelCandidate": "label-009",
+      "boundaryEvidence": [
+        "operator rectangle from source image",
+        "operator rectangle from source image",
+        "operator rectangle from source image",
+        "operator rectangle from source image"
+      ],
+      "color": "#d8dfe2",
+      "yaw": -0.4636476090008058,
+      "evidence": "재게시 확장형 도면의 방 이름·벽 확인; 실측미검증",
+      "pitch": -0.04
+    },
+    {
+      "id": "bathroom1",
+      "name": "공용욕실",
+      "bounds": [
+        11.92,
+        3.38,
+        13.38,
+        6.26
+      ],
+      "spawn": [
+        12.35,
+        5.6
+      ],
+      "labelPosition": [
+        1003.5,
+        657.5
+      ],
+      "labelCandidate": "label-017",
+      "boundaryEvidence": [
+        "operator rectangle from source image",
+        "operator rectangle from source image",
+        "operator rectangle from source image",
+        "operator rectangle from source image"
+      ],
+      "color": "#d8dfe2",
+      "yaw": -0.23684876094692012,
+      "evidence": "재게시 확장형 도면의 방 이름·벽 확인; 실측미검증",
+      "pitch": -0.04
+    },
+    {
+      "id": "master",
+      "name": "안방",
+      "bounds": [
+        0.16,
+        5.04,
+        3.52,
+        8.76
+      ],
+      "spawn": [
+        3.05,
+        5.7
+      ],
+      "labelPosition": [
+        474.5,
+        724.5
+      ],
+      "labelCandidate": "label-020",
+      "boundaryEvidence": [
+        "operator rectangle from source image",
+        "operator rectangle from source image",
+        "operator rectangle from source image",
+        "operator rectangle from source image"
+      ],
+      "color": "#e5dccc",
+      "yaw": 2.321725389192837,
+      "evidence": "재게시 확장형 도면의 방 이름·벽 확인; 실측미검증",
+      "pitch": -0.04
+    },
+    {
+      "id": "bedroom2",
+      "name": "침실2",
+      "bounds": [
+        7.92,
+        6.5,
+        10.36,
+        10.28
+      ],
+      "spawn": [
+        8.48,
+        7.1
+      ],
+      "labelPosition": [
+        849.5,
+        794
+      ],
+      "labelCandidate": "label-024",
+      "boundaryEvidence": [
+        "operator rectangle from source image",
+        "operator rectangle from source image",
+        "operator rectangle from source image",
+        "operator rectangle from source image"
+      ],
+      "color": "#dfd5c9",
+      "yaw": -2.6503386475648765,
+      "evidence": "재게시 확장형 도면의 방 이름·벽 확인; 실측미검증",
+      "pitch": -0.04
+    },
+    {
+      "id": "bedroom3",
+      "name": "침실3",
+      "bounds": [
+        10.58,
+        6.5,
+        13.38,
+        10.26
+      ],
+      "spawn": [
+        11.3,
+        7.1
+      ],
+      "labelPosition": [
+        995.5,
+        794
+      ],
+      "labelCandidate": "label-025",
+      "boundaryEvidence": [
+        "operator rectangle from source image",
+        "operator rectangle from source image",
+        "operator rectangle from source image",
+        "operator rectangle from source image"
+      ],
+      "color": "#dfd5c9",
+      "yaw": -2.7776136970801497,
+      "evidence": "재게시 확장형 도면의 방 이름·벽 확인; 실측미검증",
+      "pitch": -0.04
+    },
+    {
+      "id": "living",
+      "name": "거실",
+      "bounds": [
+        3.76,
+        6.42,
+        7.66,
+        10.28
+      ],
+      "spawn": [
+        4.65,
+        6.9
+      ],
+      "labelPosition": [
+        684,
+        795
+      ],
+      "labelCandidate": "label-026",
+      "boundaryEvidence": [
+        "operator rectangle from source image",
+        "operator rectangle from source image",
+        "operator rectangle from source image",
+        "operator rectangle from source image"
+      ],
+      "color": "#e8ddcb",
+      "yaw": -2.37111875518243,
+      "evidence": "재게시 확장형 도면의 방 이름·벽 확인; 실측미검증",
+      "pitch": -0.04
+    },
+    {
+      "id": "balcony1",
+      "name": "발코니1",
+      "bounds": [
+        1.82,
+        9.12,
+        3.4,
+        10.32
+      ],
+      "spawn": [
+        2.25,
+        9.55
+      ],
+      "labelPosition": [
+        514.5,
+        866
+      ],
+      "labelCandidate": "label-028",
+      "boundaryEvidence": [
+        "operator rectangle from source image",
+        "operator rectangle from source image",
+        "operator rectangle from source image",
+        "operator rectangle from source image"
+      ],
+      "color": "#d5dfdf",
+      "yaw": -2.5535900500422257,
+      "evidence": "재게시 확장형 도면의 방 이름·벽 확인; 실측미검증",
+      "pitch": -0.04
+    },
+    {
+      "id": "entry",
+      "name": "현관",
+      "bounds": [
+        9.88,
+        3.4,
+        11.74,
+        4.84
+      ],
+      "spawn": [
+        10.35,
+        3.95
+      ],
+      "labelPosition": [
+        929.5,
+        586
+      ],
+      "labelCandidate": "added-label-000",
+      "boundaryEvidence": [
+        "operator rectangle from source image",
+        "operator rectangle from source image",
+        "operator rectangle from source image",
+        "operator rectangle from source image"
+      ],
+      "color": "#e1d9cd",
+      "yaw": -2.81984209919315,
+      "evidence": "재게시 확장형 도면의 방 이름·벽 확인; 실측미검증",
+      "pitch": -0.04
+    },
+    {
+      "id": "alpha",
+      "name": "알파공간",
+      "bounds": [
+        7.5,
+        0.18,
+        9.06,
+        4.6
+      ],
+      "spawn": [
+        8,
+        3.9
+      ],
+      "labelPosition": [
+        803,
+        499.5
+      ],
+      "labelCandidate": "added-label-001",
+      "boundaryEvidence": [
+        "operator rectangle from source image",
+        "operator rectangle from source image",
+        "operator rectangle from source image",
+        "operator rectangle from source image"
+      ],
+      "color": "#e2dccf",
+      "yaw": -0.1767088560700366,
+      "evidence": "재게시 확장형 도면의 방 이름·벽 확인; 실측미검증",
+      "pitch": -0.04
+    },
+    {
+      "id": "corridor",
+      "name": "복도",
+      "bounds": [
+        3.76,
+        5.12,
+        11.76,
+        6.26
+      ],
+      "spawn": [
+        10.8,
+        5.65
+      ],
+      "labelPosition": [
+        777,
+        664.5
+      ],
+      "labelCandidate": "added-label-002",
+      "boundaryEvidence": [
+        "operator rectangle from source image",
+        "operator rectangle from source image",
+        "operator rectangle from source image",
+        "operator rectangle from source image"
+      ],
+      "color": "#e7e2d8",
+      "yaw": 1.5789928645448092,
+      "evidence": "재게시 확장형 도면의 방 이름·벽 확인; 실측미검증",
+      "pitch": -0.04
+    },
+    {
+      "id": "ac",
+      "name": "실외기실",
+      "bounds": [
+        0.16,
+        9.16,
+        1.62,
+        10.32
+      ],
+      "spawn": [
+        0.9,
+        9.75
+      ],
+      "labelPosition": [
+        433.5,
+        867
+      ],
+      "labelCandidate": "added-label-003",
+      "boundaryEvidence": [
+        "operator rectangle from source image",
+        "operator rectangle from source image",
+        "operator rectangle from source image",
+        "operator rectangle from source image"
+      ],
+      "color": "#cbd3d4",
+      "yaw": 0,
+      "evidence": "재게시 확장형 도면의 방 이름·벽 확인; 실측미검증",
+      "pitch": -0.04
+    }
+  ],
+  "walls": [
+    {
+      "id": "outer-1",
+      "from": [
+        0,
+        0
+      ],
+      "to": [
+        9.24,
+        0
+      ],
+      "thickness": 0.22,
+      "height": 2.4
+    },
+    {
+      "id": "outer-2",
+      "from": [
+        9.24,
+        0
+      ],
+      "to": [
+        9.24,
+        3.16
+      ],
+      "thickness": 0.22,
+      "height": 2.4
+    },
+    {
+      "id": "outer-3",
+      "from": [
+        9.24,
+        3.16
+      ],
+      "to": [
+        13.54,
+        3.16
+      ],
+      "thickness": 0.22,
+      "height": 2.4
+    },
+    {
+      "id": "outer-4",
+      "from": [
+        13.54,
+        3.16
+      ],
+      "to": [
+        13.54,
+        10.46
+      ],
+      "thickness": 0.22,
+      "height": 2.4
+    },
+    {
+      "id": "outer-5",
+      "from": [
+        13.54,
+        10.46
+      ],
+      "to": [
+        0,
+        10.46
+      ],
+      "thickness": 0.22,
+      "height": 2.4
+    },
+    {
+      "id": "outer-6",
+      "from": [
+        0,
+        10.46
+      ],
+      "to": [
+        0,
+        0
+      ],
+      "thickness": 0.22,
+      "height": 2.4
+    },
+    {
+      "id": "wall-009",
+      "from": [
+        1.8,
+        2.18
+      ],
+      "to": [
+        4.42,
+        2.18
+      ],
+      "thickness": 0.16,
+      "height": 2.4
+    },
+    {
+      "id": "wall-012",
+      "from": [
+        0.16,
+        3.25
+      ],
+      "to": [
+        0.9,
+        3.25
+      ],
+      "thickness": 0.16,
+      "height": 2.4
+    },
+    {
+      "id": "wall-025",
+      "from": [
+        1.76,
+        4.93
+      ],
+      "to": [
+        4.44,
+        4.93
+      ],
+      "thickness": 0.16,
+      "height": 2.4
+    },
+    {
+      "id": "wall-027",
+      "from": [
+        0.16,
+        4.94
+      ],
+      "to": [
+        0.66,
+        4.94
+      ],
+      "thickness": 0.16,
+      "height": 2.4
+    },
+    {
+      "id": "wall-030",
+      "from": [
+        11.42,
+        6.38
+      ],
+      "to": [
+        13.66,
+        6.38
+      ],
+      "thickness": 0.16,
+      "height": 2.4
+    },
+    {
+      "id": "wall-031",
+      "from": [
+        8.74,
+        6.39
+      ],
+      "to": [
+        10.46,
+        6.39
+      ],
+      "thickness": 0.16,
+      "height": 2.4
+    },
+    {
+      "id": "wall-032",
+      "from": [
+        -0.12,
+        8.92
+      ],
+      "to": [
+        1.9,
+        8.92
+      ],
+      "thickness": 0.16,
+      "height": 2.4
+    },
+    {
+      "id": "wall-049",
+      "from": [
+        2.22,
+        -0.16
+      ],
+      "to": [
+        2.22,
+        2.24
+      ],
+      "thickness": 0.16,
+      "height": 2.4
+    },
+    {
+      "id": "wall-051",
+      "from": [
+        4.37,
+        -0.16
+      ],
+      "to": [
+        4.37,
+        0.94
+      ],
+      "thickness": 0.16,
+      "height": 2.4
+    },
+    {
+      "id": "wall-052",
+      "from": [
+        7.39,
+        -0.16
+      ],
+      "to": [
+        7.39,
+        3.28
+      ],
+      "thickness": 0.16,
+      "height": 2.4
+    },
+    {
+      "id": "wall-056",
+      "from": [
+        3.52,
+        2.18
+      ],
+      "to": [
+        3.52,
+        4.92
+      ],
+      "thickness": 0.16,
+      "height": 2.4
+    },
+    {
+      "id": "wall-057",
+      "from": [
+        1.8,
+        2.38
+      ],
+      "to": [
+        1.8,
+        4.04
+      ],
+      "thickness": 0.16,
+      "height": 2.4
+    },
+    {
+      "id": "wall-067",
+      "from": [
+        3.62,
+        6.08
+      ],
+      "to": [
+        3.62,
+        10.26
+      ],
+      "thickness": 0.16,
+      "height": 2.4
+    },
+    {
+      "id": "wall-068",
+      "from": [
+        7.75,
+        6.34
+      ],
+      "to": [
+        7.75,
+        10.48
+      ],
+      "thickness": 0.16,
+      "height": 2.4
+    },
+    {
+      "id": "wall-070",
+      "from": [
+        10.48,
+        6.44
+      ],
+      "to": [
+        10.48,
+        7.34
+      ],
+      "thickness": 0.16,
+      "height": 2.4
+    },
+    {
+      "id": "wall-071",
+      "from": [
+        10.48,
+        7.38
+      ],
+      "to": [
+        10.48,
+        10.56
+      ],
+      "thickness": 0.16,
+      "height": 2.4
+    },
+    {
+      "id": "wall-072",
+      "from": [
+        1.74,
+        8.78
+      ],
+      "to": [
+        1.74,
+        9.14
+      ],
+      "thickness": 0.16,
+      "height": 2.4
+    },
+    {
+      "id": "wall-075",
+      "from": [
+        1.77,
+        10.06
+      ],
+      "to": [
+        1.77,
+        10.44
+      ],
+      "thickness": 0.16,
+      "height": 2.4
+    },
+    {
+      "id": "entry-left",
+      "from": [
+        9.78,
+        3.18
+      ],
+      "to": [
+        9.78,
+        4.92
+      ],
+      "thickness": 0.16,
+      "height": 2.4
+    },
+    {
+      "id": "bathroom1-left",
+      "from": [
+        11.84,
+        3.18
+      ],
+      "to": [
+        11.84,
+        5.52
+      ],
+      "thickness": 0.16,
+      "height": 2.4
+    }
+  ],
+  "openings": [
+    {
+      "id": "master-door",
+      "from": [
+        3.62,
+        5
+      ],
+      "to": [
+        3.62,
+        6.02
+      ],
+      "evidence": "도면 개구 확인; 작은 문호는 보행 여유를 고려한 추정",
+      "kind": "doorway",
+      "connects": [
+        "master",
+        "corridor"
+      ]
+    },
+    {
+      "id": "bedroom2-door",
+      "from": [
+        7.8,
+        6.38
+      ],
+      "to": [
+        8.74,
+        6.38
+      ],
+      "evidence": "도면 개구 확인; 작은 문호는 보행 여유를 고려한 추정",
+      "kind": "doorway",
+      "connects": [
+        "bedroom2",
+        "corridor"
+      ]
+    },
+    {
+      "id": "bedroom3-door",
+      "from": [
+        10.48,
+        6.38
+      ],
+      "to": [
+        11.42,
+        6.38
+      ],
+      "evidence": "도면 개구 확인; 작은 문호는 보행 여유를 고려한 추정",
+      "kind": "doorway",
+      "connects": [
+        "bedroom3",
+        "corridor"
+      ]
+    },
+    {
+      "id": "bathroom1-door",
+      "from": [
+        11.84,
+        5.52
+      ],
+      "to": [
+        11.84,
+        6.38
+      ],
+      "evidence": "도면 개구 확인; 작은 문호는 보행 여유를 고려한 추정",
+      "kind": "doorway",
+      "connects": [
+        "bathroom1",
+        "corridor"
+      ]
+    },
+    {
+      "id": "bathroom2-door",
+      "from": [
+        1.8,
+        4.04
+      ],
+      "to": [
+        1.8,
+        4.92
+      ],
+      "evidence": "도면 개구 확인; 작은 문호는 보행 여유를 고려한 추정",
+      "kind": "doorway",
+      "connects": [
+        "bathroom2",
+        "master"
+      ]
+    },
+    {
+      "id": "utility-door",
+      "from": [
+        4.36,
+        0.94
+      ],
+      "to": [
+        4.36,
+        1.96
+      ],
+      "evidence": "도면 개구 확인; 작은 문호는 보행 여유를 고려한 추정",
+      "kind": "doorway",
+      "connects": [
+        "utility",
+        "kitchen"
+      ]
+    },
+    {
+      "id": "balcony-door",
+      "from": [
+        1.9,
+        8.92
+      ],
+      "to": [
+        3.38,
+        8.92
+      ],
+      "evidence": "도면 개구 확인; 작은 문호는 보행 여유를 고려한 추정",
+      "kind": "doorway",
+      "connects": [
+        "balcony1",
+        "master"
+      ]
+    },
+    {
+      "id": "ac-door",
+      "from": [
+        1.74,
+        9.14
+      ],
+      "to": [
+        1.74,
+        10.06
+      ],
+      "evidence": "도면 개구 확인; 작은 문호는 보행 여유를 고려한 추정",
+      "kind": "doorway",
+      "connects": [
+        "ac",
+        "balcony1"
+      ]
+    }
+  ],
+  "exclusions": [],
+  "sources": {
+    "video": "https://www.youtube.com/watch?v=SrjaZkqmGyY",
+    "floorplan": "https://hwanggum.tistory.com/529"
+  },
+  "alignment": {
+    "status": "unverified",
+    "notes": "영상과 도면 미정합; 84A 구조·창 배치 대응만 확인"
+  },
+  "scaleEstimation": {
+    "status": "estimated",
+    "confidence": "low",
+    "metersPerPixel": 0.02,
+    "referenceLengthMeters": 4.2,
+    "referencePixels": 210,
+    "evidence": "인쇄 거실4200mm / 약210px; 도면 비례 불일치로 전체 실측미검증",
+    "assumptions": [
+      "m/px .02 추정",
+      "층고2.4m 가정",
+      "출입구폭 일부 추정"
+    ]
+  },
+  "splat": null,
+  "metrics": {
+    "gpuSeconds": null,
+    "manualMinutes": null,
+    "costAmount": null,
+    "currency": null
+  },
+  "uncertainties": [
+    "치수 그림과 인쇄값에 불일치가 있어 실측 크기를 보장하지 않습니다.",
+    "영상에 서로 다른 세대가 포함되어 마감·옵션이 다를 수 있습니다."
+  ],
+  "traceProvenance": {
+    "path": "configs/plan/foreon84a-navigation.json",
+    "sha256": "df549f98520faedeb9b6b60e62debf77925740e5da1950e6feb97069e98ccfc1",
+    "sourcePlanSha256": "59f7946d90ee82221a52e8e8e21fc77531fa2a58039ba9632d52e9b002768eb6",
+    "method": "WO-12 image-only draft + explicit operator labels/bounds/wall confirmation"
+  },
+  "meshInterior": {
+    "schemaVersion": 1,
+    "status": "manual-approximation",
+    "metricVerified": false,
+    "description": "도면 구조·추정 창. 영상 사진 정합이나 집 전체 실사 복원이 아닙니다.",
+    "evidenceUrl": "./evidence/foreon84a-mesh-v1/index.json",
+    "roomIds": [
+      "utility",
+      "dressing",
+      "kitchen",
+      "bathroom2",
+      "bathroom1",
+      "master",
+      "bedroom2",
+      "bedroom3",
+      "living",
+      "balcony1",
+      "entry",
+      "alpha",
+      "corridor",
+      "ac"
+    ],
+    "surfaces": {
+      "floor": {
+        "color": "#d4cbb9",
+        "roughness": 0.8,
+        "metalness": 0
+      },
+      "wall": {
+        "color": "#e8e4da",
+        "roughness": 0.9,
+        "metalness": 0
+      },
+      "roomFloors": [
+        {
+          "roomId": "bathroom1",
+          "color": "#bfc4c1",
+          "roughness": 0.85,
+          "metalness": 0,
+          "pattern": "tile",
+          "tileSize": 0.6
+        },
+        {
+          "roomId": "bathroom2",
+          "color": "#bfc4c1",
+          "roughness": 0.85,
+          "metalness": 0,
+          "pattern": "tile",
+          "tileSize": 0.6
+        },
+        {
+          "roomId": "utility",
+          "color": "#bfc4c1",
+          "roughness": 0.85,
+          "metalness": 0,
+          "pattern": "tile",
+          "tileSize": 0.6
+        },
+        {
+          "roomId": "balcony1",
+          "color": "#bfc4c1",
+          "roughness": 0.85,
+          "metalness": 0,
+          "pattern": "tile",
+          "tileSize": 0.6
+        },
+        {
+          "roomId": "ac",
+          "color": "#bfc4c1",
+          "roughness": 0.85,
+          "metalness": 0,
+          "pattern": "tile",
+          "tileSize": 0.6
+        }
+      ]
+    },
+    "fixtures": [
+      {
+        "id": "living-plan-window",
+        "type": "living-window",
+        "roomId": "living",
+        "collision": false,
+        "confidence": "low",
+        "material": {
+          "color": "#c4d6db",
+          "roughness": 0.65,
+          "metalness": 0
+        },
+        "evidence": "도면 창 선 구간 확인. 높이·창틀 깊이는 추정, 영상 미정합.",
+        "dimensionsStatus": "도면 기반 추정; 실측 아님",
+        "label": "도면 창 · 높이 추정",
+        "position": [
+          5.71,
+          1.215,
+          10.329
+        ],
+        "size": [
+          3.1799999999999997,
+          2.07,
+          0.018000000000000682
+        ],
+        "rotationY": 3.141592653589793
+      },
+      {
+        "id": "bedroom2-plan-window",
+        "type": "living-window",
+        "roomId": "bedroom2",
+        "collision": false,
+        "confidence": "low",
+        "material": {
+          "color": "#c4d6db",
+          "roughness": 0.65,
+          "metalness": 0
+        },
+        "evidence": "도면 창 선 구간 확인. 높이·창틀 깊이는 추정, 영상 미정합.",
+        "dimensionsStatus": "도면 기반 추정; 실측 아님",
+        "label": "도면 창 · 높이 추정",
+        "position": [
+          9.330000000000002,
+          1.475,
+          10.329
+        ],
+        "size": [
+          1.7400000000000002,
+          1.4500000000000002,
+          0.018000000000000682
+        ],
+        "rotationY": 3.141592653589793
+      },
+      {
+        "id": "bedroom3-plan-window",
+        "type": "living-window",
+        "roomId": "bedroom3",
+        "collision": false,
+        "confidence": "low",
+        "material": {
+          "color": "#c4d6db",
+          "roughness": 0.65,
+          "metalness": 0
+        },
+        "evidence": "도면 창 선 구간 확인. 높이·창틀 깊이는 추정, 영상 미정합.",
+        "dimensionsStatus": "도면 기반 추정; 실측 아님",
+        "label": "도면 창 · 높이 추정",
+        "position": [
+          12.07,
+          1.475,
+          10.329
+        ],
+        "size": [
+          1.8200000000000003,
+          1.4500000000000002,
+          0.018000000000000682
+        ],
+        "rotationY": 3.141592653589793
+      },
+      {
+        "id": "balcony1-plan-window",
+        "type": "living-window",
+        "roomId": "balcony1",
+        "collision": false,
+        "confidence": "low",
+        "material": {
+          "color": "#c4d6db",
+          "roughness": 0.65,
+          "metalness": 0
+        },
+        "evidence": "도면 창 선 구간 확인. 높이·창틀 깊이는 추정, 영상 미정합.",
+        "dimensionsStatus": "도면 기반 추정; 실측 아님",
+        "label": "도면 창 · 높이 추정",
+        "position": [
+          2.64,
+          1.2000000000000002,
+          10.329
+        ],
+        "size": [
+          1.4799999999999998,
+          2,
+          0.018000000000000682
+        ],
+        "rotationY": 3.141592653589793
+      },
+      {
+        "id": "dressing-plan-window",
+        "type": "living-window",
+        "roomId": "dressing",
+        "collision": false,
+        "confidence": "low",
+        "material": {
+          "color": "#c4d6db",
+          "roughness": 0.65,
+          "metalness": 0
+        },
+        "evidence": "도면 창 선 구간 확인. 높이·창틀 깊이는 추정, 영상 미정합.",
+        "dimensionsStatus": "도면 기반 추정; 실측 아님",
+        "label": "도면 창 · 높이 추정",
+        "position": [
+          0.92,
+          1.525,
+          0.14900000000000002
+        ],
+        "size": [
+          0.8400000000000001,
+          1.0499999999999998,
+          0.017999999999999988
+        ],
+        "rotationY": 0
+      },
+      {
+        "id": "utility-plan-window",
+        "type": "living-window",
+        "roomId": "utility",
+        "collision": false,
+        "confidence": "low",
+        "material": {
+          "color": "#c4d6db",
+          "roughness": 0.65,
+          "metalness": 0
+        },
+        "evidence": "도면 창 선 구간 확인. 높이·창틀 깊이는 추정, 영상 미정합.",
+        "dimensionsStatus": "도면 기반 추정; 실측 아님",
+        "label": "도면 창 · 높이 추정",
+        "position": [
+          3.7700000000000005,
+          1.525,
+          0.14900000000000002
+        ],
+        "size": [
+          0.94,
+          1.0499999999999998,
+          0.017999999999999988
+        ],
+        "rotationY": 0
+      },
+      {
+        "id": "kitchen-plan-window",
+        "type": "living-window",
+        "roomId": "kitchen",
+        "collision": false,
+        "confidence": "low",
+        "material": {
+          "color": "#c4d6db",
+          "roughness": 0.65,
+          "metalness": 0
+        },
+        "evidence": "도면 창 선 구간 확인. 높이·창틀 깊이는 추정, 영상 미정합.",
+        "dimensionsStatus": "도면 기반 추정; 실측 아님",
+        "label": "도면 창 · 높이 추정",
+        "position": [
+          5.53,
+          1.375,
+          0.14900000000000002
+        ],
+        "size": [
+          1.1400000000000006,
+          0.6499999999999999,
+          0.017999999999999988
+        ],
+        "rotationY": 0
+      },
+      {
+        "id": "alpha-plan-window",
+        "type": "living-window",
+        "roomId": "alpha",
+        "collision": false,
+        "confidence": "low",
+        "material": {
+          "color": "#c4d6db",
+          "roughness": 0.65,
+          "metalness": 0
+        },
+        "evidence": "도면 창 선 구간 확인. 높이·창틀 깊이는 추정, 영상 미정합.",
+        "dimensionsStatus": "도면 기반 추정; 실측 아님",
+        "label": "도면 창 · 높이 추정",
+        "position": [
+          8.15,
+          1.525,
+          0.14900000000000002
+        ],
+        "size": [
+          0.8200000000000003,
+          1.0499999999999998,
+          0.017999999999999988
+        ],
+        "rotationY": 0
+      }
+    ]
+  },
+  "obstacles": [],
+  "sourceVideo": {
+    "initialTimeSeconds": 0,
+    "notes": "주 영상은 도면과 같은 방향. 추가 영상은 좌우 반전형·여러 세대."
+  },
+  "initialMode": "walk",
+  "variantProvenance": {
+    "parent": "foreon84a-traced-v1",
+    "builder": "scripts/build_mesh_home.py",
+    "spec": "configs/homes/foreon84a-mesh-v1.json",
+    "spec_sha256": "45b158038f6d0dd0c8ad4e2c217e03d9f65c6110aa10b4f33c76d8015ca67edf",
+    "script_sha256": "e229f3c02aafe844d06e9e95b4e1cd308bfa532abf802349b58d0cdce833052f"
+  },
+  "videos": [
+    {
+      "id": "primary",
+      "youtubeId": "SrjaZkqmGyY",
+      "title": "포레온84A · 사전점검 내부구조 (세로 영상)",
+      "sameUnit": "unknown"
+    },
+    {
+      "id": "secondary",
+      "youtubeId": "0tx5gg9Vjco",
+      "title": "포레온84A · 사전점검 방문기 (좌우 반전형·여러 세대)",
+      "sameUnit": false
+    }
+  ],
+  "roomVideo": [
+    {
+      "room": "entry",
+      "video": "primary",
+      "startSeconds": 34,
+      "endSeconds": 38
+    },
+    {
+      "room": "corridor",
+      "video": "primary",
+      "startSeconds": 0,
+      "endSeconds": 3
+    },
+    {
+      "room": "corridor",
+      "video": "primary",
+      "startSeconds": 48,
+      "endSeconds": 52
+    },
+    {
+      "room": "corridor",
+      "video": "primary",
+      "startSeconds": 74,
+      "endSeconds": 79
+    },
+    {
+      "room": "bedroom3",
+      "video": "primary",
+      "startSeconds": 3,
+      "endSeconds": 19
+    },
+    {
+      "room": "bedroom3",
+      "video": "primary",
+      "startSeconds": 22,
+      "endSeconds": 31
+    },
+    {
+      "room": "bedroom2",
+      "video": "primary",
+      "startSeconds": 53,
+      "endSeconds": 64
+    },
+    {
+      "room": "bedroom2",
+      "video": "primary",
+      "startSeconds": 67,
+      "endSeconds": 73
+    },
+    {
+      "room": "living",
+      "video": "primary",
+      "startSeconds": 79,
+      "endSeconds": 89
+    },
+    {
+      "room": "living",
+      "video": "primary",
+      "startSeconds": 102,
+      "endSeconds": 106
+    },
+    {
+      "room": "kitchen",
+      "video": "primary",
+      "startSeconds": 106,
+      "endSeconds": 128
+    },
+    {
+      "room": "master",
+      "video": "primary",
+      "startSeconds": 140,
+      "endSeconds": 151
+    },
+    {
+      "room": "master",
+      "video": "primary",
+      "startSeconds": 165,
+      "endSeconds": 171
+    },
+    {
+      "room": "dressing",
+      "video": "primary",
+      "startSeconds": 183,
+      "endSeconds": 194
+    },
+    {
+      "room": "bathroom1",
+      "video": "primary",
+      "startSeconds": 39,
+      "endSeconds": 47
+    },
+    {
+      "room": "bathroom2",
+      "video": "primary",
+      "startSeconds": 173,
+      "endSeconds": 181
+    },
+    {
+      "room": "balcony1",
+      "video": "primary",
+      "startSeconds": 152,
+      "endSeconds": 157
+    },
+    {
+      "room": "utility",
+      "video": "primary",
+      "startSeconds": 129,
+      "endSeconds": 138
+    },
+    {
+      "room": "corridor",
+      "video": "secondary",
+      "startSeconds": 599,
+      "endSeconds": 602
+    },
+    {
+      "room": "bedroom3",
+      "video": "secondary",
+      "startSeconds": 603,
+      "endSeconds": 610
+    },
+    {
+      "room": "bedroom2",
+      "video": "secondary",
+      "startSeconds": 529,
+      "endSeconds": 543
+    },
+    {
+      "room": "living",
+      "video": "secondary",
+      "startSeconds": 424,
+      "endSeconds": 434
+    },
+    {
+      "room": "living",
+      "video": "secondary",
+      "startSeconds": 458,
+      "endSeconds": 467
+    },
+    {
+      "room": "living",
+      "video": "secondary",
+      "startSeconds": 483,
+      "endSeconds": 490
+    },
+    {
+      "room": "kitchen",
+      "video": "secondary",
+      "startSeconds": 471,
+      "endSeconds": 480
+    },
+    {
+      "room": "alpha",
+      "video": "secondary",
+      "startSeconds": 468,
+      "endSeconds": 471
+    },
+    {
+      "room": "master",
+      "video": "secondary",
+      "startSeconds": 490,
+      "endSeconds": 496
+    },
+    {
+      "room": "master",
+      "video": "secondary",
+      "startSeconds": 518,
+      "endSeconds": 522
+    },
+    {
+      "room": "dressing",
+      "video": "secondary",
+      "startSeconds": 501,
+      "endSeconds": 518
+    },
+    {
+      "room": "bathroom1",
+      "video": "secondary",
+      "startSeconds": 595,
+      "endSeconds": 599
+    },
+    {
+      "room": "bathroom2",
+      "video": "secondary",
+      "startSeconds": 523,
+      "endSeconds": 528
+    },
+    {
+      "room": "balcony1",
+      "video": "secondary",
+      "startSeconds": 496,
+      "endSeconds": 501
+    },
+    {
+      "room": "utility",
+      "video": "secondary",
+      "startSeconds": 480,
+      "endSeconds": 483
+    },
+    {
+      "room": "ac",
+      "video": "secondary",
+      "startSeconds": 658,
+      "endSeconds": 662
+    }
+  ],
+  "furnishings": [
+    {
+      "id": "front-door",
+      "kind": "entry-door",
+      "room": "entry",
+      "x": 10.8,
+      "z": 3.45,
+      "rotation": 0,
+      "source": "video",
+      "evidence": {
+        "video": "primary",
+        "seconds": 33,
+        "frames": [
+          {
+            "seconds": 33,
+            "wall": "north"
+          },
+          {
+            "seconds": 36,
+            "wall": "north"
+          }
+        ],
+        "note": "33초 복도에서 중문 안쪽으로 바라봄: 양쪽 신발장이 출입문 쪽으로 이어짐. 36초 중문 앞에서 북쪽 현관문 정면을 봄; 문 양옆 수납이 같은 방향을 확인함. 위치만 참고; 모듈 수·치수·형상은 예시."
+      }
+    },
+    {
+      "id": "entry-shoes",
+      "kind": "shoe-cabinet",
+      "room": "entry",
+      "x": 11.5,
+      "z": 4.1,
+      "rotation": -1.5707963267948966,
+      "source": "plan",
+      "evidence": {
+        "note": "도면 기호 위치를 참고한 공용 예시 모형. 크기·상세는 실측 아님.",
+        "pixel": [
+          969,
+          586
+        ]
+      }
+    },
+    {
+      "id": "master-leaf",
+      "kind": "interior-door",
+      "room": "master",
+      "x": 2.8,
+      "z": 5.14,
+      "rotation": 0,
+      "source": "plan",
+      "evidence": {
+        "note": "도면 개구 기준 열린 문짝 예시. 북쪽 벽 옆에 놓아 동쪽 방문과 침대 통행을 확보. 실제 경첩 방향 미확인.",
+        "pixel": [
+          570,
+          656
+        ]
+      }
+    },
+    {
+      "id": "bed2-leaf",
+      "kind": "interior-door",
+      "room": "bedroom2",
+      "x": 8.02,
+      "z": 6.95,
+      "rotation": 1.5707963267948966,
+      "source": "plan",
+      "evidence": {
+        "note": "도면 문 개구 옆에 열린 문짝을 배치. 실제 여닫이 방향·치수는 미확인, 통행 여유를 우선한 예시.",
+        "pixel": [
+          802,
+          699
+        ]
+      }
+    },
+    {
+      "id": "bed3-leaf",
+      "kind": "interior-door",
+      "room": "bedroom3",
+      "x": 10.64,
+      "z": 6.95,
+      "rotation": 1.5707963267948966,
+      "source": "plan",
+      "evidence": {
+        "note": "도면 문 개구 옆에 열린 문짝을 배치. 실제 여닫이 방향·치수는 미확인, 통행 여유를 우선한 예시.",
+        "pixel": [
+          936,
+          699
+        ]
+      }
+    },
+    {
+      "id": "bath1-leaf",
+      "kind": "interior-door",
+      "room": "bathroom1",
+      "x": 12.03,
+      "z": 5.02,
+      "rotation": 1.5707963267948966,
+      "source": "plan",
+      "evidence": {
+        "note": "도면 문 개구 옆에 열린 문짝을 배치. 실제 여닫이 방향·치수는 미확인, 통행 여유를 우선한 예시.",
+        "pixel": [
+          981,
+          678
+        ]
+      }
+    },
+    {
+      "id": "bath2-leaf",
+      "kind": "interior-door",
+      "room": "bathroom2",
+      "x": 2.32,
+      "z": 4.75,
+      "rotation": 0,
+      "source": "plan",
+      "evidence": {
+        "note": "도면 문 개구 옆에 열린 문짝을 배치. 실제 여닫이 방향·치수는 미확인, 통행 여유를 우선한 예시.",
+        "pixel": [
+          479,
+          604
+        ]
+      }
+    },
+    {
+      "id": "utility-leaf",
+      "kind": "interior-door",
+      "room": "utility",
+      "x": 4.16,
+      "z": 0.61,
+      "rotation": 1.5707963267948966,
+      "source": "plan",
+      "evidence": {
+        "note": "도면 문 개구 옆에 열린 문짝을 배치. 실제 여닫이 방향·치수는 미확인, 통행 여유를 우선한 예시.",
+        "pixel": [
+          607,
+          452
+        ]
+      }
+    },
+    {
+      "id": "balcony-leaf",
+      "kind": "interior-door",
+      "room": "balcony1",
+      "x": 3.26,
+      "z": 9.56,
+      "rotation": 1.5707963267948966,
+      "source": "plan",
+      "evidence": {
+        "note": "도면 문 개구 옆에 열린 문짝을 배치. 실제 여닫이 방향·치수는 미확인, 통행 여유를 우선한 예시.",
+        "pixel": [
+          521,
+          826
+        ]
+      }
+    },
+    {
+      "id": "ac-leaf",
+      "kind": "interior-door",
+      "room": "ac",
+      "x": 1.15,
+      "z": 9.27,
+      "rotation": 0,
+      "source": "plan",
+      "evidence": {
+        "note": "도면 문 개구 옆에 열린 문짝을 배치. 실제 여닫이 방향·치수는 미확인, 통행 여유를 우선한 예시.",
+        "pixel": [
+          476,
+          860
+        ]
+      }
+    },
+    {
+      "id": "kitchen-sink",
+      "kind": "sink-unit",
+      "room": "kitchen",
+      "x": 5.65,
+      "z": 0.55,
+      "rotation": 0,
+      "source": "video",
+      "evidence": {
+        "video": "primary",
+        "seconds": 107,
+        "frames": [
+          {
+            "seconds": 107,
+            "wall": "north"
+          },
+          {
+            "seconds": 117,
+            "wall": "north"
+          }
+        ],
+        "note": "107초 거실 쪽에서 북쪽 주방 창을 봄: 다용도실 문·냉장고 틈이 왼쪽, 조리대가 오른쪽. 117초 싱크 앞에서 북동쪽을 봄: 창이 왼쪽 아래, 상판과 상부장이 창 오른쪽으로 이어짐. 위치만 참고; 모듈 수·치수·형상은 예시."
+      }
+    },
+    {
+      "id": "base-0",
+      "kind": "base-cabinet",
+      "room": "kitchen",
+      "x": 6.38,
+      "z": 0.52,
+      "rotation": 0,
+      "source": "video",
+      "evidence": {
+        "video": "primary",
+        "seconds": 107,
+        "frames": [
+          {
+            "seconds": 107,
+            "wall": "north"
+          },
+          {
+            "seconds": 117,
+            "wall": "north"
+          }
+        ],
+        "note": "107초 거실 쪽에서 북쪽 주방 창을 봄: 다용도실 문·냉장고 틈이 왼쪽, 조리대가 오른쪽. 117초 싱크 앞에서 북동쪽을 봄: 창이 왼쪽 아래, 상판과 상부장이 창 오른쪽으로 이어짐. 위치만 참고; 모듈 수·치수·형상은 예시."
+      }
+    },
+    {
+      "id": "top-0",
+      "kind": "countertop",
+      "room": "kitchen",
+      "x": 6.38,
+      "z": 0.52,
+      "rotation": 0,
+      "source": "video",
+      "evidence": {
+        "video": "primary",
+        "seconds": 107,
+        "frames": [
+          {
+            "seconds": 107,
+            "wall": "north"
+          },
+          {
+            "seconds": 117,
+            "wall": "north"
+          }
+        ],
+        "note": "107초 거실 쪽에서 북쪽 주방 창을 봄: 다용도실 문·냉장고 틈이 왼쪽, 조리대가 오른쪽. 117초 싱크 앞에서 북동쪽을 봄: 창이 왼쪽 아래, 상판과 상부장이 창 오른쪽으로 이어짐. 위치만 참고; 모듈 수·치수·형상은 예시."
+      }
+    },
+    {
+      "id": "base-1",
+      "kind": "base-cabinet",
+      "room": "kitchen",
+      "x": 6.99,
+      "z": 0.52,
+      "rotation": 0,
+      "source": "video",
+      "evidence": {
+        "video": "primary",
+        "seconds": 107,
+        "frames": [
+          {
+            "seconds": 107,
+            "wall": "north"
+          },
+          {
+            "seconds": 117,
+            "wall": "north"
+          }
+        ],
+        "note": "107초 거실 쪽에서 북쪽 주방 창을 봄: 다용도실 문·냉장고 틈이 왼쪽, 조리대가 오른쪽. 117초 싱크 앞에서 북동쪽을 봄: 창이 왼쪽 아래, 상판과 상부장이 창 오른쪽으로 이어짐. 위치만 참고; 모듈 수·치수·형상은 예시."
+      }
+    },
+    {
+      "id": "top-1",
+      "kind": "countertop",
+      "room": "kitchen",
+      "x": 6.99,
+      "z": 0.52,
+      "rotation": 0,
+      "source": "video",
+      "evidence": {
+        "video": "primary",
+        "seconds": 107,
+        "frames": [
+          {
+            "seconds": 107,
+            "wall": "north"
+          },
+          {
+            "seconds": 117,
+            "wall": "north"
+          }
+        ],
+        "note": "107초 거실 쪽에서 북쪽 주방 창을 봄: 다용도실 문·냉장고 틈이 왼쪽, 조리대가 오른쪽. 117초 싱크 앞에서 북동쪽을 봄: 창이 왼쪽 아래, 상판과 상부장이 창 오른쪽으로 이어짐. 위치만 참고; 모듈 수·치수·형상은 예시."
+      }
+    },
+    {
+      "id": "base-2",
+      "kind": "base-cabinet",
+      "room": "kitchen",
+      "x": 6.97,
+      "z": 2.06,
+      "rotation": -1.5707963267948966,
+      "source": "video",
+      "evidence": {
+        "video": "primary",
+        "seconds": 110,
+        "frames": [
+          {
+            "seconds": 110,
+            "wall": "east"
+          },
+          {
+            "seconds": 112,
+            "wall": "east"
+          }
+        ],
+        "note": "110초 주방 입구에서 북동쪽을 봄: 북쪽 창은 왼쪽, 후드는 오른쪽 벽. 112초 북쪽 싱크 가까이에서 동쪽 조리벽을 봄: 후드·쿡탑 정면과 왼쪽의 북벽 모서리가 이어짐. 위치만 참고; 모듈 수·치수·형상은 예시."
+      }
+    },
+    {
+      "id": "top-2",
+      "kind": "countertop",
+      "room": "kitchen",
+      "x": 6.97,
+      "z": 2.06,
+      "rotation": -1.5707963267948966,
+      "source": "video",
+      "evidence": {
+        "video": "primary",
+        "seconds": 110,
+        "frames": [
+          {
+            "seconds": 110,
+            "wall": "east"
+          },
+          {
+            "seconds": 112,
+            "wall": "east"
+          }
+        ],
+        "note": "110초 주방 입구에서 북동쪽을 봄: 북쪽 창은 왼쪽, 후드는 오른쪽 벽. 112초 북쪽 싱크 가까이에서 동쪽 조리벽을 봄: 후드·쿡탑 정면과 왼쪽의 북벽 모서리가 이어짐. 위치만 참고; 모듈 수·치수·형상은 예시."
+      }
+    },
+    {
+      "id": "kitchen-cooking",
+      "kind": "cooktop-unit",
+      "room": "kitchen",
+      "x": 6.97,
+      "z": 1.39,
+      "rotation": -1.5707963267948966,
+      "source": "plan",
+      "evidence": {
+        "note": "도면 기호 위치를 참고한 공용 예시 모형. 크기·상세는 실측 아님.",
+        "pixel": [
+          739,
+          465
+        ]
+      }
+    },
+    {
+      "id": "upper-0",
+      "kind": "upper-cabinet",
+      "room": "kitchen",
+      "x": 6.38,
+      "z": 0.39,
+      "rotation": 0,
+      "source": "video",
+      "evidence": {
+        "video": "primary",
+        "seconds": 107,
+        "frames": [
+          {
+            "seconds": 107,
+            "wall": "north"
+          },
+          {
+            "seconds": 117,
+            "wall": "north"
+          }
+        ],
+        "note": "107초 거실 쪽에서 북쪽 주방 창을 봄: 다용도실 문·냉장고 틈이 왼쪽, 조리대가 오른쪽. 117초 싱크 앞에서 북동쪽을 봄: 창이 왼쪽 아래, 상판과 상부장이 창 오른쪽으로 이어짐. 위치만 참고; 모듈 수·치수·형상은 예시."
+      }
+    },
+    {
+      "id": "upper-1",
+      "kind": "upper-cabinet",
+      "room": "kitchen",
+      "x": 6.99,
+      "z": 0.39,
+      "rotation": 0,
+      "source": "video",
+      "evidence": {
+        "video": "primary",
+        "seconds": 107,
+        "frames": [
+          {
+            "seconds": 107,
+            "wall": "north"
+          },
+          {
+            "seconds": 117,
+            "wall": "north"
+          }
+        ],
+        "note": "107초 거실 쪽에서 북쪽 주방 창을 봄: 다용도실 문·냉장고 틈이 왼쪽, 조리대가 오른쪽. 117초 싱크 앞에서 북동쪽을 봄: 창이 왼쪽 아래, 상판과 상부장이 창 오른쪽으로 이어짐. 위치만 참고; 모듈 수·치수·형상은 예시."
+      }
+    },
+    {
+      "id": "upper-2",
+      "kind": "upper-cabinet",
+      "room": "kitchen",
+      "x": 7.09,
+      "z": 1.39,
+      "rotation": -1.5707963267948966,
+      "source": "video",
+      "evidence": {
+        "video": "primary",
+        "seconds": 110,
+        "frames": [
+          {
+            "seconds": 110,
+            "wall": "east"
+          },
+          {
+            "seconds": 112,
+            "wall": "east"
+          }
+        ],
+        "note": "110초 주방 입구에서 북동쪽을 봄: 북쪽 창은 왼쪽, 후드는 오른쪽 벽. 112초 북쪽 싱크 가까이에서 동쪽 조리벽을 봄: 후드·쿡탑 정면과 왼쪽의 북벽 모서리가 이어짐. 위치만 참고; 모듈 수·치수·형상은 예시."
+      }
+    },
+    {
+      "id": "upper-3",
+      "kind": "upper-cabinet",
+      "room": "kitchen",
+      "x": 7.09,
+      "z": 2.06,
+      "rotation": -1.5707963267948966,
+      "source": "video",
+      "evidence": {
+        "video": "primary",
+        "seconds": 110,
+        "frames": [
+          {
+            "seconds": 110,
+            "wall": "east"
+          },
+          {
+            "seconds": 112,
+            "wall": "east"
+          }
+        ],
+        "note": "110초 주방 입구에서 북동쪽을 봄: 북쪽 창은 왼쪽, 후드는 오른쪽 벽. 112초 북쪽 싱크 가까이에서 동쪽 조리벽을 봄: 후드·쿡탑 정면과 왼쪽의 북벽 모서리가 이어짐. 위치만 참고; 모듈 수·치수·형상은 예시."
+      }
+    },
+    {
+      "id": "fridge-example",
+      "kind": "fridge",
+      "room": "kitchen",
+      "x": 4.15,
+      "z": 3.55,
+      "rotation": 1.5707963267948966,
+      "source": "video",
+      "evidence": {
+        "video": "primary",
+        "seconds": 105,
+        "frames": [
+          {
+            "seconds": 105,
+            "wall": "west"
+          },
+          {
+            "seconds": 107,
+            "wall": "west"
+          }
+        ],
+        "note": "105초 거실에서 북쪽 주방 창을 봄: 파란 보호재의 냉장고장 틈은 왼쪽 서벽. 107초 더 가까운 시점에서 같은 창·다용도실 문·왼쪽 장의 순서를 확인. 가전 실물은 없으며 모형만 예시. 위치만 참고; 모듈 수·치수·형상은 예시."
+      }
+    },
+    {
+      "id": "washer-example",
+      "kind": "washer",
+      "room": "utility",
+      "x": 2.75,
+      "z": 0.64,
+      "rotation": 0,
+      "source": "typical",
+      "evidence": {
+        "note": "주영상133.5초는 빈 다용도실. 세탁기 실물 관측 없음; 창·출입구를 피한 일반 배치."
+      }
+    },
+    {
+      "id": "bath1-tub",
+      "kind": "bathtub",
+      "room": "bathroom1",
+      "x": 12.65,
+      "z": 3.85,
+      "rotation": 0,
+      "source": "plan",
+      "evidence": {
+        "note": "도면 기호 위치를 참고한 공용 예시 모형. 크기·상세는 실측 아님.",
+        "pixel": [
+          1024,
+          603
+        ]
+      }
+    },
+    {
+      "id": "bath1-basin",
+      "kind": "basin",
+      "room": "bathroom1",
+      "x": 13.12,
+      "z": 4.73,
+      "rotation": -1.5707963267948966,
+      "source": "video",
+      "evidence": {
+        "video": "primary",
+        "seconds": 40,
+        "frames": [
+          {
+            "seconds": 40,
+            "wall": "east"
+          },
+          {
+            "seconds": 44,
+            "wall": "east"
+          }
+        ],
+        "note": "40초 서쪽 출입구에서 북동쪽을 봄: 욕조는 왼쪽 북벽, 세면대는 오른쪽 동벽. 44초 욕조 앞에서 북동쪽을 봄: 북벽 욕조 끝과 오른쪽 세면대 일부가 연결됨. 반전 추가영상은 방향 근거에서 제외. 위치만 참고; 모듈 수·치수·형상은 예시."
+      }
+    },
+    {
+      "id": "bath1-toilet",
+      "kind": "toilet",
+      "room": "bathroom1",
+      "x": 12.99,
+      "z": 5.57,
+      "rotation": -1.5707963267948966,
+      "source": "plan",
+      "evidence": {
+        "note": "도면 기호 위치를 참고한 공용 예시 모형. 크기·상세는 실측 아님.",
+        "pixel": [
+          1044,
+          675
+        ]
+      }
+    },
+    {
+      "id": "bath2-shower",
+      "kind": "shower",
+      "room": "bathroom2",
+      "x": 2.76,
+      "z": 2.88,
+      "rotation": 0,
+      "source": "plan",
+      "evidence": {
+        "note": "도면 기호 위치를 참고한 공용 예시 모형. 크기·상세는 실측 아님.",
+        "pixel": [
+          515,
+          525
+        ]
+      }
+    },
+    {
+      "id": "bath2-basin",
+      "kind": "basin",
+      "room": "bathroom2",
+      "x": 3.07,
+      "z": 3.82,
+      "rotation": -1.5707963267948966,
+      "source": "video",
+      "evidence": {
+        "video": "primary",
+        "seconds": 174,
+        "frames": [
+          {
+            "seconds": 174,
+            "wall": "east"
+          },
+          {
+            "seconds": 177,
+            "wall": "east"
+          }
+        ],
+        "note": "174초 남서 출입구에서 북쪽 샤워칸을 봄: 세면대는 오른쪽. 177초 같은 출입구에서 북동쪽으로 회전: 샤워칸 왼쪽·세면대 정면·변기 오른쪽, 도면 동벽에 대응. 위치만 참고; 모듈 수·치수·형상은 예시."
+      }
+    },
+    {
+      "id": "bath2-toilet",
+      "kind": "toilet",
+      "room": "bathroom2",
+      "x": 2.91,
+      "z": 4.5,
+      "rotation": -1.5707963267948966,
+      "source": "plan",
+      "evidence": {
+        "note": "도면 기호 위치를 참고한 공용 예시 모형. 크기·상세는 실측 아님.",
+        "pixel": [
+          539,
+          601
+        ]
+      }
+    },
+    {
+      "id": "dressing-storage",
+      "kind": "wardrobe",
+      "room": "dressing",
+      "x": 0.55,
+      "z": 1.65,
+      "rotation": 1.5707963267948966,
+      "source": "video",
+      "evidence": {
+        "video": "primary",
+        "seconds": 186,
+        "frames": [
+          {
+            "seconds": 186,
+            "wall": "west"
+          },
+          {
+            "seconds": 188.5,
+            "wall": "west"
+          }
+        ],
+        "note": "186초 남쪽 입구에서 북서쪽을 봄: 서벽 선반이 북쪽 창 코너까지 이어짐. 188.5초 북쪽 창 정면: 양쪽 수납, 왼쪽 서벽 수납 일부 확인. 폐쇄형 옷장은 실제 개방형 선반의 공용 대체 모형. 위치만 참고; 모듈 수·치수·형상은 예시."
+      }
+    },
+    {
+      "id": "master-storage",
+      "kind": "wardrobe",
+      "room": "master",
+      "x": 0.5,
+      "z": 5.6,
+      "rotation": 1.5707963267948966,
+      "source": "video",
+      "evidence": {
+        "video": "primary",
+        "seconds": 145,
+        "frames": [
+          {
+            "seconds": 145,
+            "wall": "west"
+          },
+          {
+            "seconds": 148,
+            "wall": "west"
+          }
+        ],
+        "note": "145초 동쪽 방문에서 서쪽을 봄: 맞은편 벽 전체가 장. 148초 방 안에서 남서쪽으로 회전: 남쪽 발코니 창은 왼쪽·장은 오른쪽. 그러므로 북벽이 아니라 서벽. 위치만 참고; 모듈 수·치수·형상은 예시."
+      }
+    },
+    {
+      "id": "bed2-storage",
+      "kind": "wardrobe",
+      "room": "bedroom2",
+      "x": 9.75,
+      "z": 6.83,
+      "rotation": 0,
+      "source": "video",
+      "evidence": {
+        "video": "primary",
+        "seconds": 65,
+        "frames": [
+          {
+            "seconds": 65,
+            "wall": "north"
+          },
+          {
+            "seconds": 67,
+            "wall": "north"
+          }
+        ],
+        "note": "65초 남쪽 창 쪽에서 북쪽 방문을 봄: 복도 문은 왼쪽, 장은 오른쪽. 67초 장 앞에서 북서쪽으로 회전: 왼쪽 방문 너머 북쪽 주방 창과 오른쪽 장이 함께 보여 북벽 위치를 확인. 위치만 참고; 모듈 수·치수·형상은 예시."
+      }
+    },
+    {
+      "id": "bed3-storage",
+      "kind": "wardrobe",
+      "room": "bedroom3",
+      "x": 12.65,
+      "z": 6.83,
+      "rotation": 0,
+      "source": "video",
+      "evidence": {
+        "video": "primary",
+        "seconds": 18,
+        "frames": [
+          {
+            "seconds": 18,
+            "wall": "north"
+          },
+          {
+            "seconds": 26.5,
+            "wall": "north"
+          }
+        ],
+        "note": "18초 침실 안에서 북서쪽 방문을 봄: 문 오른쪽 장. 26.5초 북쪽 장을 정면으로 봄: 왼쪽 출입구 가장자리와 열려 있는 장이 이어짐. 도면 북벽의 문 동쪽 수납과 대응. 위치만 참고; 모듈 수·치수·형상은 예시."
+      }
+    },
+    {
+      "id": "master-bed",
+      "kind": "bed-queen",
+      "room": "master",
+      "x": 2.45,
+      "z": 7.1,
+      "rotation": -1.5707963267948966,
+      "source": "typical",
+      "evidence": {
+        "note": "영상은 빈방. 실제 서쪽 붙박이장을 피하여 동쪽 벽에 둔 입주 예시. 도면의 침대 위치와 다르며 문·발코니 통행을 확보함."
+      }
+    },
+    {
+      "id": "bedroom2-bed",
+      "kind": "bed-single",
+      "room": "bedroom2",
+      "x": 9.86,
+      "z": 9.17,
+      "rotation": 0,
+      "source": "plan",
+      "evidence": {
+        "note": "도면 침대 기호 참고. 가구 폭을 확보해 벽 쪽으로 놓은 예시; 영상 실물 아님.",
+        "pixel": [
+          862,
+          835
+        ]
+      }
+    },
+    {
+      "id": "bedroom3-bed",
+      "kind": "bed-single",
+      "room": "bedroom3",
+      "x": 12.75,
+      "z": 9.17,
+      "rotation": 0,
+      "source": "plan",
+      "evidence": {
+        "note": "도면 침대 기호 참고. 영상 실물 아님.",
+        "pixel": [
+          1007,
+          835
+        ]
+      }
+    },
+    {
+      "id": "living-sofa",
+      "kind": "sofa",
+      "room": "living",
+      "x": 7.14,
+      "z": 8.5,
+      "rotation": -1.5707963267948966,
+      "source": "plan",
+      "evidence": {
+        "note": "도면 기호 위치를 참고한 공용 예시 모형. 크기·상세는 실측 아님.",
+        "pixel": [
+          751,
+          797
+        ]
+      }
+    },
+    {
+      "id": "living-tv",
+      "kind": "tv-console",
+      "room": "living",
+      "x": 4.02,
+      "z": 8.5,
+      "rotation": 1.5707963267948966,
+      "source": "plan",
+      "evidence": {
+        "note": "도면 거실 서쪽 벽·TV 자리 참고. TV와 장은 입주 예시이며 영상에는 없음.",
+        "pixel": [
+          581,
+          792
+        ]
+      }
+    },
+    {
+      "id": "dining-table",
+      "kind": "dining-four",
+      "room": "kitchen",
+      "x": 5.86,
+      "z": 4.15,
+      "rotation": 0,
+      "source": "plan",
+      "evidence": {
+        "note": "도면 기호 위치를 참고한 공용 예시 모형. 크기·상세는 실측 아님.",
+        "pixel": [
+          704,
+          577
+        ]
+      }
+    },
+    {
+      "id": "bed3-desk",
+      "kind": "desk",
+      "room": "bedroom3",
+      "x": 11.65,
+      "z": 9.7,
+      "rotation": 0,
+      "source": "typical",
+      "evidence": {
+        "note": "책상 관측 없음. 도어·붙박이장 앞 통로를 확보하고 창 쪽에 배치한 일반 예시."
+      }
+    },
+    {
+      "id": "alpha-desk",
+      "kind": "desk",
+      "room": "alpha",
+      "x": 8.28,
+      "z": 0.9,
+      "rotation": 0,
+      "source": "typical",
+      "evidence": {
+        "note": "추가영상469.5초 알파공간은 비어 있음. 반전형 위치를 도면 오른쪽으로 대응한 일반 서재 예시."
+      }
+    },
+    {
+      "id": "master-storage-middle",
+      "kind": "wardrobe",
+      "room": "master",
+      "x": 0.5,
+      "z": 6.6,
+      "rotation": 1.5707963267948966,
+      "source": "video",
+      "evidence": {
+        "video": "primary",
+        "seconds": 145,
+        "frames": [
+          {
+            "seconds": 145,
+            "wall": "west"
+          },
+          {
+            "seconds": 148,
+            "wall": "west"
+          }
+        ],
+        "note": "145초 동쪽 방문에서 서쪽을 봄: 맞은편 벽 전체가 장. 148초 방 안에서 남서쪽으로 회전: 남쪽 발코니 창은 왼쪽·장은 오른쪽. 그러므로 북벽이 아니라 서벽. 위치만 참고; 모듈 수·치수·형상은 예시."
+      }
+    },
+    {
+      "id": "master-storage-south",
+      "kind": "wardrobe",
+      "room": "master",
+      "x": 0.5,
+      "z": 7.6,
+      "rotation": 1.5707963267948966,
+      "source": "video",
+      "evidence": {
+        "video": "primary",
+        "seconds": 145,
+        "frames": [
+          {
+            "seconds": 145,
+            "wall": "west"
+          },
+          {
+            "seconds": 148,
+            "wall": "west"
+          }
+        ],
+        "note": "145초 동쪽 방문에서 서쪽을 봄: 맞은편 벽 전체가 장. 148초 방 안에서 남서쪽으로 회전: 남쪽 발코니 창은 왼쪽·장은 오른쪽. 그러므로 북벽이 아니라 서벽. 위치만 참고; 모듈 수·치수·형상은 예시."
+      }
+    },
+    {
+      "id": "master-storage-end",
+      "kind": "wardrobe-narrow",
+      "room": "master",
+      "x": 0.5,
+      "z": 8.4,
+      "rotation": 1.5707963267948966,
+      "source": "video",
+      "evidence": {
+        "video": "primary",
+        "seconds": 145,
+        "frames": [
+          {
+            "seconds": 145,
+            "wall": "west"
+          },
+          {
+            "seconds": 148,
+            "wall": "west"
+          }
+        ],
+        "note": "145초 동쪽 방문에서 서쪽을 봄: 맞은편 벽 전체가 장. 148초 방 안에서 남서쪽으로 회전: 남쪽 발코니 창은 왼쪽·장은 오른쪽. 그러므로 북벽이 아니라 서벽. 위치만 참고; 모듈 수·치수·형상은 예시."
+      }
+    }
+  ],
+  "furnishingProvenance": {
+    "baseId": "foreon84a-mesh-v1",
+    "baseSha256": "e5ccfa74bd75f0b6cd92132ee6c2d2399cd5e6af750fbb05a7ddb0acc9b60bae",
+    "config": "configs/furnishings/foreon84a.json",
+    "configSha256": "c550c249d73c322a5d8403cf36cb99b157353a31253bd7133ad2e8b75c0f3e8b",
+    "catalogSha256": "a5fdcddd76a814c563e5bbac3f6b860e9b70acabceb133885c91c2c7534d0c18",
+    "reconstructed": false
+  }
+}

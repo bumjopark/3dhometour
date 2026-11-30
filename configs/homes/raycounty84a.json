@@ -1,0 +1,260 @@
+{
+  "base": "data/experiments/wo-34/raycounty84a/structure-03/raycounty84a-traced-v1.json",
+  "id": "raycounty84a-mesh-v1",
+  "title": "레이카운티84A · 도면과 영상",
+  "description": "공식 도면을 영상의 좌우반전형에 대응한13공간. 두 영상은 같은 타입이며 세대 동일성은 미확인. 실내 사진 정합은 보류.",
+  "meshDescription": "공식 도면으로 벽·창·공간을 작성한 추정 모형. 실측 복원이 아닙니다.",
+  "evidenceUrl": "./evidence/raycounty84a-mesh-v1/index.json",
+  "roomIds": [
+    "ac",
+    "kitchen",
+    "bathroom2",
+    "bathroom1",
+    "dressing",
+    "bedroom2",
+    "living",
+    "master",
+    "entry",
+    "corridor",
+    "bedroom3",
+    "utility",
+    "balcony1"
+  ],
+  "surfaces": {
+    "floor": {
+      "color": "#d4cbb9",
+      "roughness": 0.8,
+      "metalness": 0
+    },
+    "wall": {
+      "color": "#e8e4da",
+      "roughness": 0.9,
+      "metalness": 0
+    },
+    "roomFloors": [
+      {
+        "roomId": "bathroom1",
+        "color": "#bfc4c1",
+        "roughness": 0.85,
+        "metalness": 0,
+        "pattern": "tile",
+        "tileSize": 0.6
+      },
+      {
+        "roomId": "bathroom2",
+        "color": "#bfc4c1",
+        "roughness": 0.85,
+        "metalness": 0,
+        "pattern": "tile",
+        "tileSize": 0.6
+      },
+      {
+        "roomId": "utility",
+        "color": "#bfc4c1",
+        "roughness": 0.85,
+        "metalness": 0,
+        "pattern": "tile",
+        "tileSize": 0.6
+      },
+      {
+        "roomId": "balcony1",
+        "color": "#bfc4c1",
+        "roughness": 0.85,
+        "metalness": 0,
+        "pattern": "tile",
+        "tileSize": 0.6
+      },
+      {
+        "roomId": "ac",
+        "color": "#bfc4c1",
+        "roughness": 0.85,
+        "metalness": 0,
+        "pattern": "tile",
+        "tileSize": 0.6
+      }
+    ]
+  },
+  "fixtures": [
+    {
+      "id": "living-plan-window",
+      "type": "living-window",
+      "roomId": "living",
+      "box": [
+        4.64796905,
+        0.18,
+        10.464139260000001,
+        8.11218568,
+        2.25,
+        10.482139260000002
+      ],
+      "front": "-z",
+      "collision": false,
+      "confidence": "low",
+      "material": {
+        "color": "#c4d6db",
+        "roughness": 0.65,
+        "metalness": 0
+      },
+      "evidence": "공식 확장형 도면의 창 구간. 높이·창틀은 추정이며 유리 밖 원근은 별도 예시.",
+      "dimensionsStatus": "도면 추정; 실측 아님",
+      "label": "도면 창 · 높이 추정"
+    },
+    {
+      "id": "bedroom2-plan-window",
+      "type": "living-window",
+      "roomId": "bedroom2",
+      "box": [
+        9.05222437,
+        0.65,
+        9.73299807,
+        10.98452611,
+        2.2,
+        9.750998070000001
+      ],
+      "front": "-z",
+      "collision": false,
+      "confidence": "low",
+      "material": {
+        "color": "#c4d6db",
+        "roughness": 0.65,
+        "metalness": 0
+      },
+      "evidence": "공식 확장형 도면의 창 구간. 높이·창틀은 추정이며 유리 밖 원근은 별도 예시.",
+      "dimensionsStatus": "도면 추정; 실측 아님",
+      "label": "도면 창 · 높이 추정"
+    },
+    {
+      "id": "bedroom3-plan-window",
+      "type": "living-window",
+      "roomId": "bedroom3",
+      "box": [
+        2.38491296,
+        0.65,
+        0.74669246,
+        3.84719535,
+        2.2,
+        0.76469246
+      ],
+      "front": "+z",
+      "collision": false,
+      "confidence": "low",
+      "material": {
+        "color": "#c4d6db",
+        "roughness": 0.65,
+        "metalness": 0
+      },
+      "evidence": "공식 확장형 도면의 창 구간. 높이·창틀은 추정이며 유리 밖 원근은 별도 예시.",
+      "dimensionsStatus": "도면 추정; 실측 아님",
+      "label": "도면 창 · 높이 추정"
+    },
+    {
+      "id": "balcony1-plan-window",
+      "type": "living-window",
+      "roomId": "balcony1",
+      "box": [
+        1.20116054,
+        0.2,
+        10.464139260000001,
+        3.2205029,
+        2.2,
+        10.482139260000002
+      ],
+      "front": "-z",
+      "collision": false,
+      "confidence": "low",
+      "material": {
+        "color": "#c4d6db",
+        "roughness": 0.65,
+        "metalness": 0
+      },
+      "evidence": "공식 확장형 도면의 창 구간. 높이·창틀은 추정이며 유리 밖 원근은 별도 예시.",
+      "dimensionsStatus": "도면 추정; 실측 아님",
+      "label": "도면 창 · 높이 추정"
+    },
+    {
+      "id": "kitchen-plan-window",
+      "type": "living-window",
+      "roomId": "kitchen",
+      "box": [
+        5.51837524,
+        1.05,
+        0.12,
+        6.51063829,
+        1.8,
+        0.13799999999999998
+      ],
+      "front": "+z",
+      "collision": false,
+      "confidence": "low",
+      "material": {
+        "color": "#c4d6db",
+        "roughness": 0.65,
+        "metalness": 0
+      },
+      "evidence": "공식 확장형 도면의 창 구간. 높이·창틀은 추정이며 유리 밖 원근은 별도 예시.",
+      "dimensionsStatus": "도면 추정; 실측 아님",
+      "label": "도면 창 · 높이 추정"
+    },
+    {
+      "id": "utility-plan-window",
+      "type": "living-window",
+      "roomId": "utility",
+      "box": [
+        7.03288201,
+        1.0,
+        0.12,
+        7.5377176,
+        2.05,
+        0.13799999999999998
+      ],
+      "front": "+z",
+      "collision": false,
+      "confidence": "low",
+      "material": {
+        "color": "#c4d6db",
+        "roughness": 0.65,
+        "metalness": 0
+      },
+      "evidence": "공식 확장형 도면의 창 구간. 높이·창틀은 추정이며 유리 밖 원근은 별도 예시.",
+      "dimensionsStatus": "도면 추정; 실측 아님",
+      "label": "도면 창 · 높이 추정"
+    },
+    {
+      "id": "ac-plan-window",
+      "type": "living-window",
+      "roomId": "ac",
+      "box": [
+        0.43520309,
+        0.3,
+        0.24185687,
+        1.51450677,
+        2.2,
+        0.25985687
+      ],
+      "front": "+z",
+      "collision": false,
+      "confidence": "low",
+      "material": {
+        "color": "#c4d6db",
+        "roughness": 0.65,
+        "metalness": 0
+      },
+      "evidence": "공식 확장형 도면의 창 구간. 높이·창틀은 추정이며 유리 밖 원근은 별도 예시.",
+      "dimensionsStatus": "도면 추정; 실측 아님",
+      "label": "도면 창 · 높이 추정"
+    }
+  ],
+  "initialMode": "walk",
+  "sourceVideo": {
+    "youtubeId": "GqRxUGlr9Ao",
+    "initialTimeSeconds": 879
+  },
+  "requires": [
+    ".venv/bin/python scripts/build_additional_homes.py raycounty84a --trace configs/plan/raycounty84a-navigation.json --output-dir data/experiments/wo-34/raycounty84a/structure-03 --report-dir data/experiments/wo-34/raycounty84a/structure-overlay-03"
+  ],
+  "start": {
+    "x": 6.35396518,
+    "z": 7.11992263,
+    "yaw": -3.141592653589793
+  }
+}

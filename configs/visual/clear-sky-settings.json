@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "enabled_by_default": true,
+  "query": "sky=clear",
+  "top": "#83c7ec",
+  "horizon": "#d9e9ef",
+  "gradient_low": -0.08,
+  "gradient_high": 0.65,
+  "colour_basis": "Bangbae existing private source360s clear blue between cloud/reflection streaks; illustrative gradient, not recovered sky",
+  "disclosure": "하늘은 맑은 날 예시",
+  "model": "openmmlab/upernet-convnext-tiny",
+  "revision": "876ffc56b819a829448f7e81e9f8606deef6fb65",
+  "model_license": "MIT",
+  "model_license_source": "https://huggingface.co/openmmlab/upernet-convnext-tiny",
+  "blue_saturation_min": 0.18,
+  "blue_hue_range": [
+    85,
+    125
+  ],
+  "preserve_blue_fraction": 0.12,
+  "minimum_observed_sky_fraction": 0.005,
+  "refinement_band_pixels": 4,
+  "grabcut_iterations": 3,
+  "preserve_classes": [
+    "mountain",
+    "hill",
+    "tree",
+    "building",
+    "skyscraper",
+    "plant",
+    "palm"
+  ],
+  "halo_band_pixels": 3,
+  "halo_note": "Boundary brightness is diagnostic; no unvalidated automatic promotion threshold",
+  "preserve_cyan_saturation_min": 0.1,
+  "preserve_cyan_green_minus_red": 15,
+  "preserve_cyan_blue_minus_green_max": 20,
+  "sky_luminance_min": 120,
+  "thin_object_luminance_below_sky": 28,
+  "rollback_query": "sky=original"
+}

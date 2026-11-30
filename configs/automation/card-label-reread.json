@@ -1,0 +1,15 @@
+{
+  "enabled": true,
+  "model": "gpt-6.1-terra",
+  "reasoning_effort": "none",
+  "prompt": "configs/evaluation/card-label-reread-question.txt",
+  "prompt_sha256": "2a1a338128bd6233f3fdf98f592344b6664c203db3ffcba070e24da1d20e42b6",
+  "margin_px": 12,
+  "enlarge": 3,
+  "resample": "LANCZOS",
+  "max_output_tokens": 256,
+  "max_concurrency": 4,
+  "duplicate_base_only": false,
+  "image_mode": "native-png",
+  "answer_retries": 0
+}

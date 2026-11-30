@@ -1,0 +1,701 @@
+{
+  "description": "WO-36 facade panorama candidates. Only per-home frozen-gate passes may become defaults; absent gates never promote.",
+  "radius": 55,
+  "city": {
+    "radius": 48,
+    "wallColor": "#c4c8c5",
+    "windowColor": "#929fa4",
+    "heightMin": 14,
+    "heightMax": 45
+  },
+  "homes": {
+    "onebailey84a-mesh-v1": {
+      "photos": {},
+      "facades": {
+        "face-0": {
+          "status": "candidate",
+          "url": "/visual/outside/onebailey84a-face-0-748de4e3e107.webp",
+          "sha256": "748de4e3e107847db69b6ac8827f837798742f095d8895fb020ad66d10d4d75f",
+          "bytes": 78462,
+          "anchor": [
+            4.2073560775,
+            0
+          ],
+          "rotationY": 0,
+          "windows": [
+            "kitchen-plan-window",
+            "utility-plan-window",
+            "ac-left-window",
+            "ac-right-window"
+          ],
+          "phiBounds": [
+            0.05043706452846527,
+            0.826057089328766
+          ],
+          "verticalBounds": [
+            -0.6259470765590668,
+            0.08887747874856007
+          ],
+          "radius": 55,
+          "source": "https://www.youtube.com/watch?v=j2iXHXIzFbQ",
+          "sameUnit": true,
+          "sourceSeconds": [
+            139.25,
+            139.75,
+            140,
+            140.25,
+            140.5
+          ],
+          "skyColor": "#d8e0e0",
+          "groundColor": "#a4aa9c",
+          "buildingColor": "#c3c7c4",
+          "angularSpanDegrees": 44.43975392688947,
+          "horizonStatus": "unmeasured; no stable exterior vertical-line estimate or floor-height measurement",
+          "measuredLayout": false,
+          "supportedAngularSpan": true,
+          "promotion": {
+            "passed": false,
+            "reason": "both_blind_orders_and_zero_defects; direct_visual_approval; calibrated_gate",
+            "policySha256": "95864191341d22aaf4c4e7dffea03b0e020afed8ce4694255c4b19a0aa0d6529"
+          }
+        },
+        "face-2": {
+          "status": "candidate",
+          "url": "/visual/outside/onebailey84a-face-2-c0557e8320d3.webp",
+          "sha256": "c0557e8320d3f0a5747e61c177c9b67ff25402d21de366b1f6335833178e1452",
+          "bytes": 204140,
+          "anchor": [
+            7.659115138750001,
+            9.918976545
+          ],
+          "rotationY": 3.141592653589793,
+          "windows": [
+            "living-plan-window",
+            "bedroom3-plan-window",
+            "balcony-plan-window",
+            "openbalcony-view"
+          ],
+          "phiBounds": [
+            -1.3085918020611629,
+            1.3835782253862392
+          ],
+          "verticalBounds": [
+            -1.1198848152140906,
+            0.4690529124379008
+          ],
+          "radius": 55,
+          "source": "https://www.youtube.com/watch?v=j2iXHXIzFbQ",
+          "sameUnit": true,
+          "sourceSeconds": [
+            54,
+            54.75,
+            55.5,
+            56,
+            56.5,
+            57.25
+          ],
+          "skyColor": "#d5daea",
+          "groundColor": "#293c23",
+          "buildingColor": "#9da5af",
+          "angularSpanDegrees": 154.24998030435515,
+          "horizonStatus": "estimated from exterior vertical lines; independent calibration and floor height unmeasured",
+          "measuredLayout": false,
+          "supportedAngularSpan": true,
+          "promotion": {
+            "passed": false,
+            "reason": "both_blind_orders_and_zero_defects; direct_visual_approval; calibrated_gate",
+            "policySha256": "95864191341d22aaf4c4e7dffea03b0e020afed8ce4694255c4b19a0aa0d6529"
+          }
+        }
+      },
+      "groundBelowFloor": 9,
+      "masks": [],
+      "additionalWindows": [
+        {
+          "id": "openbalcony-view",
+          "type": "window",
+          "roomId": "openbalcony",
+          "position": [
+            9.80597015,
+            2.25,
+            10.97761194
+          ],
+          "size": [
+            2.78,
+            4,
+            0.02
+          ],
+          "rotationY": 3.141592653589793,
+          "frame": false,
+          "basis": "Open-air balcony viewing aperture, not glazing; source51/55seconds. Rail and base remain in the mesh, dimensions illustrative."
+        }
+      ],
+      "interiorWindowIds": [],
+      "windowRooms": {
+        "balcony-plan-window": "balcony1",
+        "ac-left-window": "ac",
+        "ac-right-window": "ac",
+        "openbalcony-view": "openbalcony",
+        "living-plan-window": "living",
+        "bedroom3-plan-window": "bedroom3",
+        "kitchen-plan-window": "kitchen",
+        "utility-plan-window": "utility"
+      },
+      "skyTop": "#d6dde7",
+      "skyHorizon": "#e3e6e6",
+      "groundColor": "#879482",
+      "approvedFacades": {
+        "face-2": {
+          "status": "candidate",
+          "url": "/visual/outside/onebailey84a-face-2-4c9a63912419.webp",
+          "sha256": "4c9a6391241984d361b8d69562d8480d2e613850716faf68207f75422f9c27fa",
+          "bytes": 232726,
+          "anchor": [
+            7.659115138750001,
+            9.918976545
+          ],
+          "rotationY": 3.141592653589793,
+          "windows": [
+            "living-plan-window",
+            "bedroom3-plan-window",
+            "balcony-plan-window",
+            "openbalcony-view"
+          ],
+          "phiBounds": [
+            -1.0640294942304849,
+            1.2379078586701262
+          ],
+          "verticalBounds": [
+            -1.1388218704094972,
+            0.434633997700899
+          ],
+          "radius": 55,
+          "source": "https://www.youtube.com/watch?v=j2iXHXIzFbQ",
+          "sameUnit": true,
+          "sourceSeconds": [
+            55.0,
+            56.0,
+            57.0
+          ],
+          "skyColor": "#d5dbea",
+          "groundColor": "#293d23",
+          "buildingColor": "#9ea5b0",
+          "angularSpanDegrees": 131.89129502472179,
+          "horizonStatus": "estimated from exterior vertical lines; independent calibration and floor height unmeasured",
+          "measuredLayout": false,
+          "supportedAngularSpan": true,
+          "colourFieldUrl": "/visual/outside/onebailey84a-face-2-colours-e559b136cec2.webp",
+          "colourFieldSha256": "e559b136cec2026638e180dbff5d96368f6afbfbbbe54335c204ff57a2225709",
+          "colourFieldBytes": 268,
+          "colourFieldDescription": "6x4 observed median colours, smoothed; illustrative gradient with no photographed geometry",
+          "promotion": {
+            "passed": true,
+            "status": "user-approved",
+            "basis": "work-orders.md WO-39 step 0; user and Claude approval 2026-10-26",
+            "reason": "Approved south facade before defect fixes; north facade remains unchanged",
+            "qualityGatePassed": null
+          }
+        }
+      },
+      "promotion": {
+        "passed": false,
+        "reason": "Facade-level decisions only; approved snapshot preserved"
+      },
+      "comparisonNote": "작은 북쪽 창 관측과 남쪽 추가 처리 비교본입니다. 승인된 남쪽 기본 화면은 유지하며, 사진 조각과 아래쪽 빈 영역이 남아 있습니다."
+    },
+    "foreon84a-mesh-v2": {
+      "photos": {},
+      "facades": {
+        "face-0": {
+          "status": "candidate",
+          "url": "/visual/outside/foreon84a-face-0-9d0e428858aa.webp",
+          "sha256": "9d0e428858aa84bfbb612f9a0f4bff44292dc3f5efceeb37adf65f0865e90a7c",
+          "bytes": 180166,
+          "anchor": [
+            4.5925,
+            0.14900000000000002
+          ],
+          "rotationY": 0,
+          "windows": [
+            "dressing-plan-window",
+            "utility-plan-window",
+            "kitchen-plan-window",
+            "alpha-plan-window"
+          ],
+          "phiBounds": [
+            -0.5121808290312736,
+            0.5194880581442615
+          ],
+          "verticalBounds": [
+            -1.0165402379236232,
+            0.9148964174382507
+          ],
+          "radius": 55,
+          "source": "https://www.youtube.com/watch?v=SrjaZkqmGyY",
+          "sameUnit": "unknown",
+          "sourceSeconds": [
+            194,
+            195
+          ],
+          "skyColor": "#d4e8f2",
+          "groundColor": "#6e7f7e",
+          "buildingColor": "#7c95a0",
+          "angularSpanDegrees": 59.11027309011646,
+          "horizonStatus": "unmeasured; no stable exterior vertical-line estimate or floor-height measurement",
+          "measuredLayout": false,
+          "supportedAngularSpan": true,
+          "promotion": {
+            "passed": false,
+            "reason": "both_blind_orders_and_zero_defects; direct_visual_approval; calibrated_gate",
+            "policySha256": "95864191341d22aaf4c4e7dffea03b0e020afed8ce4694255c4b19a0aa0d6529"
+          }
+        },
+        "face-2": {
+          "status": "candidate",
+          "url": "/visual/outside/foreon84a-face-2-a6d6a86a8b4e.webp",
+          "sha256": "a6d6a86a8b4eaa866891cf378c7e5e9c5b1c61138138a5f8458f8d34e3ed3618",
+          "bytes": 227480,
+          "anchor": [
+            7.437500000000001,
+            10.329
+          ],
+          "rotationY": 3.141592653589793,
+          "windows": [
+            "living-plan-window",
+            "bedroom2-plan-window",
+            "bedroom3-plan-window",
+            "balcony1-plan-window"
+          ],
+          "phiBounds": [
+            -1.0300539693056183,
+            0.3622987002269199
+          ],
+          "verticalBounds": [
+            -0.7208620812632673,
+            1.2132004149924942
+          ],
+          "radius": 55,
+          "source": "https://www.youtube.com/watch?v=SrjaZkqmGyY",
+          "sameUnit": "unknown",
+          "sourceSeconds": [
+            90,
+            91,
+            92,
+            93,
+            94,
+            95,
+            96,
+            97,
+            98
+          ],
+          "skyColor": "#ced9e0",
+          "groundColor": "#7a7e75",
+          "buildingColor": "#626e71",
+          "angularSpanDegrees": 79.77593155798787,
+          "horizonStatus": "estimated from exterior vertical lines; independent calibration and floor height unmeasured",
+          "measuredLayout": false,
+          "supportedAngularSpan": true,
+          "promotion": {
+            "passed": false,
+            "reason": "both_blind_orders_and_zero_defects; direct_visual_approval; calibrated_gate",
+            "policySha256": "95864191341d22aaf4c4e7dffea03b0e020afed8ce4694255c4b19a0aa0d6529"
+          }
+        }
+      },
+      "groundBelowFloor": 30,
+      "masks": [],
+      "additionalWindows": [],
+      "interiorWindowIds": [],
+      "windowRooms": {
+        "living-plan-window": "living",
+        "bedroom2-plan-window": "bedroom2",
+        "bedroom3-plan-window": "bedroom3",
+        "balcony1-plan-window": "balcony1",
+        "dressing-plan-window": "dressing",
+        "utility-plan-window": "utility",
+        "kitchen-plan-window": "kitchen",
+        "alpha-plan-window": "alpha"
+      },
+      "skyTop": "#c0cbcf",
+      "skyHorizon": "#e5e9e9",
+      "promotion": {
+        "passed": false,
+        "reason": "Facade-level decisions only; approved snapshot preserved"
+      },
+      "comparisonNote": "창밖 추가 처리 비교본입니다. 관측 범위와 사진 경계는 아직 검토가 필요하며 기본 화면은 유지합니다."
+    },
+    "bangbae84a-mesh-v2": {
+      "photos": {},
+      "facades": {
+        "face-2": {
+          "status": "candidate",
+          "url": "/visual/outside/bangbae84a-face-2-dbf0dbae5f0b.webp",
+          "sha256": "dbf0dbae5f0bbaab830643543fd38567a3b9b1ffe766b4c0d80bb4feeee3247e",
+          "bytes": 138912,
+          "anchor": [
+            6.324432760663508,
+            9.498249999999999
+          ],
+          "rotationY": 3.141592653589793,
+          "windows": [
+            "living-photo-left",
+            "living-photo-middle",
+            "living-photo-right"
+          ],
+          "phiBounds": [
+            -0.7599580401862372,
+            0.811883632216732
+          ],
+          "verticalBounds": [
+            -0.4777035404808373,
+            0.46281913979955697
+          ],
+          "radius": 55,
+          "source": "https://www.youtube.com/watch?v=PwfLoA6u53s",
+          "sameUnit": "unknown",
+          "sourceSeconds": [
+            355,
+            356,
+            357,
+            358,
+            359,
+            360,
+            361,
+            362,
+            363,
+            364,
+            365,
+            366,
+            367,
+            368
+          ],
+          "skyColor": "#b8defc",
+          "groundColor": "#77837d",
+          "buildingColor": "#8e8d8b",
+          "angularSpanDegrees": 90.05989389147511,
+          "horizonStatus": "estimated from exterior vertical lines; independent calibration and floor height unmeasured",
+          "measuredLayout": false,
+          "supportedAngularSpan": true,
+          "promotion": {
+            "passed": false,
+            "reason": "both_blind_orders_and_zero_defects; direct_visual_approval; calibrated_gate",
+            "policySha256": "95864191341d22aaf4c4e7dffea03b0e020afed8ce4694255c4b19a0aa0d6529"
+          }
+        }
+      },
+      "groundBelowFloor": 30,
+      "masks": [
+        {
+          "id": "living-photo-left",
+          "fixture": "south-window-plane-photo",
+          "texturePixels": [
+            844,
+            480
+          ],
+          "rectPixels": [
+            154,
+            20,
+            276,
+            430
+          ],
+          "backing": "south-window-plane"
+        },
+        {
+          "id": "living-photo-middle",
+          "fixture": "south-window-plane-photo",
+          "texturePixels": [
+            844,
+            480
+          ],
+          "rectPixels": [
+            324,
+            18,
+            578,
+            430
+          ],
+          "backing": "south-window-plane"
+        },
+        {
+          "id": "living-photo-right",
+          "fixture": "south-window-plane-photo",
+          "texturePixels": [
+            844,
+            480
+          ],
+          "rectPixels": [
+            615,
+            18,
+            819,
+            430
+          ],
+          "backing": "south-window-plane"
+        }
+      ],
+      "additionalWindows": [],
+      "interiorWindowIds": [],
+      "windowRooms": {
+        "living-photo-left": "living",
+        "living-photo-middle": "living",
+        "living-photo-right": "living"
+      },
+      "skyTop": "#84bce9",
+      "skyHorizon": "#d9edf4",
+      "promotion": {
+        "passed": false,
+        "reason": "Facade-level decisions only; approved snapshot preserved"
+      },
+      "comparisonNote": "진행자 얼굴 가림과 하늘 연결을 개선한 비교본입니다. 유리 반사와 사진 가장자리 흔적이 남아 있습니다."
+    },
+    "raycounty84a-mesh-v1": {
+      "photos": {},
+      "facades": {
+        "face-0": {
+          "status": "unobserved",
+          "windows": [
+            "bedroom3-plan-window",
+            "kitchen-plan-window",
+            "utility-plan-window",
+            "ac-plan-window"
+          ],
+          "reason": "No supported automatically masked multi-frame component"
+        },
+        "face-2": {
+          "status": "candidate",
+          "url": "/visual/outside/raycounty84a-face-2-77a0949601e6.webp",
+          "sha256": "77a0949601e659014df31360eb8d682cab92644b7fb0140948d9dbd6b2aec39e",
+          "bytes": 506634,
+          "anchor": [
+            6.203094774999999,
+            10.229425530000002
+          ],
+          "rotationY": 3.141592653589793,
+          "windows": [
+            "living-plan-window",
+            "bedroom2-plan-window",
+            "balcony1-plan-window"
+          ],
+          "phiBounds": [
+            -0.9392749433385593,
+            0.7201834518491875
+          ],
+          "verticalBounds": [
+            -0.26008407318578014,
+            1.3453704833281344
+          ],
+          "radius": 55,
+          "source": "https://www.youtube.com/watch?v=GqRxUGlr9Ao",
+          "sameUnit": true,
+          "sourceSeconds": [
+            884,
+            885,
+            886,
+            887,
+            888,
+            889,
+            890,
+            891,
+            892,
+            893,
+            894,
+            895
+          ],
+          "skyColor": "#e2fafe",
+          "groundColor": "#57615e",
+          "buildingColor": "#797d82",
+          "angularSpanDegrees": 95.07996232181057,
+          "horizonStatus": "estimated from exterior vertical lines; independent calibration and floor height unmeasured",
+          "measuredLayout": false,
+          "supportedAngularSpan": true,
+          "promotion": {
+            "passed": false,
+            "reason": "both_blind_orders_and_zero_defects; direct_visual_approval; calibrated_gate",
+            "policySha256": "95864191341d22aaf4c4e7dffea03b0e020afed8ce4694255c4b19a0aa0d6529"
+          }
+        }
+      },
+      "groundBelowFloor": 30,
+      "masks": [],
+      "additionalWindows": [],
+      "interiorWindowIds": [],
+      "windowRooms": {
+        "living-plan-window": "living",
+        "bedroom2-plan-window": "bedroom2",
+        "bedroom3-plan-window": "bedroom3",
+        "balcony1-plan-window": "balcony1",
+        "kitchen-plan-window": "kitchen",
+        "utility-plan-window": "utility",
+        "ac-plan-window": "ac"
+      },
+      "skyTop": "#b9d4e5",
+      "skyHorizon": "#dce4df",
+      "groundColor": "#b5afa0",
+      "promotion": {
+        "passed": false,
+        "reason": "Facade-level decisions only; approved snapshot preserved"
+      },
+      "comparisonNote": "도로와 발코니 전망이 늘었지만 사진 위쪽과 가장자리의 빈 영역이 남아 있는 비교본입니다."
+    },
+    "pyeongchon84b-mesh-v21": {
+      "home": "pyeongchon84b-mesh-v21",
+      "photos": {},
+      "facades": {
+        "face-0": {
+          "status": "unobserved",
+          "windows": [
+            "kitchen-window"
+          ],
+          "reason": "No supported automatically masked multi-frame component",
+          "promotion": {
+            "passed": false,
+            "status": "not-applicable",
+            "reason": "No observed panorama; illustrative scenery retained"
+          }
+        },
+        "face-2": {
+          "status": "unobserved",
+          "windows": [
+            "living-window",
+            "bedroom1-window",
+            "bedroom2-window",
+            "master-balcony-exterior"
+          ],
+          "reason": "No supported automatically masked multi-frame component",
+          "promotion": {
+            "passed": false,
+            "status": "not-applicable",
+            "reason": "No observed panorama; illustrative scenery retained"
+          }
+        }
+      },
+      "groundBelowFloor": 9,
+      "masks": [],
+      "additionalWindows": [
+        {
+          "id": "master-balcony-exterior",
+          "type": "window",
+          "position": [
+            2.6343919035401475,
+            1.2,
+            10.03499
+          ],
+          "size": [
+            3.3,
+            2.16,
+            0.08
+          ],
+          "rotationY": 3.141592653589793,
+          "basis": "Separate exterior balcony window observed at 111 and 112 seconds; approximate extent on existing outer wall, no measured dimensions. Interior glazed door and collision restrictions remain."
+        }
+      ],
+      "interiorWindowIds": [
+        "master-balcony-glazing"
+      ],
+      "windowRooms": {
+        "kitchen-window": "kitchen",
+        "living-window": "living",
+        "bedroom1-window": "bedroom1",
+        "bedroom2-window": "bedroom2",
+        "master-balcony-exterior": "master"
+      },
+      "promotion": {
+        "passed": false,
+        "reason": "supported_photo_facade failed; requested_distances failed; numeric_seams failed; visual_review failed",
+        "policySha256": "58aad1e17f02085d5d49e651e78e5aecaf45943c1efd389a3b89d16a0254d793"
+      },
+      "comparisonNote": "자동 다중 프레임 연결 미달 · 예시 풍경만 표시. 기존 기본 유지."
+    },
+    "suwon84a-mesh-v7": {
+      "home": "suwon84a-mesh-v7",
+      "photos": {},
+      "facades": {
+        "face-0": {
+          "status": "unobserved",
+          "windows": [
+            "north-window"
+          ],
+          "reason": "No supported automatically masked multi-frame component",
+          "promotion": {
+            "passed": false,
+            "status": "not-applicable",
+            "reason": "No observed panorama; illustrative scenery retained"
+          }
+        }
+      },
+      "groundBelowFloor": 18,
+      "masks": [],
+      "additionalWindows": [],
+      "interiorWindowIds": [],
+      "windowRooms": {
+        "north-window": "kitchen"
+      },
+      "promotion": {
+        "passed": false,
+        "reason": "supported_photo_facade failed; requested_distances failed; numeric_seams failed",
+        "policySha256": "58aad1e17f02085d5d49e651e78e5aecaf45943c1efd389a3b89d16a0254d793"
+      },
+      "comparisonNote": "지정 창 방향의 실외 연결 후보 없음 · 예시 풍경. 조리대로 근접 제한. 기존 기본 유지."
+    },
+    "suwon84aot-mesh-v2": {
+      "home": "suwon84aot-mesh-v2",
+      "photos": {},
+      "facades": {
+        "face-2": {
+          "status": "unobserved",
+          "windows": [
+            "living-south-window"
+          ],
+          "reason": "No supported automatically masked multi-frame component",
+          "promotion": {
+            "passed": false,
+            "status": "not-applicable",
+            "reason": "No observed panorama; illustrative scenery retained"
+          }
+        }
+      },
+      "groundBelowFloor": 18,
+      "masks": [],
+      "additionalWindows": [],
+      "interiorWindowIds": [],
+      "windowRooms": {
+        "living-south-window": "living"
+      },
+      "promotion": {
+        "passed": false,
+        "reason": "supported_photo_facade failed; numeric_seams failed; visual_review failed",
+        "policySha256": "58aad1e17f02085d5d49e651e78e5aecaf45943c1efd389a3b89d16a0254d793"
+      },
+      "comparisonNote": "실외 연결 후보 없음 · 예시 풍경. 기존 실내 사진 면의 창 가림 유지."
+    },
+    "woomioryong84a-mesh-v2": {
+      "home": "woomioryong84a-mesh-v2",
+      "photos": {},
+      "facades": {
+        "face-0": {
+          "status": "unobserved",
+          "windows": [
+            "kitchen-window"
+          ],
+          "reason": "No supported automatically masked multi-frame component",
+          "promotion": {
+            "passed": false,
+            "status": "not-applicable",
+            "reason": "No observed panorama; illustrative scenery retained"
+          }
+        }
+      },
+      "groundBelowFloor": 18,
+      "masks": [],
+      "additionalWindows": [],
+      "interiorWindowIds": [],
+      "windowRooms": {
+        "kitchen-window": "kitchen"
+      },
+      "promotion": {
+        "passed": false,
+        "reason": "supported_photo_facade failed; requested_distances failed; numeric_seams failed; visual_review failed",
+        "policySha256": "58aad1e17f02085d5d49e651e78e5aecaf45943c1efd389a3b89d16a0254d793"
+      },
+      "comparisonNote": "실외 연결 후보 없음 · 예시 풍경. 후드·상부장으로 시야 제한. 기존 기본 유지."
+    }
+  }
+}

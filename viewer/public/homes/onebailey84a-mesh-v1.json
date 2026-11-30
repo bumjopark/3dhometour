@@ -1,0 +1,2498 @@
+{
+  "schemaVersion": 1,
+  "id": "onebailey84a-mesh-v1",
+  "kind": "floorplan",
+  "title": "원베일리84A · 오픈 발코니와 영상2개",
+  "description": "도면14공간과 공용 예시 설비·가구. 기준 영상의 주방 배치를 참고했으며 실내 사진은 적용하지 않았습니다.",
+  "units": "meters",
+  "floor": {
+    "minX": -0.20149254,
+    "maxX": 14.44029851,
+    "minZ": -0.19189765,
+    "maxZ": 11.09168443,
+    "y": 0,
+    "footprint": [
+      [
+        -0.20149254,
+        -0.19189765
+      ],
+      [
+        9.3358209,
+        -0.19189765
+      ],
+      [
+        9.3358209,
+        2.59061834
+      ],
+      [
+        14.44029851,
+        2.59061834
+      ],
+      [
+        14.44029851,
+        9.71002132
+      ],
+      [
+        11.4466951,
+        9.71002132
+      ],
+      [
+        11.4466951,
+        11.09168443
+      ],
+      [
+        8.1652452,
+        11.09168443
+      ],
+      [
+        8.1652452,
+        9.71002132
+      ],
+      [
+        -0.20149254,
+        9.71002132
+      ]
+    ],
+    "ceilingFootprint": [
+      [
+        -0.20149254,
+        -0.19189765
+      ],
+      [
+        9.3358209,
+        -0.19189765
+      ],
+      [
+        9.3358209,
+        2.59061834
+      ],
+      [
+        14.44029851,
+        2.59061834
+      ],
+      [
+        14.44029851,
+        9.71002132
+      ],
+      [
+        -0.20149254,
+        9.71002132
+      ]
+    ]
+  },
+  "eyeHeight": 1.6,
+  "start": {
+    "x": 6,
+    "z": 6.6,
+    "yaw": 3,
+    "pitch": -0.04
+  },
+  "rooms": [
+    {
+      "id": "ac",
+      "name": "실외기실",
+      "bounds": [
+        0,
+        0,
+        3.81876333,
+        1.2761194
+      ],
+      "spawn": [
+        1.75586354,
+        0.65245203
+      ],
+      "labelPosition": [
+        178,
+        307
+      ],
+      "labelCandidate": "label-000",
+      "boundaryEvidence": [
+        "operator rectangle from source image",
+        "operator rectangle from source image",
+        "operator rectangle from source image",
+        "operator rectangle from source image"
+      ],
+      "color": "#e2d8c9",
+      "yaw": 0,
+      "evidence": "84A 재게시 도면과 기준 영상의 방 순서 대조; 실측 미검증",
+      "pitch": -0.04
+    },
+    {
+      "id": "dressing",
+      "name": "드레스룸",
+      "bounds": [
+        0,
+        1.2761194,
+        2.13006397,
+        3.14712154
+      ],
+      "spawn": [
+        1.065,
+        2.2
+      ],
+      "labelPosition": [
+        179,
+        427.5
+      ],
+      "labelCandidate": "label-005",
+      "boundaryEvidence": [
+        "operator rectangle from source image",
+        "operator rectangle from source image",
+        "operator rectangle from source image",
+        "operator rectangle from source image"
+      ],
+      "color": "#e2d8c9",
+      "yaw": 0,
+      "evidence": "84A 재게시 도면과 기준 영상의 방 순서 대조; 실측 미검증",
+      "pitch": -0.04
+    },
+    {
+      "id": "bathroom2",
+      "name": "부부욕실",
+      "bounds": [
+        2.13006397,
+        2.07249467,
+        3.81876333,
+        4.47121535
+      ],
+      "spawn": [
+        2.65,
+        3.7
+      ],
+      "labelPosition": [
+        293,
+        434.5
+      ],
+      "labelCandidate": "label-007",
+      "boundaryEvidence": [
+        "operator rectangle from source image",
+        "operator rectangle from source image",
+        "operator rectangle from source image",
+        "operator rectangle from source image"
+      ],
+      "color": "#e2d8c9",
+      "yaw": -0.7,
+      "evidence": "84A 재게시 도면과 기준 영상의 방 순서 대조; 실측 미검증",
+      "pitch": -0.04
+    },
+    {
+      "id": "balcony1",
+      "name": "안방 발코니",
+      "bounds": [
+        0,
+        8.2228145,
+        3.81876333,
+        9.56609808
+      ],
+      "spawn": [
+        1.94776119,
+        8.9424307
+      ],
+      "labelPosition": [
+        210,
+        765
+      ],
+      "labelCandidate": "added-label-000",
+      "boundaryEvidence": [
+        "operator rectangle from source image",
+        "operator rectangle from source image",
+        "operator rectangle from source image",
+        "operator rectangle from source image"
+      ],
+      "color": "#e2d8c9",
+      "yaw": 0,
+      "evidence": "84A 재게시 도면과 기준 영상의 방 순서 대조; 실측 미검증",
+      "pitch": -0.04
+    },
+    {
+      "id": "utility",
+      "name": "다용도실",
+      "bounds": [
+        6.86034115,
+        0,
+        9.18230277,
+        1.89978678
+      ],
+      "spawn": [
+        7.5,
+        1.2
+      ],
+      "labelPosition": [
+        520,
+        370
+      ],
+      "labelCandidate": "added-label-001",
+      "boundaryEvidence": [
+        "operator rectangle from source image",
+        "operator rectangle from source image",
+        "operator rectangle from source image",
+        "operator rectangle from source image"
+      ],
+      "color": "#e2d8c9",
+      "yaw": -1.2,
+      "evidence": "84A 재게시 도면과 기준 영상의 방 순서 대조; 실측 미검증",
+      "pitch": -0.04
+    },
+    {
+      "id": "kitchen",
+      "name": "주방·식당",
+      "bounds": [
+        3.81876333,
+        0,
+        7.51279318,
+        4.49040512
+      ],
+      "spawn": [
+        6.2,
+        3.5
+      ],
+      "labelPosition": [
+        336.5,
+        363.5
+      ],
+      "labelCandidate": "label-003",
+      "boundaryEvidence": [
+        "operator rectangle from source image",
+        "operator rectangle from source image",
+        "operator rectangle from source image",
+        "operator rectangle from source image"
+      ],
+      "color": "#e2d8c9",
+      "yaw": 0.25,
+      "evidence": "84A 재게시 도면과 기준 영상의 방 순서 대조; 실측 미검증",
+      "pitch": -0.04
+    },
+    {
+      "id": "entry",
+      "name": "현관",
+      "bounds": [
+        9.18230277,
+        2.74413646,
+        12.59808102,
+        4.49040512
+      ],
+      "spawn": [
+        11.58102345,
+        3.7228145
+      ],
+      "labelPosition": [
+        712,
+        493
+      ],
+      "labelCandidate": "added-label-002",
+      "boundaryEvidence": [
+        "operator rectangle from source image",
+        "operator rectangle from source image",
+        "operator rectangle from source image",
+        "operator rectangle from source image"
+      ],
+      "color": "#e2d8c9",
+      "yaw": 0,
+      "evidence": "84A 재게시 도면과 기준 영상의 방 순서 대조; 실측 미검증",
+      "pitch": -0.04
+    },
+    {
+      "id": "bathroom1",
+      "name": "공용욕실",
+      "bounds": [
+        12.59808102,
+        3.41577825,
+        14.2771855,
+        5.8336887
+      ],
+      "spawn": [
+        13.18,
+        4.65
+      ],
+      "labelPosition": [
+        810,
+        550
+      ],
+      "labelCandidate": "added-label-003",
+      "boundaryEvidence": [
+        "operator rectangle from source image",
+        "operator rectangle from source image",
+        "operator rectangle from source image",
+        "operator rectangle from source image"
+      ],
+      "color": "#e2d8c9",
+      "yaw": -0.6,
+      "evidence": "84A 재게시 도면과 기준 영상의 방 순서 대조; 실측 미검증",
+      "pitch": -0.04
+    },
+    {
+      "id": "bedroom2",
+      "name": "침실2",
+      "bounds": [
+        8.31876333,
+        5.8336887,
+        11.29317697,
+        9.56609808
+      ],
+      "spawn": [
+        9.2,
+        7.2
+      ],
+      "labelPosition": [
+        620,
+        695
+      ],
+      "labelCandidate": "added-label-005",
+      "boundaryEvidence": [
+        "operator rectangle from source image",
+        "operator rectangle from source image",
+        "operator rectangle from source image",
+        "operator rectangle from source image"
+      ],
+      "color": "#e2d8c9",
+      "yaw": -2.6,
+      "evidence": "84A 재게시 도면과 기준 영상의 방 순서 대조; 실측 미검증",
+      "pitch": -0.04
+    },
+    {
+      "id": "bedroom3",
+      "name": "침실3",
+      "bounds": [
+        11.29317697,
+        5.8336887,
+        14.2771855,
+        9.56609808
+      ],
+      "spawn": [
+        12.2,
+        7.1
+      ],
+      "labelPosition": [
+        777,
+        696
+      ],
+      "labelCandidate": "added-label-006",
+      "boundaryEvidence": [
+        "operator rectangle from source image",
+        "operator rectangle from source image",
+        "operator rectangle from source image",
+        "operator rectangle from source image"
+      ],
+      "color": "#e2d8c9",
+      "yaw": -2.6,
+      "evidence": "84A 재게시 도면과 기준 영상의 방 순서 대조; 실측 미검증",
+      "pitch": -0.04
+    },
+    {
+      "id": "openbalcony",
+      "name": "오픈 발코니",
+      "bounds": [
+        8.31876333,
+        9.56609808,
+        11.29317697,
+        10.97654584
+      ],
+      "spawn": [
+        9.8,
+        10.3
+      ],
+      "labelPosition": [
+        620,
+        835
+      ],
+      "labelCandidate": "added-label-007",
+      "boundaryEvidence": [
+        "operator rectangle from source image",
+        "operator rectangle from source image",
+        "operator rectangle from source image",
+        "operator rectangle from source image"
+      ],
+      "color": "#e2d8c9",
+      "yaw": 3,
+      "evidence": "84A 재게시 도면과 기준 영상의 방 순서 대조; 실측 미검증",
+      "pitch": -0.04
+    },
+    {
+      "id": "corridor",
+      "name": "복도",
+      "bounds": [
+        3.81876333,
+        4.49040512,
+        12.59808102,
+        5.8336887
+      ],
+      "spawn": [
+        9.43176972,
+        5.12366738
+      ],
+      "labelPosition": [
+        600,
+        566
+      ],
+      "labelCandidate": "added-label-004",
+      "boundaryEvidence": [
+        "operator rectangle from source image",
+        "operator rectangle from source image",
+        "operator rectangle from source image",
+        "operator rectangle from source image"
+      ],
+      "color": "#e2d8c9",
+      "yaw": 0,
+      "evidence": "84A 재게시 도면과 기준 영상의 방 순서 대조; 실측 미검증",
+      "pitch": -0.04
+    },
+    {
+      "id": "master",
+      "name": "안방",
+      "bounds": [
+        0,
+        3.14712154,
+        3.81876333,
+        8.2228145
+      ],
+      "spawn": [
+        3,
+        5.6
+      ],
+      "labelPosition": [
+        220.5,
+        625.5
+      ],
+      "labelCandidate": "label-012",
+      "boundaryEvidence": [
+        "operator rectangle from source image",
+        "operator rectangle from source image",
+        "operator rectangle from source image",
+        "operator rectangle from source image"
+      ],
+      "color": "#e2d8c9",
+      "yaw": 2.55,
+      "evidence": "84A 재게시 도면과 기준 영상의 방 순서 대조; 실측 미검증",
+      "pitch": -0.04
+    },
+    {
+      "id": "living",
+      "name": "거실",
+      "bounds": [
+        3.81876333,
+        4.49040512,
+        8.31876333,
+        9.56609808
+      ],
+      "spawn": [
+        6,
+        6.6
+      ],
+      "labelPosition": [
+        434.5,
+        648
+      ],
+      "labelCandidate": "label-013",
+      "boundaryEvidence": [
+        "operator rectangle from source image",
+        "operator rectangle from source image",
+        "operator rectangle from source image",
+        "operator rectangle from source image"
+      ],
+      "color": "#e2d8c9",
+      "yaw": 3,
+      "evidence": "84A 재게시 도면과 기준 영상의 방 순서 대조; 실측 미검증",
+      "pitch": -0.04
+    }
+  ],
+  "walls": [
+    {
+      "id": "outer-1",
+      "from": [
+        0,
+        0
+      ],
+      "to": [
+        9.18230277,
+        0
+      ],
+      "thickness": 0.22,
+      "height": 2.4
+    },
+    {
+      "id": "outer-2",
+      "from": [
+        9.18230277,
+        0
+      ],
+      "to": [
+        9.18230277,
+        2.74413646
+      ],
+      "thickness": 0.22,
+      "height": 2.4
+    },
+    {
+      "id": "outer-3",
+      "from": [
+        9.18230277,
+        2.74413646
+      ],
+      "to": [
+        14.2771855,
+        2.74413646
+      ],
+      "thickness": 0.22,
+      "height": 2.4
+    },
+    {
+      "id": "outer-4",
+      "from": [
+        14.2771855,
+        2.74413646
+      ],
+      "to": [
+        14.2771855,
+        9.56609808
+      ],
+      "thickness": 0.22,
+      "height": 2.4
+    },
+    {
+      "id": "outer-5",
+      "from": [
+        14.2771855,
+        9.56609808
+      ],
+      "to": [
+        11.29317697,
+        9.56609808
+      ],
+      "thickness": 0.22,
+      "height": 2.4
+    },
+    {
+      "id": "outer-6",
+      "from": [
+        11.29317697,
+        9.56609808
+      ],
+      "to": [
+        11.29317697,
+        10.97654584
+      ],
+      "thickness": 0.22,
+      "height": 1.1
+    },
+    {
+      "id": "outer-7",
+      "from": [
+        11.29317697,
+        10.97654584
+      ],
+      "to": [
+        8.31876333,
+        10.97654584
+      ],
+      "thickness": 0.22,
+      "height": 0.2
+    },
+    {
+      "id": "outer-8",
+      "from": [
+        8.31876333,
+        10.97654584
+      ],
+      "to": [
+        8.31876333,
+        9.56609808
+      ],
+      "thickness": 0.22,
+      "height": 1.1
+    },
+    {
+      "id": "outer-9",
+      "from": [
+        8.31876333,
+        9.56609808
+      ],
+      "to": [
+        0,
+        9.56609808
+      ],
+      "thickness": 0.22,
+      "height": 2.4
+    },
+    {
+      "id": "outer-10",
+      "from": [
+        0,
+        9.56609808
+      ],
+      "to": [
+        0,
+        0
+      ],
+      "thickness": 0.22,
+      "height": 2.4
+    },
+    {
+      "id": "wall-006",
+      "from": [
+        -0.20149254,
+        1.2761194
+      ],
+      "to": [
+        0.7771855,
+        1.2761194
+      ],
+      "thickness": 0.16,
+      "height": 2.4
+    },
+    {
+      "id": "wall-007",
+      "from": [
+        1.50639659,
+        1.2761194
+      ],
+      "to": [
+        3.92430704,
+        1.2761194
+      ],
+      "thickness": 0.16,
+      "height": 2.4
+    },
+    {
+      "id": "wall-008",
+      "from": [
+        6.76439232,
+        1.89978678
+      ],
+      "to": [
+        9.29744136,
+        1.89978678
+      ],
+      "thickness": 0.16,
+      "height": 2.4
+    },
+    {
+      "id": "wall-012",
+      "from": [
+        -0.20149254,
+        4.47121535
+      ],
+      "to": [
+        0.8347548,
+        4.47121535
+      ],
+      "thickness": 0.16,
+      "height": 2.4
+    },
+    {
+      "id": "wall-013",
+      "from": [
+        2.13006397,
+        4.47121535
+      ],
+      "to": [
+        3.81876333,
+        4.47121535
+      ],
+      "thickness": 0.16,
+      "height": 2.4
+    },
+    {
+      "id": "wall-014",
+      "from": [
+        12.17590618,
+        5.8336887
+      ],
+      "to": [
+        14.2771855,
+        5.8336887
+      ],
+      "thickness": 0.16,
+      "height": 2.4
+    },
+    {
+      "id": "wall-015",
+      "from": [
+        -0.20149254,
+        8.2228145
+      ],
+      "to": [
+        1.31449893,
+        8.2228145
+      ],
+      "thickness": 0.16,
+      "height": 2.4
+    },
+    {
+      "id": "wall-016",
+      "from": [
+        3.11833689,
+        8.2228145
+      ],
+      "to": [
+        3.92430704,
+        8.2228145
+      ],
+      "thickness": 0.16,
+      "height": 2.4
+    },
+    {
+      "id": "wall-021",
+      "from": [
+        3.81876333,
+        -0.15351812
+      ],
+      "to": [
+        3.81876333,
+        4.60554371
+      ],
+      "thickness": 0.16,
+      "height": 2.4
+    },
+    {
+      "id": "wall-022",
+      "from": [
+        6.86034115,
+        -0.15351812
+      ],
+      "to": [
+        6.86034115,
+        0.86353945
+      ],
+      "thickness": 0.16,
+      "height": 2.4
+    },
+    {
+      "id": "wall-025",
+      "from": [
+        2.13006397,
+        1.2761194
+      ],
+      "to": [
+        2.13006397,
+        3.62686567
+      ],
+      "thickness": 0.16,
+      "height": 2.4
+    },
+    {
+      "id": "wall-026",
+      "from": [
+        7.51279318,
+        1.78464819
+      ],
+      "to": [
+        7.51279318,
+        4.49040512
+      ],
+      "thickness": 0.16,
+      "height": 2.4
+    },
+    {
+      "id": "wall-027",
+      "from": [
+        12.59808102,
+        2.6098081
+      ],
+      "to": [
+        12.59808102,
+        4.95095949
+      ],
+      "thickness": 0.16,
+      "height": 2.4
+    },
+    {
+      "id": "wall-030",
+      "from": [
+        3.81876333,
+        5.56503198
+      ],
+      "to": [
+        3.81876333,
+        9.56609808
+      ],
+      "thickness": 0.16,
+      "height": 2.4
+    },
+    {
+      "id": "dress-divider-left",
+      "from": [
+        0,
+        3.14712154
+      ],
+      "to": [
+        0.66204691,
+        3.14712154
+      ],
+      "thickness": 0.16,
+      "height": 2.4
+    },
+    {
+      "id": "dress-divider-right",
+      "from": [
+        1.56396588,
+        3.14712154
+      ],
+      "to": [
+        2.13006397,
+        3.14712154
+      ],
+      "thickness": 0.16,
+      "height": 2.4
+    },
+    {
+      "id": "bath2-shaft-bottom",
+      "from": [
+        2.13006397,
+        2.07249467
+      ],
+      "to": [
+        3.81876333,
+        2.07249467
+      ],
+      "thickness": 0.16,
+      "height": 2.4
+    },
+    {
+      "id": "shaft-bottom",
+      "from": [
+        7.51279318,
+        4.49040512
+      ],
+      "to": [
+        10.86140725,
+        4.49040512
+      ],
+      "thickness": 0.16,
+      "height": 2.4
+    },
+    {
+      "id": "bed2-left",
+      "from": [
+        8.31876333,
+        5.8336887
+      ],
+      "to": [
+        8.31876333,
+        9.56609808
+      ],
+      "thickness": 0.16,
+      "height": 2.4
+    },
+    {
+      "id": "bed2-right",
+      "from": [
+        11.29317697,
+        5.8336887
+      ],
+      "to": [
+        11.29317697,
+        9.56609808
+      ],
+      "thickness": 0.16,
+      "height": 2.4
+    },
+    {
+      "id": "bed2-top",
+      "from": [
+        9.2206823,
+        5.8336887
+      ],
+      "to": [
+        11.29317697,
+        5.8336887
+      ],
+      "thickness": 0.16,
+      "height": 2.4
+    },
+    {
+      "id": "bed2-balcony-left",
+      "from": [
+        8.31876333,
+        9.56609808
+      ],
+      "to": [
+        8.52985075,
+        9.56609808
+      ],
+      "thickness": 0.16,
+      "height": 2.4
+    },
+    {
+      "id": "bed2-balcony-right",
+      "from": [
+        11.06289979,
+        9.56609808
+      ],
+      "to": [
+        11.29317697,
+        9.56609808
+      ],
+      "thickness": 0.16,
+      "height": 2.4
+    },
+    {
+      "id": "wall-011",
+      "from": [
+        12.54051173,
+        3.41577825
+      ],
+      "to": [
+        14.38272921,
+        3.41577825
+      ],
+      "thickness": 0.16,
+      "height": 2.4
+    }
+  ],
+  "openings": [
+    {
+      "id": "ac-door",
+      "from": [
+        0.7771855,
+        1.2761194
+      ],
+      "to": [
+        1.50639659,
+        1.2761194
+      ],
+      "kind": "doorway",
+      "connects": [
+        "ac",
+        "dressing"
+      ],
+      "evidence": "원본 도면 개구. 보행을 위해 문짝을 연 상태로 표현하며 실제 폭·경첩은 미측정."
+    },
+    {
+      "id": "dressing-door",
+      "from": [
+        0.66204691,
+        3.14712154
+      ],
+      "to": [
+        1.56396588,
+        3.14712154
+      ],
+      "kind": "doorway",
+      "connects": [
+        "dressing",
+        "master"
+      ],
+      "evidence": "원본 도면 개구. 보행을 위해 문짝을 연 상태로 표현하며 실제 폭·경첩은 미측정."
+    },
+    {
+      "id": "bath2-door",
+      "from": [
+        2.13006397,
+        3.62686567
+      ],
+      "to": [
+        2.13006397,
+        4.47121535
+      ],
+      "kind": "doorway",
+      "connects": [
+        "bathroom2",
+        "master"
+      ],
+      "evidence": "원본 도면 개구. 보행을 위해 문짝을 연 상태로 표현하며 실제 폭·경첩은 미측정."
+    },
+    {
+      "id": "master-door",
+      "from": [
+        3.81876333,
+        4.60554371
+      ],
+      "to": [
+        3.81876333,
+        5.56503198
+      ],
+      "kind": "doorway",
+      "connects": [
+        "master",
+        "corridor"
+      ],
+      "evidence": "원본 도면 개구. 보행을 위해 문짝을 연 상태로 표현하며 실제 폭·경첩은 미측정."
+    },
+    {
+      "id": "master-balcony-door",
+      "from": [
+        1.31449893,
+        8.2228145
+      ],
+      "to": [
+        3.11833689,
+        8.2228145
+      ],
+      "kind": "doorway",
+      "connects": [
+        "master",
+        "balcony1"
+      ],
+      "evidence": "원본 도면 개구. 보행을 위해 문짝을 연 상태로 표현하며 실제 폭·경첩은 미측정."
+    },
+    {
+      "id": "utility-door",
+      "from": [
+        6.86034115,
+        0.86353945
+      ],
+      "to": [
+        6.86034115,
+        1.89978678
+      ],
+      "kind": "doorway",
+      "connects": [
+        "utility",
+        "kitchen"
+      ],
+      "evidence": "원본 도면 개구. 보행을 위해 문짝을 연 상태로 표현하며 실제 폭·경첩은 미측정."
+    },
+    {
+      "id": "entry-passage",
+      "from": [
+        10.86140725,
+        4.49040512
+      ],
+      "to": [
+        12.59808102,
+        4.49040512
+      ],
+      "kind": "open-passage",
+      "connects": [
+        "entry",
+        "corridor"
+      ],
+      "evidence": "원본 도면 개구. 보행을 위해 문짝을 연 상태로 표현하며 실제 폭·경첩은 미측정."
+    },
+    {
+      "id": "bath1-door",
+      "from": [
+        12.59808102,
+        4.95095949
+      ],
+      "to": [
+        12.59808102,
+        5.8336887
+      ],
+      "kind": "doorway",
+      "connects": [
+        "bathroom1",
+        "corridor"
+      ],
+      "evidence": "원본 도면 개구. 보행을 위해 문짝을 연 상태로 표현하며 실제 폭·경첩은 미측정."
+    },
+    {
+      "id": "bed2-door",
+      "from": [
+        8.31876333,
+        5.8336887
+      ],
+      "to": [
+        9.2206823,
+        5.8336887
+      ],
+      "kind": "doorway",
+      "connects": [
+        "bedroom2",
+        "corridor"
+      ],
+      "evidence": "원본 도면 개구. 보행을 위해 문짝을 연 상태로 표현하며 실제 폭·경첩은 미측정."
+    },
+    {
+      "id": "bed3-door",
+      "from": [
+        11.29317697,
+        5.8336887
+      ],
+      "to": [
+        12.17590618,
+        5.8336887
+      ],
+      "kind": "doorway",
+      "connects": [
+        "bedroom3",
+        "corridor"
+      ],
+      "evidence": "원본 도면 개구. 보행을 위해 문짝을 연 상태로 표현하며 실제 폭·경첩은 미측정."
+    },
+    {
+      "id": "living-passage",
+      "from": [
+        3.96268657,
+        5.8336887
+      ],
+      "to": [
+        8.12686567,
+        5.8336887
+      ],
+      "kind": "open-passage",
+      "connects": [
+        "living",
+        "corridor"
+      ],
+      "evidence": "원본 도면 개구. 보행을 위해 문짝을 연 상태로 표현하며 실제 폭·경첩은 미측정."
+    },
+    {
+      "id": "kitchen-passage",
+      "from": [
+        3.96268657,
+        4.49040512
+      ],
+      "to": [
+        7.41684435,
+        4.49040512
+      ],
+      "kind": "open-passage",
+      "connects": [
+        "kitchen",
+        "corridor"
+      ],
+      "evidence": "원본 도면 개구. 보행을 위해 문짝을 연 상태로 표현하며 실제 폭·경첩은 미측정."
+    },
+    {
+      "id": "open-balcony-door",
+      "from": [
+        8.52985075,
+        9.56609808
+      ],
+      "to": [
+        11.06289979,
+        9.56609808
+      ],
+      "kind": "doorway",
+      "connects": [
+        "bedroom2",
+        "openbalcony"
+      ],
+      "evidence": "원본 도면 개구. 보행을 위해 문짝을 연 상태로 표현하며 실제 폭·경첩은 미측정."
+    }
+  ],
+  "exclusions": [
+    {
+      "id": "central-shaft",
+      "bounds": [
+        7.62793177,
+        2.01492537,
+        9.06716418,
+        4.37526652
+      ],
+      "label": "설비 공간",
+      "reason": "도면의X표시 설비 공간; 내부 미관측·출입 제외"
+    },
+    {
+      "id": "bath2-shaft",
+      "bounds": [
+        2.23560768,
+        1.42004264,
+        3.71321962,
+        1.97654584
+      ],
+      "label": "설비 공간",
+      "reason": "도면의X표시 설비 공간; 내부 미관측·출입 제외"
+    },
+    {
+      "id": "utility-shaft",
+      "bounds": [
+        8.2803838,
+        0.09594883,
+        9.06716418,
+        0.65245203
+      ],
+      "label": "설비 공간",
+      "reason": "도면의X표시 설비 공간; 내부 미관측·출입 제외"
+    },
+    {
+      "id": "bath1-upper-shaft",
+      "bounds": [
+        12.73240938,
+        2.91684435,
+        14.15245203,
+        3.30063966
+      ],
+      "label": "설비 공간",
+      "reason": "도면X표시 영역. 욕실 상부 설비 공간으로 출입 제외."
+    }
+  ],
+  "sources": {
+    "video": "https://www.youtube.com/watch?v=j2iXHXIzFbQ",
+    "floorplan": "https://hwanggum.tistory.com/476"
+  },
+  "alignment": {
+    "status": "unverified",
+    "notes": "도면 기호와 기준 영상 순서를 수동 대조했으며 절대방위·실측 크기는 미확인 실내 사진 정합0방. SfM 초점 성공은 도면 정합 성공이 아님"
+  },
+  "scaleEstimation": {
+    "status": "estimated",
+    "confidence": "low",
+    "metersPerPixel": 0.019189765458422176,
+    "referenceLengthMeters": 4.5,
+    "referencePixels": 234.5,
+    "evidence": "재게시84A 도면의 거실4500mm 인쇄 치수. 다른 방 인쇄 치수와 그림 비율이 달라 정확한 실측 축척은 아님.",
+    "assumptions": [
+      "천장2.4m,내벽0.16m,외벽0.22m는 공용 가정",
+      "거실4500mm 인쇄 치수 한 기준으로 축척 선택; 불일치한 방 치수는 별도 보고",
+      "오픈 발코니 난간 높이1.1m와 깊이는 예시이며 실측 미확인"
+    ]
+  },
+  "splat": null,
+  "metrics": {
+    "gpuSeconds": null,
+    "manualMinutes": null,
+    "costAmount": null,
+    "currency": null
+  },
+  "uncertainties": [
+    "원본 도면은 재게시 자료이며 공식 원본은 확보하지 못함",
+    "주방 옵션은 영상과 도면에서 차이가 있어 기준 영상 배치를 참고",
+    "오픈 발코니를 제외한 천장 높이는 일괄 가정"
+  ],
+  "traceProvenance": {
+    "path": "configs/plan/onebailey84a-navigation.json",
+    "sha256": "c296fa97d97605ca74bc90b8ade98a75f06299f9d1c379e937ad0bc320d4c863",
+    "sourcePlanSha256": "3bb50b7749f39ca208b8384ac495a3278b6dd9b13f1c0a21fb06fca7bf37c58e",
+    "method": "Automatic dark-strip draft plus explicit source-pixel corrections;14 rooms, door openings and service exclusions manually reviewed."
+  },
+  "meshInterior": {
+    "schemaVersion": 1,
+    "status": "manual-approximation",
+    "metricVerified": false,
+    "description": "도면 구조와 공용 예시. 오픈 발코니는 천장을 제외하고 난간을 간략히 표현. 실측·실사 복원이 아닙니다.",
+    "evidenceUrl": "./evidence/onebailey84a-mesh-v1/index.json",
+    "roomIds": [
+      "ac",
+      "dressing",
+      "bathroom2",
+      "balcony1",
+      "utility",
+      "kitchen",
+      "entry",
+      "bathroom1",
+      "bedroom2",
+      "bedroom3",
+      "openbalcony",
+      "corridor",
+      "master",
+      "living"
+    ],
+    "surfaces": {
+      "floor": {
+        "color": "#d4cbb9",
+        "roughness": 0.8,
+        "metalness": 0
+      },
+      "wall": {
+        "color": "#e8e4da",
+        "roughness": 0.9,
+        "metalness": 0
+      },
+      "roomFloors": [
+        {
+          "roomId": "bathroom1",
+          "color": "#bfc4c1",
+          "roughness": 0.85,
+          "metalness": 0,
+          "pattern": "tile",
+          "tileSize": 0.6
+        },
+        {
+          "roomId": "bathroom2",
+          "color": "#bfc4c1",
+          "roughness": 0.85,
+          "metalness": 0,
+          "pattern": "tile",
+          "tileSize": 0.6
+        },
+        {
+          "roomId": "utility",
+          "color": "#bfc4c1",
+          "roughness": 0.85,
+          "metalness": 0,
+          "pattern": "tile",
+          "tileSize": 0.6
+        },
+        {
+          "roomId": "balcony1",
+          "color": "#bfc4c1",
+          "roughness": 0.85,
+          "metalness": 0,
+          "pattern": "tile",
+          "tileSize": 0.6
+        },
+        {
+          "roomId": "ac",
+          "color": "#bfc4c1",
+          "roughness": 0.85,
+          "metalness": 0,
+          "pattern": "tile",
+          "tileSize": 0.6
+        },
+        {
+          "roomId": "openbalcony",
+          "color": "#bfc4c1",
+          "roughness": 0.85,
+          "metalness": 0,
+          "pattern": "tile",
+          "tileSize": 0.6
+        }
+      ]
+    },
+    "fixtures": [
+      {
+        "id": "living-plan-window",
+        "type": "living-window",
+        "roomId": "living",
+        "collision": false,
+        "confidence": "low",
+        "material": {
+          "color": "#c4d6db",
+          "roughness": 0.65,
+          "metalness": 0
+        },
+        "evidence": "도면의 창 위치와 영상 대조. 창틀 분할·높이는 공용 근사이며 실측 미확인.",
+        "label": "도면 창 · 높이 추정",
+        "position": [
+          6.092750535,
+          1.215,
+          9.56609808
+        ],
+        "size": [
+          3.60767591,
+          2.07,
+          0.018000000000000682
+        ],
+        "rotationY": 3.141592653589793
+      },
+      {
+        "id": "bedroom3-plan-window",
+        "type": "living-window",
+        "roomId": "bedroom3",
+        "collision": false,
+        "confidence": "low",
+        "material": {
+          "color": "#c4d6db",
+          "roughness": 0.65,
+          "metalness": 0
+        },
+        "evidence": "도면의 창 위치와 영상 대조. 창틀 분할·높이는 공용 근사이며 실측 미확인.",
+        "label": "도면 창 · 높이 추정",
+        "position": [
+          12.521321960000002,
+          1.225,
+          9.56609808
+        ],
+        "size": [
+          1.7654584199999999,
+          1.9500000000000002,
+          0.018000000000000682
+        ],
+        "rotationY": 3.141592653589793
+      },
+      {
+        "id": "balcony-plan-window",
+        "type": "living-window",
+        "roomId": "balcony1",
+        "collision": false,
+        "confidence": "low",
+        "material": {
+          "color": "#c4d6db",
+          "roughness": 0.65,
+          "metalness": 0
+        },
+        "evidence": "도면의 창 위치와 영상 대조. 창틀 분할·높이는 공용 근사이며 실측 미확인.",
+        "label": "도면 창 · 높이 추정",
+        "position": [
+          2.21641791,
+          1.215,
+          9.56609808
+        ],
+        "size": [
+          1.80383796,
+          2.07,
+          0.018000000000000682
+        ],
+        "rotationY": 3.141592653589793
+      },
+      {
+        "id": "kitchen-plan-window",
+        "type": "living-window",
+        "roomId": "kitchen",
+        "collision": false,
+        "confidence": "low",
+        "material": {
+          "color": "#c4d6db",
+          "roughness": 0.65,
+          "metalness": 0
+        },
+        "evidence": "도면의 창 위치와 영상 대조. 창틀 분할·높이는 공용 근사이며 실측 미확인.",
+        "label": "도면 창 · 높이 추정",
+        "position": [
+          5.34434968,
+          1.625,
+          0
+        ],
+        "size": [
+          0.9978677999999999,
+          1.0499999999999998,
+          0.018
+        ],
+        "rotationY": 0
+      },
+      {
+        "id": "utility-plan-window",
+        "type": "living-window",
+        "roomId": "utility",
+        "collision": false,
+        "confidence": "low",
+        "material": {
+          "color": "#c4d6db",
+          "roughness": 0.65,
+          "metalness": 0
+        },
+        "evidence": "도면의 창 위치와 영상 대조. 창틀 분할·높이는 공용 근사이며 실측 미확인.",
+        "label": "도면 창 · 높이 추정",
+        "position": [
+          7.570362475,
+          1.6,
+          0
+        ],
+        "size": [
+          0.8827292099999999,
+          1.0999999999999999,
+          0.018
+        ],
+        "rotationY": 0
+      },
+      {
+        "id": "ac-left-window",
+        "type": "living-window",
+        "roomId": "ac",
+        "collision": false,
+        "confidence": "low",
+        "material": {
+          "color": "#c4d6db",
+          "roughness": 0.65,
+          "metalness": 0
+        },
+        "evidence": "도면의 창 위치와 영상 대조. 창틀 분할·높이는 공용 근사이며 실측 미확인.",
+        "label": "도면 창 · 높이 추정",
+        "position": [
+          0.997867805,
+          1.2249999999999999,
+          0
+        ],
+        "size": [
+          0.9019189700000001,
+          1.8499999999999999,
+          0.018
+        ],
+        "rotationY": 0
+      },
+      {
+        "id": "ac-right-window",
+        "type": "living-window",
+        "roomId": "ac",
+        "collision": false,
+        "confidence": "low",
+        "material": {
+          "color": "#c4d6db",
+          "roughness": 0.65,
+          "metalness": 0
+        },
+        "evidence": "도면의 창 위치와 영상 대조. 창틀 분할·높이는 공용 근사이며 실측 미확인.",
+        "label": "도면 창 · 높이 추정",
+        "position": [
+          2.91684435,
+          1.2249999999999999,
+          0
+        ],
+        "size": [
+          0.9786780400000001,
+          1.8499999999999999,
+          0.018
+        ],
+        "rotationY": 0
+      },
+      {
+        "id": "open-balcony-door-frame",
+        "type": "door-frame",
+        "roomId": "bedroom2",
+        "collision": false,
+        "confidence": "low",
+        "material": {
+          "color": "#ddd9d0",
+          "roughness": 0.7,
+          "metalness": 0
+        },
+        "evidence": "기준 영상47·51초의 침실2에서 오픈 발코니로 나가는 문. 열린 문틀만 표시.",
+        "label": "발코니 출입구",
+        "position": [
+          9.796375269999999,
+          1.125,
+          9.56609808
+        ],
+        "size": [
+          2.53304904,
+          2.25,
+          0.0799999999999983
+        ],
+        "rotationY": 3.141592653589793
+      },
+      {
+        "id": "balcony-rail-post-0",
+        "type": "wall-panel",
+        "roomId": "openbalcony",
+        "collision": false,
+        "confidence": "low",
+        "material": {
+          "color": "#9da6a8",
+          "roughness": 0.4,
+          "metalness": 0.65
+        },
+        "evidence": "기준 영상51·55초의 난간을 참고한 예시; 간격·높이 미측정.",
+        "position": [
+          8.43390192,
+          0.6100000000000001,
+          10.93816631
+        ],
+        "size": [
+          0.03999999999999915,
+          1.02,
+          0.05000000000000071
+        ],
+        "rotationY": 0
+      },
+      {
+        "id": "balcony-rail-post-1",
+        "type": "wall-panel",
+        "roomId": "openbalcony",
+        "collision": false,
+        "confidence": "low",
+        "material": {
+          "color": "#9da6a8",
+          "roughness": 0.4,
+          "metalness": 0.65
+        },
+        "evidence": "기준 영상51·55초의 난간을 참고한 예시; 간격·높이 미측정.",
+        "position": [
+          8.982729212,
+          0.6100000000000001,
+          10.93816631
+        ],
+        "size": [
+          0.03999999999999915,
+          1.02,
+          0.05000000000000071
+        ],
+        "rotationY": 0
+      },
+      {
+        "id": "balcony-rail-post-2",
+        "type": "wall-panel",
+        "roomId": "openbalcony",
+        "collision": false,
+        "confidence": "low",
+        "material": {
+          "color": "#9da6a8",
+          "roughness": 0.4,
+          "metalness": 0.65
+        },
+        "evidence": "기준 영상51·55초의 난간을 참고한 예시; 간격·높이 미측정.",
+        "position": [
+          9.531556504000001,
+          0.6100000000000001,
+          10.93816631
+        ],
+        "size": [
+          0.03999999999999915,
+          1.02,
+          0.05000000000000071
+        ],
+        "rotationY": 0
+      },
+      {
+        "id": "balcony-rail-post-3",
+        "type": "wall-panel",
+        "roomId": "openbalcony",
+        "collision": false,
+        "confidence": "low",
+        "material": {
+          "color": "#9da6a8",
+          "roughness": 0.4,
+          "metalness": 0.65
+        },
+        "evidence": "기준 영상51·55초의 난간을 참고한 예시; 간격·높이 미측정.",
+        "position": [
+          10.080383796,
+          0.6100000000000001,
+          10.93816631
+        ],
+        "size": [
+          0.03999999999999915,
+          1.02,
+          0.05000000000000071
+        ],
+        "rotationY": 0
+      },
+      {
+        "id": "balcony-rail-post-4",
+        "type": "wall-panel",
+        "roomId": "openbalcony",
+        "collision": false,
+        "confidence": "low",
+        "material": {
+          "color": "#9da6a8",
+          "roughness": 0.4,
+          "metalness": 0.65
+        },
+        "evidence": "기준 영상51·55초의 난간을 참고한 예시; 간격·높이 미측정.",
+        "position": [
+          10.629211088,
+          0.6100000000000001,
+          10.93816631
+        ],
+        "size": [
+          0.03999999999999915,
+          1.02,
+          0.05000000000000071
+        ],
+        "rotationY": 0
+      },
+      {
+        "id": "balcony-rail-post-5",
+        "type": "wall-panel",
+        "roomId": "openbalcony",
+        "collision": false,
+        "confidence": "low",
+        "material": {
+          "color": "#9da6a8",
+          "roughness": 0.4,
+          "metalness": 0.65
+        },
+        "evidence": "기준 영상51·55초의 난간을 참고한 예시; 간격·높이 미측정.",
+        "position": [
+          11.17803838,
+          0.6100000000000001,
+          10.93816631
+        ],
+        "size": [
+          0.03999999999999915,
+          1.02,
+          0.05000000000000071
+        ],
+        "rotationY": 0
+      },
+      {
+        "id": "balcony-top-rail",
+        "type": "wall-panel",
+        "roomId": "openbalcony",
+        "collision": false,
+        "confidence": "low",
+        "material": {
+          "color": "#9da6a8",
+          "roughness": 0.4,
+          "metalness": 0.65
+        },
+        "evidence": "기준 영상51·55초의 개방된 발코니 난간. 유리 세부는 생략한 예시.",
+        "position": [
+          9.80597015,
+          1.1099999999999999,
+          10.93816631
+        ],
+        "size": [
+          2.784136459999999,
+          0.05999999999999983,
+          0.07000000000000028
+        ],
+        "rotationY": 0
+      },
+      {
+        "id": "ac-unit-example",
+        "type": "appliance",
+        "roomId": "ac",
+        "collision": true,
+        "confidence": "low",
+        "material": {
+          "color": "#cfcebf",
+          "roughness": 0.8,
+          "metalness": 0.1
+        },
+        "evidence": "기준 영상135·137초의 실외기 위치를 참고한 예시. 제품·치수 미확인.",
+        "position": [
+          2.9,
+          0.535,
+          0.41500000000000004
+        ],
+        "size": [
+          0.7999999999999998,
+          1.03,
+          0.47000000000000003
+        ],
+        "rotationY": 0
+      }
+    ]
+  },
+  "obstacles": [
+    {
+      "id": "obstacle-ac-unit-example",
+      "fixtureId": "ac-unit-example",
+      "bounds": [
+        2.5,
+        0.18000000000000002,
+        3.3,
+        0.65
+      ],
+      "reason": "모델링한 시설 부피의 평면 외곽과 같은 보행 충돌입니다."
+    }
+  ],
+  "sourceVideo": {
+    "youtubeId": "j2iXHXIzFbQ",
+    "initialTimeSeconds": 67
+  },
+  "initialMode": "walk",
+  "variantProvenance": {
+    "parent": "onebailey84a-traced-v1",
+    "builder": "scripts/build_mesh_home.py",
+    "spec": "configs/homes/onebailey84a.json",
+    "spec_sha256": "0e8a1c6ba1b9a230ae9969d299f804beee33d25e12daed319b9dbe31e04373d6",
+    "script_sha256": "e229f3c02aafe844d06e9e95b4e1cd308bfa532abf802349b58d0cdce833052f"
+  },
+  "videos": [
+    {
+      "id": "primary",
+      "youtubeId": "j2iXHXIzFbQ",
+      "title": "원베일리84A · 기준 영상",
+      "sameUnit": true
+    },
+    {
+      "id": "secondary",
+      "youtubeId": "sCIYGN3TH7g",
+      "title": "원베일리84A · 다른 세대·좌우형 참고",
+      "sameUnit": false
+    }
+  ],
+  "roomVideo": [
+    {
+      "room": "entry",
+      "video": "primary",
+      "startSeconds": 9,
+      "endSeconds": 13
+    },
+    {
+      "room": "corridor",
+      "video": "primary",
+      "startSeconds": 14,
+      "endSeconds": 16
+    },
+    {
+      "room": "corridor",
+      "video": "primary",
+      "startSeconds": 34,
+      "endSeconds": 37
+    },
+    {
+      "room": "corridor",
+      "video": "primary",
+      "startSeconds": 64,
+      "endSeconds": 67
+    },
+    {
+      "room": "bathroom1",
+      "video": "primary",
+      "startSeconds": 17,
+      "endSeconds": 22
+    },
+    {
+      "room": "bedroom3",
+      "video": "primary",
+      "startSeconds": 23,
+      "endSeconds": 34
+    },
+    {
+      "room": "bedroom2",
+      "video": "primary",
+      "startSeconds": 38,
+      "endSeconds": 49
+    },
+    {
+      "room": "bedroom2",
+      "video": "primary",
+      "startSeconds": 60,
+      "endSeconds": 64
+    },
+    {
+      "room": "living",
+      "video": "primary",
+      "startSeconds": 67,
+      "endSeconds": 82
+    },
+    {
+      "room": "living",
+      "video": "primary",
+      "startSeconds": 160,
+      "endSeconds": 164
+    },
+    {
+      "room": "kitchen",
+      "video": "primary",
+      "startSeconds": 83,
+      "endSeconds": 92
+    },
+    {
+      "room": "kitchen",
+      "video": "primary",
+      "startSeconds": 97,
+      "endSeconds": 101
+    },
+    {
+      "room": "utility",
+      "video": "primary",
+      "startSeconds": 92,
+      "endSeconds": 96
+    },
+    {
+      "room": "master",
+      "video": "primary",
+      "startSeconds": 103,
+      "endSeconds": 109
+    },
+    {
+      "room": "master",
+      "video": "primary",
+      "startSeconds": 114,
+      "endSeconds": 119
+    },
+    {
+      "room": "balcony1",
+      "video": "primary",
+      "startSeconds": 109,
+      "endSeconds": 114
+    },
+    {
+      "room": "dressing",
+      "video": "primary",
+      "startSeconds": 119,
+      "endSeconds": 132
+    },
+    {
+      "room": "dressing",
+      "video": "primary",
+      "startSeconds": 142,
+      "endSeconds": 147
+    },
+    {
+      "room": "ac",
+      "video": "primary",
+      "startSeconds": 133,
+      "endSeconds": 142
+    },
+    {
+      "room": "bathroom2",
+      "video": "primary",
+      "startSeconds": 148,
+      "endSeconds": 157
+    },
+    {
+      "room": "openbalcony",
+      "video": "primary",
+      "startSeconds": 49,
+      "endSeconds": 58
+    },
+    {
+      "room": "entry",
+      "video": "secondary",
+      "startSeconds": 28,
+      "endSeconds": 32
+    },
+    {
+      "room": "corridor",
+      "video": "secondary",
+      "startSeconds": 41,
+      "endSeconds": 43
+    },
+    {
+      "room": "corridor",
+      "video": "secondary",
+      "startSeconds": 61,
+      "endSeconds": 66
+    },
+    {
+      "room": "bathroom1",
+      "video": "secondary",
+      "startSeconds": 33,
+      "endSeconds": 40
+    },
+    {
+      "room": "bedroom3",
+      "video": "secondary",
+      "startSeconds": 12,
+      "endSeconds": 27
+    },
+    {
+      "room": "bedroom2",
+      "video": "secondary",
+      "startSeconds": 44,
+      "endSeconds": 48
+    },
+    {
+      "room": "bedroom2",
+      "video": "secondary",
+      "startSeconds": 57,
+      "endSeconds": 61
+    },
+    {
+      "room": "living",
+      "video": "secondary",
+      "startSeconds": 67,
+      "endSeconds": 80
+    },
+    {
+      "room": "living",
+      "video": "secondary",
+      "startSeconds": 94,
+      "endSeconds": 98
+    },
+    {
+      "room": "kitchen",
+      "video": "secondary",
+      "startSeconds": 99,
+      "endSeconds": 119
+    },
+    {
+      "room": "utility",
+      "video": "secondary",
+      "startSeconds": 120,
+      "endSeconds": 123
+    },
+    {
+      "room": "master",
+      "video": "secondary",
+      "startSeconds": 124,
+      "endSeconds": 140
+    },
+    {
+      "room": "master",
+      "video": "secondary",
+      "startSeconds": 162,
+      "endSeconds": 166
+    },
+    {
+      "room": "dressing",
+      "video": "secondary",
+      "startSeconds": 141,
+      "endSeconds": 152
+    },
+    {
+      "room": "bathroom2",
+      "video": "secondary",
+      "startSeconds": 153,
+      "endSeconds": 161
+    },
+    {
+      "room": "openbalcony",
+      "video": "secondary",
+      "startSeconds": 49,
+      "endSeconds": 56
+    }
+  ],
+  "furnishings": [
+    {
+      "id": "front-door",
+      "kind": "entry-door",
+      "room": "entry",
+      "x": 11.45,
+      "z": 2.94,
+      "rotation": 0,
+      "source": "plan",
+      "evidence": {
+        "note": "도면 시설 기호를 참고한 공용 예시. 제품·치수·모듈 수는 복원하지 않았습니다.",
+        "pixel": [
+          705.17,
+          452.21
+        ]
+      }
+    },
+    {
+      "id": "shoe-storage",
+      "kind": "shoe-cabinet",
+      "room": "entry",
+      "x": 9.65,
+      "z": 3.6,
+      "rotation": 1.5707963267948966,
+      "source": "plan",
+      "evidence": {
+        "note": "도면 시설 기호를 참고한 공용 예시. 제품·치수·모듈 수는 복원하지 않았습니다.",
+        "pixel": [
+          611.37,
+          486.6
+        ]
+      }
+    },
+    {
+      "id": "kitchen-sink",
+      "kind": "sink-unit",
+      "room": "kitchen",
+      "x": 5.3,
+      "z": 0.48,
+      "rotation": 0,
+      "source": "video",
+      "evidence": {
+        "video": "primary",
+        "seconds": 87,
+        "frames": [
+          {
+            "seconds": 87,
+            "wall": "north"
+          },
+          {
+            "seconds": 90,
+            "wall": "north"
+          }
+        ],
+        "note": "기준 영상의 두 시점에서 위치를 대조. 제품·치수는 공용 예시이며 실측하지 않았습니다."
+      }
+    },
+    {
+      "id": "back-base",
+      "kind": "base-cabinet",
+      "room": "kitchen",
+      "x": 4.59,
+      "z": 0.48,
+      "rotation": 0,
+      "source": "plan",
+      "evidence": {
+        "note": "도면 시설 기호를 참고한 공용 예시. 제품·치수·모듈 수는 복원하지 않았습니다.",
+        "pixel": [
+          347.69,
+          324.01
+        ]
+      }
+    },
+    {
+      "id": "back-top",
+      "kind": "countertop",
+      "room": "kitchen",
+      "x": 4.59,
+      "z": 0.48,
+      "rotation": 0,
+      "source": "plan",
+      "evidence": {
+        "note": "도면 시설 기호를 참고한 공용 예시. 제품·치수·모듈 수는 복원하지 않았습니다.",
+        "pixel": [
+          347.69,
+          324.01
+        ]
+      }
+    },
+    {
+      "id": "left-base-0",
+      "kind": "base-cabinet",
+      "room": "kitchen",
+      "x": 4.25,
+      "z": 1.13,
+      "rotation": 1.5707963267948966,
+      "source": "plan",
+      "evidence": {
+        "note": "도면 시설 기호를 참고한 공용 예시. 제품·치수·모듈 수는 복원하지 않았습니다.",
+        "pixel": [
+          329.97,
+          357.89
+        ]
+      }
+    },
+    {
+      "id": "left-top-0",
+      "kind": "countertop",
+      "room": "kitchen",
+      "x": 4.25,
+      "z": 1.13,
+      "rotation": 1.5707963267948966,
+      "source": "plan",
+      "evidence": {
+        "note": "도면 시설 기호를 참고한 공용 예시. 제품·치수·모듈 수는 복원하지 않았습니다.",
+        "pixel": [
+          329.97,
+          357.89
+        ]
+      }
+    },
+    {
+      "id": "left-base-1",
+      "kind": "base-cabinet",
+      "room": "kitchen",
+      "x": 4.25,
+      "z": 1.75,
+      "rotation": 1.5707963267948966,
+      "source": "plan",
+      "evidence": {
+        "note": "도면 시설 기호를 참고한 공용 예시. 제품·치수·모듈 수는 복원하지 않았습니다.",
+        "pixel": [
+          329.97,
+          390.19
+        ]
+      }
+    },
+    {
+      "id": "left-top-1",
+      "kind": "countertop",
+      "room": "kitchen",
+      "x": 4.25,
+      "z": 1.75,
+      "rotation": 1.5707963267948966,
+      "source": "plan",
+      "evidence": {
+        "note": "도면 시설 기호를 참고한 공용 예시. 제품·치수·모듈 수는 복원하지 않았습니다.",
+        "pixel": [
+          329.97,
+          390.19
+        ]
+      }
+    },
+    {
+      "id": "kitchen-cooktop",
+      "kind": "cooktop-unit",
+      "room": "kitchen",
+      "x": 5.25,
+      "z": 2.45,
+      "rotation": 0,
+      "source": "video",
+      "evidence": {
+        "video": "primary",
+        "seconds": 87,
+        "frames": [
+          {
+            "seconds": 87,
+            "wall": "south-peninsula"
+          },
+          {
+            "seconds": 97,
+            "wall": "south-peninsula"
+          }
+        ],
+        "note": "기준 영상의 두 시점에서 위치를 대조. 제품·치수는 공용 예시이며 실측하지 않았습니다."
+      }
+    },
+    {
+      "id": "peninsula-base-0",
+      "kind": "base-cabinet",
+      "room": "kitchen",
+      "x": 4.63,
+      "z": 2.45,
+      "rotation": 0,
+      "source": "plan",
+      "evidence": {
+        "note": "도면 시설 기호를 참고한 공용 예시. 제품·치수·모듈 수는 복원하지 않았습니다.",
+        "pixel": [
+          349.77,
+          426.67
+        ]
+      }
+    },
+    {
+      "id": "peninsula-top-0",
+      "kind": "countertop",
+      "room": "kitchen",
+      "x": 4.63,
+      "z": 2.45,
+      "rotation": 0,
+      "source": "plan",
+      "evidence": {
+        "note": "도면 시설 기호를 참고한 공용 예시. 제품·치수·모듈 수는 복원하지 않았습니다.",
+        "pixel": [
+          349.77,
+          426.67
+        ]
+      }
+    },
+    {
+      "id": "peninsula-base-1",
+      "kind": "base-cabinet",
+      "room": "kitchen",
+      "x": 5.87,
+      "z": 2.45,
+      "rotation": 0,
+      "source": "plan",
+      "evidence": {
+        "note": "도면 시설 기호를 참고한 공용 예시. 제품·치수·모듈 수는 복원하지 않았습니다.",
+        "pixel": [
+          414.39,
+          426.67
+        ]
+      }
+    },
+    {
+      "id": "peninsula-top-1",
+      "kind": "countertop",
+      "room": "kitchen",
+      "x": 5.87,
+      "z": 2.45,
+      "rotation": 0,
+      "source": "plan",
+      "evidence": {
+        "note": "도면 시설 기호를 참고한 공용 예시. 제품·치수·모듈 수는 복원하지 않았습니다.",
+        "pixel": [
+          414.39,
+          426.67
+        ]
+      }
+    },
+    {
+      "id": "fridge-example",
+      "kind": "fridge",
+      "room": "kitchen",
+      "x": 7.03,
+      "z": 3.7,
+      "rotation": -1.5707963267948966,
+      "source": "video",
+      "evidence": {
+        "video": "primary",
+        "seconds": 82,
+        "frames": [
+          {
+            "seconds": 82,
+            "wall": "east"
+          },
+          {
+            "seconds": 85,
+            "wall": "east"
+          }
+        ],
+        "note": "기준 영상의 두 시점에서 위치를 대조. 제품·치수는 공용 예시이며 실측하지 않았습니다."
+      }
+    },
+    {
+      "id": "washer-example",
+      "kind": "washer",
+      "room": "utility",
+      "x": 8.55,
+      "z": 1.1,
+      "rotation": -1.5707963267948966,
+      "source": "typical",
+      "evidence": {
+        "note": "영상에서 가구가 없는 곳에 둔 보행·크기 체험용 예시. 실제 배치가 아닙니다."
+      }
+    },
+    {
+      "id": "bath1-tub",
+      "kind": "bathtub",
+      "room": "bathroom1",
+      "x": 13.44,
+      "z": 3.91,
+      "rotation": 0,
+      "source": "plan",
+      "evidence": {
+        "note": "도면 시설 기호를 참고한 공용 예시. 제품·치수·모듈 수는 복원하지 않았습니다.",
+        "pixel": [
+          808.87,
+          502.75
+        ]
+      }
+    },
+    {
+      "id": "bath1-basin",
+      "kind": "basin",
+      "room": "bathroom1",
+      "x": 13.88,
+      "z": 4.75,
+      "rotation": -1.5707963267948966,
+      "source": "plan",
+      "evidence": {
+        "note": "도면 시설 기호를 참고한 공용 예시. 제품·치수·모듈 수는 복원하지 않았습니다.",
+        "pixel": [
+          831.8,
+          546.53
+        ]
+      }
+    },
+    {
+      "id": "bath1-toilet",
+      "kind": "toilet",
+      "room": "bathroom1",
+      "x": 13.8,
+      "z": 5.5,
+      "rotation": -1.5707963267948966,
+      "source": "plan",
+      "evidence": {
+        "note": "도면 시설 기호를 참고한 공용 예시. 제품·치수·모듈 수는 복원하지 않았습니다.",
+        "pixel": [
+          827.63,
+          585.61
+        ]
+      }
+    },
+    {
+      "id": "bath2-shower",
+      "kind": "shower",
+      "room": "bathroom2",
+      "x": 2.975,
+      "z": 2.7,
+      "rotation": 0,
+      "source": "plan",
+      "evidence": {
+        "note": "도면 시설 기호를 참고한 공용 예시. 제품·치수·모듈 수는 복원하지 않았습니다.",
+        "pixel": [
+          263.53,
+          439.7
+        ]
+      }
+    },
+    {
+      "id": "bath2-basin",
+      "kind": "basin",
+      "room": "bathroom2",
+      "x": 3.46,
+      "z": 3.55,
+      "rotation": -1.5707963267948966,
+      "source": "plan",
+      "evidence": {
+        "note": "도면 시설 기호를 참고한 공용 예시. 제품·치수·모듈 수는 복원하지 않았습니다.",
+        "pixel": [
+          288.8,
+          483.99
+        ]
+      }
+    },
+    {
+      "id": "bath2-toilet",
+      "kind": "toilet",
+      "room": "bathroom2",
+      "x": 3.38,
+      "z": 4.18,
+      "rotation": -1.5707963267948966,
+      "source": "plan",
+      "evidence": {
+        "note": "도면 시설 기호를 참고한 공용 예시. 제품·치수·모듈 수는 복원하지 않았습니다.",
+        "pixel": [
+          284.64,
+          516.82
+        ]
+      }
+    },
+    {
+      "id": "dress-left",
+      "kind": "wardrobe",
+      "room": "dressing",
+      "x": 0.45,
+      "z": 2.25,
+      "rotation": 1.5707963267948966,
+      "source": "plan",
+      "evidence": {
+        "note": "도면 시설 기호를 참고한 공용 예시. 제품·치수·모듈 수는 복원하지 않았습니다.",
+        "pixel": [
+          131.95,
+          416.25
+        ]
+      }
+    },
+    {
+      "id": "dress-right",
+      "kind": "wardrobe",
+      "room": "dressing",
+      "x": 1.68,
+      "z": 2.25,
+      "rotation": -1.5707963267948966,
+      "source": "plan",
+      "evidence": {
+        "note": "도면 시설 기호를 참고한 공용 예시. 제품·치수·모듈 수는 복원하지 않았습니다.",
+        "pixel": [
+          196.05,
+          416.25
+        ]
+      }
+    },
+    {
+      "id": "master-bed",
+      "kind": "bed-queen",
+      "room": "master",
+      "x": 1.5,
+      "z": 6.35,
+      "rotation": 0,
+      "source": "typical",
+      "evidence": {
+        "note": "영상에서 가구가 없는 곳에 둔 보행·크기 체험용 예시. 실제 배치가 아닙니다."
+      }
+    },
+    {
+      "id": "bed2-bed",
+      "kind": "bed-single",
+      "room": "bedroom2",
+      "x": 10.65,
+      "z": 7.2,
+      "rotation": 0,
+      "source": "typical",
+      "evidence": {
+        "note": "영상에서 가구가 없는 곳에 둔 보행·크기 체험용 예시. 실제 배치가 아닙니다."
+      }
+    },
+    {
+      "id": "bed2-wardrobe",
+      "kind": "wardrobe-narrow",
+      "room": "bedroom2",
+      "x": 9.65,
+      "z": 6.23,
+      "rotation": 0,
+      "source": "plan",
+      "evidence": {
+        "note": "도면 시설 기호를 참고한 공용 예시. 제품·치수·모듈 수는 복원하지 않았습니다.",
+        "pixel": [
+          611.37,
+          623.65
+        ]
+      }
+    },
+    {
+      "id": "bed3-bed",
+      "kind": "bed-single",
+      "room": "bedroom3",
+      "x": 13.6,
+      "z": 7.6,
+      "rotation": 0,
+      "source": "typical",
+      "evidence": {
+        "note": "영상에서 가구가 없는 곳에 둔 보행·크기 체험용 예시. 실제 배치가 아닙니다."
+      }
+    },
+    {
+      "id": "bed3-wardrobe",
+      "kind": "wardrobe",
+      "room": "bedroom3",
+      "x": 13.1,
+      "z": 6.22,
+      "rotation": 0,
+      "source": "plan",
+      "evidence": {
+        "note": "도면 시설 기호를 참고한 공용 예시. 제품·치수·모듈 수는 복원하지 않았습니다.",
+        "pixel": [
+          791.16,
+          623.13
+        ]
+      }
+    },
+    {
+      "id": "living-sofa",
+      "kind": "sofa",
+      "room": "living",
+      "x": 7.7,
+      "z": 7.4,
+      "rotation": -1.5707963267948966,
+      "source": "typical",
+      "evidence": {
+        "note": "영상에서 가구가 없는 곳에 둔 보행·크기 체험용 예시. 실제 배치가 아닙니다."
+      }
+    },
+    {
+      "id": "living-tv",
+      "kind": "tv-console",
+      "room": "living",
+      "x": 4.17,
+      "z": 7.4,
+      "rotation": 1.5707963267948966,
+      "source": "typical",
+      "evidence": {
+        "note": "영상에서 가구가 없는 곳에 둔 보행·크기 체험용 예시. 실제 배치가 아닙니다."
+      }
+    }
+  ],
+  "furnishingProvenance": {
+    "baseId": "onebailey84a-mesh-v1",
+    "baseSha256": "c8fa039052711158380d3fdfcb51af0feb55a1678013faf5091b871da704c6a6",
+    "config": "configs/furnishings/onebailey84a.json",
+    "configSha256": "c8729734523b1c9ff3d4f2f8258821ef45bd77b1e5d43dcbb09bd61d01fad1aa",
+    "catalogSha256": "a5fdcddd76a814c563e5bbac3f6b860e9b70acabceb133885c91c2c7534d0c18",
+    "reconstructed": false
+  }
+}

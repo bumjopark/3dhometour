@@ -1,0 +1,1350 @@
+{
+  "schemaVersion": 1,
+  "id": "suwon84a-mesh-v7",
+  "kind": "floorplan",
+  "title": "수원84A · 예시 가구 + 방별 영상",
+  "description": "도면 구조와 기존 사진 모형을 보존하고 공용 예시 가구를 추가했습니다. 가구는 일반 입주 배치이며 영상 실물을 복원한 것이 아닙니다.",
+  "units": "meters",
+  "floor": {
+    "minX": 0,
+    "maxX": 14.898,
+    "minZ": 0,
+    "maxZ": 10.42507801348,
+    "y": 0,
+    "footprint": [
+      [
+        0,
+        3.275446805605
+      ],
+      [
+        4.19116311458,
+        3.275446805605
+      ],
+      [
+        4.19116311458,
+        1.690553194395
+      ],
+      [
+        6.30435460447,
+        1.690553194395
+      ],
+      [
+        6.30435460447,
+        0
+      ],
+      [
+        14.898,
+        0
+      ],
+      [
+        14.898,
+        10.42507801348
+      ],
+      [
+        0,
+        10.42507801348
+      ]
+    ]
+  },
+  "eyeHeight": 1.6,
+  "start": {
+    "x": 9.7,
+    "z": 7,
+    "yaw": 2.1995926132103296,
+    "pitch": -0.04
+  },
+  "rooms": [
+    {
+      "id": "living",
+      "name": "거실",
+      "bounds": [
+        6.269134751685001,
+        6.55089361121,
+        10.636397167435,
+        10.002439717984998
+      ],
+      "spawn": [
+        9.7,
+        7
+      ],
+      "color": "#e7dfd0",
+      "evidence": "본 평면 중앙 전면 거실과 공식 영상의 열린 주방 연결. 가구 생략.",
+      "yaw": 2.1995926132103296,
+      "pitch": -0.04
+    },
+    {
+      "id": "corridor",
+      "name": "공용 복도",
+      "bounds": [
+        2.042751771905,
+        5.388638295495,
+        10.67161702022,
+        6.410014187655
+      ],
+      "spawn": [
+        3,
+        5.8
+      ],
+      "color": "#e3e1d9",
+      "evidence": "현관·침실·거실·안방을 잇는 가로 열린 통로.",
+      "yaw": -1.5874614505088374,
+      "pitch": -0.04
+    },
+    {
+      "id": "kitchen",
+      "name": "주방 · 식당",
+      "bounds": [
+        7.184851060660001,
+        0.49307801348,
+        10.67161702022,
+        5.21253900674
+      ],
+      "spawn": [
+        9.8,
+        4.65
+      ],
+      "color": "#dce4df",
+      "evidence": "본 평면과 공식영상20초 도면 상단 중앙 주방. 주방가구와 아일랜드의 충돌은 생략.",
+      "yaw": 0.35004488824514596,
+      "pitch": -0.04
+    },
+    {
+      "id": "master",
+      "name": "안방",
+      "bounds": [
+        11.02381559773,
+        5.3181985775100005,
+        14.475361704505001,
+        8.628865248315
+      ],
+      "spawn": [
+        11.7,
+        6
+      ],
+      "color": "#dddde5",
+      "evidence": "도면 우측 안방과 북서쪽 통로 개구. 영상220초 안방 확인.",
+      "yaw": -2.279422598922567,
+      "pitch": -0.04
+    },
+    {
+      "id": "bedroom1",
+      "name": "침실1",
+      "bounds": [
+        3.4867659595600005,
+        6.691773047180001,
+        5.916936174175,
+        10.002439717984998
+      ],
+      "spawn": [
+        4.15,
+        7.35
+      ],
+      "color": "#e2d9d0",
+      "evidence": "도면 아래 두 방 중 오른쪽. 공식 영상20초 분리벽 확인, 통합 옵션은 미적용.",
+      "yaw": -2.5148497523787468,
+      "pitch": -0.04
+    },
+    {
+      "id": "bedroom2",
+      "name": "침실2",
+      "bounds": [
+        0.422638295495,
+        6.691773047180001,
+        3.0641276640650004,
+        10.002439717984998
+      ],
+      "spawn": [
+        2.4,
+        7.35
+      ],
+      "color": "#dbe3e4",
+      "evidence": "도면 아래 두 방 중 왼쪽. 북측 오른쪽 문과 별도 방 경계 확인.",
+      "yaw": 2.4925970945932927,
+      "pitch": -0.04
+    },
+    {
+      "id": "entry",
+      "name": "현관",
+      "bounds": [
+        2.11319148989,
+        3.6276453955300005,
+        3.97984397304,
+        5.1773191539550005
+      ],
+      "spawn": [
+        3.25,
+        4.55
+      ],
+      "color": "#dce1e3",
+      "evidence": "도면 좌측 후면 현관과 아래 복도 연결. 공식영상50초 중문 장면 대조, 문짝 생략.",
+      "yaw": -3.0981417581982624,
+      "pitch": -0.04
+    }
+  ],
+  "walls": [
+    {
+      "id": "outer-1",
+      "from": [
+        0.21131915395500003,
+        3.4515460943600003
+      ],
+      "to": [
+        4.36726241575,
+        3.4515460943600003
+      ],
+      "thickness": 0.22,
+      "height": 2.4
+    },
+    {
+      "id": "outer-2",
+      "from": [
+        4.36726241575,
+        3.4515460943600003
+      ],
+      "to": [
+        4.36726241575,
+        1.937092201135
+      ],
+      "thickness": 0.22,
+      "height": 2.4
+    },
+    {
+      "id": "outer-3",
+      "from": [
+        4.36726241575,
+        1.937092201135
+      ],
+      "to": [
+        6.55089361121,
+        1.937092201135
+      ],
+      "thickness": 0.22,
+      "height": 2.4
+    },
+    {
+      "id": "outer-4",
+      "from": [
+        6.55089361121,
+        1.937092201135
+      ],
+      "to": [
+        6.55089361121,
+        0.24653900674
+      ],
+      "thickness": 0.22,
+      "height": 2.4
+    },
+    {
+      "id": "outer-5",
+      "from": [
+        6.55089361121,
+        0.24653900674
+      ],
+      "to": [
+        14.686680846045002,
+        0.24653900674
+      ],
+      "thickness": 0.22,
+      "height": 2.4
+    },
+    {
+      "id": "outer-6",
+      "from": [
+        14.686680846045002,
+        0.24653900674
+      ],
+      "to": [
+        14.686680846045002,
+        10.213758859524999
+      ],
+      "thickness": 0.22,
+      "height": 2.4
+    },
+    {
+      "id": "outer-7",
+      "from": [
+        14.686680846045002,
+        10.213758859524999
+      ],
+      "to": [
+        0.21131915395500003,
+        10.213758859524999
+      ],
+      "thickness": 0.22,
+      "height": 2.4
+    },
+    {
+      "id": "outer-8",
+      "from": [
+        0.21131915395500003,
+        10.213758859524999
+      ],
+      "to": [
+        0.21131915395500003,
+        3.4515460943600003
+      ],
+      "thickness": 0.22,
+      "height": 2.4
+    },
+    {
+      "id": "entry-bath-divider",
+      "from": [
+        1.937092201135,
+        3.4515460943600003
+      ],
+      "to": [
+        1.937092201135,
+        5.45907801348
+      ],
+      "thickness": 0.16,
+      "height": 2.4
+    },
+    {
+      "id": "entry-pantry-divider",
+      "from": [
+        4.296822697765,
+        3.4515460943600003
+      ],
+      "to": [
+        4.296822697765,
+        5.282978724725
+      ],
+      "thickness": 0.16,
+      "height": 2.4
+    },
+    {
+      "id": "entry-south-left",
+      "from": [
+        1.937092201135,
+        5.282978724725
+      ],
+      "to": [
+        2.430170214615,
+        5.282978724725
+      ],
+      "thickness": 0.16,
+      "height": 2.4
+    },
+    {
+      "id": "entry-south-right",
+      "from": [
+        3.6276453955300005,
+        5.282978724725
+      ],
+      "to": [
+        4.296822697765,
+        5.282978724725
+      ],
+      "thickness": 0.16,
+      "height": 2.4
+    },
+    {
+      "id": "pantry-east",
+      "from": [
+        7.043971637105001,
+        1.937092201135
+      ],
+      "to": [
+        7.043971637105001,
+        5.282978724725
+      ],
+      "thickness": 0.16,
+      "height": 2.4
+    },
+    {
+      "id": "pantry-south",
+      "from": [
+        4.296822697765,
+        5.282978724725
+      ],
+      "to": [
+        6.0930354629300005,
+        5.282978724725
+      ],
+      "thickness": 0.16,
+      "height": 2.4
+    },
+    {
+      "id": "bedroom2-north",
+      "from": [
+        0.21131915395500003,
+        6.48045390564
+      ],
+      "to": [
+        2.25407092586,
+        6.48045390564
+      ],
+      "thickness": 0.16,
+      "height": 2.4
+    },
+    {
+      "id": "bedroom-divider",
+      "from": [
+        3.275446805605,
+        6.48045390564
+      ],
+      "to": [
+        3.275446805605,
+        10.213758859524999
+      ],
+      "thickness": 0.16,
+      "height": 2.4
+    },
+    {
+      "id": "bedroom1-north",
+      "from": [
+        3.275446805605,
+        6.48045390564
+      ],
+      "to": [
+        5.10687943597,
+        6.48045390564
+      ],
+      "thickness": 0.16,
+      "height": 2.4
+    },
+    {
+      "id": "bedroom1-living-divider",
+      "from": [
+        6.128255315715,
+        6.48045390564
+      ],
+      "to": [
+        6.128255315715,
+        10.213758859524999
+      ],
+      "thickness": 0.16,
+      "height": 2.4
+    },
+    {
+      "id": "master-west",
+      "from": [
+        10.812496456189999,
+        6.374794322455001
+      ],
+      "to": [
+        10.812496456189999,
+        10.213758859524999
+      ],
+      "thickness": 0.16,
+      "height": 2.4
+    },
+    {
+      "id": "master-service-left",
+      "from": [
+        10.812496456189999,
+        5.282978724725
+      ],
+      "to": [
+        12.714368792125,
+        5.282978724725
+      ],
+      "thickness": 0.16,
+      "height": 2.4
+    },
+    {
+      "id": "master-service-right",
+      "from": [
+        13.806184402270002,
+        5.282978724725
+      ],
+      "to": [
+        14.686680846045002,
+        5.282978724725
+      ],
+      "thickness": 0.16,
+      "height": 2.4
+    },
+    {
+      "id": "master-balcony",
+      "from": [
+        12.714368792125,
+        8.769744684285
+      ],
+      "to": [
+        14.686680846045002,
+        8.769744684285
+      ],
+      "thickness": 0.16,
+      "height": 2.4
+    },
+    {
+      "id": "suite-west",
+      "from": [
+        10.812496456189999,
+        2.1484113426750002
+      ],
+      "to": [
+        10.812496456189999,
+        5.282978724725
+      ],
+      "thickness": 0.16,
+      "height": 2.4
+    },
+    {
+      "id": "utility-south",
+      "from": [
+        9.896780147215,
+        2.1484113426750002
+      ],
+      "to": [
+        12.679148939340001,
+        2.1484113426750002
+      ],
+      "thickness": 0.16,
+      "height": 2.4
+    },
+    {
+      "id": "utility-west-upper",
+      "from": [
+        9.896780147215,
+        0.24653900674
+      ],
+      "to": [
+        9.896780147215,
+        1.0918155977300001
+      ],
+      "thickness": 0.16,
+      "height": 2.4
+    },
+    {
+      "id": "dressing-west",
+      "from": [
+        12.679148939340001,
+        0.24653900674
+      ],
+      "to": [
+        12.679148939340001,
+        4.08550354381
+      ],
+      "thickness": 0.16,
+      "height": 2.4
+    }
+  ],
+  "openings": [
+    {
+      "id": "living-corridor",
+      "kind": "open-passage",
+      "from": [
+        6.269134751685001,
+        6.48045390564
+      ],
+      "to": [
+        10.636397167435,
+        6.48045390564
+      ],
+      "connects": [
+        "living",
+        "corridor"
+      ],
+      "evidence": "벽 없는 거실 북측·복도 연결."
+    },
+    {
+      "id": "kitchen-corridor",
+      "kind": "open-passage",
+      "from": [
+        7.184851060660001,
+        5.282978724725
+      ],
+      "to": [
+        10.67161702022,
+        5.282978724725
+      ],
+      "connects": [
+        "kitchen",
+        "corridor"
+      ],
+      "evidence": "도면 주방 남측의 열린 통로."
+    },
+    {
+      "id": "master-corridor",
+      "kind": "doorway",
+      "from": [
+        10.812496456189999,
+        5.3181985775100005
+      ],
+      "to": [
+        10.812496456189999,
+        6.374794322455001
+      ],
+      "connects": [
+        "master",
+        "corridor"
+      ],
+      "evidence": "안방 북서쪽 벽이 끊기는 개구. 도면 폭 근사, 문짝 상태 미검증."
+    },
+    {
+      "id": "bedroom1-corridor",
+      "kind": "doorway",
+      "from": [
+        5.10687943597,
+        6.48045390564
+      ],
+      "to": [
+        6.05781559773,
+        6.48045390564
+      ],
+      "connects": [
+        "bedroom1",
+        "corridor"
+      ],
+      "evidence": "침실1 북측 오른쪽 여닫이문 표기."
+    },
+    {
+      "id": "bedroom2-corridor",
+      "kind": "doorway",
+      "from": [
+        2.25407092586,
+        6.48045390564
+      ],
+      "to": [
+        3.2050070876200003,
+        6.48045390564
+      ],
+      "connects": [
+        "bedroom2",
+        "corridor"
+      ],
+      "evidence": "침실2 북측 오른쪽 문 표기. 두 침실 사이 분리벽 유지."
+    },
+    {
+      "id": "entry-corridor",
+      "kind": "doorway",
+      "from": [
+        2.430170214615,
+        5.282978724725
+      ],
+      "to": [
+        3.6276453955300005,
+        5.282978724725
+      ],
+      "connects": [
+        "entry",
+        "corridor"
+      ],
+      "evidence": "현관 남쪽 중문 구간. 공식영상 현관 중문 장면과대조, 문짝은 열린상태로생략."
+    }
+  ],
+  "exclusions": [
+    {
+      "id": "pantry-option-restricted",
+      "label": "팬트리2개 옵션 · 제한",
+      "bounds": [
+        4.508141839305,
+        2.077971637105,
+        6.903092201135001,
+        5.1773191539550005
+      ],
+      "reason": "기본 알파룸과 공식 영상 팬트리2개 옵션이 다르며 내부 경계·문 상태의 정확 대응을 확인하지 않아 제한."
+    },
+    {
+      "id": "bath1-restricted",
+      "label": "욕실1 제한",
+      "bounds": [
+        0.422638295495,
+        4.12072340901,
+        1.7962127651650002,
+        6.3395744696700005
+      ],
+      "reason": "욕실1 내부 위생기구·출입 세부·단차는 미모델링."
+    },
+    {
+      "id": "utility-restricted",
+      "label": "발코니2 제한",
+      "bounds": [
+        10.07287943597,
+        0.457858160695,
+        12.538269503370001,
+        2.00753191912
+      ],
+      "reason": "발코니2 문과 바닥 단차 세부를 확인하지 않아 제한."
+    },
+    {
+      "id": "suite-restricted",
+      "label": "욕실2·드레스룸 제한",
+      "bounds": [
+        10.988595744945,
+        2.324510643845,
+        14.510581557290001,
+        5.142099288755
+      ],
+      "reason": "욕실2·드레스룸 내부 구획과 문·가구 충돌의 정밀 대응이 미모델링되어 제한."
+    },
+    {
+      "id": "dressing-upper-restricted",
+      "label": "드레스룸 상부 제한",
+      "bounds": [
+        12.855248228095002,
+        0.49307801348,
+        14.510581557290001,
+        2.289290778645
+      ],
+      "reason": "드레스룸 후면 가구·벽 위치를 단순화해 통로로 표시하지 않음."
+    },
+    {
+      "id": "balcony1-restricted",
+      "label": "발코니1·실외기실 제한",
+      "bounds": [
+        11.02381559773,
+        8.94584397304,
+        14.510581557290001,
+        10.03765957077
+      ],
+      "reason": "안방 앞 발코니·실외기실의 문·분리벽·단차가 미모델링되어 제한."
+    }
+  ],
+  "sources": {
+    "video": "https://www.youtube.com/watch?v=-jvetwGNUi8",
+    "floorplan": "https://no1a.tistory.com/137"
+  },
+  "alignment": {
+    "status": "unverified",
+    "notes": "도면 배율 1.2415는 보행 공간용, 영상 검증 없음. 영상 축척은 오븐 표준 폭 595mm 하나만 사용. 불일치가 알려진 쿡탑은 교차 확인용으로만 남겼습니다. 초점·실측 치수 미검증."
+  },
+  "scaleEstimation": {
+    "status": "estimated",
+    "confidence": "low",
+    "metersPerPixel": 0.03521985815602837,
+    "referenceLengthMeters": 14.898,
+    "referencePixels": 423,
+    "evidence": "보행 공간용, 영상 검증 없음. 도면 안의 문·욕조 표준 치수로 얻은 1.230~1.253 범위의 중앙 배율 1.2415를 사용. 실측이 아닙니다. Previous basis: 도면에 선형 치수가 없습니다. 본 평면 외곽 폭423px를 탐색용12m로 임시 설정했습니다. 실측 또는 영상 자막 치수 근거가 아니며 미터 축척의 신뢰도는 낮습니다.",
+    "assumptions": [
+      "보행 공간용, 영상 검증 없음. 도면 안의 문·욕조 표준 치수로 얻은 1.230~1.253 범위의 중앙 배율 1.2415를 사용. 실측이 아닙니다.",
+      "벽 높이2.4m, 외벽0.22m, 내벽0.16m, 눈높이1.6m와 수평 바닥을 임시 가정합니다.",
+      "영상20초 평면에서 두 작은 침실이 분리되어 있으므로 분리벽을 유지하며, 아래 합침 옵션 도면을 적용하지 않습니다.",
+      "영상은 알파룸이 팬트리2개로 변경된 옵션을 보여줍니다. 내부 경계를 임의 추정하지 않고 그 구역 전체를 출입 제한합니다.",
+      "창문·문짝·문틀·가구·표면 재질·바닥 단차를 재현하지 않았습니다. 색은 방 영역 구분입니다.",
+      "재게시 이미지의 우측1004동 표기와 공식10단지 안내는 별개로 검증해야 합니다. 동 배치도는 이 구조의 근거로 사용하지 않았습니다."
+    ]
+  },
+  "splat": null,
+  "metrics": {
+    "gpuSeconds": null,
+    "manualMinutes": null,
+    "costAmount": null,
+    "currency": null
+  },
+  "uncertainties": [
+    "보행 공간용 도면 재축척이며 영상 검증 없음. 도면 내 문·욕조 표준 크기로 추정했습니다.",
+    "북쪽 창은 도면 출처로 영상 창과 0.6m 이상 차이가 있어 검증 안 됨.",
+    "영상 축척은 오븐 표준 폭 595mm 한 가지 가정입니다. 두 번째 믿을 만한 기준 없음. 쿡탑 폭은 기존 불일치 때문에 제외했습니다.",
+    "안 보인 면과 주방 외 방은 도면·가정에 따른 모형입니다."
+  ],
+  "traceProvenance": {
+    "path": "data/research/suwon84a-manual-trace-v1.json",
+    "sha256": "dd24662bf13d8d2f4f7bdf7b9c3cf2285032dfcdf5602df8213363ed0b281047",
+    "sourcePlanSha256": "6d96cbd38aeeba4af5d4867337ca90af97eeb99b3a1b5da2ac67dd2cbf80c6a5",
+    "method": "Manual source-pixel tracing with official video plan comparison; no metric reconstruction or registration"
+  },
+  "planRescale": {
+    "tool": "scripts/rescale_plan.py",
+    "script_sha256": "fd6d99b23b7f764fc2eaf7334950b4db599efdc3505c2b334c4866e6e96c136e",
+    "input": "viewer/public/homes/suwon84a-traced-v1.json",
+    "input_sha256": "d56c99877ba5915686eec9b066068d1911ad2d579e43ce666872da64f969e861",
+    "plan_factor": 1.2415,
+    "factor_source": "data/reports/work-orders/WO-5b/suwon84a/plan-scale.json",
+    "factor_source_sha256": "38a6b450b58ca346be4a9c15ca5c4a1d87d1e7d7d8c0a9e0c4997e98a80cab52"
+  },
+  "meshInterior": {
+    "schemaVersion": 1,
+    "status": "manual-approximation",
+    "metricVerified": false,
+    "description": "보행 도면 1.2415배 + 오븐 표준 폭 기준 정합 + 상부장 아랫변·후드 높이 보정 + 008~011 제외 사진 투영.",
+    "evidenceUrl": "./evidence/suwon84a-mesh-v6/index.json",
+    "roomIds": [
+      "kitchen"
+    ],
+    "surfaces": {
+      "floor": {
+        "color": "#c8b9a4",
+        "roughness": 0.8,
+        "metalness": 0
+      },
+      "wall": {
+        "color": "#e6e1d8",
+        "roughness": 0.9,
+        "metalness": 0
+      }
+    },
+    "fixtures": [
+      {
+        "id": "west-base",
+        "type": "base-cabinet",
+        "collision": true,
+        "confidence": "low",
+        "material": {
+          "color": "#9b9387",
+          "roughness": 0.75,
+          "metalness": 0
+        },
+        "evidence": "영상 206~210초 서쪽 벽 회갈색 하부장. 깊이 0.6m 표준 가정, 남쪽 끝 z=2.44는 도면 ㄱ자 조리대 끝.",
+        "position": [
+          7.489785,
+          0.4255,
+          1.854490625
+        ],
+        "size": [
+          2.71578125,
+          0.851,
+          0.6029999999999998
+        ],
+        "rotationY": 1.5707963267948966
+      },
+      {
+        "id": "west-top",
+        "type": "countertop",
+        "collision": false,
+        "confidence": "low",
+        "material": {
+          "color": "#e7e3dc",
+          "roughness": 0.45,
+          "metalness": 0
+        },
+        "evidence": "밝은 상판. 높이 0.9m는 표준 가정(정합 기준), 앞 돌출 2cm 가정.",
+        "position": [
+          7.499785,
+          0.871,
+          1.854490625
+        ],
+        "size": [
+          2.71578125,
+          0.040000000000000036,
+          0.6230000000000011
+        ],
+        "rotationY": 1.5707963267948966
+      },
+      {
+        "id": "oven",
+        "type": "appliance",
+        "collision": false,
+        "confidence": "medium",
+        "material": {
+          "color": "#1d2022",
+          "roughness": 0.3,
+          "metalness": 0.2
+        },
+        "evidence": "쿡탑 아래 빌트인 오븐. 폭 595mm 표준 규격을 축척 기준으로 사용했으므로 폭은 가정값이며 위치는 영상 픽셀에서 계산.",
+        "position": [
+          7.499785,
+          0.475625,
+          2.107225
+        ],
+        "size": [
+          0.5899999999999999,
+          0.65125,
+          0.6030000000000015
+        ],
+        "rotationY": 1.5707963267948966
+      },
+      {
+        "id": "cooktop",
+        "type": "cooktop",
+        "collision": false,
+        "confidence": "low",
+        "material": {
+          "color": "#141819",
+          "roughness": 0.2,
+          "metalness": 0
+        },
+        "evidence": "가스레인지 상판. 폭은 영상 픽셀에서 계산(표준 0.58m 대비 -10% 차이).",
+        "position": [
+          7.498285,
+          0.8985,
+          2.2241
+        ],
+        "size": [
+          0.6500000000000004,
+          0.015000000000000124,
+          0.4800000000000004
+        ],
+        "rotationY": 1.5707963267948966
+      },
+      {
+        "id": "hood",
+        "type": "hood",
+        "collision": false,
+        "confidence": "low",
+        "material": {
+          "color": "#c9cccd",
+          "roughness": 0.3,
+          "metalness": 0.6
+        },
+        "evidence": "슬림 후드. 폭은 영상 픽셀, 깊이 0.5m와 두께는 가정.",
+        "position": [
+          7.488285,
+          1.6860329147961026,
+          2.322225
+        ],
+        "size": [
+          0.84375,
+          0.16250000000000053,
+          0.5999999999999996
+        ],
+        "rotationY": 1.5707963267948966
+      },
+      {
+        "id": "west-upper",
+        "type": "wall-cabinet",
+        "collision": false,
+        "confidence": "low",
+        "material": {
+          "color": "#ece8df",
+          "roughness": 0.6,
+          "metalness": 0
+        },
+        "evidence": "흰색 상부장. 아래 높이는 영상 픽셀(깊이 0.35m 가정), 위는 천장고 2.4m 가정, 오른쪽 끝은 모서리에서 약 0.3m.",
+        "position": [
+          7.372660000000001,
+          1.943881448455248,
+          1.8241
+        ],
+        "size": [
+          1.9649999999999999,
+          0.9122371030895047,
+          0.3687499999999986
+        ],
+        "rotationY": 1.5707963267948966
+      },
+      {
+        "id": "west-backsplash",
+        "type": "backsplash",
+        "collision": false,
+        "confidence": "low",
+        "material": {
+          "color": "#d9cdbb",
+          "roughness": 0.5,
+          "metalness": 0
+        },
+        "evidence": "베이지 대리석 무늬 벽판(무늬는 단색으로 단순화).",
+        "position": [
+          7.203285,
+          1.1893814484552476,
+          1.6516
+        ],
+        "size": [
+          2.31,
+          0.5967628969104954,
+          0.030000000000001137
+        ],
+        "rotationY": 1.5707963267948966
+      },
+      {
+        "id": "north-base",
+        "type": "base-cabinet",
+        "collision": true,
+        "confidence": "low",
+        "material": {
+          "color": "#9b9387",
+          "roughness": 0.75,
+          "metalness": 0
+        },
+        "evidence": "도면 ㄱ자 조리대의 북쪽 변(영상에서는 오른쪽 끝에 일부만 보임). 길이는 도면 픽셀.",
+        "position": [
+          8.8119825,
+          0.4255,
+          0.7966
+        ],
+        "size": [
+          2.0413950000000005,
+          0.851,
+          0.6000000000000001
+        ],
+        "rotationY": 0
+      },
+      {
+        "id": "north-top",
+        "type": "countertop",
+        "collision": false,
+        "confidence": "low",
+        "material": {
+          "color": "#e7e3dc",
+          "roughness": 0.45,
+          "metalness": 0
+        },
+        "evidence": "북쪽 변 상판, 서쪽 변과 같은 높이 가정.",
+        "position": [
+          8.8119825,
+          0.871,
+          0.8066
+        ],
+        "size": [
+          2.0413950000000005,
+          0.040000000000000036,
+          0.6200000000000001
+        ],
+        "rotationY": 0
+      },
+      {
+        "id": "north-window",
+        "type": "window",
+        "collision": false,
+        "confidence": "low",
+        "material": {
+          "color": "#f1efea",
+          "roughness": 0.5,
+          "metalness": 0
+        },
+        "evidence": "도면 북쪽 벽 창(도면 픽셀 390~425). 영상에서는 모서리 너머로만 보여 높이는 가정. 검증 안 됨: 도면 출처 창으로 영상 창과 0.6m 이상 차이가 있으며, 배율로 설명되지 않습니다.",
+        "position": [
+          8.684292500000002,
+          1.5750000000000002,
+          0.49660000000000004
+        ],
+        "size": [
+          1.2290849999999995,
+          1.0499999999999998,
+          0.07449000000000011
+        ],
+        "rotationY": 0
+      },
+      {
+        "id": "west-backsplash-photo",
+        "type": "photo-panel",
+        "collision": false,
+        "confidence": "medium",
+        "material": {
+          "color": "#ffffff",
+          "roughness": 1,
+          "metalness": 0,
+          "textureUrl": "./evidence/suwon84a-mesh-v6/textures-wo6c/west-backsplash-px.png"
+        },
+        "evidence": "원본 프레임 7장을 이 면에 투영한 사진. 관측 텍셀 96%; 투명한 부분은 어떤 프레임에서도 보이지 않은 면.",
+        "position": [
+          7.226285000000001,
+          1.1893814484552476,
+          1.6516
+        ],
+        "size": [
+          2.31,
+          0.5967628969104953,
+          0.012000000000000455
+        ],
+        "rotationY": 1.5707963267948966
+      },
+      {
+        "id": "west-upper-photo",
+        "type": "photo-panel",
+        "collision": false,
+        "confidence": "medium",
+        "material": {
+          "color": "#ffffff",
+          "roughness": 1,
+          "metalness": 0,
+          "textureUrl": "./evidence/suwon84a-mesh-v6/textures-wo6c/west-upper-px.png"
+        },
+        "evidence": "원본 프레임 7장을 이 면에 투영한 사진. 관측 텍셀 26%; 투명한 부분은 어떤 프레임에서도 보이지 않은 면.",
+        "position": [
+          7.565035,
+          1.943881448455248,
+          1.8241
+        ],
+        "size": [
+          1.9649999999999999,
+          0.9122371030895047,
+          0.012000000000000455
+        ],
+        "rotationY": 1.5707963267948966
+      },
+      {
+        "id": "west-base-photo",
+        "type": "photo-panel",
+        "collision": false,
+        "confidence": "medium",
+        "material": {
+          "color": "#ffffff",
+          "roughness": 1,
+          "metalness": 0,
+          "textureUrl": "./evidence/suwon84a-mesh-v6/textures-wo6c/west-base-px.png"
+        },
+        "evidence": "원본 프레임 7장을 이 면에 투영한 사진. 관측 텍셀 33%; 투명한 부분은 어떤 프레임에서도 보이지 않은 면.",
+        "position": [
+          7.799285,
+          0.4255,
+          1.854490625
+        ],
+        "size": [
+          2.71578125,
+          0.851,
+          0.012000000000000455
+        ],
+        "rotationY": 1.5707963267948966
+      },
+      {
+        "id": "oven-photo",
+        "type": "photo-panel",
+        "collision": false,
+        "confidence": "medium",
+        "material": {
+          "color": "#ffffff",
+          "roughness": 1,
+          "metalness": 0,
+          "textureUrl": "./evidence/suwon84a-mesh-v6/textures-wo6c/oven-px.png"
+        },
+        "evidence": "원본 프레임 7장을 이 면에 투영한 사진. 관측 텍셀 81%; 투명한 부분은 어떤 프레임에서도 보이지 않은 면.",
+        "position": [
+          7.809285000000001,
+          0.475625,
+          2.107225
+        ],
+        "size": [
+          0.5899999999999999,
+          0.65125,
+          0.012000000000000455
+        ],
+        "rotationY": 1.5707963267948966
+      },
+      {
+        "id": "hood-photo",
+        "type": "photo-panel",
+        "collision": false,
+        "confidence": "medium",
+        "material": {
+          "color": "#ffffff",
+          "roughness": 1,
+          "metalness": 0,
+          "textureUrl": "./evidence/suwon84a-mesh-v6/textures-wo6c/hood-px.png"
+        },
+        "evidence": "원본 프레임 7장을 이 면에 투영한 사진. 관측 텍셀 100%; 투명한 부분은 어떤 프레임에서도 보이지 않은 면.",
+        "position": [
+          7.796285,
+          1.6860329147961026,
+          2.322225
+        ],
+        "size": [
+          0.84375,
+          0.16250000000000053,
+          0.012000000000000455
+        ],
+        "rotationY": 1.5707963267948966
+      }
+    ]
+  },
+  "obstacles": [
+    {
+      "id": "obstacle-west-base",
+      "fixtureId": "west-base",
+      "bounds": [
+        7.1882850000000005,
+        0.49659999999999993,
+        7.791285,
+        3.21238125
+      ],
+      "reason": "모델링한 시설 부피의 평면 외곽과 같은 보행 충돌입니다."
+    },
+    {
+      "id": "obstacle-north-base",
+      "fixtureId": "north-base",
+      "bounds": [
+        7.7912849999999985,
+        0.49659999999999993,
+        9.83268,
+        1.0966
+      ],
+      "reason": "모델링한 시설 부피의 평면 외곽과 같은 보행 충돌입니다."
+    }
+  ],
+  "sourceVideo": {
+    "initialTimeSeconds": 206,
+    "notes": "206~210초는 주방 서쪽 조리대를 천천히 훑는 구간입니다. 3D 시작 카메라와 같은 방향이지만 실측 정합한 시점은 아닙니다."
+  },
+  "variantProvenance": {
+    "parent": "suwon84a-mesh-v6",
+    "tool": "scripts/project_textures.py",
+    "config": "configs/homes/suwon84a-mesh-v6-photo.json",
+    "config_sha256": "9ef3c3f9b953d51c0b1477780e3f315b73e2c816e1b13636899299b2090a1373"
+  },
+  "videos": [
+    {
+      "id": "primary",
+      "youtubeId": "-jvetwGNUi8",
+      "title": "수원 아이파크시티 84A · 침실1·2 통합 옵션 영상",
+      "sameUnit": "unknown"
+    }
+  ],
+  "roomVideo": [
+    {
+      "room": "entry",
+      "video": "primary",
+      "startSeconds": 35,
+      "endSeconds": 49
+    },
+    {
+      "room": "corridor",
+      "video": "primary",
+      "startSeconds": 53,
+      "endSeconds": 56
+    },
+    {
+      "room": "bedroom1",
+      "video": "primary",
+      "startSeconds": 101,
+      "endSeconds": 119
+    },
+    {
+      "room": "bedroom2",
+      "video": "primary",
+      "startSeconds": 101,
+      "endSeconds": 119
+    },
+    {
+      "room": "living",
+      "video": "primary",
+      "startSeconds": 134,
+      "endSeconds": 144
+    },
+    {
+      "room": "kitchen",
+      "video": "primary",
+      "startSeconds": 187,
+      "endSeconds": 214
+    },
+    {
+      "room": "master",
+      "video": "primary",
+      "startSeconds": 225,
+      "endSeconds": 229
+    }
+  ],
+  "furnishings": [
+    {
+      "id": "living-sofa",
+      "kind": "sofa",
+      "room": "living",
+      "x": 6.82,
+      "z": 8.55,
+      "rotation": 1.5707963267948966,
+      "source": "typical",
+      "evidence": {
+        "note": "원본 도면의 거실 범위와 출입구를 참고한 일반 입주 예시. 실제 영상에서 이 가구·위치를 확인한 것은 아니며 실물 복원이 아닙니다."
+      }
+    },
+    {
+      "id": "living-tv",
+      "kind": "tv-console",
+      "room": "living",
+      "x": 10.38,
+      "z": 8.5,
+      "rotation": -1.5707963267948966,
+      "source": "typical",
+      "evidence": {
+        "note": "원본 도면의 거실 범위와 출입구를 참고한 일반 입주 예시. 실제 영상에서 이 가구·위치를 확인한 것은 아니며 실물 복원이 아닙니다."
+      }
+    },
+    {
+      "id": "master-bed",
+      "kind": "bed-queen",
+      "room": "master",
+      "x": 13.3,
+      "z": 7.3,
+      "rotation": -1.5707963267948966,
+      "source": "typical",
+      "evidence": {
+        "note": "원본 도면의 안방 범위와 출입구를 참고한 일반 입주 예시. 실제 영상에서 이 가구·위치를 확인한 것은 아니며 실물 복원이 아닙니다."
+      }
+    },
+    {
+      "id": "master-storage",
+      "kind": "wardrobe",
+      "room": "master",
+      "x": 13.7,
+      "z": 5.68,
+      "rotation": 0,
+      "source": "typical",
+      "evidence": {
+        "note": "원본 도면의 안방 범위와 출입구를 참고한 일반 입주 예시. 실제 영상에서 이 가구·위치를 확인한 것은 아니며 실물 복원이 아닙니다."
+      }
+    },
+    {
+      "id": "bed1-bed",
+      "kind": "bed-single",
+      "room": "bedroom1",
+      "x": 5.34,
+      "z": 8.75,
+      "rotation": 0,
+      "source": "typical",
+      "evidence": {
+        "note": "원본 도면의 침실1 범위와 출입구를 참고한 일반 입주 예시. 실제 영상에서 이 가구·위치를 확인한 것은 아니며 실물 복원이 아닙니다."
+      }
+    },
+    {
+      "id": "bed1-desk",
+      "kind": "desk",
+      "room": "bedroom1",
+      "x": 4.1,
+      "z": 9.42,
+      "rotation": 0,
+      "source": "typical",
+      "evidence": {
+        "note": "원본 도면의 침실1 범위와 출입구를 참고한 일반 입주 예시. 실제 영상에서 이 가구·위치를 확인한 것은 아니며 실물 복원이 아닙니다."
+      }
+    },
+    {
+      "id": "bed2-bed",
+      "kind": "bed-single",
+      "room": "bedroom2",
+      "x": 1.02,
+      "z": 8.75,
+      "rotation": 0,
+      "source": "typical",
+      "evidence": {
+        "note": "원본 도면의 침실2 범위와 출입구를 참고한 일반 입주 예시. 실제 영상에서 이 가구·위치를 확인한 것은 아니며 실물 복원이 아닙니다."
+      }
+    },
+    {
+      "id": "bed2-desk",
+      "kind": "desk",
+      "room": "bedroom2",
+      "x": 2.35,
+      "z": 9.42,
+      "rotation": 0,
+      "source": "typical",
+      "evidence": {
+        "note": "원본 도면의 침실2 범위와 출입구를 참고한 일반 입주 예시. 실제 영상에서 이 가구·위치를 확인한 것은 아니며 실물 복원이 아닙니다."
+      }
+    },
+    {
+      "id": "entry-door-example",
+      "kind": "entry-door",
+      "room": "entry",
+      "x": 3.05,
+      "z": 3.72,
+      "rotation": 0,
+      "source": "typical",
+      "evidence": {
+        "note": "원본 도면의 현관 범위와 출입구를 참고한 일반 입주 예시. 실제 영상에서 이 가구·위치를 확인한 것은 아니며 실물 복원이 아닙니다."
+      }
+    },
+    {
+      "id": "entry-shoes-example",
+      "kind": "shoe-cabinet",
+      "room": "entry",
+      "x": 2.35,
+      "z": 4.3,
+      "rotation": 1.5707963267948966,
+      "source": "typical",
+      "evidence": {
+        "note": "원본 도면의 현관 범위와 출입구를 참고한 일반 입주 예시. 실제 영상에서 이 가구·위치를 확인한 것은 아니며 실물 복원이 아닙니다."
+      }
+    },
+    {
+      "id": "kitchen-dining",
+      "kind": "dining-four",
+      "room": "kitchen",
+      "x": 8.55,
+      "z": 4.2,
+      "rotation": 0,
+      "source": "typical",
+      "evidence": {
+        "note": "원본 도면의 주방 · 식당 범위와 출입구를 참고한 일반 입주 예시. 실제 영상에서 이 가구·위치를 확인한 것은 아니며 실물 복원이 아닙니다."
+      }
+    }
+  ],
+  "furnishingProvenance": {
+    "baseId": "suwon84a-mesh-v6",
+    "baseSha256": "4642e9bed812b31a48d447e5bd0a20669b680ce9451ba6b67f437da3f72c70df",
+    "config": "configs/furnishings/suwon84a.json",
+    "configSha256": "717fc258b862554bebb8f4d26089083f6d24c14c25669e9c2ccfdc869190ebb7",
+    "catalogSha256": "a5fdcddd76a814c563e5bbac3f6b860e9b70acabceb133885c91c2c7534d0c18",
+    "reconstructed": false
+  }
+}

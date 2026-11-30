@@ -1,0 +1,2292 @@
+{
+  "schemaVersion": 1,
+  "id": "raycounty84a-mesh-v1",
+  "kind": "floorplan",
+  "title": "레이카운티84A · 도면·예시 설비와 영상2개",
+  "description": "영상의 좌우반전형에 대응한13공간과 예시 설비·가구입니다. 주방 방향은 영상2시점으로 확인했지만 제품·크기는 실측 복원이 아닙니다.",
+  "units": "meters",
+  "floor": {
+    "minX": -0.12185687,
+    "maxX": 11.80270793,
+    "minZ": -0.13926499,
+    "maxZ": 10.74081238,
+    "y": 0,
+    "footprint": [
+      [
+        8.87814313,
+        -0.13926499
+      ],
+      [
+        3.93423598,
+        -0.13926499
+      ],
+      [
+        3.93423598,
+        0.48742747
+      ],
+      [
+        2.07156673,
+        0.48742747
+      ],
+      [
+        2.07156673,
+        0.01740812
+      ],
+      [
+        -0.12185687,
+        0.01740812
+      ],
+      [
+        -0.12185687,
+        10.74081238
+      ],
+      [
+        8.82591876,
+        10.74081238
+      ],
+      [
+        8.82591876,
+        10.00967118
+      ],
+      [
+        11.80270793,
+        10.00967118
+      ],
+      [
+        11.80270793,
+        2.50676983
+      ],
+      [
+        10.06189555,
+        2.50676983
+      ],
+      [
+        10.06189555,
+        1.35783366
+      ],
+      [
+        8.87814313,
+        1.35783366
+      ]
+    ]
+  },
+  "eyeHeight": 1.6,
+  "start": {
+    "x": 6.35085106,
+    "z": 7.12,
+    "yaw": 2.85,
+    "pitch": -0.04
+  },
+  "rooms": [
+    {
+      "id": "utility",
+      "name": "다용도실",
+      "bounds": [
+        7.03288201,
+        0.17408124,
+        8.58220503,
+        1.65377176
+      ],
+      "spawn": [
+        7.31141199,
+        1.20116054
+      ],
+      "boundaryEvidence": [
+        "operator rectangle from source image",
+        "operator rectangle from source image",
+        "operator rectangle from source image",
+        "operator rectangle from source image"
+      ],
+      "color": "#e2d8c9",
+      "yaw": -1.5,
+      "evidence": "공식84A 확장형 도면의 방 이름·벽 확인; 실측 미검증",
+      "pitch": -0.04
+    },
+    {
+      "id": "ac",
+      "name": "실외기실",
+      "bounds": [
+        0.26112186,
+        0.31334623,
+        1.827853,
+        1.41005803
+      ],
+      "spawn": [
+        1.47969052,
+        0.94003868
+      ],
+      "boundaryEvidence": [
+        "operator rectangle from source image",
+        "operator rectangle from source image",
+        "operator rectangle from source image",
+        "operator rectangle from source image"
+      ],
+      "color": "#e2d8c9",
+      "yaw": 0,
+      "evidence": "공식84A 확장형 도면의 방 이름·벽 확인; 실측 미검증",
+      "pitch": -0.04
+    },
+    {
+      "id": "kitchen",
+      "name": "주방·식당",
+      "bounds": [
+        4.94390716,
+        0.19148936,
+        7.85106383,
+        4.42166344
+      ],
+      "spawn": [
+        6.5,
+        3.8
+      ],
+      "boundaryEvidence": [
+        "operator rectangle from source image",
+        "operator rectangle from source image",
+        "operator rectangle from source image",
+        "operator rectangle from source image"
+      ],
+      "color": "#e2d8c9",
+      "yaw": 0.23,
+      "evidence": "공식84A 확장형 도면의 방 이름·벽 확인; 실측 미검증",
+      "pitch": -0.04
+    },
+    {
+      "id": "bathroom2",
+      "name": "공용욕실",
+      "bounds": [
+        8.16441006,
+        2.28046422,
+        9.57446809,
+        4.3172147
+      ],
+      "spawn": [
+        8.52998065,
+        3.72533849
+      ],
+      "boundaryEvidence": [
+        "operator rectangle from source image",
+        "operator rectangle from source image",
+        "operator rectangle from source image",
+        "operator rectangle from source image"
+      ],
+      "color": "#e2d8c9",
+      "yaw": -0.5,
+      "evidence": "공식84A 확장형 도면의 방 이름·벽 확인; 실측 미검증",
+      "pitch": -0.04
+    },
+    {
+      "id": "bathroom1",
+      "name": "부부욕실",
+      "bounds": [
+        0.26112186,
+        2.28046422,
+        1.86266925,
+        4.29980658
+      ],
+      "spawn": [
+        1.56673114,
+        3.63829787
+      ],
+      "boundaryEvidence": [
+        "operator rectangle from source image",
+        "operator rectangle from source image",
+        "operator rectangle from source image",
+        "operator rectangle from source image"
+      ],
+      "color": "#e2d8c9",
+      "yaw": 0.5,
+      "evidence": "공식84A 확장형 도면의 방 이름·벽 확인; 실측 미검증",
+      "pitch": -0.04
+    },
+    {
+      "id": "dressing",
+      "name": "드레스룸",
+      "bounds": [
+        0.26112186,
+        4.64796905,
+        2.88974855,
+        5.69245648
+      ],
+      "spawn": [
+        1.56673114,
+        5.11798839
+      ],
+      "boundaryEvidence": [
+        "operator rectangle from source image",
+        "operator rectangle from source image",
+        "operator rectangle from source image",
+        "operator rectangle from source image"
+      ],
+      "color": "#e2d8c9",
+      "yaw": 0,
+      "evidence": "공식84A 확장형 도면의 방 이름·벽 확인; 실측 미검증",
+      "pitch": -0.04
+    },
+    {
+      "id": "bedroom2",
+      "name": "침실2",
+      "bounds": [
+        8.77369439,
+        5.95357834,
+        11.52417795,
+        9.67891683
+      ],
+      "spawn": [
+        9.34816247,
+        7.11992263
+      ],
+      "boundaryEvidence": [
+        "operator rectangle from source image",
+        "operator rectangle from source image",
+        "operator rectangle from source image",
+        "operator rectangle from source image"
+      ],
+      "color": "#e2d8c9",
+      "yaw": -2.7,
+      "evidence": "공식84A 확장형 도면의 방 이름·벽 확인; 실측 미검증",
+      "pitch": -0.04
+    },
+    {
+      "id": "living",
+      "name": "거실",
+      "bounds": [
+        4.28239845,
+        5.91876209,
+        8.47775629,
+        10.41005803
+      ],
+      "spawn": [
+        6.35396518,
+        7.11992263
+      ],
+      "boundaryEvidence": [
+        "operator rectangle from source image",
+        "operator rectangle from source image",
+        "operator rectangle from source image",
+        "operator rectangle from source image"
+      ],
+      "color": "#e2d8c9",
+      "yaw": 2.85,
+      "evidence": "공식84A 확장형 도면의 방 이름·벽 확인; 실측 미검증",
+      "pitch": -0.04
+    },
+    {
+      "id": "master",
+      "name": "안방",
+      "bounds": [
+        0.26112186,
+        5.98839458,
+        3.96905222,
+        9.2959381
+      ],
+      "spawn": [
+        3.2,
+        6.45
+      ],
+      "boundaryEvidence": [
+        "operator rectangle from source image",
+        "operator rectangle from source image",
+        "operator rectangle from source image",
+        "operator rectangle from source image"
+      ],
+      "color": "#e2d8c9",
+      "yaw": 2.55,
+      "evidence": "공식84A 확장형 도면의 방 이름·벽 확인; 실측 미검증",
+      "pitch": -0.06
+    },
+    {
+      "id": "entry",
+      "name": "현관",
+      "bounds": [
+        9.87040619,
+        2.8549323,
+        11.54158607,
+        4.47388781
+      ],
+      "spawn": [
+        10.70599613,
+        3.63829787
+      ],
+      "boundaryEvidence": [
+        "operator rectangle from source image",
+        "operator rectangle from source image",
+        "operator rectangle from source image",
+        "operator rectangle from source image"
+      ],
+      "color": "#e2d8c9",
+      "yaw": -0.2,
+      "evidence": "공식84A 확장형 도면의 방 이름·벽 확인; 실측 미검증",
+      "pitch": -0.04
+    },
+    {
+      "id": "corridor",
+      "name": "복도",
+      "bounds": [
+        2.14119923,
+        4.6131528,
+        11.54158607,
+        5.69245648
+      ],
+      "spawn": [
+        6.26692456,
+        5.11798839
+      ],
+      "boundaryEvidence": [
+        "operator rectangle from source image",
+        "operator rectangle from source image",
+        "operator rectangle from source image",
+        "operator rectangle from source image"
+      ],
+      "color": "#e2d8c9",
+      "yaw": 0,
+      "evidence": "공식84A 확장형 도면의 방 이름·벽 확인; 실측 미검증",
+      "pitch": -0.04
+    },
+    {
+      "id": "bedroom3",
+      "name": "침실3",
+      "bounds": [
+        2.17601547,
+        0.81818182,
+        4.63056093,
+        4.3172147
+      ],
+      "spawn": [
+        4.2,
+        3.95
+      ],
+      "boundaryEvidence": [
+        "operator rectangle from source image",
+        "operator rectangle from source image",
+        "operator rectangle from source image",
+        "operator rectangle from source image"
+      ],
+      "color": "#e2d8c9",
+      "yaw": 0.45,
+      "evidence": "공식84A 확장형 도면의 방 이름·벽 확인; 실측 미검증",
+      "pitch": -0.04
+    },
+    {
+      "id": "balcony1",
+      "name": "발코니",
+      "bounds": [
+        0.26112186,
+        9.67891683,
+        3.96905222,
+        10.42746615
+      ],
+      "spawn": [
+        2.17601547,
+        10.04448743
+      ],
+      "boundaryEvidence": [
+        "operator rectangle from source image",
+        "operator rectangle from source image",
+        "operator rectangle from source image",
+        "operator rectangle from source image"
+      ],
+      "color": "#e2d8c9",
+      "yaw": 0,
+      "evidence": "공식84A 확장형 도면의 방 이름·벽 확인; 실측 미검증",
+      "pitch": -0.04
+    }
+  ],
+  "walls": [
+    {
+      "id": "outer-1",
+      "from": [
+        8.75628627,
+        0
+      ],
+      "to": [
+        4.05609284,
+        0
+      ],
+      "thickness": 0.22,
+      "height": 2.4
+    },
+    {
+      "id": "outer-2",
+      "from": [
+        4.05609284,
+        0
+      ],
+      "to": [
+        4.05609284,
+        0.62669246
+      ],
+      "thickness": 0.22,
+      "height": 2.4
+    },
+    {
+      "id": "outer-3",
+      "from": [
+        4.05609284,
+        0.62669246
+      ],
+      "to": [
+        1.96711799,
+        0.62669246
+      ],
+      "thickness": 0.22,
+      "height": 2.4
+    },
+    {
+      "id": "outer-4",
+      "from": [
+        1.96711799,
+        0.62669246
+      ],
+      "to": [
+        1.96711799,
+        0.12185687
+      ],
+      "thickness": 0.22,
+      "height": 2.4
+    },
+    {
+      "id": "outer-5",
+      "from": [
+        1.96711799,
+        0.12185687
+      ],
+      "to": [
+        0.08704062,
+        0.12185687
+      ],
+      "thickness": 0.22,
+      "height": 2.4
+    },
+    {
+      "id": "outer-6",
+      "from": [
+        0.08704062,
+        0.12185687
+      ],
+      "to": [
+        0.08704062,
+        10.58413926
+      ],
+      "thickness": 0.22,
+      "height": 2.4
+    },
+    {
+      "id": "outer-7",
+      "from": [
+        0.08704062,
+        10.58413926
+      ],
+      "to": [
+        8.61702128,
+        10.58413926
+      ],
+      "thickness": 0.22,
+      "height": 2.4
+    },
+    {
+      "id": "outer-8",
+      "from": [
+        8.61702128,
+        10.58413926
+      ],
+      "to": [
+        8.61702128,
+        9.85299807
+      ],
+      "thickness": 0.22,
+      "height": 2.4
+    },
+    {
+      "id": "outer-9",
+      "from": [
+        8.61702128,
+        9.85299807
+      ],
+      "to": [
+        11.68085106,
+        9.85299807
+      ],
+      "thickness": 0.22,
+      "height": 2.4
+    },
+    {
+      "id": "outer-10",
+      "from": [
+        11.68085106,
+        9.85299807
+      ],
+      "to": [
+        11.68085106,
+        2.69825919
+      ],
+      "thickness": 0.22,
+      "height": 2.4
+    },
+    {
+      "id": "outer-11",
+      "from": [
+        11.68085106,
+        2.69825919
+      ],
+      "to": [
+        9.92263056,
+        2.69825919
+      ],
+      "thickness": 0.22,
+      "height": 2.4
+    },
+    {
+      "id": "outer-12",
+      "from": [
+        9.92263056,
+        2.69825919
+      ],
+      "to": [
+        9.92263056,
+        1.49709865
+      ],
+      "thickness": 0.22,
+      "height": 2.4
+    },
+    {
+      "id": "outer-13",
+      "from": [
+        9.92263056,
+        1.49709865
+      ],
+      "to": [
+        8.75628627,
+        1.49709865
+      ],
+      "thickness": 0.22,
+      "height": 2.4
+    },
+    {
+      "id": "outer-14",
+      "from": [
+        8.75628627,
+        1.49709865
+      ],
+      "to": [
+        8.75628627,
+        0
+      ],
+      "thickness": 0.22,
+      "height": 2.4
+    },
+    {
+      "id": "wall-009",
+      "from": [
+        2.1237911,
+        1.5754352
+      ],
+      "to": [
+        -0.10444874,
+        1.5754352
+      ],
+      "thickness": 0.16,
+      "height": 2.4
+    },
+    {
+      "id": "wall-010",
+      "from": [
+        8.9303675,
+        1.81914894
+      ],
+      "to": [
+        6.77176015,
+        1.81914894
+      ],
+      "thickness": 0.16,
+      "height": 2.4
+    },
+    {
+      "id": "wall-011",
+      "from": [
+        9.7311412,
+        2.13249516
+      ],
+      "to": [
+        8.00773694,
+        2.13249516
+      ],
+      "thickness": 0.16,
+      "height": 2.4
+    },
+    {
+      "id": "wall-012",
+      "from": [
+        2.01934236,
+        2.13249516
+      ],
+      "to": [
+        0.70502901,
+        2.13249516
+      ],
+      "thickness": 0.16,
+      "height": 2.4
+    },
+    {
+      "id": "wall-015",
+      "from": [
+        0.76595745,
+        2.98549323
+      ],
+      "to": [
+        -0.10444874,
+        2.98549323
+      ],
+      "thickness": 0.16,
+      "height": 2.4
+    },
+    {
+      "id": "wall-016",
+      "from": [
+        1.18375242,
+        4.45647969
+      ],
+      "to": [
+        -0.10444874,
+        4.45647969
+      ],
+      "thickness": 0.16,
+      "height": 2.4
+    },
+    {
+      "id": "wall-017",
+      "from": [
+        1.06189555,
+        5.84042553
+      ],
+      "to": [
+        -0.10444874,
+        5.84042553
+      ],
+      "thickness": 0.16,
+      "height": 2.4
+    },
+    {
+      "id": "wall-018",
+      "from": [
+        1.20116054,
+        9.4787234
+      ],
+      "to": [
+        -0.10444874,
+        9.4787234
+      ],
+      "thickness": 0.16,
+      "height": 2.4
+    },
+    {
+      "id": "wall-019",
+      "from": [
+        9.78336557,
+        4.46518375
+      ],
+      "to": [
+        8.84332689,
+        4.46518375
+      ],
+      "thickness": 0.16,
+      "height": 2.4
+    },
+    {
+      "id": "wall-020",
+      "from": [
+        3.81237911,
+        4.46518375
+      ],
+      "to": [
+        1.93230174,
+        4.46518375
+      ],
+      "thickness": 0.16,
+      "height": 2.4
+    },
+    {
+      "id": "wall-023",
+      "from": [
+        11.78529981,
+        5.80560928
+      ],
+      "to": [
+        9.64410058,
+        5.80560928
+      ],
+      "thickness": 0.16,
+      "height": 2.4
+    },
+    {
+      "id": "wall-024",
+      "from": [
+        3.11605416,
+        5.83172147
+      ],
+      "to": [
+        1.91489362,
+        5.83172147
+      ],
+      "thickness": 0.16,
+      "height": 2.4
+    },
+    {
+      "id": "wall-025",
+      "from": [
+        4.23017408,
+        9.47001934
+      ],
+      "to": [
+        3.2205029,
+        9.47001934
+      ],
+      "thickness": 0.16,
+      "height": 2.4
+    },
+    {
+      "id": "wall-034",
+      "from": [
+        4.78723404,
+        0.67021277
+      ],
+      "to": [
+        4.78723404,
+        4.52611219
+      ],
+      "thickness": 0.16,
+      "height": 2.4
+    },
+    {
+      "id": "wall-038",
+      "from": [
+        9.7311412,
+        2.07156673
+      ],
+      "to": [
+        9.7311412,
+        4.52611219
+      ],
+      "thickness": 0.16,
+      "height": 2.4
+    },
+    {
+      "id": "wall-039",
+      "from": [
+        2.01934236,
+        1.4622824
+      ],
+      "to": [
+        2.01934236,
+        4.52611219
+      ],
+      "thickness": 0.16,
+      "height": 2.4
+    },
+    {
+      "id": "wall-040",
+      "from": [
+        8.00773694,
+        1.72340426
+      ],
+      "to": [
+        8.00773694,
+        4.52611219
+      ],
+      "thickness": 0.16,
+      "height": 2.4
+    },
+    {
+      "id": "wall-041",
+      "from": [
+        0.70502901,
+        2.07156673
+      ],
+      "to": [
+        0.70502901,
+        3.04642166
+      ],
+      "thickness": 0.16,
+      "height": 2.4
+    },
+    {
+      "id": "wall-043",
+      "from": [
+        3.05512573,
+        4.40425532
+      ],
+      "to": [
+        3.05512573,
+        5.90135397
+      ],
+      "thickness": 0.16,
+      "height": 2.4
+    },
+    {
+      "id": "wall-044",
+      "from": [
+        8.62572534,
+        5.69245648
+      ],
+      "to": [
+        8.62572534,
+        9.85299807
+      ],
+      "thickness": 0.16,
+      "height": 2.4
+    },
+    {
+      "id": "wall-045-before",
+      "from": [
+        4.12572534,
+        5.7794971
+      ],
+      "to": [
+        4.12572534,
+        9.59187621
+      ],
+      "thickness": 0.16,
+      "height": 2.4
+    },
+    {
+      "id": "wall-045-after",
+      "from": [
+        4.12572534,
+        10.51450677
+      ],
+      "to": [
+        4.12572534,
+        10.68858801
+      ],
+      "thickness": 0.16,
+      "height": 2.4
+    },
+    {
+      "id": "utility-partition-before",
+      "from": [
+        6.84139265,
+        0.00870406
+      ],
+      "to": [
+        6.84139265,
+        0.45261122
+      ],
+      "thickness": 0.16,
+      "height": 2.4
+    },
+    {
+      "id": "utility-partition-after",
+      "from": [
+        6.84139265,
+        1.58413926
+      ],
+      "to": [
+        6.84139265,
+        1.81914894
+      ],
+      "thickness": 0.16,
+      "height": 2.4
+    },
+    {
+      "id": "ac-partition-before",
+      "from": [
+        2.01934236,
+        0.62669246
+      ],
+      "to": [
+        2.01934236,
+        0.7311412
+      ],
+      "thickness": 0.16,
+      "height": 2.4
+    },
+    {
+      "id": "ac-partition-after",
+      "from": [
+        2.01934236,
+        1.4622824
+      ],
+      "to": [
+        2.01934236,
+        1.5754352
+      ],
+      "thickness": 0.16,
+      "height": 2.4
+    }
+  ],
+  "openings": [
+    {
+      "id": "entry-passage",
+      "from": [
+        11.31528046,
+        4.54352031
+      ],
+      "to": [
+        9.97485493,
+        4.54352031
+      ],
+      "kind": "open-passage",
+      "connects": [
+        "entry",
+        "corridor"
+      ],
+      "evidence": "공식 도면 개구; 보행용 문짝은 열린 상태. 실제 폭·경첩은 미측정."
+    },
+    {
+      "id": "bed2-door",
+      "from": [
+        9.64410058,
+        5.80560928
+      ],
+      "to": [
+        8.62572534,
+        5.80560928
+      ],
+      "kind": "doorway",
+      "connects": [
+        "bedroom2",
+        "corridor"
+      ],
+      "evidence": "공식 도면 개구; 보행용 문짝은 열린 상태. 실제 폭·경첩은 미측정."
+    },
+    {
+      "id": "bath2-door",
+      "from": [
+        8.84332689,
+        4.46518375
+      ],
+      "to": [
+        8.00773694,
+        4.46518375
+      ],
+      "kind": "doorway",
+      "connects": [
+        "bathroom2",
+        "corridor"
+      ],
+      "evidence": "공식 도면 개구; 보행용 문짝은 열린 상태. 실제 폭·경첩은 미측정."
+    },
+    {
+      "id": "bed3-door",
+      "from": [
+        4.78723404,
+        4.46518375
+      ],
+      "to": [
+        3.81237911,
+        4.46518375
+      ],
+      "kind": "doorway",
+      "connects": [
+        "bedroom3",
+        "corridor"
+      ],
+      "evidence": "공식 도면 개구; 보행용 문짝은 열린 상태. 실제 폭·경첩은 미측정."
+    },
+    {
+      "id": "master-door",
+      "from": [
+        4.12572534,
+        5.83172147
+      ],
+      "to": [
+        3.11605416,
+        5.83172147
+      ],
+      "kind": "doorway",
+      "connects": [
+        "master",
+        "corridor"
+      ],
+      "evidence": "공식 도면 개구; 보행용 문짝은 열린 상태. 실제 폭·경첩은 미측정."
+    },
+    {
+      "id": "dressing-door",
+      "from": [
+        1.91489362,
+        5.83172147
+      ],
+      "to": [
+        1.06189555,
+        5.83172147
+      ],
+      "kind": "doorway",
+      "connects": [
+        "master",
+        "dressing"
+      ],
+      "evidence": "공식 도면 개구; 보행용 문짝은 열린 상태. 실제 폭·경첩은 미측정."
+    },
+    {
+      "id": "bath1-door",
+      "from": [
+        2.01934236,
+        4.45647969
+      ],
+      "to": [
+        1.18375242,
+        4.45647969
+      ],
+      "kind": "doorway",
+      "connects": [
+        "dressing",
+        "bathroom1"
+      ],
+      "evidence": "공식 도면 개구; 보행용 문짝은 열린 상태. 실제 폭·경첩은 미측정."
+    },
+    {
+      "id": "utility-door",
+      "from": [
+        6.84139265,
+        0.45261122
+      ],
+      "to": [
+        6.84139265,
+        1.58413926
+      ],
+      "kind": "doorway",
+      "connects": [
+        "utility",
+        "kitchen"
+      ],
+      "evidence": "공식 도면 개구; 보행용 문짝은 열린 상태. 실제 폭·경첩은 미측정."
+    },
+    {
+      "id": "ac-door",
+      "from": [
+        2.01934236,
+        0.7311412
+      ],
+      "to": [
+        2.01934236,
+        1.4622824
+      ],
+      "kind": "doorway",
+      "connects": [
+        "bedroom3",
+        "ac"
+      ],
+      "evidence": "공식 도면 개구; 보행용 문짝은 열린 상태. 실제 폭·경첩은 미측정."
+    },
+    {
+      "id": "balcony-door",
+      "from": [
+        3.2205029,
+        9.47001934
+      ],
+      "to": [
+        1.20116054,
+        9.47001934
+      ],
+      "kind": "doorway",
+      "connects": [
+        "master",
+        "balcony1"
+      ],
+      "evidence": "공식 도면 개구; 보행용 문짝은 열린 상태. 실제 폭·경첩은 미측정."
+    },
+    {
+      "id": "living-turning-door",
+      "from": [
+        4.12572534,
+        9.59187621
+      ],
+      "to": [
+        4.12572534,
+        10.51450677
+      ],
+      "kind": "doorway",
+      "connects": [
+        "living",
+        "balcony1"
+      ],
+      "evidence": "공식 확장형 옵션 및 주영상1158/1165초의 거실-발코니 터닝도어 확인."
+    },
+    {
+      "id": "kitchen-passage",
+      "from": [
+        7.65957447,
+        4.56092843
+      ],
+      "to": [
+        5.0483559,
+        4.56092843
+      ],
+      "kind": "open-passage",
+      "connects": [
+        "kitchen",
+        "corridor"
+      ],
+      "evidence": "공식 도면 개구; 보행용 문짝은 열린 상태. 실제 폭·경첩은 미측정."
+    },
+    {
+      "id": "living-passage",
+      "from": [
+        8.2688588,
+        5.76208897
+      ],
+      "to": [
+        4.35203095,
+        5.76208897
+      ],
+      "kind": "open-passage",
+      "connects": [
+        "living",
+        "corridor"
+      ],
+      "evidence": "공식 도면 개구; 보행용 문짝은 열린 상태. 실제 폭·경첩은 미측정."
+    }
+  ],
+  "exclusions": [
+    {
+      "id": "bath2-shaft",
+      "bounds": [
+        8.05996132,
+        1.60154739,
+        9.92263056,
+        2.03675048
+      ],
+      "reason": "공식 도면의 회색 설비 공간; 실내 보행 제외"
+    },
+    {
+      "id": "utility-shaft",
+      "bounds": [
+        8.00773694,
+        0.0696325,
+        8.68665377,
+        0.57446809
+      ],
+      "reason": "도면 다용도실 모서리의 구조부"
+    },
+    {
+      "id": "bath1-shaft",
+      "bounds": [
+        0.26112186,
+        1.72340426,
+        1.88007737,
+        2.03675048
+      ],
+      "reason": "공식 도면의 욕실 위 설비 공간"
+    },
+    {
+      "id": "bath1-shaft-corner",
+      "bounds": [
+        0.26112186,
+        2.07156673,
+        0.59187621,
+        2.90715667
+      ],
+      "reason": "욕실 북동 구조부"
+    }
+  ],
+  "sources": {
+    "video": "https://www.youtube.com/watch?v=GqRxUGlr9Ao",
+    "floorplan": "https://www.raemian.co.kr/sales/sub/s/reicounty?menuSeq=6412"
+  },
+  "alignment": {
+    "status": "unverified",
+    "notes": "두 영상의 문 인접관계로 좌우반전형 대응. 주영상은 싱크·조리대 옵션 배치도 도면과 다름; COLMAP 미터 정합은 미확정."
+  },
+  "scaleEstimation": {
+    "status": "estimated",
+    "confidence": "low",
+    "metersPerPixel": 0.017408123791102514,
+    "referenceLengthMeters": 4.5,
+    "referencePixels": 258.5,
+    "evidence": "같은 공식 이미지의 기본형에 인쇄된 거실4500mm를 확장형의 같은 벽간 폭258.5px에 적용. 현장 실측은 없음.",
+    "assumptions": [
+      "천장 높이2.4m, 벽 두께0.16/0.22m는 공용 가정",
+      "확장형에 기본형 인쇄 치수의 대응 벽간 폭을 적용. 실측 미확인",
+      "거실-발코니 옵션 터닝도어는 주영상1158·1165초에 확인"
+    ]
+  },
+  "splat": null,
+  "metrics": {
+    "gpuSeconds": null,
+    "manualMinutes": null,
+    "costAmount": null,
+    "currency": null
+  },
+  "uncertainties": [
+    "실제 세대의 세부 치수·제품 형상·층고 미측정",
+    "추가영상은 같은 타입이지만 동일세대 확인 안 됨",
+    "주영상에 다용도실 내부가 충분히 보이지 않음"
+  ],
+  "traceProvenance": {
+    "path": "configs/plan/raycounty84a-navigation.json",
+    "sha256": "a0235268266953b3d5a3b113535ca11ba56c080d429952411b3507f5754cdd8e",
+    "sourcePlanSha256": "78f201fbf9c5aa42daf0d9ca143a8553739704e0ba49e639ba257e0b9619e689",
+    "method": "WO-12 image-only draft, explicit label/boundary review, source-pixel navigation openings; no home-specific code; explicit optional world-X reflection while retaining source-pixel annotations",
+    "coordinateTransform": {
+      "mirrorXSumPixels": 1209,
+      "basis": "두 영상의 침실3 실외기 문이 창 왼쪽, 주방 다용도실이 오른쪽. 공식 도면과 좌우반전형으로 대응; 영상 삽입 도면은 공식 방향 그대로여서 근거로 쓰지 않음.",
+      "evidence": "data/reports/work-orders/WO-34/raycounty84a/orientation-review.json"
+    }
+  },
+  "meshInterior": {
+    "schemaVersion": 1,
+    "status": "manual-approximation",
+    "metricVerified": false,
+    "description": "공식 도면으로 벽·창·공간을 작성한 추정 모형. 실측 복원이 아닙니다.",
+    "evidenceUrl": "./evidence/raycounty84a-mesh-v1/index.json",
+    "roomIds": [
+      "ac",
+      "kitchen",
+      "bathroom2",
+      "bathroom1",
+      "dressing",
+      "bedroom2",
+      "living",
+      "master",
+      "entry",
+      "corridor",
+      "bedroom3",
+      "utility",
+      "balcony1"
+    ],
+    "surfaces": {
+      "floor": {
+        "color": "#d4cbb9",
+        "roughness": 0.8,
+        "metalness": 0
+      },
+      "wall": {
+        "color": "#e8e4da",
+        "roughness": 0.9,
+        "metalness": 0
+      },
+      "roomFloors": [
+        {
+          "roomId": "bathroom1",
+          "color": "#bfc4c1",
+          "roughness": 0.85,
+          "metalness": 0,
+          "pattern": "tile",
+          "tileSize": 0.6
+        },
+        {
+          "roomId": "bathroom2",
+          "color": "#bfc4c1",
+          "roughness": 0.85,
+          "metalness": 0,
+          "pattern": "tile",
+          "tileSize": 0.6
+        },
+        {
+          "roomId": "utility",
+          "color": "#bfc4c1",
+          "roughness": 0.85,
+          "metalness": 0,
+          "pattern": "tile",
+          "tileSize": 0.6
+        },
+        {
+          "roomId": "balcony1",
+          "color": "#bfc4c1",
+          "roughness": 0.85,
+          "metalness": 0,
+          "pattern": "tile",
+          "tileSize": 0.6
+        },
+        {
+          "roomId": "ac",
+          "color": "#bfc4c1",
+          "roughness": 0.85,
+          "metalness": 0,
+          "pattern": "tile",
+          "tileSize": 0.6
+        }
+      ]
+    },
+    "fixtures": [
+      {
+        "id": "living-plan-window",
+        "type": "living-window",
+        "roomId": "living",
+        "collision": false,
+        "confidence": "low",
+        "material": {
+          "color": "#c4d6db",
+          "roughness": 0.65,
+          "metalness": 0
+        },
+        "evidence": "공식 확장형 도면의 창 구간. 높이·창틀은 추정이며 유리 밖 원근은 별도 예시.",
+        "dimensionsStatus": "도면 추정; 실측 아님",
+        "label": "도면 창 · 높이 추정",
+        "position": [
+          6.380077365,
+          1.215,
+          10.473139260000002
+        ],
+        "size": [
+          3.4642166299999992,
+          2.07,
+          0.018000000000000682
+        ],
+        "rotationY": 3.141592653589793
+      },
+      {
+        "id": "bedroom2-plan-window",
+        "type": "living-window",
+        "roomId": "bedroom2",
+        "collision": false,
+        "confidence": "low",
+        "material": {
+          "color": "#c4d6db",
+          "roughness": 0.65,
+          "metalness": 0
+        },
+        "evidence": "공식 확장형 도면의 창 구간. 높이·창틀은 추정이며 유리 밖 원근은 별도 예시.",
+        "dimensionsStatus": "도면 추정; 실측 아님",
+        "label": "도면 창 · 높이 추정",
+        "position": [
+          10.01837524,
+          1.425,
+          9.741998070000001
+        ],
+        "size": [
+          1.9323017399999998,
+          1.5500000000000003,
+          0.018000000000000682
+        ],
+        "rotationY": 3.141592653589793
+      },
+      {
+        "id": "bedroom3-plan-window",
+        "type": "living-window",
+        "roomId": "bedroom3",
+        "collision": false,
+        "confidence": "low",
+        "material": {
+          "color": "#c4d6db",
+          "roughness": 0.65,
+          "metalness": 0
+        },
+        "evidence": "공식 확장형 도면의 창 구간. 높이·창틀은 추정이며 유리 밖 원근은 별도 예시.",
+        "dimensionsStatus": "도면 추정; 실측 아님",
+        "label": "도면 창 · 높이 추정",
+        "position": [
+          3.1160541549999996,
+          1.425,
+          0.75569246
+        ],
+        "size": [
+          1.46228239,
+          1.5500000000000003,
+          0.018000000000000016
+        ],
+        "rotationY": 0
+      },
+      {
+        "id": "balcony1-plan-window",
+        "type": "living-window",
+        "roomId": "balcony1",
+        "collision": false,
+        "confidence": "low",
+        "material": {
+          "color": "#c4d6db",
+          "roughness": 0.65,
+          "metalness": 0
+        },
+        "evidence": "공식 확장형 도면의 창 구간. 높이·창틀은 추정이며 유리 밖 원근은 별도 예시.",
+        "dimensionsStatus": "도면 추정; 실측 아님",
+        "label": "도면 창 · 높이 추정",
+        "position": [
+          2.21083172,
+          1.2000000000000002,
+          10.473139260000002
+        ],
+        "size": [
+          2.01934236,
+          2,
+          0.018000000000000682
+        ],
+        "rotationY": 3.141592653589793
+      },
+      {
+        "id": "kitchen-plan-window",
+        "type": "living-window",
+        "roomId": "kitchen",
+        "collision": false,
+        "confidence": "low",
+        "material": {
+          "color": "#c4d6db",
+          "roughness": 0.65,
+          "metalness": 0
+        },
+        "evidence": "공식 확장형 도면의 창 구간. 높이·창틀은 추정이며 유리 밖 원근은 별도 예시.",
+        "dimensionsStatus": "도면 추정; 실측 아님",
+        "label": "도면 창 · 높이 추정",
+        "position": [
+          6.014506765,
+          1.425,
+          0.129
+        ],
+        "size": [
+          0.99226305,
+          0.75,
+          0.017999999999999988
+        ],
+        "rotationY": 0
+      },
+      {
+        "id": "utility-plan-window",
+        "type": "living-window",
+        "roomId": "utility",
+        "collision": false,
+        "confidence": "low",
+        "material": {
+          "color": "#c4d6db",
+          "roughness": 0.65,
+          "metalness": 0
+        },
+        "evidence": "공식 확장형 도면의 창 구간. 높이·창틀은 추정이며 유리 밖 원근은 별도 예시.",
+        "dimensionsStatus": "도면 추정; 실측 아님",
+        "label": "도면 창 · 높이 추정",
+        "position": [
+          7.285299804999999,
+          1.525,
+          0.129
+        ],
+        "size": [
+          0.5048355899999999,
+          1.0499999999999998,
+          0.017999999999999988
+        ],
+        "rotationY": 0
+      },
+      {
+        "id": "ac-plan-window",
+        "type": "living-window",
+        "roomId": "ac",
+        "collision": false,
+        "confidence": "low",
+        "material": {
+          "color": "#c4d6db",
+          "roughness": 0.65,
+          "metalness": 0
+        },
+        "evidence": "공식 확장형 도면의 창 구간. 높이·창틀은 추정이며 유리 밖 원근은 별도 예시.",
+        "dimensionsStatus": "도면 추정; 실측 아님",
+        "label": "도면 창 · 높이 추정",
+        "position": [
+          0.97485493,
+          1.25,
+          0.25085687
+        ],
+        "size": [
+          1.0793036799999998,
+          1.9000000000000001,
+          0.018000000000000016
+        ],
+        "rotationY": 0
+      }
+    ]
+  },
+  "obstacles": [],
+  "sourceVideo": {
+    "youtubeId": "GqRxUGlr9Ao",
+    "initialTimeSeconds": 879
+  },
+  "initialMode": "walk",
+  "variantProvenance": {
+    "parent": "raycounty84a-traced-v1",
+    "builder": "scripts/build_mesh_home.py",
+    "spec": "configs/homes/raycounty84a.json",
+    "spec_sha256": "2d1e88527cba2c65d64d5780d5824e9fd1aab6dd0601bb164bba27e9083adc61",
+    "script_sha256": "e229f3c02aafe844d06e9e95b4e1cd308bfa532abf802349b58d0cdce833052f"
+  },
+  "videos": [
+    {
+      "id": "primary",
+      "youtubeId": "GqRxUGlr9Ao",
+      "title": "레이카운티84A · 사전점검 내부구조",
+      "sameUnit": true
+    },
+    {
+      "id": "secondary",
+      "youtubeId": "lZ7nA4E3rfg",
+      "title": "레이카운티34평A · 다른 영상 (동일 세대 미확인)",
+      "sameUnit": false
+    }
+  ],
+  "roomVideo": [
+    {
+      "room": "entry",
+      "video": "primary",
+      "startSeconds": 795,
+      "endSeconds": 815
+    },
+    {
+      "room": "entry",
+      "video": "primary",
+      "startSeconds": 845,
+      "endSeconds": 856
+    },
+    {
+      "room": "corridor",
+      "video": "primary",
+      "startSeconds": 820,
+      "endSeconds": 844
+    },
+    {
+      "room": "corridor",
+      "video": "primary",
+      "startSeconds": 856,
+      "endSeconds": 879
+    },
+    {
+      "room": "bedroom2",
+      "video": "primary",
+      "startSeconds": 1332,
+      "endSeconds": 1350
+    },
+    {
+      "room": "bedroom2",
+      "video": "primary",
+      "startSeconds": 1429,
+      "endSeconds": 1468
+    },
+    {
+      "room": "bathroom2",
+      "video": "primary",
+      "startSeconds": 1359,
+      "endSeconds": 1375
+    },
+    {
+      "room": "bathroom2",
+      "video": "primary",
+      "startSeconds": 1380,
+      "endSeconds": 1384
+    },
+    {
+      "room": "living",
+      "video": "primary",
+      "startSeconds": 879,
+      "endSeconds": 884
+    },
+    {
+      "room": "living",
+      "video": "primary",
+      "startSeconds": 934,
+      "endSeconds": 954
+    },
+    {
+      "room": "living",
+      "video": "primary",
+      "startSeconds": 1110,
+      "endSeconds": 1134
+    },
+    {
+      "room": "living",
+      "video": "primary",
+      "startSeconds": 1468,
+      "endSeconds": 1475
+    },
+    {
+      "room": "kitchen",
+      "video": "primary",
+      "startSeconds": 954,
+      "endSeconds": 976
+    },
+    {
+      "room": "kitchen",
+      "video": "primary",
+      "startSeconds": 984,
+      "endSeconds": 1000
+    },
+    {
+      "room": "kitchen",
+      "video": "primary",
+      "startSeconds": 1063,
+      "endSeconds": 1069
+    },
+    {
+      "room": "kitchen",
+      "video": "primary",
+      "startSeconds": 1085,
+      "endSeconds": 1110
+    },
+    {
+      "room": "bedroom3",
+      "video": "primary",
+      "startSeconds": 1244,
+      "endSeconds": 1255
+    },
+    {
+      "room": "bedroom3",
+      "video": "primary",
+      "startSeconds": 1270,
+      "endSeconds": 1284
+    },
+    {
+      "room": "ac",
+      "video": "primary",
+      "startSeconds": 1284,
+      "endSeconds": 1300
+    },
+    {
+      "room": "ac",
+      "video": "primary",
+      "startSeconds": 1315,
+      "endSeconds": 1330
+    },
+    {
+      "room": "master",
+      "video": "primary",
+      "startSeconds": 1134,
+      "endSeconds": 1156
+    },
+    {
+      "room": "master",
+      "video": "primary",
+      "startSeconds": 1163,
+      "endSeconds": 1168
+    },
+    {
+      "room": "master",
+      "video": "primary",
+      "startSeconds": 1177,
+      "endSeconds": 1182
+    },
+    {
+      "room": "balcony1",
+      "video": "primary",
+      "startSeconds": 1156,
+      "endSeconds": 1163
+    },
+    {
+      "room": "balcony1",
+      "video": "primary",
+      "startSeconds": 1168,
+      "endSeconds": 1177
+    },
+    {
+      "room": "dressing",
+      "video": "primary",
+      "startSeconds": 1182,
+      "endSeconds": 1200
+    },
+    {
+      "room": "dressing",
+      "video": "primary",
+      "startSeconds": 1208,
+      "endSeconds": 1225
+    },
+    {
+      "room": "bathroom1",
+      "video": "primary",
+      "startSeconds": 1225,
+      "endSeconds": 1244
+    },
+    {
+      "room": "entry",
+      "video": "secondary",
+      "startSeconds": 9,
+      "endSeconds": 12
+    },
+    {
+      "room": "corridor",
+      "video": "secondary",
+      "startSeconds": 20,
+      "endSeconds": 24
+    },
+    {
+      "room": "corridor",
+      "video": "secondary",
+      "startSeconds": 33,
+      "endSeconds": 36
+    },
+    {
+      "room": "corridor",
+      "video": "secondary",
+      "startSeconds": 40,
+      "endSeconds": 43
+    },
+    {
+      "room": "corridor",
+      "video": "secondary",
+      "startSeconds": 72,
+      "endSeconds": 74
+    },
+    {
+      "room": "bedroom2",
+      "video": "secondary",
+      "startSeconds": 24,
+      "endSeconds": 34
+    },
+    {
+      "room": "bathroom2",
+      "video": "secondary",
+      "startSeconds": 36,
+      "endSeconds": 40
+    },
+    {
+      "room": "living",
+      "video": "secondary",
+      "startSeconds": 12,
+      "endSeconds": 23
+    },
+    {
+      "room": "living",
+      "video": "secondary",
+      "startSeconds": 43,
+      "endSeconds": 58
+    },
+    {
+      "room": "living",
+      "video": "secondary",
+      "startSeconds": 74,
+      "endSeconds": 79
+    },
+    {
+      "room": "kitchen",
+      "video": "secondary",
+      "startSeconds": 58,
+      "endSeconds": 69
+    },
+    {
+      "room": "utility",
+      "video": "secondary",
+      "startSeconds": 69,
+      "endSeconds": 71
+    },
+    {
+      "room": "bedroom3",
+      "video": "secondary",
+      "startSeconds": 79,
+      "endSeconds": 93
+    },
+    {
+      "room": "ac",
+      "video": "secondary",
+      "startSeconds": 86,
+      "endSeconds": 88
+    },
+    {
+      "room": "master",
+      "video": "secondary",
+      "startSeconds": 93,
+      "endSeconds": 105
+    },
+    {
+      "room": "master",
+      "video": "secondary",
+      "startSeconds": 110,
+      "endSeconds": 114
+    },
+    {
+      "room": "master",
+      "video": "secondary",
+      "startSeconds": 127,
+      "endSeconds": 130
+    },
+    {
+      "room": "balcony1",
+      "video": "secondary",
+      "startSeconds": 105,
+      "endSeconds": 110
+    },
+    {
+      "room": "dressing",
+      "video": "secondary",
+      "startSeconds": 114,
+      "endSeconds": 119
+    },
+    {
+      "room": "bathroom1",
+      "video": "secondary",
+      "startSeconds": 119,
+      "endSeconds": 127
+    }
+  ],
+  "furnishings": [
+    {
+      "id": "front-door",
+      "kind": "entry-door",
+      "room": "entry",
+      "x": 10.73085106,
+      "z": 2.95,
+      "rotation": 0,
+      "source": "plan",
+      "evidence": {
+        "note": "공식 확장형 도면의 시설 기호 위치를 참고한 공용 예시. 제품·모듈 수·크기와 실제 옵션 배치는 복원하지 않았습니다.",
+        "pixel": [
+          323.57,
+          1275.46
+        ]
+      }
+    },
+    {
+      "id": "shoe-storage",
+      "kind": "shoe-cabinet",
+      "room": "entry",
+      "x": 11.31085106,
+      "z": 3.7,
+      "rotation": -1.5707963267948966,
+      "source": "plan",
+      "evidence": {
+        "note": "공식 확장형 도면의 시설 기호 위치를 참고한 공용 예시. 제품·모듈 수·크기와 실제 옵션 배치는 복원하지 않았습니다.",
+        "pixel": [
+          290.25,
+          1318.54
+        ]
+      }
+    },
+    {
+      "id": "kitchen-sink",
+      "kind": "sink-unit",
+      "room": "kitchen",
+      "x": 5.28085106,
+      "z": 2,
+      "rotation": 1.5707963267948966,
+      "source": "video",
+      "evidence": {
+        "video": "primary",
+        "seconds": 955,
+        "frames": [
+          {
+            "seconds": 955,
+            "wall": "west"
+          },
+          {
+            "seconds": 965,
+            "wall": "west"
+          }
+        ],
+        "note": "955초 주방 입구 전체와965초 싱크·인덕션 안내지 또는1090초 냉장고를 대조. 좌우반전형에서 서쪽 조리대·동쪽 냉장고. 위치만 관측, 모듈 크기·제품은 공용 예시."
+      }
+    },
+    {
+      "id": "kitchen-back-base",
+      "kind": "base-cabinet",
+      "room": "kitchen",
+      "x": 5.33085106,
+      "z": 0.51,
+      "rotation": 0,
+      "source": "plan",
+      "evidence": {
+        "note": "공식 확장형 도면의 시설 기호 위치를 참고한 공용 예시. 제품·모듈 수·크기와 실제 옵션 배치는 복원하지 않았습니다.",
+        "pixel": [
+          633.77,
+          1134.72
+        ]
+      }
+    },
+    {
+      "id": "kitchen-back-top",
+      "kind": "countertop",
+      "room": "kitchen",
+      "x": 5.33085106,
+      "z": 0.51,
+      "rotation": 0,
+      "source": "plan",
+      "evidence": {
+        "note": "공식 확장형 도면의 시설 기호 위치를 참고한 공용 예시. 제품·모듈 수·크기와 실제 옵션 배치는 복원하지 않았습니다.",
+        "pixel": [
+          633.77,
+          1134.72
+        ]
+      }
+    },
+    {
+      "id": "kitchen-cooktop",
+      "kind": "cooktop-unit",
+      "room": "kitchen",
+      "x": 5.28085106,
+      "z": 1.2,
+      "rotation": 1.5707963267948966,
+      "source": "video",
+      "evidence": {
+        "video": "primary",
+        "seconds": 955,
+        "frames": [
+          {
+            "seconds": 955,
+            "wall": "west"
+          },
+          {
+            "seconds": 965,
+            "wall": "west"
+          }
+        ],
+        "note": "955초 주방 입구 전체와965초 싱크·인덕션 안내지 또는1090초 냉장고를 대조. 좌우반전형에서 서쪽 조리대·동쪽 냉장고. 위치만 관측, 모듈 크기·제품은 공용 예시."
+      }
+    },
+    {
+      "id": "kitchen-upper-corner",
+      "kind": "upper-cabinet",
+      "room": "kitchen",
+      "x": 5.33085106,
+      "z": 0.38,
+      "rotation": 0,
+      "source": "plan",
+      "evidence": {
+        "note": "공식 확장형 도면의 시설 기호 위치를 참고한 공용 예시. 제품·모듈 수·크기와 실제 옵션 배치는 복원하지 않았습니다.",
+        "pixel": [
+          633.77,
+          1127.83
+        ]
+      }
+    },
+    {
+      "id": "fridge-example",
+      "kind": "fridge",
+      "room": "kitchen",
+      "x": 7.38085106,
+      "z": 3.85,
+      "rotation": -1.5707963267948966,
+      "source": "video",
+      "evidence": {
+        "video": "primary",
+        "seconds": 955,
+        "frames": [
+          {
+            "seconds": 955,
+            "wall": "east"
+          },
+          {
+            "seconds": 1090,
+            "wall": "east"
+          }
+        ],
+        "note": "955초 주방 입구 전체와965초 싱크·인덕션 안내지 또는1090초 냉장고를 대조. 좌우반전형에서 서쪽 조리대·동쪽 냉장고. 위치만 관측, 모듈 크기·제품은 공용 예시."
+      }
+    },
+    {
+      "id": "washer-example",
+      "kind": "washer",
+      "room": "utility",
+      "x": 8.13085106,
+      "z": 1.24,
+      "rotation": 0,
+      "source": "typical",
+      "evidence": {
+        "note": "다용도실 내부 미관측; 일반적인 예시 세탁기."
+      }
+    },
+    {
+      "id": "bath2-tub",
+      "kind": "bathtub",
+      "room": "bathroom2",
+      "x": 8.87085106,
+      "z": 2.64,
+      "rotation": 0,
+      "source": "plan",
+      "evidence": {
+        "note": "공식 확장형 도면의 시설 기호 위치를 참고한 공용 예시. 제품·모듈 수·크기와 실제 옵션 배치는 복원하지 않았습니다.",
+        "pixel": [
+          430.42,
+          1257.65
+        ]
+      }
+    },
+    {
+      "id": "bath2-basin",
+      "kind": "basin",
+      "room": "bathroom2",
+      "x": 9.32085106,
+      "z": 3.38,
+      "rotation": -1.5707963267948966,
+      "source": "plan",
+      "evidence": {
+        "note": "공식 확장형 도면의 시설 기호 위치를 참고한 공용 예시. 제품·모듈 수·크기와 실제 옵션 배치는 복원하지 않았습니다.",
+        "pixel": [
+          404.57,
+          1300.16
+        ]
+      }
+    },
+    {
+      "id": "bath2-toilet",
+      "kind": "toilet",
+      "room": "bathroom2",
+      "x": 9.20085106,
+      "z": 3.98,
+      "rotation": -1.5707963267948966,
+      "source": "plan",
+      "evidence": {
+        "note": "공식 확장형 도면의 시설 기호 위치를 참고한 공용 예시. 제품·모듈 수·크기와 실제 옵션 배치는 복원하지 않았습니다.",
+        "pixel": [
+          411.46,
+          1334.63
+        ]
+      }
+    },
+    {
+      "id": "bath1-shower",
+      "kind": "shower",
+      "room": "bathroom1",
+      "x": 1.40085106,
+      "z": 2.74,
+      "rotation": 0,
+      "source": "plan",
+      "evidence": {
+        "note": "공식 확장형 도면의 시설 기호 위치를 참고한 공용 예시. 제품·모듈 수·크기와 실제 옵션 배치는 복원하지 않았습니다.",
+        "pixel": [
+          859.53,
+          1263.4
+        ]
+      }
+    },
+    {
+      "id": "bath1-basin",
+      "kind": "basin",
+      "room": "bathroom1",
+      "x": 0.55085106,
+      "z": 3.42,
+      "rotation": 1.5707963267948966,
+      "source": "plan",
+      "evidence": {
+        "note": "공식 확장형 도면의 시설 기호 위치를 참고한 공용 예시. 제품·모듈 수·크기와 실제 옵션 배치는 복원하지 않았습니다.",
+        "pixel": [
+          908.36,
+          1302.46
+        ]
+      }
+    },
+    {
+      "id": "bath1-toilet",
+      "kind": "toilet",
+      "room": "bathroom1",
+      "x": 0.63085106,
+      "z": 4,
+      "rotation": 1.5707963267948966,
+      "source": "plan",
+      "evidence": {
+        "note": "공식 확장형 도면의 시설 기호 위치를 참고한 공용 예시. 제품·모듈 수·크기와 실제 옵션 배치는 복원하지 않았습니다.",
+        "pixel": [
+          903.76,
+          1335.78
+        ]
+      }
+    },
+    {
+      "id": "dressing-left",
+      "kind": "wardrobe",
+      "room": "dressing",
+      "x": 2.56085106,
+      "z": 5.18,
+      "rotation": -1.5707963267948966,
+      "source": "plan",
+      "evidence": {
+        "note": "공식 확장형 도면의 시설 기호 위치를 참고한 공용 예시. 제품·모듈 수·크기와 실제 옵션 배치는 복원하지 않았습니다.",
+        "pixel": [
+          792.89,
+          1403.56
+        ]
+      }
+    },
+    {
+      "id": "dressing-right",
+      "kind": "wardrobe",
+      "room": "dressing",
+      "x": 0.58085106,
+      "z": 5.18,
+      "rotation": 1.5707963267948966,
+      "source": "plan",
+      "evidence": {
+        "note": "공식 확장형 도면의 시설 기호 위치를 참고한 공용 예시. 제품·모듈 수·크기와 실제 옵션 배치는 복원하지 않았습니다.",
+        "pixel": [
+          906.63,
+          1403.56
+        ]
+      }
+    },
+    {
+      "id": "bed2-storage",
+      "kind": "wardrobe",
+      "room": "bedroom2",
+      "x": 10.88085106,
+      "z": 6.3,
+      "rotation": 0,
+      "source": "plan",
+      "evidence": {
+        "note": "공식 확장형 도면의 시설 기호 위치를 참고한 공용 예시. 제품·모듈 수·크기와 실제 옵션 배치는 복원하지 않았습니다.",
+        "pixel": [
+          314.96,
+          1467.9
+        ]
+      }
+    },
+    {
+      "id": "bed3-storage",
+      "kind": "wardrobe",
+      "room": "bedroom3",
+      "x": 2.48085106,
+      "z": 3.6,
+      "rotation": 1.5707963267948966,
+      "source": "plan",
+      "evidence": {
+        "note": "공식 확장형 도면의 시설 기호 위치를 참고한 공용 예시. 제품·모듈 수·크기와 실제 옵션 배치는 복원하지 않았습니다.",
+        "pixel": [
+          797.49,
+          1312.8
+        ]
+      }
+    },
+    {
+      "id": "bed2-example",
+      "kind": "bed-single",
+      "room": "bedroom2",
+      "x": 10.58085106,
+      "z": 8.25,
+      "rotation": 0,
+      "source": "typical",
+      "evidence": {
+        "note": "빈집 영상에 침대 없음. 공용 예시 침대이며 실제 배치를 주장하지 않습니다."
+      }
+    },
+    {
+      "id": "bed3-example",
+      "kind": "bed-single",
+      "room": "bedroom3",
+      "x": 3.28085106,
+      "z": 2.35,
+      "rotation": 0,
+      "source": "typical",
+      "evidence": {
+        "note": "빈집 영상에 침대 없음. 공용 예시 침대이며 실제 배치를 주장하지 않습니다."
+      }
+    },
+    {
+      "id": "master-bed-example",
+      "kind": "bed-queen",
+      "room": "master",
+      "x": 1.68085106,
+      "z": 7.65,
+      "rotation": 0,
+      "source": "typical",
+      "evidence": {
+        "note": "빈집 영상에 침대 없음. 공용 예시 침대이며 실제 배치를 주장하지 않습니다."
+      }
+    },
+    {
+      "id": "living-sofa-example",
+      "kind": "sofa",
+      "room": "living",
+      "x": 4.80085106,
+      "z": 8.4,
+      "rotation": 1.5707963267948966,
+      "source": "typical",
+      "evidence": {
+        "note": "빈집 영상의 거실에 배치한 공용 소파 예시. 실제 가구 없음."
+      }
+    },
+    {
+      "id": "living-tv-example",
+      "kind": "tv-console",
+      "room": "living",
+      "x": 8.26085106,
+      "z": 8.1,
+      "rotation": -1.5707963267948966,
+      "source": "typical",
+      "evidence": {
+        "note": "빈집 거실의 공용 TV 예시. 실제 제품·설치 위치 미복원."
+      }
+    },
+    {
+      "id": "peninsula-0-base-cabinet",
+      "kind": "base-cabinet",
+      "room": "kitchen",
+      "x": 5.28085106,
+      "z": 2.8,
+      "rotation": 0,
+      "source": "video",
+      "evidence": {
+        "video": "primary",
+        "seconds": 955,
+        "frames": [
+          {
+            "seconds": 955,
+            "wall": "west-peninsula"
+          },
+          {
+            "seconds": 960,
+            "wall": "west-peninsula"
+          }
+        ],
+        "note": "주방 입구955초와960초에서 서쪽 조리대가 남쪽으로 꺾여 나온 반도형 상판 확인. 모듈 수와 길이는 예시."
+      }
+    },
+    {
+      "id": "peninsula-0-countertop",
+      "kind": "countertop",
+      "room": "kitchen",
+      "x": 5.28085106,
+      "z": 2.8,
+      "rotation": 0,
+      "source": "video",
+      "evidence": {
+        "video": "primary",
+        "seconds": 955,
+        "frames": [
+          {
+            "seconds": 955,
+            "wall": "west-peninsula"
+          },
+          {
+            "seconds": 960,
+            "wall": "west-peninsula"
+          }
+        ],
+        "note": "주방 입구955초와960초에서 서쪽 조리대가 남쪽으로 꺾여 나온 반도형 상판 확인. 모듈 수와 길이는 예시."
+      }
+    },
+    {
+      "id": "peninsula-1-base-cabinet",
+      "kind": "base-cabinet",
+      "room": "kitchen",
+      "x": 5.89085106,
+      "z": 2.8,
+      "rotation": 0,
+      "source": "video",
+      "evidence": {
+        "video": "primary",
+        "seconds": 955,
+        "frames": [
+          {
+            "seconds": 955,
+            "wall": "west-peninsula"
+          },
+          {
+            "seconds": 960,
+            "wall": "west-peninsula"
+          }
+        ],
+        "note": "주방 입구955초와960초에서 서쪽 조리대가 남쪽으로 꺾여 나온 반도형 상판 확인. 모듈 수와 길이는 예시."
+      }
+    },
+    {
+      "id": "peninsula-1-countertop",
+      "kind": "countertop",
+      "room": "kitchen",
+      "x": 5.89085106,
+      "z": 2.8,
+      "rotation": 0,
+      "source": "video",
+      "evidence": {
+        "video": "primary",
+        "seconds": 955,
+        "frames": [
+          {
+            "seconds": 955,
+            "wall": "west-peninsula"
+          },
+          {
+            "seconds": 960,
+            "wall": "west-peninsula"
+          }
+        ],
+        "note": "주방 입구955초와960초에서 서쪽 조리대가 남쪽으로 꺾여 나온 반도형 상판 확인. 모듈 수와 길이는 예시."
+      }
+    }
+  ],
+  "furnishingProvenance": {
+    "baseId": "raycounty84a-mesh-v1",
+    "baseSha256": "d5d5c35697d7d5b0a40d520afac83f084d6dc48c4c1af371dfb32cb6d8a909e8",
+    "config": "configs/furnishings/raycounty84a.json",
+    "configSha256": "4e24a3b674f7259a58c6c011085712d84d817ef4c01fc5b6ff0a6253cd8f229a",
+    "catalogSha256": "a5fdcddd76a814c563e5bbac3f6b860e9b70acabceb133885c91c2c7534d0c18",
+    "reconstructed": false
+  }
+}

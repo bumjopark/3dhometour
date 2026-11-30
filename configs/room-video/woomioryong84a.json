@@ -1,0 +1,87 @@
+{
+  "home_path": "viewer/public/homes/woomioryong84a-mesh-v1.json",
+  "video_path": "data/research/woomi-oryong-candidate/or5IGhPkiIA.mp4",
+  "videos": [
+    {
+      "id": "primary",
+      "youtubeId": "or5IGhPkiIA",
+      "title": "무안 오룡 우미린 84A · 작은방 통합 옵션 영상",
+      "sameUnit": "unknown"
+    }
+  ],
+  "segments": [
+    {
+      "room": "entry",
+      "video": "primary",
+      "startSeconds": 32,
+      "endSeconds": 45,
+      "basis": "현관 신발장·중문, 미니맵 현관",
+      "method": "agent_visual_review"
+    },
+    {
+      "room": "corridor",
+      "video": "primary",
+      "startSeconds": 88,
+      "endSeconds": 94,
+      "basis": "욕실 앞 공용 복도와 중문",
+      "method": "agent_visual_review"
+    },
+    {
+      "room": "bedroom1",
+      "video": "primary",
+      "startSeconds": 130,
+      "endSeconds": 155,
+      "basis": "두 침실 통합 옵션의 소파·책상·창; 도면 분리벽과 다름",
+      "method": "agent_visual_review"
+    },
+    {
+      "room": "bedroom2",
+      "video": "primary",
+      "startSeconds": 130,
+      "endSeconds": 155,
+      "basis": "두 침실 통합 옵션이라 같은 장면을 두 도면 방에 연결",
+      "method": "agent_visual_review"
+    },
+    {
+      "room": "kitchen",
+      "video": "primary",
+      "startSeconds": 170,
+      "endSeconds": 176,
+      "basis": "정합된 주방의 아일랜드·가로창",
+      "method": "agent_visual_review"
+    },
+    {
+      "room": "kitchen",
+      "video": "primary",
+      "startSeconds": 181,
+      "endSeconds": 193,
+      "basis": "WO-9 등록 카메라 구간과 같은 조리대·오븐",
+      "method": "agent_visual_review"
+    },
+    {
+      "room": "living",
+      "video": "primary",
+      "startSeconds": 276,
+      "endSeconds": 292,
+      "basis": "전면 거실 창·소파·TV 아트월",
+      "method": "agent_visual_review"
+    },
+    {
+      "room": "master",
+      "video": "primary",
+      "startSeconds": 313,
+      "endSeconds": 322,
+      "basis": "안방 침대·붙박이장·발코니 출입구",
+      "method": "agent_visual_review"
+    }
+  ],
+  "unmapped": [
+    "공용·안방 욕실, 드레스룸, 발코니, 주방 팬트리: 기존 보행 제외 영역이며 rooms 항목 없음"
+  ],
+  "source_review": [
+    "data/reports/work-orders/WO-20/source-review/woomi-overview-02/frames.json",
+    "data/reports/work-orders/WO-20/source-review/woomi-tail-02/frames.json",
+    "data/reports/work-orders/WO-20/source-review/woomi-detail/frames.json"
+  ],
+  "uncertainty": "두 작은방 통합 옵션의 위치는 미니맵으로 대응했으며 가구·벽은 기존 모형과 다름."
+}

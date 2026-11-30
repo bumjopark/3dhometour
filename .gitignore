@@ -1,0 +1,8 @@
+/.venv/
+/viewer/node_modules/
+/viewer/dist/
+__pycache__/
+/work/
+test-results/
+.pytest_cache/
+.env

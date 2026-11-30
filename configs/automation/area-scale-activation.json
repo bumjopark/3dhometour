@@ -1,0 +1,17 @@
+{
+  "work_order": "WO-55",
+  "enabled": true,
+  "method": "area-only-with-footprint-completeness",
+  "when": "No reliable printed dimension; exclusive area available",
+  "rules_path": "configs/automation/area-scale-rules.json",
+  "rules_sha256": "c8fb8d842ef26825e8288f517d424eb586e95cacc4d22d2803638e8af4c45196",
+  "frozen_tag": "wo55-area-frozen",
+  "evaluation": "data/reports/work-orders/WO-55/unseen-evaluation.json",
+  "evaluation_sha256": "15c703a8d84db9c3b873648d38fad1797f1f5c19cca31ffc0a7389a4ab96abfd",
+  "notice": "도면에 치수가 없어 면적으로 크기를 추정했습니다",
+  "configuration_only": false,
+  "runtime_integration": "auto_plan.generate: reliable printed dimension first; frozen area fallback with source-read exclusive area and completeness rejection",
+  "regenerate_homes": true,
+  "calibration_scope": "80–89.99m² Korean expanded apartments; fresh sample only LH Dongtan2, private-plan generalization unverified",
+  "runtime_revision": "WO-108 development: original edge-connected neutral page panels are excluded before region and enclosed footprint construction (tolerance2, minimum180). WO55 calibration factors and outer-wall2% criterion unchanged. Expanded title selection is source-read; no hand crop. Duplicate-copy selection retains printed-room-label support (minimum3, half of best duplicate), within the same variant or unlabeled fallback group."
+}

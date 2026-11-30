@@ -1,0 +1,78 @@
+{
+  "home_path": "viewer/public/homes/suwon84a-mesh-v6.json",
+  "video_path": "data/raw/suwon84a/-jvetwGNUi8.mp4",
+  "videos": [
+    {
+      "id": "primary",
+      "youtubeId": "-jvetwGNUi8",
+      "title": "수원 아이파크시티 84A · 침실1·2 통합 옵션 영상",
+      "sameUnit": "unknown"
+    }
+  ],
+  "segments": [
+    {
+      "room": "entry",
+      "video": "primary",
+      "startSeconds": 35,
+      "endSeconds": 49,
+      "basis": "신발장·현관 수납장; 29초 도면 소개를 제외하고 35초 신발장부터",
+      "method": "agent_visual_review"
+    },
+    {
+      "room": "corridor",
+      "video": "primary",
+      "startSeconds": 53,
+      "endSeconds": 56,
+      "basis": "중문 너머 공용 통로와 욕실 입구; WO-20 원본 재확인 후 전환 앞부분 제외",
+      "method": "agent_visual_review"
+    },
+    {
+      "room": "bedroom1",
+      "video": "primary",
+      "startSeconds": 101,
+      "endSeconds": 119,
+      "basis": "미니맵에서 두 침실이 분홍색; 가변형 통합 옵션의 놀이방·붙박이장",
+      "method": "agent_visual_review"
+    },
+    {
+      "room": "bedroom2",
+      "video": "primary",
+      "startSeconds": 101,
+      "endSeconds": 119,
+      "basis": "침실1·2 통합 옵션이라 같은 구간을 두 기존 도면 방에 연결; 분리벽은 영상과 다름",
+      "method": "agent_visual_review"
+    },
+    {
+      "room": "living",
+      "video": "primary",
+      "startSeconds": 134,
+      "endSeconds": 144,
+      "basis": "거실 천장·소파·전면 창; 130초 침실 조절기 컷을 제외하고 134초 거실 천장부터",
+      "method": "agent_visual_review"
+    },
+    {
+      "room": "kitchen",
+      "video": "primary",
+      "startSeconds": 187,
+      "endSeconds": 214,
+      "basis": "정합된 아일랜드·주방 조리대·오븐; WO-20 원본 재확인 후 전환 앞부분 제외",
+      "method": "agent_visual_review"
+    },
+    {
+      "room": "master",
+      "video": "primary",
+      "startSeconds": 225,
+      "endSeconds": 229,
+      "basis": "안방 침대·발코니 문; WO-20 원본 재확인 후 전환 앞부분 제외; 224초 다용도실 컷까지 제외, 225초부터 침대",
+      "method": "agent_visual_review"
+    }
+  ],
+  "unmapped": [
+    "공용·안방 욕실, 드레스룸, 발코니, 팬트리는 기존 보행 제외 영역으로 rooms 항목 없음"
+  ],
+  "source_review": [
+    "data/research/suwon84a-contact.jpg",
+    "data/reports/work-orders/WO-20/source-review/suwon-detail/frames.json"
+  ],
+  "uncertainty": "도면은 두 침실 분리, 영상은 통합 옵션. 추가 영상의 동일 세대 여부 미확인."
+}

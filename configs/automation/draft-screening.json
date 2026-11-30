@@ -1,0 +1,36 @@
+{
+  "version": 2,
+  "purpose": "WO-95: measured shared-room wall omissions and passable door-size gaps; read-only publication screen",
+  "room_containment_tolerance_m": 0.01,
+  "front_clearance_m": 0.5,
+  "closed_room_kinds": [
+    "bedroom",
+    "bath",
+    "dress",
+    "utility"
+  ],
+  "kitchen_fixture_kinds": [
+    "sink-unit",
+    "cooktop-unit",
+    "base-cabinet",
+    "countertop",
+    "upper-cabinet",
+    "fridge"
+  ],
+  "bath_fixture_kinds": [
+    "toilet",
+    "basin",
+    "bathtub",
+    "shower",
+    "shower-compact"
+  ],
+  "opening_edge_tolerance_m": 0.4,
+  "shared_boundary_tolerance_m": 0.4,
+  "wall_boundary_tolerance_m": 0.08,
+  "minimum_shared_length_m": 0.2,
+  "maximum_missing_wall_gap_m": 1.3,
+  "minimum_door_gap_m": 0.6,
+  "maximum_door_gap_m": 1.3,
+  "room_wall_snap_distance_m": 0.55,
+  "room_wall_snap_support_fraction": 0.25
+}

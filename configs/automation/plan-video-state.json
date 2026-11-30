@@ -1,0 +1,20 @@
+{
+  "enabled": true,
+  "minimum_room_confidence": 0.7,
+  "minimum_state_confidence": 0.8,
+  "maximum_living_frames": 6,
+  "minimum_video_consensus": 2,
+  "message": "영상과 도면의 발코니 상태가 다릅니다",
+  "policy": "Read selected source plan and visible living-front balcony boundaries independently. Never modify geometry from this advisory classification. Existing expanded-plan selection remains unchanged.",
+  "source_lines": {
+    "enabled": false,
+    "line_gray_max": 165,
+    "line_chroma_max": 50,
+    "line_span_fraction": 0.65,
+    "frame_merge_pixels": 3,
+    "minimum_balcony_depth_fraction": 0.1,
+    "minimum_floor_fraction": 0.5,
+    "minimum_floor_color_change": 18,
+    "policy": "Native structural lines first; ambiguous remains unknown and may request independent source classification. No geometry changes."
+  }
+}

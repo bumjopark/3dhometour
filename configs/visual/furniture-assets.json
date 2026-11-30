@@ -1,0 +1,139 @@
+{
+  "baseUrl": "/visual/furniture/",
+  "models": {
+    "sofa": [
+      {
+        "file": "loungeSofa.glb",
+        "yaw": 0.0
+      }
+    ],
+    "bed-queen": [
+      {
+        "file": "bedDouble.glb",
+        "yaw": 0.0
+      }
+    ],
+    "bed-single": [
+      {
+        "file": "bedSingle.glb",
+        "yaw": 0.0
+      }
+    ],
+    "wardrobe": [
+      {
+        "file": "bookcaseClosedDoors.glb",
+        "yaw": 0.0
+      }
+    ],
+    "wardrobe-narrow": [
+      {
+        "file": "bookcaseClosedDoors.glb",
+        "yaw": 0.0
+      }
+    ],
+    "tv-console": [
+      {
+        "file": "cabinetTelevisionDoors.glb",
+        "yaw": 0.0,
+        "size": [
+          1.8,
+          0.38,
+          0.4
+        ]
+      },
+      {
+        "file": "televisionModern.glb",
+        "yaw": 0.0,
+        "size": [
+          1.3,
+          0.87,
+          0.22
+        ],
+        "position": [
+          0,
+          0.38,
+          0
+        ]
+      }
+    ],
+    "dining-four": [
+      {
+        "file": "table.glb",
+        "yaw": 0.0,
+        "size": [
+          1.18,
+          0.755,
+          0.74
+        ]
+      },
+      {
+        "file": "chairCushion.glb",
+        "yaw": 0.0,
+        "size": [
+          0.4,
+          0.85,
+          0.45
+        ],
+        "position": [
+          -0.33,
+          0,
+          -0.55
+        ]
+      },
+      {
+        "file": "chairCushion.glb",
+        "yaw": 3.141592653589793,
+        "size": [
+          0.4,
+          0.85,
+          0.45
+        ],
+        "position": [
+          -0.33,
+          0,
+          0.55
+        ]
+      },
+      {
+        "file": "chairCushion.glb",
+        "yaw": 0.0,
+        "size": [
+          0.4,
+          0.85,
+          0.45
+        ],
+        "position": [
+          0.33,
+          0,
+          -0.55
+        ]
+      },
+      {
+        "file": "chairCushion.glb",
+        "yaw": 3.141592653589793,
+        "size": [
+          0.4,
+          0.85,
+          0.45
+        ],
+        "position": [
+          0.33,
+          0,
+          0.55
+        ]
+      }
+    ]
+  },
+  "palette": {
+    "carpet": "#91a7a0",
+    "carpetBlue": "#91a7a0",
+    "carpetWhite": "#f3eee4",
+    "wood": "#c5ad8c",
+    "metal": "#9daeb2",
+    "metalDark": "#35434a"
+  },
+  "roughness": 0.76,
+  "metal_roughness": 0.42,
+  "metalness": 0.22,
+  "notes": "Kenney geometry; neutral illustrative palette and PBR finish. Each source is rotated to match the existing front direction, then normalized to catalog bounds. Dining and TV are assemblies."
+}

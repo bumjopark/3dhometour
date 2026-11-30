@@ -1,0 +1,10 @@
+{
+  "scope": "automatic-homes",
+  "color": "#e5f0f0",
+  "opacity": 0.2,
+  "roughness": 0.14,
+  "metalness": 0,
+  "clearcoat": 1,
+  "clearcoatRoughness": 0.08,
+  "ior": 1.45
+}

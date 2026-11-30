@@ -1,0 +1,82 @@
+{
+ "note": "Test fixture: the published Ujeong photo-window spec before its removal on 2026-11-08 (WO-163: the 1085 s frame is a drone shot). Keeps the photo-window start mechanism under test; not a published config.",
+ "homes": {
+  "ujeonghanyang84-auto-v1": {
+   "photos": {
+    "auto-window-44-5": {
+     "tanHorizontal": 1.1349197181815711,
+     "tanVertical": 0.6389393786163601,
+     "horizonUV": 0.5,
+     "sameUnit": "unknown",
+     "url": "/visual/outside/ujeonghanyang84-auto-v1-face-2-f354d8b3ebd0.webp",
+     "source": "https://www.youtube.com/watch?v=Pew9zdC-cnM",
+     "sourceSeconds": [
+      1085.0
+     ],
+     "anchor": [
+      6.342286316666666,
+      9.86880055
+     ],
+     "radius": 36,
+     "feather": 0.12,
+     "comparisonOnly": false,
+     "skyMask": {
+      "maskUrl": "/visual/outside/ujeonghanyang84-auto-v1-face-2-f354d8b3ebd0-mask.webp",
+      "classification": "cropped-or-illustrative"
+     }
+    },
+    "auto-window-36-5": {
+     "tanHorizontal": 1.1349197181815711,
+     "tanVertical": 0.6389393786163601,
+     "horizonUV": 0.5,
+     "sameUnit": "unknown",
+     "url": "/visual/outside/ujeonghanyang84-auto-v1-face-2-f354d8b3ebd0.webp",
+     "source": "https://www.youtube.com/watch?v=Pew9zdC-cnM",
+     "sourceSeconds": [
+      1085.0
+     ],
+     "anchor": [
+      6.342286316666666,
+      9.86880055
+     ],
+     "radius": 36,
+     "feather": 0.12,
+     "comparisonOnly": false,
+     "skyMask": {
+      "maskUrl": "/visual/outside/ujeonghanyang84-auto-v1-face-2-f354d8b3ebd0-mask.webp",
+      "classification": "cropped-or-illustrative"
+     }
+    },
+    "auto-window-40-5": {
+     "tanHorizontal": 1.1349197181815711,
+     "tanVertical": 0.6389393786163601,
+     "horizonUV": 0.5,
+     "sameUnit": "unknown",
+     "url": "/visual/outside/ujeonghanyang84-auto-v1-face-2-f354d8b3ebd0.webp",
+     "source": "https://www.youtube.com/watch?v=Pew9zdC-cnM",
+     "sourceSeconds": [
+      1085.0
+     ],
+     "anchor": [
+      6.342286316666666,
+      9.86880055
+     ],
+     "radius": 36,
+     "feather": 0.12,
+     "comparisonOnly": false,
+     "skyMask": {
+      "maskUrl": "/visual/outside/ujeonghanyang84-auto-v1-face-2-f354d8b3ebd0-mask.webp",
+      "classification": "cropped-or-illustrative"
+     }
+    }
+   },
+   "groundBelowFloor": 18,
+   "windowRooms": {
+    "auto-window-44-5": "living1",
+    "auto-window-36-5": "bedroom3",
+    "auto-window-40-5": "bedroom2"
+   },
+   "automaticPhotoApproved": true
+  }
+ }
+}

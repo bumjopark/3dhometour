@@ -1,0 +1,86 @@
+{
+  "home_path": "viewer/public/homes/pyeongchon84b-mesh-v18.json",
+  "video_path": "data/raw/pyeongchon84b/ISewZ5b_69E.mp4",
+  "videos": [
+    {
+      "id": "primary",
+      "youtubeId": "ISewZ5b_69E",
+      "title": "평촌 래미안푸르지오 84B 집 소개",
+      "sameUnit": "unknown"
+    }
+  ],
+  "segments": [
+    {
+      "room": "entry",
+      "video": "primary",
+      "startSeconds": 14,
+      "endSeconds": 22,
+      "basis": "현관 신발장·중문",
+      "method": "agent_visual_review"
+    },
+    {
+      "room": "bedroom2",
+      "video": "primary",
+      "startSeconds": 25,
+      "endSeconds": 34,
+      "basis": "작은방1 자막·오른쪽 끝방, 공용 욕실 옆 동선; 기존 도면 대응은 미검증",
+      "method": "agent_visual_review"
+    },
+    {
+      "room": "corridor",
+      "video": "primary",
+      "startSeconds": 44,
+      "endSeconds": 48,
+      "basis": "공용욕실 밖에서 팬트리 방향의 복도",
+      "method": "agent_visual_review"
+    },
+    {
+      "room": "bedroom1",
+      "video": "primary",
+      "startSeconds": 50,
+      "endSeconds": 56,
+      "basis": "작은방2 자막·창·붙박이장; 기존 도면 대응은 미검증",
+      "method": "agent_visual_review"
+    },
+    {
+      "room": "kitchen",
+      "video": "primary",
+      "startSeconds": 71,
+      "endSeconds": 82,
+      "basis": "정합된 주방의 L자 조리대·가로창",
+      "method": "agent_visual_review"
+    },
+    {
+      "room": "kitchen",
+      "video": "primary",
+      "startSeconds": 92,
+      "endSeconds": 94,
+      "basis": "아일랜드 식탁·주방 출구; WO-20 원본 재확인 후 전환 앞부분 제외",
+      "method": "agent_visual_review"
+    },
+    {
+      "room": "living",
+      "video": "primary",
+      "startSeconds": 95,
+      "endSeconds": 102,
+      "basis": "거실 자막·넓은 전면 창과 아트월",
+      "method": "agent_visual_review"
+    },
+    {
+      "room": "master",
+      "video": "primary",
+      "startSeconds": 104,
+      "endSeconds": 108,
+      "basis": "안방 자막·사각등·발코니 문",
+      "method": "agent_visual_review"
+    }
+  ],
+  "unmapped": [
+    "욕실·팬트리·세탁실·드레스룸·발코니: 기존 모형의 출입 제한 영역이며 rooms 항목이 없어 연결하지 않음"
+  ],
+  "source_review": [
+    "data/research/pyeongchon84b-contact.jpg",
+    "data/reports/work-orders/WO-20/source-review/pyeongchon-detail/frames.json"
+  ],
+  "uncertainty": "방 번호는 기존 모형의 도면 대응을 따름. 실측·세대 식별 미검증."
+}

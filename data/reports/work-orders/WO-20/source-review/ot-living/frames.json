@@ -1,0 +1,35 @@
+{
+  "video": "data/raw/suwon84aot/CN65QHSaWDE.mp4",
+  "frames": [
+    {
+      "seconds": 128.0,
+      "file": "000-128s.jpg",
+      "sha256": "cd7e984704828af4be1800b0af44d3f0ca5e3fd23eb501841575424044a99aa1"
+    },
+    {
+      "seconds": 135.0,
+      "file": "001-135s.jpg",
+      "sha256": "883d282aff8bc49d0e32e6c7b9dfed96ae4ef0e3b1025b7a850020f4dcf107c9"
+    },
+    {
+      "seconds": 138.0,
+      "file": "002-138s.jpg",
+      "sha256": "b8f3e76b5800de812e447893890d0f3af71b09fb6a46a1ae7525900c0f2e3622"
+    },
+    {
+      "seconds": 255.0,
+      "file": "003-255s.jpg",
+      "sha256": "88dc48bff55e79c2aab9c1d0a124ffffd95ef086a11177b42bfbd883bb16ef5b"
+    },
+    {
+      "seconds": 260.0,
+      "file": "004-260s.jpg",
+      "sha256": "dd9c021f3d1b35e92751cc40a2f8c50dc3dc83094b4b1fdc5293dc8fefce741a"
+    },
+    {
+      "seconds": 265.0,
+      "file": "005-265s.jpg",
+      "sha256": "76c3386b742a0524672662dc0cdbde081654ea721c91143dc191c17189d8d975"
+    }
+  ]
+}

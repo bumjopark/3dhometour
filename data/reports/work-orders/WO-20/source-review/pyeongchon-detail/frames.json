@@ -1,0 +1,75 @@
+{
+  "video": "data/raw/pyeongchon84b/ISewZ5b_69E.mp4",
+  "frames": [
+    {
+      "seconds": 14.0,
+      "file": "000-14s.jpg",
+      "sha256": "a7a8f2f90074ee06025f6ed5cc4f177ac6971b81417254b799b48e1def823096"
+    },
+    {
+      "seconds": 20.0,
+      "file": "001-20s.jpg",
+      "sha256": "042f2ffdafa3ba36ab23a71298f89dfc0a553a48ce028ca99922cc261469a498"
+    },
+    {
+      "seconds": 26.0,
+      "file": "002-26s.jpg",
+      "sha256": "91fc8c0c8771758627cd73db3196055778427ce06b25d8e511df4c4cf0e28bbd"
+    },
+    {
+      "seconds": 32.0,
+      "file": "003-32s.jpg",
+      "sha256": "533857fdacf8231c8fd195ba22750860ee5076ff00b8a7d966d87c3520bbcf78"
+    },
+    {
+      "seconds": 44.0,
+      "file": "004-44s.jpg",
+      "sha256": "dd642100b4132b62e1da089f8f504764f83468a2b8dd5f394547e8676c41ea2e"
+    },
+    {
+      "seconds": 49.0,
+      "file": "005-49s.jpg",
+      "sha256": "80095ebf68ce599a223f7bbd0260ee4b639ef67a332861907d1c0ac2f4e5b345"
+    },
+    {
+      "seconds": 54.0,
+      "file": "006-54s.jpg",
+      "sha256": "a7c0140204053c795163c3894eec28f8a0d41ec0881c47bcce9a0cecf6a87524"
+    },
+    {
+      "seconds": 70.0,
+      "file": "007-70s.jpg",
+      "sha256": "a4ee36b24139eaaab93fecb845540ea697b90d2e2d543aec44a96c7747e61d1c"
+    },
+    {
+      "seconds": 77.0,
+      "file": "008-77s.jpg",
+      "sha256": "4b50ff0ec96424d3338d1ee6824e323e970612427c2d3e5da3783180f0aa8ebd"
+    },
+    {
+      "seconds": 93.0,
+      "file": "009-93s.jpg",
+      "sha256": "9f5d0c70f6b43bceb6b626f2d74b58581819b3fd6cc0d8f2c68c0743ed7cceda"
+    },
+    {
+      "seconds": 98.0,
+      "file": "010-98s.jpg",
+      "sha256": "821e541e4ace2acb686a3d1595b1a8d3582e915dc58f9fb0b996984268d176ff"
+    },
+    {
+      "seconds": 105.0,
+      "file": "011-105s.jpg",
+      "sha256": "bb17217cf63128e5b22a09808a55c4593e71f93bc4bd4d10325558c453f7bd7f"
+    },
+    {
+      "seconds": 114.0,
+      "file": "012-114s.jpg",
+      "sha256": "f68aa3df4873c01df5ad36d824e2f0ec14a9e245bcc57440b1598f3c1ef01491"
+    },
+    {
+      "seconds": 136.0,
+      "file": "013-136s.jpg",
+      "sha256": "0cf269e94542da1b0d91d098cda6f26956ce9235ecc3992a84a55a2cd3a7f137"
+    }
+  ]
+}

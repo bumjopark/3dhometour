@@ -1,0 +1,191 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "id",
+    "title",
+    "plan",
+    "videos"
+  ],
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^[a-z0-9][a-z0-9-]{1,63}$"
+    },
+    "title": {
+      "type": "string",
+      "minLength": 1
+    },
+    "plan": {
+      "type": "string"
+    },
+    "plan_url": {
+      "type": "string",
+      "pattern": "^https://"
+    },
+    "description": {
+      "type": "string"
+    },
+    "videos": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "id",
+          "path",
+          "youtubeId",
+          "title",
+          "sameUnit"
+        ],
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "path": {
+            "type": "string",
+            "pattern": "\\.mp4$"
+          },
+          "youtubeId": {
+            "type": "string",
+            "pattern": "^[A-Za-z0-9_-]{11}$"
+          },
+          "title": {
+            "type": "string"
+          },
+          "sameUnit": {
+            "const": "unknown"
+          }
+        }
+      }
+    },
+    "plan_documents": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "path",
+          "url"
+        ],
+        "properties": {
+          "path": {
+            "type": "string",
+            "pattern": "\\.pdf$"
+          },
+          "url": {
+            "type": "string",
+            "pattern": "^https://"
+          }
+        }
+      }
+    },
+    "plan_identity": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "complex",
+        "unit_type"
+      ],
+      "properties": {
+        "complex": {
+          "type": "string",
+          "minLength": 2
+        },
+        "unit_type": {
+          "type": "string",
+          "minLength": 2
+        }
+      }
+    },
+    "public_area_input": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "cohort",
+        "complex",
+        "unit_type",
+        "area_m2",
+        "url",
+        "source_path",
+        "source_sha256",
+        "evidence_quote"
+      ],
+      "properties": {
+        "cohort": {
+          "const": "L"
+        },
+        "complex": {
+          "type": "string",
+          "minLength": 2
+        },
+        "unit_type": {
+          "type": "string",
+          "minLength": 2
+        },
+        "area_m2": {
+          "type": "number",
+          "minimum": 80,
+          "maximum": 89.99
+        },
+        "url": {
+          "type": "string",
+          "pattern": "^https://"
+        },
+        "source_path": {
+          "type": "string",
+          "pattern": "\\.txt$"
+        },
+        "source_sha256": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{64}$"
+        },
+        "evidence_quote": {
+          "type": "string",
+          "minLength": 10
+        }
+      }
+    },
+    "bathrooms": {
+      "type": "array",
+      "maxItems": 32,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "name",
+          "water_kind"
+        ],
+        "properties": {
+          "name": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 80
+          },
+          "water_kind": {
+            "enum": [
+              "bathtub",
+              "shower"
+            ]
+          }
+        }
+      }
+    },
+    "room_names": {
+      "type": "array",
+      "maxItems": 64,
+      "description": "Input card (user decision 2026-11-05): room names printed on the plan, names only, never positions.",
+      "items": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 80
+      }
+    }
+  },
+  "dependentRequired": {
+    "public_area_input": [
+      "plan_identity"
+    ]
+  }
+}

@@ -1,0 +1,5 @@
+{
+  "fallback_clearance_slack": 0.3,
+  "fallback_minimum_clearance": 2.0,
+  "basis": "WO-175: strict default-rules furniture.start_view first; fallback floor chosen from already observed Ujeong living room, not unseen validation"
+}

@@ -1,0 +1,256 @@
+{
+  "home": "bangbae84a",
+  "source_id": "PwfLoA6u53s",
+  "video_url": "https://www.youtube.com/watch?v=PwfLoA6u53s",
+  "prepared": "data/experiments/wo-15/prepare-PwfLoA6u53s",
+  "plan_rooms": [
+    "entry",
+    "bathroom1",
+    "bedroom3",
+    "bedroom2",
+    "living",
+    "kitchen",
+    "master",
+    "bathroom2",
+    "dressing",
+    "alpha",
+    "balcony1",
+    "balcony2",
+    "corridor"
+  ],
+  "plan_match": true,
+  "official_plan": "http://dh-bangbae.co.kr/grand/images/type_option/type_84a.jpg",
+  "exclusive_area_m2": 84.98,
+  "plan_correspondence": {
+    "type": "84A official option sheet and video title/minimap",
+    "bedrooms": 3,
+    "bathrooms": 2,
+    "alpha_room": 1,
+    "window_layout": "living and three bedrooms front-facing; kitchen and alpha rear windows; visual review agrees",
+    "area_basis": "Official printed 84.9800 m²; video title 84A only, not measured",
+    "options": "Cabinet/finish options vary. No independent dimensions or complete option reconciliation."
+  },
+  "overlay_boxes_xyxy": [
+    [
+      295,
+      323,
+      380,
+      360
+    ],
+    [
+      595,
+      300,
+      640,
+      360
+    ],
+    [
+      180,
+      145,
+      470,
+      210
+    ]
+  ],
+  "overlay_method": "Small contact caption, portrait logo, occasional center watermark; conservative union excludes these rectangles across all frames.",
+  "interval_method": "Agent reviewed 5-second contact sheets; boundaries approximate ±1 second, not automatic semantic segmentation. Intro/outdoor duplicates excluded.",
+  "manual_coordinate_pairs": 6,
+  "human_interventions": 0,
+  "rooms": [
+    {
+      "id": "entry",
+      "intervals": [
+        [
+          615,
+          624
+        ]
+      ],
+      "ceiling_visible": true,
+      "floor_visible": true,
+      "observation_note": "Visible somewhere in selected interval; does not imply complete ceiling/floor surface coverage. Unfilmed spaces retained in denominator."
+    },
+    {
+      "id": "bathroom1",
+      "intervals": [
+        [
+          590,
+          614
+        ]
+      ],
+      "ceiling_visible": true,
+      "floor_visible": true,
+      "observation_note": "Visible somewhere in selected interval; does not imply complete ceiling/floor surface coverage. Unfilmed spaces retained in denominator."
+    },
+    {
+      "id": "bedroom3",
+      "intervals": [
+        [
+          520,
+          533
+        ],
+        [
+          554,
+          590
+        ]
+      ],
+      "ceiling_visible": true,
+      "floor_visible": true,
+      "observation_note": "Visible somewhere in selected interval; does not imply complete ceiling/floor surface coverage. Unfilmed spaces retained in denominator."
+    },
+    {
+      "id": "bedroom2",
+      "intervals": [
+        [
+          456,
+          468
+        ],
+        [
+          484,
+          514
+        ]
+      ],
+      "ceiling_visible": true,
+      "floor_visible": true,
+      "observation_note": "Visible somewhere in selected interval; does not imply complete ceiling/floor surface coverage. Unfilmed spaces retained in denominator."
+    },
+    {
+      "id": "living",
+      "intervals": [
+        [
+          153,
+          185
+        ],
+        [
+          320,
+          354
+        ],
+        [
+          374,
+          399
+        ],
+        [
+          403,
+          450
+        ]
+      ],
+      "ceiling_visible": true,
+      "floor_visible": true,
+      "observation_note": "Visible somewhere in selected interval; does not imply complete ceiling/floor surface coverage. Unfilmed spaces retained in denominator."
+    },
+    {
+      "id": "kitchen",
+      "intervals": [
+        [
+          20,
+          48
+        ],
+        [
+          53,
+          116
+        ]
+      ],
+      "ceiling_visible": true,
+      "floor_visible": true,
+      "observation_note": "Visible somewhere in selected interval; does not imply complete ceiling/floor surface coverage. Unfilmed spaces retained in denominator."
+    },
+    {
+      "id": "master",
+      "intervals": [
+        [
+          185,
+          207
+        ],
+        [
+          219,
+          235
+        ],
+        [
+          312,
+          320
+        ]
+      ],
+      "ceiling_visible": true,
+      "floor_visible": true,
+      "observation_note": "Visible somewhere in selected interval; does not imply complete ceiling/floor surface coverage. Unfilmed spaces retained in denominator."
+    },
+    {
+      "id": "bathroom2",
+      "intervals": [
+        [
+          235,
+          269
+        ]
+      ],
+      "ceiling_visible": true,
+      "floor_visible": true,
+      "observation_note": "Visible somewhere in selected interval; does not imply complete ceiling/floor surface coverage. Unfilmed spaces retained in denominator."
+    },
+    {
+      "id": "dressing",
+      "intervals": [
+        [
+          273,
+          312
+        ]
+      ],
+      "ceiling_visible": false,
+      "floor_visible": true,
+      "observation_note": "Visible somewhere in selected interval; does not imply complete ceiling/floor surface coverage. Unfilmed spaces retained in denominator."
+    },
+    {
+      "id": "alpha",
+      "intervals": [],
+      "ceiling_visible": false,
+      "floor_visible": false,
+      "observation_note": "Visible somewhere in selected interval; does not imply complete ceiling/floor surface coverage. Unfilmed spaces retained in denominator."
+    },
+    {
+      "id": "balcony1",
+      "intervals": [
+        [
+          207,
+          209
+        ],
+        [
+          217,
+          219
+        ]
+      ],
+      "ceiling_visible": true,
+      "floor_visible": true,
+      "observation_note": "Visible somewhere in selected interval; does not imply complete ceiling/floor surface coverage. Unfilmed spaces retained in denominator."
+    },
+    {
+      "id": "balcony2",
+      "intervals": [
+        [
+          116,
+          149
+        ]
+      ],
+      "ceiling_visible": true,
+      "floor_visible": true,
+      "observation_note": "Visible somewhere in selected interval; does not imply complete ceiling/floor surface coverage. Unfilmed spaces retained in denominator."
+    },
+    {
+      "id": "corridor",
+      "intervals": [
+        [
+          8,
+          14
+        ],
+        [
+          450,
+          456
+        ]
+      ],
+      "ceiling_visible": true,
+      "floor_visible": true,
+      "observation_note": "Visible somewhere in selected interval; does not imply complete ceiling/floor surface coverage. Unfilmed spaces retained in denominator."
+    }
+  ],
+  "requires": [
+    "Prepare original https://www.youtube.com/watch?v=PwfLoA6u53s with triage_input.py prepare --plan data/reports/work-orders/WO-15/input/bangbae-plan.jpg --output data/experiments/wo-15/prepare-PwfLoA6u53s; source SHA and extraction metadata are retained in WO-15/input/preparations.",
+    "Run triage_jobs.py people then sfm with this review; submit to GPU using docs/input-triage.md. Do not reuse old job IDs for new computations.",
+    "Original WO-15 execution review bytes are archived in data/reports/work-orders/WO-15/input/reviews/PwfLoA6u53s-review.json; use that snapshot with the archived jobs.json when replaying preserved GPU outputs. Current config adds reproduction notes only."
+  ],
+  "selection_qa": "After private browser/source review, exclude obvious outside-only window closeups; policy and thresholds unchanged. Initial scoring retained. This is manual semantic input QA, not a blinded validation."
+}

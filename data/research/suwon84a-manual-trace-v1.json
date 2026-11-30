@@ -1,0 +1,62 @@
+{
+  "title":"수원 84A · 분리 침실 도면 추정 구조",
+  "description":"수원 아이파크시티 아파트84A 도면을 수동 추적하고 공식 영상의 분리 침실·팬트리 옵션을 대조한 구조모형입니다. 도면 비율 기반 / 미터 축척 추정이며 실사 복원 완성본이 아닙니다.",
+  "sourcePlan":"data/research/suwon84a-plan-rehosted.png",
+  "sourcePage":"https://no1a.tistory.com/137",
+  "sourceImageSize":[1454,679],
+  "video":"https://www.youtube.com/watch?v=-jvetwGNUi8",
+  "method":"Manual source-pixel tracing with official video plan comparison; no metric reconstruction or registration",
+  "visualEvidence":["재게시 도면 왼쪽 본 평면만 추적. 우측 동 배치도와 아래 침실 통합 옵션 예시를 구조에 복제하지 않음.","공식 영상20초 frame-000003: 아파트84A, 침실3·알파룸을2개의팬트리로변경 표기. 하단 침실1·2는 별도 벽으로 나뉘어 있어 기본 도면의 분리벽 유지.","영상50초 현관 중문,100~110초 작은 침실,140~210초 주방·거실,220~270초 안방·드레스룸·욕실 확인. 팬트리 내부 구획의 정확 대응은 미확인으로 제한."],
+  "originPixel":[161,159],"startPixel":[400,392],
+  "footprintPixels":[[161,252],[280,252],[280,207],[340,207],[340,159],[584,159],[584,455],[161,455]],
+  "outerWallCenterlinePixels":[[167,257],[285,257],[285,214],[347,214],[347,166],[578,166],[578,449],[167,449]],
+  "scaleReference":{"pixelFrom":[161,455],"pixelTo":[584,455],"approximateMeters":12,"evidence":"도면에 선형 치수가 없습니다. 본 평면 외곽 폭423px를 탐색용12m로 임시 설정했습니다. 실측 또는 영상 자막 치수 근거가 아니며 미터 축척의 신뢰도는 낮습니다."},
+  "alignmentNotes":"공식 영상의84A 타입과 침실 분리, 알파룸의 팬트리2개 변경을 확인했습니다. 도면의 모든 확장·가구·옵션 위치와 실제 치수는 미검증이며 SfM/Gaussian과 정합하지 않았습니다.",
+  "assumptions":["도면 비율 기반 / 미터 축척 추정. 외곽 폭12m는 탐색용 가정이며 실측값이 아닙니다.","벽 높이2.4m, 외벽0.22m, 내벽0.16m, 눈높이1.6m와 수평 바닥을 임시 가정합니다.","영상20초 평면에서 두 작은 침실이 분리되어 있으므로 분리벽을 유지하며, 아래 합침 옵션 도면을 적용하지 않습니다.","영상은 알파룸이 팬트리2개로 변경된 옵션을 보여줍니다. 내부 경계를 임의 추정하지 않고 그 구역 전체를 출입 제한합니다.","창문·문짝·문틀·가구·표면 재질·바닥 단차를 재현하지 않았습니다. 색은 방 영역 구분입니다.","재게시 이미지의 우측1004동 표기와 공식10단지 안내는 별개로 검증해야 합니다. 동 배치도는 이 구조의 근거로 사용하지 않았습니다."],
+  "uncertainties":["도면 치수 없으므로 길이·면적·문 폭 정확도 미검증.","공식 영상과 도면의 옵션 전체 동일성은 미검증이며 서비스 공간은 제한.","기본 도면 선을 수동 근사한 구조이며 실사 재료나 영상 복원으로 해석하면 안 됨."],
+  "rooms":[
+    {"id":"living","name":"거실","bounds":[339,345,463,443],"spawn":[400,392],"color":"#e7dfd0","evidence":"본 평면 중앙 전면 거실과 공식 영상의 열린 주방 연결. 가구 생략."},
+    {"id":"corridor","name":"공용 복도","bounds":[219,312,464,341],"spawn":[399,326],"color":"#e3e1d9","evidence":"현관·침실·거실·안방을 잇는 가로 열린 통로."},
+    {"id":"kitchen","name":"주방 · 식당","bounds":[365,173,464,307],"spawn":[401,260],"color":"#dce4df","evidence":"본 평면과 공식영상20초 도면 상단 중앙 주방. 주방가구와 아일랜드의 충돌은 생략."},
+    {"id":"master","name":"안방","bounds":[474,310,572,404],"spawn":[525,365],"color":"#dddde5","evidence":"도면 우측 안방과 북서쪽 통로 개구. 영상220초 안방 확인."},
+    {"id":"bedroom1","name":"침실1","bounds":[260,349,329,443],"spawn":[294,399],"color":"#e2d9d0","evidence":"도면 아래 두 방 중 오른쪽. 공식 영상20초 분리벽 확인, 통합 옵션은 미적용."},
+    {"id":"bedroom2","name":"침실2","bounds":[173,349,248,443],"spawn":[211,399],"color":"#dbe3e4","evidence":"도면 아래 두 방 중 왼쪽. 북측 오른쪽 문과 별도 방 경계 확인."},
+    {"id":"entry","name":"현관","bounds":[221,262,274,306],"spawn":[247,284],"color":"#dce1e3","evidence":"도면 좌측 후면 현관과 아래 복도 연결. 공식영상50초 중문 장면 대조, 문짝 생략."}
+  ],
+  "walls":[
+    {"id":"entry-bath-divider","from":[216,257],"to":[216,314]},
+    {"id":"entry-pantry-divider","from":[283,257],"to":[283,309]},
+    {"id":"entry-south-left","from":[216,309],"to":[230,309]},
+    {"id":"entry-south-right","from":[264,309],"to":[283,309]},
+    {"id":"pantry-east","from":[361,214],"to":[361,309]},
+    {"id":"pantry-south","from":[283,309],"to":[334,309]},
+    {"id":"bedroom2-north","from":[167,343],"to":[225,343]},
+    {"id":"bedroom-divider","from":[254,343],"to":[254,449]},
+    {"id":"bedroom1-north","from":[254,343],"to":[306,343]},
+    {"id":"bedroom1-living-divider","from":[335,343],"to":[335,449]},
+    {"id":"master-west","from":[468,340],"to":[468,449]},
+    {"id":"master-service-left","from":[468,309],"to":[522,309]},
+    {"id":"master-service-right","from":[553,309],"to":[578,309]},
+    {"id":"master-balcony","from":[522,408],"to":[578,408]},
+    {"id":"suite-west","from":[468,220],"to":[468,309]},
+    {"id":"utility-south","from":[442,220],"to":[521,220]},
+    {"id":"utility-west-upper","from":[442,166],"to":[442,190]},
+    {"id":"dressing-west","from":[521,166],"to":[521,275]}
+  ],
+  "openings":[
+    {"id":"living-corridor","kind":"open-passage","from":[339,343],"to":[463,343],"connects":["living","corridor"],"evidence":"벽 없는 거실 북측·복도 연결."},
+    {"id":"kitchen-corridor","kind":"open-passage","from":[365,309],"to":[464,309],"connects":["kitchen","corridor"],"evidence":"도면 주방 남측의 열린 통로."},
+    {"id":"master-corridor","kind":"doorway","from":[468,310],"to":[468,340],"connects":["master","corridor"],"evidence":"안방 북서쪽 벽이 끊기는 개구. 도면 폭 근사, 문짝 상태 미검증."},
+    {"id":"bedroom1-corridor","kind":"doorway","from":[306,343],"to":[333,343],"connects":["bedroom1","corridor"],"evidence":"침실1 북측 오른쪽 여닫이문 표기."},
+    {"id":"bedroom2-corridor","kind":"doorway","from":[225,343],"to":[252,343],"connects":["bedroom2","corridor"],"evidence":"침실2 북측 오른쪽 문 표기. 두 침실 사이 분리벽 유지."},
+    {"id":"entry-corridor","kind":"doorway","from":[230,309],"to":[264,309],"connects":["entry","corridor"],"evidence":"현관 남쪽 중문 구간. 공식영상 현관 중문 장면과대조, 문짝은 열린상태로생략."}
+  ],
+  "exclusions":[
+    {"id":"pantry-option-restricted","label":"팬트리2개 옵션 · 제한","bounds":[289,218,357,306],"reason":"기본 알파룸과 공식 영상 팬트리2개 옵션이 다르며 내부 경계·문 상태의 정확 대응을 확인하지 않아 제한."},
+    {"id":"bath1-restricted","label":"욕실1 제한","bounds":[173,276,212,339],"reason":"욕실1 내부 위생기구·출입 세부·단차는 미모델링."},
+    {"id":"utility-restricted","label":"발코니2 제한","bounds":[447,172,517,216],"reason":"발코니2 문과 바닥 단차 세부를 확인하지 않아 제한."},
+    {"id":"suite-restricted","label":"욕실2·드레스룸 제한","bounds":[473,225,573,305],"reason":"욕실2·드레스룸 내부 구획과 문·가구 충돌의 정밀 대응이 미모델링되어 제한."},
+    {"id":"dressing-upper-restricted","label":"드레스룸 상부 제한","bounds":[526,173,573,224],"reason":"드레스룸 후면 가구·벽 위치를 단순화해 통로로 표시하지 않음."},
+    {"id":"balcony1-restricted","label":"발코니1·실외기실 제한","bounds":[474,413,573,444],"reason":"안방 앞 발코니·실외기실의 문·분리벽·단차가 미모델링되어 제한."}
+  ]
+}

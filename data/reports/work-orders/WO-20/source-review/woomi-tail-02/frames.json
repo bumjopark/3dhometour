@@ -1,0 +1,40 @@
+{
+  "video": "data/research/woomi-oryong-candidate/or5IGhPkiIA.mp4",
+  "frames": [
+    {
+      "seconds": 360.0,
+      "file": "000-360s.jpg",
+      "sha256": "942ced1ce441a437b2a2cabb246e9d135108423194f9477cfd64c6461ada8d4a"
+    },
+    {
+      "seconds": 370.0,
+      "file": "001-370s.jpg",
+      "sha256": "4305377ab7a5c5a74fd683217c51395f5e2d79c93a79a02847ad50759fd52295"
+    },
+    {
+      "seconds": 380.0,
+      "file": "002-380s.jpg",
+      "sha256": "ffe32b750a8380bb232d824c8429970139e16f1b95da963c640574b6db65a72b"
+    },
+    {
+      "seconds": 390.0,
+      "file": "003-390s.jpg",
+      "sha256": "dc9ecc3b1a726631747e0ccaa2ec83c73ebf34707496624bb8b500347ebd55d0"
+    },
+    {
+      "seconds": 400.0,
+      "file": "004-400s.jpg",
+      "sha256": "dc0820d408d5742987d1d5dfa3c52e741914a8b98cc1eee37b93813e24363aa0"
+    },
+    {
+      "seconds": 410.0,
+      "file": "005-410s.jpg",
+      "sha256": "09a28b3d74396d988abc02b7e5a7983991f09716d249dfbad40135b80adf31e4"
+    },
+    {
+      "seconds": 420.0,
+      "file": "006-420s.jpg",
+      "sha256": "8aad9a74343c455dfb398b51669e81cf6bc6a33dc4b3cd86fbb4d2271c196993"
+    }
+  ]
+}

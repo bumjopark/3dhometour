@@ -1,0 +1,80 @@
+{
+  "video": "data/research/woomi-oryong-candidate/or5IGhPkiIA.mp4",
+  "frames": [
+    {
+      "seconds": 33.0,
+      "file": "000-33s.jpg",
+      "sha256": "93fdda8ff8cab362e65047084a0327dc24d42989d54e90ee620c580fcc21b5ff"
+    },
+    {
+      "seconds": 42.0,
+      "file": "001-42s.jpg",
+      "sha256": "c5fcf748e60552f6218b84406412060f9ae2227a26b5d3a69779853323424f3d"
+    },
+    {
+      "seconds": 88.0,
+      "file": "002-88s.jpg",
+      "sha256": "c79db3ae1f52ffc6faca3ef62b12cb4ec41a7b450dcae71ab73f614951cd7993"
+    },
+    {
+      "seconds": 94.0,
+      "file": "003-94s.jpg",
+      "sha256": "8d94226b4b57f9615cd644a2762858f02f1d8a6a4606e591b61606e2301cf0e3"
+    },
+    {
+      "seconds": 131.0,
+      "file": "004-131s.jpg",
+      "sha256": "01080d5357b9acb8e66e56347f3964353ffb6267efeed6a82251edf4c30178e5"
+    },
+    {
+      "seconds": 137.0,
+      "file": "005-137s.jpg",
+      "sha256": "3cb2afff64f22b7fd3605d50ae63142b74aca56e84181edee251dec3196fa4c4"
+    },
+    {
+      "seconds": 148.0,
+      "file": "006-148s.jpg",
+      "sha256": "fc3eb1faf9f1e983e4c396d3936a65a7ea95364a7488e076d6bfaddbe77938c7"
+    },
+    {
+      "seconds": 155.0,
+      "file": "007-155s.jpg",
+      "sha256": "37e061c5ace55bb7291b6a5d46fc2c9e46a294689f6830f001a33c00c14883e3"
+    },
+    {
+      "seconds": 183.0,
+      "file": "008-183s.jpg",
+      "sha256": "aad44c2ea38b37bbe26727ed38fc94f8a369d3e3ca9ffa2b60fae30a36eab5c1"
+    },
+    {
+      "seconds": 191.0,
+      "file": "009-191s.jpg",
+      "sha256": "4df2a722f055ea58356fa95a73d2ee7c940635b13f01e49e9f1a6e21ed191768"
+    },
+    {
+      "seconds": 279.0,
+      "file": "010-279s.jpg",
+      "sha256": "4c886e532f0896196ea15e547db33f9e2f67d10ca2e7a840269f624d45d75b04"
+    },
+    {
+      "seconds": 286.0,
+      "file": "011-286s.jpg",
+      "sha256": "790140a97ea4d2236d4eeb0194c5bf026c995435bfa68fc7ed89bafada415712"
+    },
+    {
+      "seconds": 316.0,
+      "file": "012-316s.jpg",
+      "sha256": "3c047bdee4de40f63e55bf543b5da2b9d726481e3d8a6831ca70e9431e73078b"
+    },
+    {
+      "seconds": 324.0,
+      "file": "013-324s.jpg",
+      "sha256": "fac3eeec989f5d5c1f1d39ebccc1ab45bdb77d468d9c63d2da59c41d1d22be8b"
+    },
+    {
+      "seconds": 334.0,
+      "file": "014-334s.jpg",
+      "sha256": "0d3f90ef95bf5d21011ec26100c5d387a9bdd8e38ad23be77ad5317cab2e1314"
+    }
+  ]
+}

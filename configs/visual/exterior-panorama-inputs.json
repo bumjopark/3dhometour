@@ -1,0 +1,228 @@
+{
+  "description": "WO-36 metadata only. Existing model windows and room-video labels are prior manual dependencies; no pixel masks, frame selections or source-photo correspondences are provided.",
+  "policy": "configs/evaluation/wo-36-policy.json",
+  "freeze_commit": "d052628",
+  "processing": {
+    "sample_seconds": 1.0,
+    "decode_backend": "ffmpeg",
+    "scan_max_dimension": 960,
+    "window_component_area_min": 0.025,
+    "window_component_min_side": 48,
+    "segmentation_model": "nvidia/segformer-b0-finetuned-ade-512-512",
+    "segmentation_revision": "489d5cd81a0b59fab9b7ea758d3548ebe99677da",
+    "outdoor_probability_min": 0.5,
+    "candidate_area_fraction_min": 0.035,
+    "person_score_threshold": 0.35,
+    "privacy_margin_fraction": 0.045,
+    "maximum_selected_frames_per_facade_video": 36,
+    "assumed_vertical_fov_degrees": 70,
+    "mask_feather_fraction": 0.15,
+    "maximum_asset_dimension": 2048,
+    "webp_quality": 86,
+    "minimum_overlap_pixels": 120,
+    "photometric_gain_bounds": [
+      0.7,
+      1.4
+    ],
+    "preserve_selected_native_resolution": true,
+    "selected_max_dimension": 2048,
+    "panorama_registration": "rotation",
+    "tiled_privacy_detection": true,
+    "text_logo_upper_margin_heights": 3,
+    "illustrative_colour_field": true,
+    "internal_mask_feather_pixels": 8,
+    "local_persistent_overlay": false,
+    "propagate_unlabelled_directions": true,
+    "direction_seed_distance_seconds": 20,
+    "direction_match_gap_seconds": 2,
+    "footer_text_upper_margin_heights": 0.6,
+    "illustrative_building_context": false,
+    "context_distance_m": 65,
+    "context_building_bins": 48,
+    "context_min_segment_degrees": 3,
+    "context_max_segment_degrees": 20,
+    "separate_mask_feathers": false,
+    "detect_portrait_faces": false,
+    "privacy_text_threshold": 0.4,
+    "window_crop_levels": 1,
+    "panorama_blend": "median",
+    "seam_feather_pixels": 12,
+    "graphcut_max_sources": 6,
+    "graphcut_seam_max_side": 512
+  },
+  "homes": {
+    "foreon84a": {
+      "home_id": "foreon84a-mesh-v2",
+      "home_path": "viewer/public/homes/foreon84a-mesh-v2.json",
+      "publication": "configs/publication/foreon84a-furnished.json",
+      "room_video_config": "configs/room-video/foreon84a.json",
+      "videos": [
+        {
+          "id": "primary",
+          "youtubeId": "SrjaZkqmGyY",
+          "title": "포레온84A · 사전점검 내부구조 (세로 영상)",
+          "sameUnit": "unknown",
+          "path": "data/experiments/wo-30/foreon/source-01/SrjaZkqmGyY.mp4"
+        },
+        {
+          "id": "secondary",
+          "youtubeId": "0tx5gg9Vjco",
+          "title": "포레온84A · 사전점검 방문기 (좌우 반전형·여러 세대)",
+          "sameUnit": false,
+          "path": "data/experiments/wo-21/source/0tx5gg9Vjco.mp4"
+        }
+      ],
+      "prior_manual_dependencies": [
+        "published home geometry/window positions",
+        "existing agent-labelled room video intervals"
+      ]
+    },
+    "bangbae84a": {
+      "home_id": "bangbae84a-mesh-v2",
+      "home_path": "viewer/public/homes/bangbae84a-mesh-v2.json",
+      "publication": "configs/publication/bangbae84a-furnished.json",
+      "room_video_config": "configs/room-video/bangbae84a.json",
+      "videos": [
+        {
+          "id": "primary",
+          "youtubeId": "PwfLoA6u53s",
+          "title": "디에이치 방배 84A 내부 투어",
+          "sameUnit": "unknown",
+          "path": "data/experiments/wo-15/videos/PwfLoA6u53s.mp4"
+        }
+      ],
+      "prior_manual_dependencies": [
+        "published home geometry/window positions",
+        "existing agent-labelled room video intervals"
+      ]
+    },
+    "pyeongchon84b": {
+      "home_id": "pyeongchon84b-mesh-v21",
+      "home_path": "viewer/public/homes/pyeongchon84b-mesh-v21.json",
+      "publication": "configs/publication/pyeongchon84b-furnished.json",
+      "room_video_config": "configs/room-video/pyeongchon84b.json",
+      "videos": [
+        {
+          "id": "primary",
+          "youtubeId": "ISewZ5b_69E",
+          "title": "평촌 래미안푸르지오 84B 집 소개",
+          "sameUnit": "unknown",
+          "path": "data/raw/pyeongchon84b/ISewZ5b_69E.mp4"
+        }
+      ],
+      "prior_manual_dependencies": [
+        "published home geometry/window positions",
+        "existing agent-labelled room video intervals"
+      ]
+    },
+    "suwon84a": {
+      "home_id": "suwon84a-mesh-v7",
+      "home_path": "viewer/public/homes/suwon84a-mesh-v7.json",
+      "publication": "configs/publication/suwon84a-furnished.json",
+      "room_video_config": "configs/room-video/suwon84a.json",
+      "videos": [
+        {
+          "id": "primary",
+          "youtubeId": "-jvetwGNUi8",
+          "title": "수원 아이파크시티 84A · 침실1·2 통합 옵션 영상",
+          "sameUnit": "unknown",
+          "path": "data/raw/suwon84a/-jvetwGNUi8.mp4"
+        }
+      ],
+      "prior_manual_dependencies": [
+        "published home geometry/window positions",
+        "existing agent-labelled room video intervals"
+      ]
+    },
+    "suwon84aot": {
+      "home_id": "suwon84aot-mesh-v2",
+      "home_path": "viewer/public/homes/suwon84aot-mesh-v2.json",
+      "publication": "configs/publication/suwon84aot-furnished.json",
+      "room_video_config": "configs/room-video/suwon84aot.json",
+      "videos": [
+        {
+          "id": "primary",
+          "youtubeId": "CN65QHSaWDE",
+          "title": "수원 아이파크시티 84A OT 공식 소개",
+          "sameUnit": "unknown",
+          "path": "data/raw/suwon84aot/CN65QHSaWDE.mp4"
+        }
+      ],
+      "prior_manual_dependencies": [
+        "published home geometry/window positions",
+        "existing agent-labelled room video intervals"
+      ]
+    },
+    "woomioryong84a": {
+      "home_id": "woomioryong84a-mesh-v2",
+      "home_path": "viewer/public/homes/woomioryong84a-mesh-v2.json",
+      "publication": "configs/publication/woomioryong84a-furnished.json",
+      "room_video_config": "configs/room-video/woomioryong84a.json",
+      "videos": [
+        {
+          "id": "primary",
+          "youtubeId": "or5IGhPkiIA",
+          "title": "무안 오룡 우미린 84A · 작은방 통합 옵션 영상",
+          "sameUnit": "unknown",
+          "path": "data/research/woomi-oryong-candidate/or5IGhPkiIA.mp4"
+        }
+      ],
+      "prior_manual_dependencies": [
+        "published home geometry/window positions",
+        "existing agent-labelled room video intervals"
+      ]
+    },
+    "raycounty84a": {
+      "home_id": "raycounty84a-mesh-v1",
+      "home_path": "viewer/public/homes/raycounty84a-mesh-v1.json",
+      "publication": "configs/publication/raycounty84a.json",
+      "room_video_config": "configs/room-video/raycounty84a.json",
+      "videos": [
+        {
+          "id": "primary",
+          "youtubeId": "GqRxUGlr9Ao",
+          "title": "레이카운티84A · 사전점검 내부구조",
+          "sameUnit": true,
+          "path": "data/experiments/wo-34/raycounty84a/source-01/GqRxUGlr9Ao.mp4"
+        },
+        {
+          "id": "secondary",
+          "youtubeId": "lZ7nA4E3rfg",
+          "title": "레이카운티34평A · 다른 영상 (동일 세대 미확인)",
+          "sameUnit": false,
+          "path": "data/experiments/wo-34/raycounty84a/source-01/lZ7nA4E3rfg.mp4"
+        }
+      ],
+      "prior_manual_dependencies": [
+        "published home geometry/window positions",
+        "existing agent-labelled room video intervals"
+      ]
+    },
+    "onebailey84a": {
+      "home_id": "onebailey84a-mesh-v1",
+      "home_path": "viewer/public/homes/onebailey84a-mesh-v1.json",
+      "publication": "configs/publication/onebailey84a.json",
+      "room_video_config": "configs/room-video/onebailey84a.json",
+      "videos": [
+        {
+          "id": "primary",
+          "youtubeId": "j2iXHXIzFbQ",
+          "title": "원베일리84A · 기준 영상",
+          "sameUnit": true,
+          "path": "data/experiments/wo-34/onebailey84a/source-02/j2iXHXIzFbQ.mp4"
+        },
+        {
+          "id": "secondary",
+          "youtubeId": "sCIYGN3TH7g",
+          "title": "원베일리84A · 다른 세대·좌우형 참고",
+          "sameUnit": false,
+          "path": "data/experiments/wo-34/onebailey84a/source-01/sCIYGN3TH7g.mp4"
+        }
+      ],
+      "prior_manual_dependencies": [
+        "published home geometry/window positions",
+        "existing agent-labelled room video intervals"
+      ]
+    }
+  }
+}

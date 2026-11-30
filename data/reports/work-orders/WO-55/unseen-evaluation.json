@@ -1,0 +1,156 @@
+{
+  "created_at": "2026-10-28T05:09:35.291383+00:00",
+  "rows": [
+    {
+      "id": "dongtan-a81-84a",
+      "axes": {
+        "x": {
+          "printed_total_m": 14.84,
+          "pixel_span": 1247.0,
+          "predicted_total_m": 14.723152155738685,
+          "error_percent": -0.7873843952918791,
+          "whole_house": true
+        },
+        "z": {
+          "printed_total_m": 9.275,
+          "pixel_span": 778.0,
+          "predicted_total_m": 9.185735667333358,
+          "error_percent": -0.9624186810419655,
+          "whole_house": true
+        }
+      },
+      "completeness": {
+        "boundary_wall_pixels": 3812,
+        "outside_boundary_pixels": 0,
+        "missing_fraction": 0.0,
+        "accepted": true,
+        "status": "measurable",
+        "threshold": 0.02
+      },
+      "status": "passed",
+      "maximum_individual_error_percent": 1.5246957478833423
+    },
+    {
+      "id": "dongtan-a40-84a",
+      "axes": {
+        "x": {
+          "printed_total_m": 14.54,
+          "pixel_span": 1096,
+          "predicted_total_m": 14.302950392054989,
+          "error_percent": -1.63032742740723,
+          "whole_house": true
+        },
+        "z": {
+          "printed_total_m": 10.08,
+          "pixel_span": 760,
+          "predicted_total_m": 9.918104286461489,
+          "error_percent": -1.6061082692312656,
+          "whole_house": true
+        }
+      },
+      "completeness": {
+        "boundary_wall_pixels": 3735,
+        "outside_boundary_pixels": 0,
+        "missing_fraction": 0.0,
+        "accepted": true,
+        "status": "measurable",
+        "threshold": 0.02
+      },
+      "status": "passed",
+      "maximum_individual_error_percent": 2.55897543125555
+    },
+    {
+      "id": "dongtan-a48-84a",
+      "axes": {
+        "x": {
+          "printed_total_m": 14.54,
+          "pixel_span": 1222.5,
+          "predicted_total_m": 14.158678458695324,
+          "error_percent": -2.622569059867097,
+          "whole_house": true
+        },
+        "z": {
+          "printed_total_m": 10.08,
+          "pixel_span": 846.0,
+          "predicted_total_m": 9.79815294564928,
+          "error_percent": -2.796101729669842,
+          "whole_house": true
+        }
+      },
+      "completeness": {
+        "boundary_wall_pixels": 4208,
+        "outside_boundary_pixels": 0,
+        "missing_fraction": 0.0,
+        "accepted": true,
+        "status": "measurable",
+        "threshold": 0.02
+      },
+      "status": "passed",
+      "maximum_individual_error_percent": 4.45063616831376
+    },
+    {
+      "id": "dongtan-a50-84a",
+      "axes": {
+        "x": {
+          "printed_total_m": 14.54,
+          "pixel_span": 1080.5,
+          "predicted_total_m": 14.230438869098952,
+          "error_percent": -2.1290311616303126,
+          "whole_house": true
+        },
+        "z": {
+          "printed_total_m": 10.08,
+          "pixel_span": 749.5,
+          "predicted_total_m": 9.871091098926112,
+          "error_percent": -2.0725089392250817,
+          "whole_house": true
+        }
+      },
+      "completeness": {
+        "boundary_wall_pixels": 3611,
+        "outside_boundary_pixels": 0,
+        "missing_fraction": 0.0,
+        "accepted": true,
+        "status": "measurable",
+        "threshold": 0.02
+      },
+      "status": "passed",
+      "maximum_individual_error_percent": 3.478415054319861
+    },
+    {
+      "id": "dongtan-a69-84a",
+      "axes": {
+        "x": {
+          "printed_total_m": 14.6,
+          "pixel_span": 1034,
+          "predicted_total_m": 14.381931399571448,
+          "error_percent": -1.4936205508804923,
+          "whole_house": true
+        },
+        "z": {
+          "printed_total_m": 10.08,
+          "pixel_span": 714.5,
+          "predicted_total_m": 9.937998051251256,
+          "error_percent": -1.4087494915550058,
+          "whole_house": true
+        }
+      },
+      "completeness": {
+        "boundary_wall_pixels": 3348,
+        "outside_boundary_pixels": 0,
+        "missing_fraction": 0.0,
+        "accepted": true,
+        "status": "measurable",
+        "threshold": 0.02
+      },
+      "status": "passed",
+      "maximum_individual_error_percent": 2.827362632396613
+    }
+  ],
+  "measured_passes": 5,
+  "safe_rejections": 0,
+  "silent_failures": 0,
+  "status": "accepted",
+  "predictions_sha256": "7c5a933f32d1464c89566024f89cfcf6665d30590c5a1e522ed9122eda526fd0",
+  "truth_sha256": "8c8871d47be9686690678d70bb2cdd6c6e8e0e92d81e880b927525a1995f88cd"
+}

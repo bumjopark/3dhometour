@@ -1,0 +1,314 @@
+{
+  "version": 5,
+  "enabled": true,
+  "purpose": "Exact printed room labels and explicit compound aliases only; WO-107 evaluates against precommitted known-source truth (old15 + newly registered9). Unknown labels remain review items; no geometry overrides.",
+  "rooms": [
+    {
+      "kind": "living",
+      "canonical": "거실",
+      "aliases": [
+        "거실"
+      ]
+    },
+    {
+      "kind": "bedroom",
+      "canonical": "침실",
+      "aliases": [
+        "침실",
+        "방"
+      ]
+    },
+    {
+      "kind": "bedroom",
+      "canonical": "안방",
+      "aliases": [
+        "안방",
+        "부부침실",
+        "마스터룸"
+      ]
+    },
+    {
+      "kind": "kitchen",
+      "canonical": "주방",
+      "aliases": [
+        "주방"
+      ]
+    },
+    {
+      "kind": "kitchen",
+      "canonical": "식당",
+      "aliases": [
+        "식당"
+      ]
+    },
+    {
+      "kind": "kitchen",
+      "canonical": "주방식당",
+      "aliases": [
+        "주방식당",
+        "식당주방"
+      ]
+    },
+    {
+      "kind": "bath",
+      "canonical": "욕실",
+      "aliases": [
+        "욕실",
+        "화장실"
+      ]
+    },
+    {
+      "kind": "bath",
+      "canonical": "부부욕실",
+      "aliases": [
+        "부부욕실",
+        "안방욕실"
+      ]
+    },
+    {
+      "kind": "bath",
+      "canonical": "공용욕실",
+      "aliases": [
+        "공용욕실",
+        "공동욕실",
+        "가족욕실"
+      ]
+    },
+    {
+      "kind": "dress",
+      "canonical": "드레스룸",
+      "aliases": [
+        "드레스룸",
+        "드레스실"
+      ]
+    },
+    {
+      "kind": "dress",
+      "canonical": "파우더룸",
+      "aliases": [
+        "파우더룸",
+        "파우더실",
+        "파우더"
+      ]
+    },
+    {
+      "kind": "alpha",
+      "canonical": "알파룸",
+      "aliases": [
+        "알파룸",
+        "알파공간"
+      ]
+    },
+    {
+      "kind": "alpha",
+      "canonical": "멀티룸",
+      "aliases": [
+        "멀티룸"
+      ]
+    },
+    {
+      "kind": "alpha",
+      "canonical": "서재",
+      "aliases": [
+        "서재",
+        "스터디룸"
+      ]
+    },
+    {
+      "kind": "utility",
+      "canonical": "다목적실",
+      "aliases": [
+        "다목적실"
+      ]
+    },
+    {
+      "kind": "utility",
+      "canonical": "다용도실",
+      "aliases": [
+        "다용도실",
+        "세탁실",
+        "세탁공간"
+      ]
+    },
+    {
+      "kind": "utility",
+      "canonical": "팬트리",
+      "aliases": [
+        "팬트리",
+        "펜트리"
+      ]
+    },
+    {
+      "kind": "utility",
+      "canonical": "주방팬트리",
+      "aliases": [
+        "주방팬트리",
+        "주방펜트리"
+      ]
+    },
+    {
+      "kind": "utility",
+      "canonical": "현관팬트리",
+      "aliases": [
+        "현관팬트리",
+        "현관펜트리"
+      ]
+    },
+    {
+      "kind": "utility",
+      "canonical": "실외기실",
+      "aliases": [
+        "실외기실",
+        "실외기공간"
+      ]
+    },
+    {
+      "kind": "utility",
+      "canonical": "대피공간",
+      "aliases": [
+        "대피공간",
+        "대피실"
+      ]
+    },
+    {
+      "kind": "utility",
+      "canonical": "실외기실대피공간",
+      "aliases": [
+        "실외기실대피공간",
+        "대피공간실외기실"
+      ]
+    },
+    {
+      "kind": "utility",
+      "canonical": "케어룸",
+      "aliases": [
+        "케어룸"
+      ]
+    },
+    {
+      "kind": "balcony",
+      "canonical": "발코니",
+      "aliases": [
+        "발코니",
+        "베란다"
+      ]
+    },
+    {
+      "kind": "balcony",
+      "canonical": "오픈발코니",
+      "aliases": [
+        "오픈발코니"
+      ]
+    },
+    {
+      "kind": "entry",
+      "canonical": "현관",
+      "aliases": [
+        "현관"
+      ]
+    },
+    {
+      "kind": "utility",
+      "canonical": "현관창고",
+      "aliases": [
+        "현관창고"
+      ]
+    },
+    {
+      "kind": "utility",
+      "canonical": "수납공간",
+      "aliases": [
+        "수납공간"
+      ]
+    }
+  ],
+  "nonroom_patterns": [
+    {
+      "id": "standalone-option-number-or-punctuation",
+      "pattern": "[\\d\\W_]+",
+      "reason": "A nonempty glyph string without letters is not a room name; never borrow a neighboring label from a padded OCR crop. NFKC is applied only for this test."
+    }
+  ],
+  "nonrooms": [
+    "하향식피난구",
+    "하향식",
+    "피난구",
+    "PD",
+    "AD",
+    "설비",
+    "신발장",
+    "수납",
+    "붙박이장",
+    "냉장고",
+    "김치냉장고",
+    "세탁기",
+    "에어컨",
+    "옵션",
+    "확장",
+    "비확장",
+    "유상선택",
+    "기본형"
+  ],
+  "allowed_equipment_suffixes": [
+    {
+      "room": "실외기실",
+      "suffixes": [
+        "하향식피난구",
+        "하향식",
+        "피난구"
+      ]
+    }
+  ],
+  "independent_reader": {
+    "method": "four-overlapping-source-tiles",
+    "tile_overlap_fraction": 0.24,
+    "native_view_long_side": 1200,
+    "minimum_confidence": 0.9,
+    "duplicate_radius_fraction": 0.08,
+    "partial_edge_fraction": 0.08,
+    "partial_compound_edge_separators": "/|·ㆍ",
+    "stacked_parenthetical": {
+      "enabled": true,
+      "maximum_horizontal_fraction": 0.01,
+      "maximum_vertical_fraction": 0.05,
+      "evidence": "Only explicit balanced same-tile source qualifiers; no OCR names, expected count or geometry used"
+    }
+  },
+  "acceptance_evidence": "data/reports/work-orders/WO-101/inventory-reconciled-01/acceptance.json",
+  "shared_fix_evidence": "data/reports/work-orders/WO-103/shared-fix-evidence.json",
+  "numbered_qualifier_aliases": [
+    {
+      "kind": "bedroom",
+      "numbered_aliases": [
+        "침실",
+        "방"
+      ],
+      "qualifier_aliases": [
+        "안방",
+        "부부침실",
+        "마스터룸"
+      ],
+      "canonical_numbered": "침실",
+      "canonical_qualifier": "안방",
+      "syntax": "numbered(qualifier) or qualifier(numbered); explicit balanced parentheses required; positive observed number retained"
+    }
+  ],
+  "evaluation_report": "data/reports/work-orders/WO-107/inventory-acceptance.json",
+  "bounded_reader": {
+    "method": "original-glyph-roi-neutral-border-any-text",
+    "neutral_border_px": 12,
+    "neutral_rgb": [
+      255,
+      255,
+      255
+    ],
+    "display_scale": 4,
+    "retain_valid_cross_kind": true,
+    "fragment_transcription": {
+      "enabled": true,
+      "minimum_characters": 2,
+      "purpose": "Preserve literal proper substrings of configured source names; fragments remain unknown and cannot create rooms without the separate exact, spatially validated join.",
+      "minimum_source_korean_characters": 2
+    }
+  }
+}

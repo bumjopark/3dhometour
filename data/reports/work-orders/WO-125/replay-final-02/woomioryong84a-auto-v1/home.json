@@ -1,0 +1,1449 @@
+{
+  "schemaVersion": 1,
+  "id": "woomioryong84a-auto-v1",
+  "kind": "floorplan",
+  "title": "우미 오룡 84A · 자동 생성 2차 · 개발용",
+  "description": "원본 도면·영상만으로 생성한 비교용 초안. 방 이름·벽·창·예시 가구·영상 배정은 확인 필요이며 실측 복원이 아닙니다.",
+  "units": "meters",
+  "floor": {
+    "minX": 0,
+    "maxX": 14.3294118,
+    "minZ": 0,
+    "maxZ": 9.4352941,
+    "y": 0,
+    "footprint": [
+      [
+        0,
+        0
+      ],
+      [
+        10.7529412,
+        0
+      ],
+      [
+        10.7529412,
+        2.4235294
+      ],
+      [
+        14.3294118,
+        2.4235294
+      ],
+      [
+        14.3294118,
+        9.4352941
+      ],
+      [
+        0,
+        9.4352941
+      ]
+    ]
+  },
+  "eyeHeight": 1.6,
+  "start": {
+    "x": 4.4205882,
+    "z": 8.829411799999999,
+    "yaw": 5.6941366846315,
+    "pitch": -0.04
+  },
+  "rooms": [
+    {
+      "id": "kitchen1",
+      "name": "주방",
+      "bounds": [
+        4.9647059,
+        0,
+        10.2823529,
+        4.2294118
+      ],
+      "spawn": [
+        6.6,
+        1.5
+      ],
+      "color": "#ded8cb",
+      "evidence": "원본 도면 OCR + 벽선 자동 초안 · 확인 필요",
+      "autoKind": "kitchen",
+      "yaw": 3.141592653589793,
+      "pitch": -0.04
+    },
+    {
+      "id": "bath1",
+      "name": "부부욕실",
+      "bounds": [
+        2.1529412,
+        2.8470588,
+        4.4729412,
+        4.1882353
+      ],
+      "spawn": [
+        2.16,
+        3.96
+      ],
+      "color": "#ded8cb",
+      "evidence": "원본 도면 OCR + 벽선 자동 초안 · 확인 필요",
+      "autoKind": "bath",
+      "yaw": -1.4222733392925622,
+      "pitch": -0.44194348249216986
+    },
+    {
+      "id": "bath2",
+      "name": "공용욕실",
+      "bounds": [
+        12.5647059,
+        3.4094118,
+        14.219411800000001,
+        5.4964706
+      ],
+      "spawn": [
+        12.6,
+        5.16
+      ],
+      "color": "#ded8cb",
+      "evidence": "원본 도면 OCR + 벽선 자동 초안 · 확인 필요",
+      "autoKind": "bath",
+      "yaw": -0.719438086724211,
+      "pitch": -0.3340007957911823
+    },
+    {
+      "id": "bedroom1",
+      "name": "안방",
+      "bounds": [
+        0.4941176,
+        4.3764706,
+        3.8588235,
+        9.4117647
+      ],
+      "spawn": [
+        2.1,
+        6
+      ],
+      "color": "#ded8cb",
+      "evidence": "원본 도면 OCR + 벽선 자동 초안 · 확인 필요",
+      "autoKind": "bedroom",
+      "yaw": 3.5342917352885173,
+      "pitch": -0.04
+    },
+    {
+      "id": "living1",
+      "name": "거실",
+      "bounds": [
+        4.0705882,
+        4.2294118,
+        8.3058824,
+        9.4117647
+      ],
+      "spawn": [
+        4.4205882,
+        8.829411799999999
+      ],
+      "color": "#ded8cb",
+      "evidence": "원본 도면 OCR + 벽선 자동 초안 · 확인 필요",
+      "autoKind": "living",
+      "yaw": 5.6941366846315,
+      "pitch": -0.04
+    },
+    {
+      "id": "bedroom2",
+      "name": "침실2",
+      "bounds": [
+        8.4705882,
+        5.6705882,
+        11.1058824,
+        9.4117647
+      ],
+      "spawn": [
+        9.75,
+        7.35
+      ],
+      "color": "#ded8cb",
+      "evidence": "원본 도면 OCR + 벽선 자동 초안 · 확인 필요",
+      "autoKind": "bedroom",
+      "yaw": 5.497787143782138,
+      "pitch": -0.04
+    },
+    {
+      "id": "bedroom3",
+      "name": "침실1",
+      "bounds": [
+        11.2705882,
+        5.6705882,
+        13.9764706,
+        9.4117647
+      ],
+      "spawn": [
+        12.6,
+        7.35
+      ],
+      "color": "#ded8cb",
+      "evidence": "원본 도면 OCR + 벽선 자동 초안 · 확인 필요",
+      "autoKind": "bedroom",
+      "yaw": 5.497787143782138,
+      "pitch": -0.04
+    }
+  ],
+  "walls": [
+    {
+      "id": "auto-wall-0",
+      "from": [
+        0,
+        0
+      ],
+      "to": [
+        0.8,
+        0
+      ],
+      "thickness": 0.22,
+      "height": 2.4
+    },
+    {
+      "id": "auto-wall-1",
+      "from": [
+        1.7882353,
+        0
+      ],
+      "to": [
+        3.0823529,
+        0
+      ],
+      "thickness": 0.22,
+      "height": 2.4
+    },
+    {
+      "id": "auto-wall-2",
+      "from": [
+        4.3294118,
+        0
+      ],
+      "to": [
+        5.5294118,
+        0
+      ],
+      "thickness": 0.22,
+      "height": 2.4
+    },
+    {
+      "id": "auto-wall-3",
+      "from": [
+        6.7764706,
+        0
+      ],
+      "to": [
+        8.5647059,
+        0
+      ],
+      "thickness": 0.22,
+      "height": 2.4
+    },
+    {
+      "id": "auto-wall-4",
+      "from": [
+        9.8352941,
+        0
+      ],
+      "to": [
+        10.7529412,
+        0
+      ],
+      "thickness": 0.22,
+      "height": 2.4
+    },
+    {
+      "id": "auto-wall-5",
+      "from": [
+        10.7529412,
+        0
+      ],
+      "to": [
+        10.7529412,
+        2.4235294
+      ],
+      "thickness": 0.22,
+      "height": 2.4
+    },
+    {
+      "id": "auto-wall-6",
+      "from": [
+        10.7529412,
+        2.4235294
+      ],
+      "to": [
+        10.9411765,
+        2.4235294
+      ],
+      "thickness": 0.22,
+      "height": 2.4
+    },
+    {
+      "id": "auto-wall-7",
+      "from": [
+        12,
+        2.4235294
+      ],
+      "to": [
+        14.3294118,
+        2.4235294
+      ],
+      "thickness": 0.22,
+      "height": 2.4
+    },
+    {
+      "id": "auto-wall-8",
+      "from": [
+        14.3294118,
+        2.4235294
+      ],
+      "to": [
+        14.3294118,
+        9.4352941
+      ],
+      "thickness": 0.22,
+      "height": 2.4
+    },
+    {
+      "id": "auto-wall-9",
+      "from": [
+        0,
+        9.4352941
+      ],
+      "to": [
+        0.7294118,
+        9.4352941
+      ],
+      "thickness": 0.22,
+      "height": 2.4
+    },
+    {
+      "id": "auto-wall-10",
+      "from": [
+        1.7411765,
+        9.4352941
+      ],
+      "to": [
+        2.0235294,
+        9.4352941
+      ],
+      "thickness": 0.22,
+      "height": 2.4
+    },
+    {
+      "id": "auto-wall-11",
+      "from": [
+        3.8352941,
+        9.4352941
+      ],
+      "to": [
+        4.5411765,
+        9.4352941
+      ],
+      "thickness": 0.22,
+      "height": 2.4
+    },
+    {
+      "id": "auto-wall-12",
+      "from": [
+        7.8588235,
+        9.4352941
+      ],
+      "to": [
+        8.8470588,
+        9.4352941
+      ],
+      "thickness": 0.22,
+      "height": 2.4
+    },
+    {
+      "id": "auto-wall-13",
+      "from": [
+        10.7529412,
+        9.4352941
+      ],
+      "to": [
+        11.6705882,
+        9.4352941
+      ],
+      "thickness": 0.22,
+      "height": 2.4
+    },
+    {
+      "id": "auto-wall-14",
+      "from": [
+        13.6,
+        9.4352941
+      ],
+      "to": [
+        14.3294118,
+        9.4352941
+      ],
+      "thickness": 0.22,
+      "height": 2.4
+    },
+    {
+      "id": "auto-wall-15",
+      "from": [
+        0,
+        0
+      ],
+      "to": [
+        0,
+        9.4352941
+      ],
+      "thickness": 0.22,
+      "height": 2.4
+    },
+    {
+      "id": "auto-wall-16",
+      "from": [
+        2.0941176,
+        2.1647059
+      ],
+      "to": [
+        4.6588235,
+        2.1647059
+      ],
+      "thickness": 0.16,
+      "height": 2.4
+    },
+    {
+      "id": "auto-wall-17",
+      "from": [
+        9.2235294,
+        2.3647059
+      ],
+      "to": [
+        10.6352941,
+        2.3647059
+      ],
+      "thickness": 0.16,
+      "height": 2.4
+    },
+    {
+      "id": "auto-wall-18",
+      "from": [
+        2.0941176,
+        2.7529412
+      ],
+      "to": [
+        3.7176471,
+        2.7529412
+      ],
+      "thickness": 0.16,
+      "height": 2.4
+    },
+    {
+      "id": "auto-wall-19",
+      "from": [
+        3.6,
+        3.0235294
+      ],
+      "to": [
+        4.6588235,
+        3.0235294
+      ],
+      "thickness": 0.16,
+      "height": 2.4
+    },
+    {
+      "id": "auto-wall-20",
+      "from": [
+        12.4,
+        3.3294118
+      ],
+      "to": [
+        14.2117647,
+        3.3294118
+      ],
+      "thickness": 0.16,
+      "height": 2.4
+    },
+    {
+      "id": "auto-wall-21",
+      "from": [
+        8.4705882,
+        4.2588235
+      ],
+      "to": [
+        10.8235294,
+        4.2588235
+      ],
+      "thickness": 0.16,
+      "height": 2.4
+    },
+    {
+      "id": "auto-wall-22",
+      "from": [
+        2.0941176,
+        4.2823529
+      ],
+      "to": [
+        4.6588235,
+        4.2823529
+      ],
+      "thickness": 0.16,
+      "height": 2.4
+    },
+    {
+      "id": "auto-wall-23",
+      "from": [
+        12.1176471,
+        5.5764706
+      ],
+      "to": [
+        14.2117647,
+        5.5764706
+      ],
+      "thickness": 0.16,
+      "height": 2.4
+    },
+    {
+      "id": "auto-wall-24",
+      "from": [
+        9.3176471,
+        5.5882353
+      ],
+      "to": [
+        11.2470588,
+        5.5882353
+      ],
+      "thickness": 0.16,
+      "height": 2.4
+    },
+    {
+      "id": "auto-wall-25",
+      "from": [
+        0.0941176,
+        7.8352941
+      ],
+      "to": [
+        2.1176471,
+        7.8352941
+      ],
+      "thickness": 0.16,
+      "height": 2.4
+    },
+    {
+      "id": "auto-wall-26",
+      "from": [
+        2.1529412,
+        0.0941176
+      ],
+      "to": [
+        2.1529412,
+        3.5058824
+      ],
+      "thickness": 0.16,
+      "height": 2.4
+    },
+    {
+      "id": "auto-wall-27",
+      "from": [
+        4.6117647,
+        0.0941176
+      ],
+      "to": [
+        4.6117647,
+        1.2470588
+      ],
+      "thickness": 0.16,
+      "height": 2.4
+    },
+    {
+      "id": "auto-wall-28",
+      "from": [
+        8.5058824,
+        0.0941176
+      ],
+      "to": [
+        8.5058824,
+        1.2
+      ],
+      "thickness": 0.16,
+      "height": 2.4
+    },
+    {
+      "id": "auto-wall-29",
+      "from": [
+        4.5529412,
+        2.0941176
+      ],
+      "to": [
+        4.5529412,
+        4.3529412
+      ],
+      "thickness": 0.16,
+      "height": 2.4
+    },
+    {
+      "id": "auto-wall-30",
+      "from": [
+        9.2823529,
+        2.3294118
+      ],
+      "to": [
+        9.2823529,
+        4.3764706
+      ],
+      "thickness": 0.16,
+      "height": 2.4
+    },
+    {
+      "id": "auto-wall-31",
+      "from": [
+        12.4705882,
+        2.5176471
+      ],
+      "to": [
+        12.4705882,
+        4.8
+      ],
+      "thickness": 0.16,
+      "height": 2.4
+    },
+    {
+      "id": "auto-wall-32",
+      "from": [
+        3.9647059,
+        5.3411765
+      ],
+      "to": [
+        3.9647059,
+        9.3411765
+      ],
+      "thickness": 0.16,
+      "height": 2.4
+    },
+    {
+      "id": "auto-wall-33",
+      "from": [
+        8.3882353,
+        5.5294118
+      ],
+      "to": [
+        8.3882353,
+        9.3411765
+      ],
+      "thickness": 0.16,
+      "height": 2.4
+    },
+    {
+      "id": "auto-wall-34",
+      "from": [
+        11.1882353,
+        5.5294118
+      ],
+      "to": [
+        11.1882353,
+        9.3411765
+      ],
+      "thickness": 0.16,
+      "height": 2.4
+    },
+    {
+      "id": "backing-auto-window-0-34",
+      "from": [
+        0.8,
+        0
+      ],
+      "to": [
+        1.7882353,
+        0
+      ],
+      "thickness": 0.16,
+      "height": 2.4
+    },
+    {
+      "id": "backing-auto-window-0-131",
+      "from": [
+        3.0823529,
+        0
+      ],
+      "to": [
+        4.3294118,
+        0
+      ],
+      "thickness": 0.16,
+      "height": 2.4
+    },
+    {
+      "id": "backing-auto-window-0-235",
+      "from": [
+        5.5294118,
+        0
+      ],
+      "to": [
+        6.7764706,
+        0
+      ],
+      "thickness": 0.16,
+      "height": 2.4
+    },
+    {
+      "id": "backing-auto-window-0-364",
+      "from": [
+        8.5647059,
+        0
+      ],
+      "to": [
+        9.8352941,
+        0
+      ],
+      "thickness": 0.16,
+      "height": 2.4
+    },
+    {
+      "id": "backing-auto-window-2-8",
+      "from": [
+        10.9411765,
+        2.4235294
+      ],
+      "to": [
+        12,
+        2.4235294
+      ],
+      "thickness": 0.16,
+      "height": 2.4
+    },
+    {
+      "id": "backing-auto-window-4-31",
+      "from": [
+        0.7294118,
+        9.4352941
+      ],
+      "to": [
+        1.7411765,
+        9.4352941
+      ],
+      "thickness": 0.16,
+      "height": 2.4
+    },
+    {
+      "id": "backing-auto-window-4-86",
+      "from": [
+        2.0235294,
+        9.4352941
+      ],
+      "to": [
+        3.8352941,
+        9.4352941
+      ],
+      "thickness": 0.16,
+      "height": 2.4
+    },
+    {
+      "id": "backing-auto-window-4-193",
+      "from": [
+        4.5411765,
+        9.4352941
+      ],
+      "to": [
+        7.8588235,
+        9.4352941
+      ],
+      "thickness": 0.16,
+      "height": 2.4
+    },
+    {
+      "id": "backing-auto-window-4-376",
+      "from": [
+        8.8470588,
+        9.4352941
+      ],
+      "to": [
+        10.7529412,
+        9.4352941
+      ],
+      "thickness": 0.16,
+      "height": 2.4
+    },
+    {
+      "id": "backing-auto-window-4-496",
+      "from": [
+        11.6705882,
+        9.4352941
+      ],
+      "to": [
+        13.6,
+        9.4352941
+      ],
+      "thickness": 0.16,
+      "height": 2.4
+    }
+  ],
+  "openings": [
+    {
+      "id": "auto-door-0",
+      "kind": "doorway",
+      "from": [
+        8.3882353,
+        5.5882353
+      ],
+      "to": [
+        9.3176471,
+        5.5882353
+      ],
+      "connects": [
+        "living1",
+        "bedroom2"
+      ],
+      "evidence": "자동 벽 틈과 인접 공간에서 추정한 방문. 실제 문짝 방향 미확인."
+    },
+    {
+      "id": "auto-door-1",
+      "kind": "doorway",
+      "from": [
+        3.9647059,
+        4.2823529
+      ],
+      "to": [
+        3.9647059,
+        5.3411765
+      ],
+      "connects": [
+        "bedroom1",
+        "living1"
+      ],
+      "evidence": "자동 벽 틈과 인접 공간에서 추정한 방문. 실제 문짝 방향 미확인."
+    }
+  ],
+  "exclusions": [],
+  "sources": {
+    "video": "https://www.youtube.com/watch?v=or5IGhPkiIA",
+    "floorplan": "https://mor.lynn.co.kr/space-view-01"
+  },
+  "alignment": {
+    "status": "unverified",
+    "notes": "자동 생성 초안; 영상 카메라 정합 미검증."
+  },
+  "scaleEstimation": {
+    "status": "estimated",
+    "confidence": "low",
+    "metersPerPixel": 0.023529411764705882,
+    "metersPerPixelAxes": [
+      0.023529411764705882,
+      0.023529411764705882
+    ],
+    "axesVerified": [
+      true,
+      false
+    ],
+    "axisMethods": [
+      "consistent-partial-dimensions",
+      "unverified"
+    ],
+    "referenceLengthMeters": 2.8,
+    "referencePixels": 119,
+    "evidence": "인쇄 치수와 가는 치수선 자동 검출. 두 축은 별도 추정하며 미관측 축은 다른 축을 가정해 사용합니다. 실측 아님.",
+    "assumptions": [
+      "미터 축척 추정; 현장 실측 없음."
+    ]
+  },
+  "splat": null,
+  "metrics": {
+    "gpuSeconds": null,
+    "manualMinutes": null,
+    "costAmount": null,
+    "currency": null
+  },
+  "uncertainties": [
+    "자동 초안: 벽·창·방 종류와 축척 모두 확인 필요.",
+    "가구는 일반 규칙 예시이며 실제 배치가 아님.",
+    "두 영상의 동일 세대·반전 여부 미확인.",
+    "실내 사진 정합 없음. 창밖 후보는 별도 검증 후 비교하며 미승격 면은 예시 풍경."
+  ],
+  "automation": {
+    "status": "needs_review",
+    "method": "image-cv-ocr-rules",
+    "manualCoordinatePairs": 0,
+    "sourcePlanSha256": "a78be237921be90f45d8ea83a4f96d6260fe3e79aacd00360bafd0620128a717"
+  },
+  "meshInterior": {
+    "schemaVersion": 1,
+    "status": "automatic-draft",
+    "metricVerified": false,
+    "description": "자동 창 위치 초안. 높이와 재질은 예시.",
+    "evidenceUrl": "./evidence/woomioryong84a-auto-v1/index.json",
+    "roomIds": [
+      "kitchen1",
+      "bath1",
+      "bath2",
+      "bedroom1",
+      "living1",
+      "bedroom2",
+      "bedroom3"
+    ],
+    "surfaces": {
+      "floor": {
+        "color": "#c9b898",
+        "roughness": 0.8,
+        "metalness": 0
+      },
+      "wall": {
+        "color": "#eeeae0",
+        "roughness": 0.9,
+        "metalness": 0
+      }
+    },
+    "fixtures": [
+      {
+        "id": "auto-window-0-34",
+        "type": "window",
+        "position": [
+          1.29411765,
+          1.45,
+          0.06
+        ],
+        "size": [
+          0.9082353,
+          1.6,
+          0.08
+        ],
+        "rotationY": 0,
+        "collision": false,
+        "confidence": "low",
+        "evidence": "외곽 벽선 사이 밝은 구간 자동 검출. 창 여부·높이 확인 필요.",
+        "material": {
+          "color": "#c9d9df",
+          "roughness": 0.4,
+          "metalness": 0
+        }
+      },
+      {
+        "id": "auto-window-0-131",
+        "type": "window",
+        "position": [
+          3.70588235,
+          1.45,
+          0.06
+        ],
+        "size": [
+          1.1670588999999998,
+          1.6,
+          0.08
+        ],
+        "rotationY": 0,
+        "collision": false,
+        "confidence": "low",
+        "evidence": "외곽 벽선 사이 밝은 구간 자동 검출. 창 여부·높이 확인 필요.",
+        "material": {
+          "color": "#c9d9df",
+          "roughness": 0.4,
+          "metalness": 0
+        }
+      },
+      {
+        "id": "auto-window-0-235",
+        "type": "window",
+        "position": [
+          6.1529412,
+          1.45,
+          0.06
+        ],
+        "size": [
+          1.1670587999999995,
+          1.6,
+          0.08
+        ],
+        "rotationY": 0,
+        "collision": false,
+        "confidence": "low",
+        "evidence": "외곽 벽선 사이 밝은 구간 자동 검출. 창 여부·높이 확인 필요.",
+        "material": {
+          "color": "#c9d9df",
+          "roughness": 0.4,
+          "metalness": 0
+        }
+      },
+      {
+        "id": "auto-window-0-364",
+        "type": "window",
+        "position": [
+          9.2,
+          1.45,
+          0.06
+        ],
+        "size": [
+          1.1905882000000005,
+          1.6,
+          0.08
+        ],
+        "rotationY": 0,
+        "collision": false,
+        "confidence": "low",
+        "evidence": "외곽 벽선 사이 밝은 구간 자동 검출. 창 여부·높이 확인 필요.",
+        "material": {
+          "color": "#c9d9df",
+          "roughness": 0.4,
+          "metalness": 0
+        }
+      },
+      {
+        "id": "auto-window-2-8",
+        "type": "window",
+        "position": [
+          11.470588249999999,
+          1.45,
+          2.4835294
+        ],
+        "size": [
+          0.9788235000000008,
+          1.6,
+          0.08
+        ],
+        "rotationY": 0,
+        "collision": false,
+        "confidence": "low",
+        "evidence": "외곽 벽선 사이 밝은 구간 자동 검출. 창 여부·높이 확인 필요.",
+        "material": {
+          "color": "#c9d9df",
+          "roughness": 0.4,
+          "metalness": 0
+        }
+      },
+      {
+        "id": "auto-window-4-31",
+        "type": "window",
+        "position": [
+          1.23529415,
+          1.45,
+          9.3752941
+        ],
+        "size": [
+          0.9317646999999999,
+          1.6,
+          0.08
+        ],
+        "rotationY": 3.141592653589793,
+        "collision": false,
+        "confidence": "low",
+        "evidence": "외곽 벽선 사이 밝은 구간 자동 검출. 창 여부·높이 확인 필요.",
+        "material": {
+          "color": "#c9d9df",
+          "roughness": 0.4,
+          "metalness": 0
+        }
+      },
+      {
+        "id": "auto-window-4-86",
+        "type": "window",
+        "position": [
+          2.92941175,
+          1.45,
+          9.3752941
+        ],
+        "size": [
+          1.7317646999999998,
+          1.6,
+          0.08
+        ],
+        "rotationY": 3.141592653589793,
+        "collision": false,
+        "confidence": "low",
+        "evidence": "외곽 벽선 사이 밝은 구간 자동 검출. 창 여부·높이 확인 필요.",
+        "material": {
+          "color": "#c9d9df",
+          "roughness": 0.4,
+          "metalness": 0
+        }
+      },
+      {
+        "id": "auto-window-4-193",
+        "type": "window",
+        "position": [
+          6.199999999999999,
+          1.45,
+          9.3752941
+        ],
+        "size": [
+          3.237647,
+          1.6,
+          0.08
+        ],
+        "rotationY": 3.141592653589793,
+        "collision": false,
+        "confidence": "low",
+        "evidence": "외곽 벽선 사이 밝은 구간 자동 검출. 창 여부·높이 확인 필요.",
+        "material": {
+          "color": "#c9d9df",
+          "roughness": 0.4,
+          "metalness": 0
+        }
+      },
+      {
+        "id": "auto-window-4-376",
+        "type": "window",
+        "position": [
+          9.8,
+          1.45,
+          9.3752941
+        ],
+        "size": [
+          1.8258824000000011,
+          1.6,
+          0.08
+        ],
+        "rotationY": 3.141592653589793,
+        "collision": false,
+        "confidence": "low",
+        "evidence": "외곽 벽선 사이 밝은 구간 자동 검출. 창 여부·높이 확인 필요.",
+        "material": {
+          "color": "#c9d9df",
+          "roughness": 0.4,
+          "metalness": 0
+        }
+      },
+      {
+        "id": "auto-window-4-496",
+        "type": "window",
+        "position": [
+          12.6352941,
+          1.45,
+          9.3752941
+        ],
+        "size": [
+          1.8494118000000004,
+          1.6,
+          0.08
+        ],
+        "rotationY": 3.141592653589793,
+        "collision": false,
+        "confidence": "low",
+        "evidence": "외곽 벽선 사이 밝은 구간 자동 검출. 창 여부·높이 확인 필요.",
+        "material": {
+          "color": "#c9d9df",
+          "roughness": 0.4,
+          "metalness": 0
+        }
+      },
+      {
+        "id": "auto-door-0-frame",
+        "type": "door-frame",
+        "position": [
+          8.8529412,
+          1.1,
+          5.5882353
+        ],
+        "size": [
+          1.0494118000000006,
+          2.2,
+          0.16
+        ],
+        "rotationY": 0,
+        "collision": false,
+        "confidence": "low",
+        "evidence": "자동 벽 틈과 인접 공간에서 추정한 방문. 실제 문짝 방향 미확인.",
+        "material": {
+          "color": "#ddd9d0",
+          "roughness": 0.7,
+          "metalness": 0
+        }
+      },
+      {
+        "id": "auto-door-1-frame",
+        "type": "door-frame",
+        "position": [
+          3.9647059,
+          1.1,
+          4.8117647
+        ],
+        "size": [
+          1.1788236000000003,
+          2.2,
+          0.16
+        ],
+        "rotationY": 1.5707963267948966,
+        "collision": false,
+        "confidence": "low",
+        "evidence": "자동 벽 틈과 인접 공간에서 추정한 방문. 실제 문짝 방향 미확인.",
+        "material": {
+          "color": "#ddd9d0",
+          "roughness": 0.7,
+          "metalness": 0
+        }
+      }
+    ]
+  },
+  "obstacles": [],
+  "furnishings": [
+    {
+      "id": "auto-furniture-0",
+      "room": "kitchen1",
+      "kind": "sink-unit",
+      "x": 5.5447059,
+      "z": 0.49,
+      "rotation": 0,
+      "source": "typical",
+      "evidence": {
+        "note": "방 종류와 크기·충돌 여유로 자동 규칙 배치한 예시입니다. 실제 가구 위치는 확인하지 않았습니다."
+      }
+    },
+    {
+      "id": "auto-furniture-1",
+      "room": "kitchen1",
+      "kind": "cooktop-unit",
+      "x": 5.4447059,
+      "z": 2.1147059,
+      "rotation": 0,
+      "source": "typical",
+      "evidence": {
+        "note": "방 종류와 크기·충돌 여유로 자동 규칙 배치한 예시입니다. 실제 가구 위치는 확인하지 않았습니다."
+      }
+    },
+    {
+      "id": "auto-furniture-2",
+      "room": "kitchen1",
+      "kind": "fridge",
+      "x": 7.6235294,
+      "z": 0.5075,
+      "rotation": 0,
+      "source": "typical",
+      "evidence": {
+        "note": "자동 예시 가전: 실제 벽선 auto-wall-3에 뒷면 여유 0.03m. 관측 배치 아님."
+      }
+    },
+    {
+      "id": "auto-furniture-3",
+      "room": "kitchen1",
+      "kind": "dining-four",
+      "x": 5.7347059,
+      "z": 3.2744118000000006,
+      "rotation": 0,
+      "source": "typical",
+      "evidence": {
+        "note": "방 종류와 크기·충돌 여유로 자동 규칙 배치한 예시입니다. 실제 가구 위치는 확인하지 않았습니다."
+      }
+    },
+    {
+      "id": "auto-furniture-8",
+      "room": "bedroom1",
+      "kind": "bed-single",
+      "x": 1.1741176,
+      "z": 5.6064706,
+      "rotation": 0,
+      "source": "typical",
+      "evidence": {
+        "note": "방 종류와 크기·충돌 여유로 자동 규칙 배치한 예시입니다. 실제 가구 위치는 확인하지 않았습니다."
+      }
+    },
+    {
+      "id": "auto-furniture-9",
+      "room": "bedroom1",
+      "kind": "wardrobe",
+      "x": 1.1776470999999997,
+      "z": 8.235294099999999,
+      "rotation": 0,
+      "source": "typical",
+      "evidence": {
+        "note": "실제 벽 auto-wall-25에 뒷면 전체를 붙인 공통 예시 배치. 실제 가구 위치는 미확인."
+      }
+    },
+    {
+      "id": "auto-furniture-10",
+      "room": "bedroom1",
+      "kind": "desk",
+      "x": 2.1764705500000003,
+      "z": 5.0814706,
+      "rotation": 0,
+      "source": "typical",
+      "evidence": {
+        "note": "방 종류와 크기·충돌 여유로 자동 규칙 배치한 예시입니다. 실제 가구 위치는 확인하지 않았습니다."
+      }
+    },
+    {
+      "kind": "tv-console",
+      "room": "living1",
+      "x": 4.2747059,
+      "z": 6.82058825,
+      "rotation": 1.5707963267948966,
+      "id": "auto-furniture-11",
+      "source": "typical",
+      "evidence": {
+        "note": "공통 거실 배치: 실제 벽 auto-wall-32에 뒷면 여유 0.03m. 관측 배치 아님."
+      }
+    },
+    {
+      "kind": "sofa",
+      "room": "living1",
+      "x": 7.8032353,
+      "z": 6.82058825,
+      "rotation": -1.5707963267948966,
+      "id": "auto-furniture-12",
+      "source": "typical",
+      "evidence": {
+        "note": "공통 거실 배치: 실제 벽 auto-wall-33에 뒷면 여유 0.03m. 관측 배치 아님."
+      }
+    },
+    {
+      "id": "auto-furniture-13",
+      "room": "bedroom2",
+      "kind": "bed-single",
+      "x": 9.7005882,
+      "z": 8.731764700000001,
+      "rotation": 1.5707963267948966,
+      "source": "typical",
+      "evidence": {
+        "note": "방 종류와 크기·충돌 여유로 자동 규칙 배치한 예시입니다. 실제 가구 위치는 확인하지 않았습니다."
+      }
+    },
+    {
+      "id": "auto-furniture-14",
+      "room": "bedroom2",
+      "kind": "wardrobe",
+      "x": 9.8270588,
+      "z": 5.9882353,
+      "rotation": 0,
+      "source": "typical",
+      "evidence": {
+        "note": "실제 벽 auto-wall-24에 뒷면 전체를 붙인 공통 예시 배치. 실제 가구 위치는 미확인."
+      }
+    },
+    {
+      "id": "auto-furniture-15",
+      "room": "bedroom3",
+      "kind": "bed-single",
+      "x": 12.500588200000001,
+      "z": 8.731764700000001,
+      "rotation": 1.5707963267948966,
+      "source": "typical",
+      "evidence": {
+        "note": "방 종류와 크기·충돌 여유로 자동 규칙 배치한 예시입니다. 실제 가구 위치는 확인하지 않았습니다."
+      }
+    },
+    {
+      "id": "auto-furniture-16",
+      "room": "bedroom3",
+      "kind": "wardrobe",
+      "x": 12.6717647,
+      "z": 5.976470600000001,
+      "rotation": 0,
+      "source": "typical",
+      "evidence": {
+        "note": "실제 벽 auto-wall-23에 뒷면 전체를 붙인 공통 예시 배치. 실제 가구 위치는 미확인."
+      }
+    },
+    {
+      "id": "auto-bath-bath1-shower-compact",
+      "kind": "shower-compact",
+      "room": "bath1",
+      "x": 3.4141176,
+      "z": 3.7723529000000005,
+      "rotation": 3.141592653589793,
+      "source": "typical",
+      "evidence": {
+        "note": "욕실 크기와 문 앞 여유를 고려해 함께 배치한 예시입니다. 실제 설비 위치는 확인하지 않았습니다."
+      }
+    },
+    {
+      "id": "auto-bath-bath1-toilet",
+      "kind": "toilet",
+      "room": "bath1",
+      "x": 4.043529400000001,
+      "z": 3.8148529,
+      "rotation": 3.141592653589793,
+      "source": "typical",
+      "evidence": {
+        "note": "욕실 크기와 문 앞 여유를 고려해 함께 배치한 예시입니다. 실제 설비 위치는 확인하지 않았습니다."
+      }
+    },
+    {
+      "id": "auto-bath-bath1-basin",
+      "kind": "basin",
+      "room": "bath1",
+      "x": 2.9776471000000004,
+      "z": 3.1029412,
+      "rotation": 0,
+      "source": "typical",
+      "evidence": {
+        "note": "욕실 크기와 문 앞 여유를 고려해 함께 배치한 예시입니다. 실제 설비 위치는 확인하지 않았습니다."
+      }
+    },
+    {
+      "id": "auto-bath-bath2-shower",
+      "kind": "shower",
+      "room": "bath2",
+      "x": 13.739411800000001,
+      "z": 3.8594118,
+      "rotation": -1.5707963267948966,
+      "source": "typical",
+      "evidence": {
+        "note": "욕실 크기와 문 앞 여유를 고려해 함께 배치한 예시입니다. 실제 설비 위치는 확인하지 않았습니다."
+      }
+    },
+    {
+      "id": "auto-bath-bath2-toilet",
+      "kind": "toilet",
+      "room": "bath2",
+      "x": 13.8319118,
+      "z": 4.5729412,
+      "rotation": -1.5707963267948966,
+      "source": "typical",
+      "evidence": {
+        "note": "욕실 크기와 문 앞 여유를 고려해 함께 배치한 예시입니다. 실제 설비 위치는 확인하지 않았습니다."
+      }
+    },
+    {
+      "id": "auto-bath-bath2-basin",
+      "kind": "basin",
+      "room": "bath2",
+      "x": 12.8717647,
+      "z": 3.6794118,
+      "rotation": 0,
+      "source": "typical",
+      "evidence": {
+        "note": "욕실 크기와 문 앞 여유를 고려해 함께 배치한 예시입니다. 실제 설비 위치는 확인하지 않았습니다."
+      }
+    }
+  ],
+  "furnishingProvenance": {
+    "reconstructed": false,
+    "method": "automatic-room-type-clearance-rules",
+    "catalogSha256": "9a475febd1383baf58c2a9cd357ab5a06e6affedae890fa1f6363483de807ae2"
+  },
+  "roomVideo": [
+    {
+      "room": "kitchen1",
+      "video": "video1",
+      "startSeconds": 168,
+      "endSeconds": 172
+    },
+    {
+      "room": "kitchen1",
+      "video": "video1",
+      "startSeconds": 184,
+      "endSeconds": 192
+    },
+    {
+      "room": "kitchen1",
+      "video": "video1",
+      "startSeconds": 200,
+      "endSeconds": 204
+    },
+    {
+      "room": "kitchen1",
+      "video": "video1",
+      "startSeconds": 248,
+      "endSeconds": 256
+    },
+    {
+      "room": "kitchen1",
+      "video": "video1",
+      "startSeconds": 260,
+      "endSeconds": 264
+    },
+    {
+      "room": "living1",
+      "video": "video1",
+      "startSeconds": 272,
+      "endSeconds": 292
+    }
+  ],
+  "videos": [
+    {
+      "id": "video1",
+      "youtubeId": "or5IGhPkiIA",
+      "title": "원본 영상1",
+      "sameUnit": "unknown",
+      "unitRelation": "same",
+      "unitReference": "or5IGhPkiIA",
+      "unitEvidence": "기준 영상 자체와 동일; 도면과 같은 세대인지는 미확인",
+      "unitContinuousVerified": false
+    }
+  ]
+}

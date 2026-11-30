@@ -1,0 +1,7 @@
+{
+  "enabled_curved": ["panini50"],
+  "preserve_drawing_buffer_for": ["panini50"],
+  "clear_before_warp": false,
+  "auto_aspect_threshold": 2.1,
+  "source": {"maxPixels": 6000000, "maxDimension": 8192, "maxScale": 2, "samples": 4, "sharpen": 0.45}
+}

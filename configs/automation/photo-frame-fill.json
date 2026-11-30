@@ -1,0 +1,69 @@
+{
+  "work_order": "WO-138",
+  "name": "frame-fill single-photo criterion",
+  "scope": "development; one positive (WO-62 blind), generality unverified",
+  "definition": {
+    "frame_fill": "clean outside-mask pixels / full frame pixels of the selected frame",
+    "sharpness": "sqrt(var(Laplacian)) inside the clean mask (single_photo.score_frame)"
+  },
+  "minimum_frame_fill": 0.7,
+  "minimum_sharpness": 60.0,
+  "validation_on_user_judged_faces": [
+    {
+      "home": "ujeonghanyang84",
+      "face": "face-2",
+      "user_blind": "photo-win",
+      "frame_fill": 0.769,
+      "sharpness": 93.2,
+      "passes": true,
+      "correct": true
+    },
+    {
+      "home": "ujeonghanyang84",
+      "face": "face-0",
+      "user_blind": "example-win",
+      "frame_fill": 0.014,
+      "sharpness": 9.8,
+      "passes": false,
+      "correct": true
+    },
+    {
+      "home": "foreon84a",
+      "face": "face-0",
+      "user_blind": "example-win",
+      "frame_fill": 0.166,
+      "sharpness": 9.4,
+      "passes": false,
+      "correct": true
+    },
+    {
+      "home": "foreon84a",
+      "face": "face-2",
+      "user_blind": "example-win",
+      "frame_fill": 0.025,
+      "sharpness": 28.8,
+      "passes": false,
+      "correct": true
+    },
+    {
+      "home": "onebailey84a",
+      "face": "face-2",
+      "user_blind": "example-win",
+      "frame_fill": 0.103,
+      "sharpness": 32.5,
+      "passes": false,
+      "correct": true
+    },
+    {
+      "home": "woomioryong84a",
+      "face": "face-2",
+      "user_blind": "example-win",
+      "frame_fill": 0.02,
+      "sharpness": 34.6,
+      "passes": false,
+      "correct": true
+    }
+  ],
+  "validation_passed": true,
+  "frozen_before_new_videos": true
+}

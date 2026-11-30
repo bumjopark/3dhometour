@@ -1,0 +1,38 @@
+{
+  "scope": "Comparison only: look=material-study. Approximate finishes, not observed materials.",
+  "texture_directory": "compact256",
+  "texture_max_side": 256,
+  "wood": {
+    "asset": "wood_floor",
+    "meters": 1.7,
+    "normalScale": 0.24,
+    "roughness": 0.82
+  },
+  "wall": {
+    "asset": "white_plaster_02",
+    "meters": 1,
+    "normalScale": 0.06,
+    "roughness": 1,
+    "colorStrength": 0.08
+  },
+  "tile": {
+    "asset": "marble_01",
+    "meters": 2.4,
+    "wallUnderlapFraction": 0.5,
+    "normalScale": 0.15,
+    "roughness": 0.85,
+    "colorStrength": 0.45,
+    "baseLinear": [
+      0.7,
+      0.72,
+      0.73
+    ]
+  },
+  "counter": {
+    "asset": "marble_01",
+    "meters": 1.6,
+    "normalScale": 0.16,
+    "roughness": 0.52
+  },
+  "software_furniture_details": true
+}

@@ -1,0 +1,58 @@
+{
+  "source": "data/reports/work-orders/WO-118/approved-poses.json",
+  "sha256": "f4411c42a0733e6fbfec50ae7c7e1747a36dea9cda5feaf1f82d03e98d662a79",
+  "poses": [
+    {
+      "home": "ujeonghanyang84-auto-v1",
+      "room": "bedroom3",
+      "button": "침실2",
+      "required_pose": {
+        "position": {
+          "x": 14.7345641,
+          "z": 6.4688453
+        },
+        "yaw": 2.8371002857767214,
+        "pitch": -0.04199325117597611,
+        "eyeY": 1.6,
+        "cameraFov": 70,
+        "cameraPosition": [
+          14.7345641,
+          1.6,
+          6.4688453
+        ],
+        "cameraQuaternion": [
+          -0.003184087295178364,
+          0.988215046930203,
+          0.020752231028110454,
+          0.15162528653291757
+        ]
+      }
+    },
+    {
+      "home": "ujeonghanyang84-auto-v1",
+      "room": "bedroom2",
+      "button": "침실1",
+      "required_pose": {
+        "position": {
+          "x": 9.3563903,
+          "z": 6.5032209
+        },
+        "yaw": -2.8049830301454723,
+        "pitch": -0.041971483780877734,
+        "eyeY": 1.6,
+        "cameraFov": 70,
+        "cameraPosition": [
+          9.3563903,
+          1.6,
+          6.5032209
+        ],
+        "cameraQuaternion": [
+          -0.0035150920387133455,
+          -0.9856530652771976,
+          -0.02068769787404132,
+          0.16747447027620696
+        ]
+      }
+    }
+  ]
+}

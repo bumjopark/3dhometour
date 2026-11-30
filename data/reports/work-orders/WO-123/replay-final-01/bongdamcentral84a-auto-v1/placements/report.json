@@ -1,0 +1,3697 @@
+{
+  "status": "completed-needs-review",
+  "input": "",
+  "inputSha256": "07955b55e47e6f352d633397b92a7d8b621f861bc9cd1b006d633ef94ff0f0f7",
+  "rules": "configs/automation/default-rules.json",
+  "rulesSha256": "48c6092a5a3ad27e33ab66b2611da1d1bcbc33e6fed0d9fde25f70f89d462546",
+  "fixtureSettingsSha256": "197cac61139292a9e7b489361c56b12ffb850214e8b5e2c086fafac3e4f0f360",
+  "storage": [
+    {
+      "id": "auto-furniture-2",
+      "room": "dress1",
+      "button": "드레스룸",
+      "before": {
+        "id": "auto-furniture-2",
+        "room": "dress1",
+        "kind": "wardrobe",
+        "x": 12.1219131,
+        "z": 0.5830065,
+        "rotation": 0,
+        "source": "typical",
+        "evidence": {
+          "note": "방 종류와 크기·충돌 여유로 자동 규칙 배치한 예시입니다. 실제 가구 위치는 확인하지 않았습니다."
+        }
+      },
+      "rejected": {
+        "geometry": 0,
+        "navigation": 0
+      },
+      "status": "placed",
+      "candidates": 57,
+      "after": {
+        "id": "auto-furniture-2",
+        "room": "dress1",
+        "kind": "wardrobe",
+        "x": 11.963727,
+        "z": 0.5147548999999999,
+        "rotation": 0,
+        "source": "typical",
+        "evidence": {
+          "note": "실제 벽 auto-wall-9에 뒷면 전체를 붙인 공통 예시 배치. 실제 가구 위치는 미확인."
+        }
+      },
+      "wall": "auto-wall-9",
+      "support": {
+        "width": 1,
+        "height": 2.01,
+        "depth": 0.58,
+        "back": [
+          11.963727,
+          0.22475489999999992
+        ],
+        "ends": [
+          [
+            11.463727,
+            0.22475489999999992
+          ],
+          [
+            12.463727,
+            0.22475489999999992
+          ]
+        ],
+        "supported": true,
+        "supportingWalls": [
+          {
+            "wall": "auto-wall-9",
+            "from": [
+              10.9898869,
+              0.0847549
+            ],
+            "to": [
+              12.543727,
+              0.0847549
+            ],
+            "length": 1.5538401000000004,
+            "thickness": 0.22,
+            "height": 2.4,
+            "alignment": 1,
+            "gap": 0.02999999999999993,
+            "projections": [
+              0.4738401000000003,
+              1.4738401000000003
+            ],
+            "coveredWidth": 1,
+            "parallel": true,
+            "fullWidth": true,
+            "glass": false,
+            "supported": true
+          }
+        ],
+        "parallelWalls": [
+          {
+            "wall": "auto-wall-7",
+            "from": [
+              9.8315698,
+              0.1130065
+            ],
+            "to": [
+              9.972828,
+              0.1130065
+            ],
+            "length": 0.14125819999999933,
+            "thickness": 0.22,
+            "height": 2.4,
+            "alignment": 1,
+            "gap": 0.0017483999999999278,
+            "projections": [
+              1.6321572,
+              2.6321572
+            ],
+            "coveredWidth": 0,
+            "parallel": true,
+            "fullWidth": false,
+            "glass": false,
+            "supported": false
+          },
+          {
+            "wall": "auto-wall-8",
+            "from": [
+              10.8486287,
+              0.1130065
+            ],
+            "to": [
+              10.9898869,
+              0.1130065
+            ],
+            "length": 0.14125819999999933,
+            "thickness": 0.22,
+            "height": 2.4,
+            "alignment": 1,
+            "gap": 0.0017483999999999278,
+            "projections": [
+              0.6150982999999997,
+              1.6150982999999997
+            ],
+            "coveredWidth": 0,
+            "parallel": true,
+            "fullWidth": false,
+            "glass": false,
+            "supported": false
+          },
+          {
+            "wall": "auto-wall-10",
+            "from": [
+              12.543727,
+              0.1130065
+            ],
+            "to": [
+              12.6849852,
+              0.1130065
+            ],
+            "length": 0.14125819999999933,
+            "thickness": 0.22,
+            "height": 2.4,
+            "alignment": 1,
+            "gap": 0.0017483999999999278,
+            "projections": [
+              -1.08,
+              -0.08000000000000007
+            ],
+            "coveredWidth": 0,
+            "parallel": true,
+            "fullWidth": false,
+            "glass": false,
+            "supported": false
+          },
+          {
+            "wall": "auto-wall-11",
+            "from": [
+              13.5325343,
+              0.1130065
+            ],
+            "to": [
+              13.6737925,
+              0.1130065
+            ],
+            "length": 0.14125819999999933,
+            "thickness": 0.22,
+            "height": 2.4,
+            "alignment": 1,
+            "gap": 0.0017483999999999278,
+            "projections": [
+              -2.0688072999999996,
+              -1.0688072999999996
+            ],
+            "coveredWidth": 0,
+            "parallel": true,
+            "fullWidth": false,
+            "glass": false,
+            "supported": false
+          },
+          {
+            "wall": "auto-wall-3",
+            "from": [
+              5.9610955,
+              0.0847549
+            ],
+            "to": [
+              7.5714388,
+              0.0847549
+            ],
+            "length": 1.6103433000000003,
+            "thickness": 0.22,
+            "height": 2.4,
+            "alignment": 1,
+            "gap": 0.02999999999999993,
+            "projections": [
+              5.502631500000001,
+              6.502631500000001
+            ],
+            "coveredWidth": 0,
+            "parallel": true,
+            "fullWidth": false,
+            "glass": false,
+            "supported": false
+          },
+          {
+            "wall": "auto-wall-6",
+            "from": [
+              8.8427625,
+              0.0847549
+            ],
+            "to": [
+              9.8315698,
+              0.0847549
+            ],
+            "length": 0.9888073000000013,
+            "thickness": 0.22,
+            "height": 2.4,
+            "alignment": 1,
+            "gap": 0.02999999999999993,
+            "projections": [
+              2.6209645000000013,
+              3.6209645000000013
+            ],
+            "coveredWidth": 0,
+            "parallel": true,
+            "fullWidth": false,
+            "glass": false,
+            "supported": false
+          },
+          {
+            "wall": "auto-wall-9",
+            "from": [
+              10.9898869,
+              0.0847549
+            ],
+            "to": [
+              12.543727,
+              0.0847549
+            ],
+            "length": 1.5538401000000004,
+            "thickness": 0.22,
+            "height": 2.4,
+            "alignment": 1,
+            "gap": 0.02999999999999993,
+            "projections": [
+              0.4738401000000003,
+              1.4738401000000003
+            ],
+            "coveredWidth": 1,
+            "parallel": true,
+            "fullWidth": true,
+            "glass": false,
+            "supported": true
+          },
+          {
+            "wall": "auto-wall-12",
+            "from": [
+              13.6737925,
+              0.0847549
+            ],
+            "to": [
+              15.1711292,
+              0.0847549
+            ],
+            "length": 1.4973367,
+            "thickness": 0.22,
+            "height": 2.4,
+            "alignment": 1,
+            "gap": 0.02999999999999993,
+            "projections": [
+              -2.210065499999999,
+              -1.210065499999999
+            ],
+            "coveredWidth": 0,
+            "parallel": true,
+            "fullWidth": false,
+            "glass": false,
+            "supported": false
+          },
+          {
+            "wall": "backing-auto-window-12-5",
+            "from": [
+              9.972828,
+              0.1130065
+            ],
+            "to": [
+              10.8486287,
+              0.1130065
+            ],
+            "length": 0.875800700000001,
+            "thickness": 0.16,
+            "height": 2.4,
+            "alignment": 1,
+            "gap": 0.03174839999999993,
+            "projections": [
+              1.4908990000000006,
+              2.4908990000000006
+            ],
+            "coveredWidth": 0,
+            "parallel": true,
+            "fullWidth": false,
+            "glass": false,
+            "supported": false
+          },
+          {
+            "wall": "backing-auto-window-16-5",
+            "from": [
+              12.6849852,
+              0.1130065
+            ],
+            "to": [
+              13.5325343,
+              0.1130065
+            ],
+            "length": 0.8475491000000002,
+            "thickness": 0.16,
+            "height": 2.4,
+            "alignment": 1,
+            "gap": 0.03174839999999993,
+            "projections": [
+              -1.2212581999999994,
+              -0.2212581999999994
+            ],
+            "coveredWidth": 0,
+            "parallel": true,
+            "fullWidth": false,
+            "glass": false,
+            "supported": false
+          },
+          {
+            "wall": "auto-wall-4",
+            "from": [
+              7.5996904,
+              0.0282516
+            ],
+            "to": [
+              7.7409486,
+              0.0282516
+            ],
+            "length": 0.14125820000000022,
+            "thickness": 0.22,
+            "height": 2.4,
+            "alignment": 1,
+            "gap": 0.08650329999999994,
+            "projections": [
+              3.8640366000000004,
+              4.8640366
+            ],
+            "coveredWidth": 0,
+            "parallel": true,
+            "fullWidth": false,
+            "glass": false,
+            "supported": false
+          },
+          {
+            "wall": "auto-wall-5",
+            "from": [
+              8.6732527,
+              0.0282516
+            ],
+            "to": [
+              8.8145108,
+              0.0282516
+            ],
+            "length": 0.14125809999999994,
+            "thickness": 0.22,
+            "height": 2.4,
+            "alignment": 1,
+            "gap": 0.08650329999999994,
+            "projections": [
+              2.7904742999999996,
+              3.7904742999999996
+            ],
+            "coveredWidth": 0,
+            "parallel": true,
+            "fullWidth": false,
+            "glass": false,
+            "supported": false
+          },
+          {
+            "wall": "auto-wall-0",
+            "from": [
+              3.6162096,
+              0
+            ],
+            "to": [
+              4.7462751,
+              0
+            ],
+            "length": 1.1300655000000002,
+            "thickness": 0.22,
+            "height": 2.4,
+            "alignment": 1,
+            "gap": 0.11475489999999992,
+            "projections": [
+              7.847517400000001,
+              8.847517400000001
+            ],
+            "coveredWidth": 0,
+            "parallel": true,
+            "fullWidth": false,
+            "glass": false,
+            "supported": false
+          },
+          {
+            "wall": "auto-wall-1",
+            "from": [
+              5.5373209,
+              0
+            ],
+            "to": [
+              5.9610955,
+              0
+            ],
+            "length": 0.4237745999999998,
+            "thickness": 0.22,
+            "height": 2.4,
+            "alignment": 1,
+            "gap": 0.11475489999999992,
+            "projections": [
+              5.9264061,
+              6.9264061
+            ],
+            "coveredWidth": 0,
+            "parallel": true,
+            "fullWidth": false,
+            "glass": false,
+            "supported": false
+          },
+          {
+            "wall": "backing-auto-window-6-5",
+            "from": [
+              7.7409486,
+              0.0282516
+            ],
+            "to": [
+              8.6732527,
+              0.0282516
+            ],
+            "length": 0.9323041000000005,
+            "thickness": 0.16,
+            "height": 2.4,
+            "alignment": 1,
+            "gap": 0.11650329999999993,
+            "projections": [
+              3.7227784,
+              4.7227784
+            ],
+            "coveredWidth": 0,
+            "parallel": true,
+            "fullWidth": false,
+            "glass": false,
+            "supported": false
+          },
+          {
+            "wall": "backing-auto-window-0-40",
+            "from": [
+              4.7462751,
+              0
+            ],
+            "to": [
+              5.5373209,
+              0
+            ],
+            "length": 0.7910458,
+            "thickness": 0.16,
+            "height": 2.4,
+            "alignment": 1,
+            "gap": 0.1447548999999999,
+            "projections": [
+              6.7174519,
+              7.7174519
+            ],
+            "coveredWidth": 0,
+            "parallel": true,
+            "fullWidth": false,
+            "glass": false,
+            "supported": false
+          },
+          {
+            "wall": "auto-wall-47",
+            "from": [
+              3.2771899,
+              1.4973368
+            ],
+            "to": [
+              3.6162096,
+              1.4973368
+            ],
+            "length": 0.3390196999999997,
+            "thickness": 0.22,
+            "height": 2.4,
+            "alignment": 1,
+            "gap": -1.3825819000000001,
+            "projections": [
+              8.1865371,
+              9.1865371
+            ],
+            "coveredWidth": 0,
+            "parallel": true,
+            "fullWidth": false,
+            "glass": false,
+            "supported": false
+          },
+          {
+            "wall": "opaque-auto-window-56-28",
+            "from": [
+              2.4578924,
+              2.1471244
+            ],
+            "to": [
+              3.192435,
+              2.1471244
+            ],
+            "length": 0.7345426000000002,
+            "thickness": 0.16,
+            "height": 2.4,
+            "alignment": 1,
+            "gap": -2.0023695,
+            "projections": [
+              9.0058346,
+              10.0058346
+            ],
+            "coveredWidth": 0,
+            "parallel": true,
+            "fullWidth": false,
+            "glass": false,
+            "supported": false
+          },
+          {
+            "wall": "auto-wall-42",
+            "from": [
+              1.6668466,
+              2.1471244
+            ],
+            "to": [
+              2.4578924,
+              2.1471244
+            ],
+            "length": 0.7910458,
+            "thickness": 0.22,
+            "height": 2.4,
+            "alignment": 1,
+            "gap": -2.0323695,
+            "projections": [
+              9.796880400000001,
+              10.796880400000001
+            ],
+            "coveredWidth": 0,
+            "parallel": true,
+            "fullWidth": false,
+            "glass": false,
+            "supported": false
+          },
+          {
+            "wall": "auto-wall-43",
+            "from": [
+              3.192435,
+              2.1471244
+            ],
+            "to": [
+              3.3336932,
+              2.1471244
+            ],
+            "length": 0.14125819999999978,
+            "thickness": 0.22,
+            "height": 2.4,
+            "alignment": 1,
+            "gap": -2.0323695,
+            "projections": [
+              8.271292,
+              9.271292
+            ],
+            "coveredWidth": 0,
+            "parallel": true,
+            "fullWidth": false,
+            "glass": false,
+            "supported": false
+          },
+          {
+            "wall": "auto-wall-49",
+            "from": [
+              3.4749514,
+              2.2742568
+            ],
+            "to": [
+              5.9610955,
+              2.2742568
+            ],
+            "length": 2.4861440999999997,
+            "thickness": 0.16,
+            "height": 2.4,
+            "alignment": 1,
+            "gap": -2.1295019,
+            "projections": [
+              7.9887756,
+              8.9887756
+            ],
+            "coveredWidth": 0,
+            "parallel": true,
+            "fullWidth": false,
+            "glass": false,
+            "supported": false
+          },
+          {
+            "wall": "recovered-partition-2",
+            "from": [
+              14.0410638,
+              2.3025084
+            ],
+            "to": [
+              14.6908514,
+              2.3025084
+            ],
+            "length": 0.6497875999999998,
+            "thickness": 0.16,
+            "height": 2.4,
+            "alignment": 1,
+            "gap": -2.1577535,
+            "projections": [
+              -2.5773367999999994,
+              -1.5773367999999994
+            ],
+            "coveredWidth": 0,
+            "parallel": true,
+            "fullWidth": false,
+            "glass": false,
+            "supported": false
+          },
+          {
+            "wall": "auto-wall-50",
+            "from": [
+              10.4248542,
+              2.3166343
+            ],
+            "to": [
+              13.0805081,
+              2.3166343
+            ],
+            "length": 2.655653899999999,
+            "thickness": 0.16,
+            "height": 2.4,
+            "alignment": 1,
+            "gap": -2.1718794000000003,
+            "projections": [
+              1.0388728,
+              2.0388728
+            ],
+            "coveredWidth": 1,
+            "parallel": true,
+            "fullWidth": true,
+            "glass": false,
+            "supported": false
+          },
+          {
+            "wall": "recovered-partition-1",
+            "from": [
+              9.66206,
+              2.3307601
+            ],
+            "to": [
+              10.4248542,
+              2.3307601
+            ],
+            "length": 0.7627942000000001,
+            "thickness": 0.16,
+            "height": 2.4,
+            "alignment": 1,
+            "gap": -2.1860052000000003,
+            "projections": [
+              1.8016670000000001,
+              2.801667
+            ],
+            "coveredWidth": 0,
+            "parallel": true,
+            "fullWidth": false,
+            "glass": false,
+            "supported": false
+          },
+          {
+            "wall": "auto-wall-51",
+            "from": [
+              10.4531058,
+              2.7827863
+            ],
+            "to": [
+              11.526668,
+              2.7827863
+            ],
+            "length": 1.0735622000000014,
+            "thickness": 0.16,
+            "height": 2.4,
+            "alignment": 1,
+            "gap": -2.6380314000000005,
+            "projections": [
+              1.010621200000001,
+              2.010621200000001
+            ],
+            "coveredWidth": 0.06294100000000036,
+            "parallel": true,
+            "fullWidth": false,
+            "glass": false,
+            "supported": false
+          },
+          {
+            "wall": "auto-wall-40",
+            "from": [
+              0,
+              2.7686605
+            ],
+            "to": [
+              1.6668466,
+              2.7686605
+            ],
+            "length": 1.6668466,
+            "thickness": 0.22,
+            "height": 2.4,
+            "alignment": 1,
+            "gap": -2.6539056000000003,
+            "projections": [
+              11.463727,
+              12.463727
+            ],
+            "coveredWidth": 0,
+            "parallel": true,
+            "fullWidth": false,
+            "glass": false,
+            "supported": false
+          },
+          {
+            "wall": "auto-wall-52",
+            "from": [
+              10.4248542,
+              3.9976067
+            ],
+            "to": [
+              13.0522564,
+              3.9976067
+            ],
+            "length": 2.627402199999999,
+            "thickness": 0.16,
+            "height": 2.4,
+            "alignment": 1,
+            "gap": -3.8528518000000003,
+            "projections": [
+              1.0388728,
+              2.0388728
+            ],
+            "coveredWidth": 1,
+            "parallel": true,
+            "fullWidth": true,
+            "glass": false,
+            "supported": false
+          },
+          {
+            "wall": "recovered-partition-3",
+            "from": [
+              14.097567,
+              4.0682358
+            ],
+            "to": [
+              14.6908514,
+              4.0682358
+            ],
+            "length": 0.5932843999999999,
+            "thickness": 0.16,
+            "height": 2.4,
+            "alignment": 1,
+            "gap": -3.9234809000000004,
+            "projections": [
+              -2.6338399999999993,
+              -1.6338399999999993
+            ],
+            "coveredWidth": 0,
+            "parallel": true,
+            "fullWidth": false,
+            "glass": false,
+            "supported": false
+          },
+          {
+            "wall": "auto-wall-53",
+            "from": [
+              0,
+              5.4101885
+            ],
+            "to": [
+              2.1471244,
+              5.4101885
+            ],
+            "length": 2.1471244,
+            "thickness": 0.16,
+            "height": 2.4,
+            "alignment": 1,
+            "gap": -5.265433600000001,
+            "projections": [
+              11.463727,
+              12.463727
+            ],
+            "coveredWidth": 0,
+            "parallel": true,
+            "fullWidth": false,
+            "glass": false,
+            "supported": false
+          },
+          {
+            "wall": "auto-wall-54",
+            "from": [
+              3.0511768,
+              5.4101885
+            ],
+            "to": [
+              5.141798,
+              5.4101885
+            ],
+            "length": 2.0906211999999997,
+            "thickness": 0.16,
+            "height": 2.4,
+            "alignment": 1,
+            "gap": -5.265433600000001,
+            "projections": [
+              8.4125502,
+              9.4125502
+            ],
+            "coveredWidth": 0,
+            "parallel": true,
+            "fullWidth": false,
+            "glass": false,
+            "supported": false
+          },
+          {
+            "wall": "auto-wall-55",
+            "from": [
+              12.7132368,
+              7.8115777
+            ],
+            "to": [
+              15.0581227,
+              7.8115777
+            ],
+            "length": 2.3448858999999995,
+            "thickness": 0.16,
+            "height": 2.4,
+            "alignment": 1,
+            "gap": -7.6668228,
+            "projections": [
+              -1.2495098000000002,
+              -0.24950980000000023
+            ],
+            "coveredWidth": 0,
+            "parallel": true,
+            "fullWidth": false,
+            "glass": false,
+            "supported": false
+          },
+          {
+            "wall": "opaque-auto-window-20-22",
+            "from": [
+              13.3912761,
+              9.4925501
+            ],
+            "to": [
+              14.6343481,
+              9.4925501
+            ],
+            "length": 1.2430719999999997,
+            "thickness": 0.16,
+            "height": 2.4,
+            "alignment": 1,
+            "gap": -9.3477952,
+            "projections": [
+              -1.9275491000000002,
+              -0.9275491000000002
+            ],
+            "coveredWidth": 0,
+            "parallel": true,
+            "fullWidth": false,
+            "glass": true,
+            "supported": false
+          },
+          {
+            "wall": "auto-wall-14",
+            "from": [
+              12.7697401,
+              9.4925501
+            ],
+            "to": [
+              13.3912761,
+              9.4925501
+            ],
+            "length": 0.6215360000000008,
+            "thickness": 0.22,
+            "height": 2.4,
+            "alignment": 1,
+            "gap": -9.3777952,
+            "projections": [
+              -1.3060130999999995,
+              -0.3060130999999995
+            ],
+            "coveredWidth": 0,
+            "parallel": true,
+            "fullWidth": false,
+            "glass": true,
+            "supported": false
+          },
+          {
+            "wall": "auto-wall-15",
+            "from": [
+              14.6343481,
+              9.4925501
+            ],
+            "to": [
+              15.1711292,
+              9.4925501
+            ],
+            "length": 0.5367810999999989,
+            "thickness": 0.22,
+            "height": 2.4,
+            "alignment": 1,
+            "gap": -9.3777952,
+            "projections": [
+              -3.1706211,
+              -2.1706211
+            ],
+            "coveredWidth": 0,
+            "parallel": true,
+            "fullWidth": false,
+            "glass": true,
+            "supported": false
+          },
+          {
+            "wall": "auto-wall-21",
+            "from": [
+              10.4248542,
+              9.4925501
+            ],
+            "to": [
+              11.1593967,
+              9.4925501
+            ],
+            "length": 0.7345424999999999,
+            "thickness": 0.22,
+            "height": 2.4,
+            "alignment": 1,
+            "gap": -9.3777952,
+            "projections": [
+              1.0388728,
+              2.0388728
+            ],
+            "coveredWidth": 0,
+            "parallel": true,
+            "fullWidth": false,
+            "glass": true,
+            "supported": false
+          },
+          {
+            "wall": "auto-wall-26",
+            "from": [
+              5.6220758,
+              9.4925501
+            ],
+            "to": [
+              6.8086446,
+              9.4925501
+            ],
+            "length": 1.1865687999999999,
+            "thickness": 0.22,
+            "height": 2.4,
+            "alignment": 1,
+            "gap": -9.3777952,
+            "projections": [
+              5.8416512,
+              6.8416512
+            ],
+            "coveredWidth": 0,
+            "parallel": true,
+            "fullWidth": false,
+            "glass": true,
+            "supported": false
+          },
+          {
+            "wall": "auto-wall-32",
+            "from": [
+              2.6274023,
+              9.4925501
+            ],
+            "to": [
+              3.813971,
+              9.4925501
+            ],
+            "length": 1.1865687,
+            "thickness": 0.22,
+            "height": 2.4,
+            "alignment": 1,
+            "gap": -9.3777952,
+            "projections": [
+              8.8363247,
+              9.8363247
+            ],
+            "coveredWidth": 0,
+            "parallel": true,
+            "fullWidth": false,
+            "glass": true,
+            "supported": false
+          },
+          {
+            "wall": "auto-wall-38",
+            "from": [
+              0,
+              9.4925501
+            ],
+            "to": [
+              0.8192975,
+              9.4925501
+            ],
+            "length": 0.8192975,
+            "thickness": 0.22,
+            "height": 2.4,
+            "alignment": 1,
+            "gap": -9.3777952,
+            "projections": [
+              11.463727,
+              12.463727
+            ],
+            "coveredWidth": 0,
+            "parallel": true,
+            "fullWidth": false,
+            "glass": true,
+            "supported": false
+          },
+          {
+            "wall": "backing-auto-window-24-5",
+            "from": [
+              11.3854098,
+              9.6055567
+            ],
+            "to": [
+              12.5719786,
+              9.6055567
+            ],
+            "length": 1.1865687999999999,
+            "thickness": 0.16,
+            "height": 2.4,
+            "alignment": 1,
+            "gap": -9.460801799999999,
+            "projections": [
+              0.07831720000000075,
+              1.0783172000000008
+            ],
+            "coveredWidth": 1,
+            "parallel": true,
+            "fullWidth": true,
+            "glass": true,
+            "supported": false
+          },
+          {
+            "wall": "backing-auto-window-32-5",
+            "from": [
+              7.0064061,
+              9.6055567
+            ],
+            "to": [
+              10.2553443,
+              9.6055567
+            ],
+            "length": 3.2489382000000004,
+            "thickness": 0.16,
+            "height": 2.4,
+            "alignment": 1,
+            "gap": -9.460801799999999,
+            "projections": [
+              4.4573209,
+              5.4573209
+            ],
+            "coveredWidth": 0,
+            "parallel": true,
+            "fullWidth": false,
+            "glass": true,
+            "supported": false
+          },
+          {
+            "wall": "backing-auto-window-40-5",
+            "from": [
+              4.0682358,
+              9.6055567
+            ],
+            "to": [
+              5.4243144,
+              9.6055567
+            ],
+            "length": 1.3560786,
+            "thickness": 0.16,
+            "height": 2.4,
+            "alignment": 1,
+            "gap": -9.460801799999999,
+            "projections": [
+              7.3954912,
+              8.3954912
+            ],
+            "coveredWidth": 0,
+            "parallel": true,
+            "fullWidth": false,
+            "glass": true,
+            "supported": false
+          },
+          {
+            "wall": "backing-auto-window-48-5",
+            "from": [
+              1.0170589,
+              9.6055567
+            ],
+            "to": [
+              2.1753761,
+              9.6055567
+            ],
+            "length": 1.1583171999999997,
+            "thickness": 0.16,
+            "height": 2.4,
+            "alignment": 1,
+            "gap": -9.460801799999999,
+            "projections": [
+              10.4466681,
+              11.4466681
+            ],
+            "coveredWidth": 0,
+            "parallel": true,
+            "fullWidth": false,
+            "glass": true,
+            "supported": false
+          },
+          {
+            "wall": "auto-wall-19",
+            "from": [
+              11.1593967,
+              9.5773051
+            ],
+            "to": [
+              11.2441517,
+              9.5773051
+            ],
+            "length": 0.08475499999999947,
+            "thickness": 0.22,
+            "height": 2.4,
+            "alignment": 1,
+            "gap": -9.462550199999999,
+            "projections": [
+              0.30433030000000016,
+              1.3043303000000002
+            ],
+            "coveredWidth": 0,
+            "parallel": true,
+            "fullWidth": false,
+            "glass": true,
+            "supported": false
+          },
+          {
+            "wall": "auto-wall-30",
+            "from": [
+              3.813971,
+              9.5773051
+            ],
+            "to": [
+              3.9269776,
+              9.5773051
+            ],
+            "length": 0.11300659999999985,
+            "thickness": 0.22,
+            "height": 2.4,
+            "alignment": 1,
+            "gap": -9.462550199999999,
+            "projections": [
+              7.649756,
+              8.649756
+            ],
+            "coveredWidth": 0,
+            "parallel": true,
+            "fullWidth": false,
+            "glass": true,
+            "supported": false
+          },
+          {
+            "wall": "auto-wall-34",
+            "from": [
+              2.3166343,
+              9.5773051
+            ],
+            "to": [
+              2.6274023,
+              9.5773051
+            ],
+            "length": 0.31076799999999993,
+            "thickness": 0.22,
+            "height": 2.4,
+            "alignment": 1,
+            "gap": -9.462550199999999,
+            "projections": [
+              9.1470927,
+              10.1470927
+            ],
+            "coveredWidth": 0,
+            "parallel": true,
+            "fullWidth": false,
+            "glass": true,
+            "supported": false
+          },
+          {
+            "wall": "auto-wall-17",
+            "from": [
+              11.2441517,
+              9.6055567
+            ],
+            "to": [
+              11.3854098,
+              9.6055567
+            ],
+            "length": 0.14125809999999994,
+            "thickness": 0.22,
+            "height": 2.4,
+            "alignment": 1,
+            "gap": -9.490801799999998,
+            "projections": [
+              0.2195753000000007,
+              1.2195753000000007
+            ],
+            "coveredWidth": 0,
+            "parallel": true,
+            "fullWidth": false,
+            "glass": true,
+            "supported": false
+          },
+          {
+            "wall": "auto-wall-18",
+            "from": [
+              12.5719786,
+              9.6055567
+            ],
+            "to": [
+              12.7132368,
+              9.6055567
+            ],
+            "length": 0.1412582000000011,
+            "thickness": 0.22,
+            "height": 2.4,
+            "alignment": 1,
+            "gap": -9.490801799999998,
+            "projections": [
+              -1.1082515999999991,
+              -0.10825159999999912
+            ],
+            "coveredWidth": 0,
+            "parallel": true,
+            "fullWidth": false,
+            "glass": true,
+            "supported": false
+          },
+          {
+            "wall": "auto-wall-23",
+            "from": [
+              6.8651479,
+              9.6055567
+            ],
+            "to": [
+              7.0064061,
+              9.6055567
+            ],
+            "length": 0.14125820000000022,
+            "thickness": 0.22,
+            "height": 2.4,
+            "alignment": 1,
+            "gap": -9.490801799999998,
+            "projections": [
+              4.5985791,
+              5.5985791
+            ],
+            "coveredWidth": 0,
+            "parallel": true,
+            "fullWidth": false,
+            "glass": true,
+            "supported": false
+          },
+          {
+            "wall": "auto-wall-24",
+            "from": [
+              10.2553443,
+              9.6055567
+            ],
+            "to": [
+              10.3966025,
+              9.6055567
+            ],
+            "length": 0.14125819999999933,
+            "thickness": 0.22,
+            "height": 2.4,
+            "alignment": 1,
+            "gap": -9.490801799999998,
+            "projections": [
+              1.2083826999999996,
+              2.2083826999999996
+            ],
+            "coveredWidth": 0,
+            "parallel": true,
+            "fullWidth": false,
+            "glass": true,
+            "supported": false
+          },
+          {
+            "wall": "auto-wall-28",
+            "from": [
+              3.9269776,
+              9.6055567
+            ],
+            "to": [
+              4.0682358,
+              9.6055567
+            ],
+            "length": 0.14125820000000022,
+            "thickness": 0.22,
+            "height": 2.4,
+            "alignment": 1,
+            "gap": -9.490801799999998,
+            "projections": [
+              7.536749400000001,
+              8.536749400000001
+            ],
+            "coveredWidth": 0,
+            "parallel": true,
+            "fullWidth": false,
+            "glass": true,
+            "supported": false
+          },
+          {
+            "wall": "auto-wall-29",
+            "from": [
+              5.4243144,
+              9.6055567
+            ],
+            "to": [
+              5.5655726,
+              9.6055567
+            ],
+            "length": 0.14125820000000022,
+            "thickness": 0.22,
+            "height": 2.4,
+            "alignment": 1,
+            "gap": -9.490801799999998,
+            "projections": [
+              6.0394126,
+              7.0394126
+            ],
+            "coveredWidth": 0,
+            "parallel": true,
+            "fullWidth": false,
+            "glass": true,
+            "supported": false
+          },
+          {
+            "wall": "auto-wall-35",
+            "from": [
+              0.8758008,
+              9.6055567
+            ],
+            "to": [
+              1.0170589,
+              9.6055567
+            ],
+            "length": 0.14125810000000005,
+            "thickness": 0.22,
+            "height": 2.4,
+            "alignment": 1,
+            "gap": -9.490801799999998,
+            "projections": [
+              10.5879262,
+              11.5879262
+            ],
+            "coveredWidth": 0,
+            "parallel": true,
+            "fullWidth": false,
+            "glass": true,
+            "supported": false
+          },
+          {
+            "wall": "auto-wall-36",
+            "from": [
+              2.1753761,
+              9.6055567
+            ],
+            "to": [
+              2.3166343,
+              9.6055567
+            ],
+            "length": 0.14125820000000022,
+            "thickness": 0.22,
+            "height": 2.4,
+            "alignment": 1,
+            "gap": -9.490801799999998,
+            "projections": [
+              9.288350900000001,
+              10.288350900000001
+            ],
+            "coveredWidth": 0,
+            "parallel": true,
+            "fullWidth": false,
+            "glass": true,
+            "supported": false
+          }
+        ]
+      }
+    },
+    {
+      "id": "auto-furniture-3",
+      "room": "dress1",
+      "button": "드레스룸",
+      "before": {
+        "id": "auto-furniture-3",
+        "room": "dress1",
+        "kind": "wardrobe",
+        "x": 12.1219131,
+        "z": 1.1724429,
+        "rotation": 0,
+        "source": "typical",
+        "evidence": {
+          "note": "방 종류와 크기·충돌 여유로 자동 규칙 배치한 예시입니다. 실제 가구 위치는 확인하지 않았습니다."
+        }
+      },
+      "rejected": {
+        "geometry": 7,
+        "navigation": 0
+      },
+      "status": "placed",
+      "candidates": 57,
+      "after": {
+        "id": "auto-furniture-3",
+        "room": "dress1",
+        "kind": "wardrobe",
+        "x": 11.757158200000001,
+        "z": 1.3131374999999998,
+        "rotation": 1.5707963267948966,
+        "source": "typical",
+        "evidence": {
+          "note": "실제 벽 auto-wall-58에 뒷면 전체를 붙인 공통 예시 배치. 실제 가구 위치는 미확인."
+        }
+      },
+      "wall": "auto-wall-58",
+      "support": {
+        "width": 1,
+        "height": 2.01,
+        "depth": 0.58,
+        "back": [
+          11.467158200000002,
+          1.3131374999999998
+        ],
+        "ends": [
+          [
+            11.467158200000002,
+            1.8131374999999998
+          ],
+          [
+            11.467158200000002,
+            0.8131374999999998
+          ]
+        ],
+        "supported": true,
+        "supportingWalls": [
+          {
+            "wall": "auto-wall-58",
+            "from": [
+              11.3571582,
+              0.0847549
+            ],
+            "to": [
+              11.3571582,
+              2.3731375
+            ],
+            "length": 2.2883826,
+            "thickness": 0.16,
+            "height": 2.4,
+            "alignment": 1,
+            "gap": 0.030000000000001276,
+            "projections": [
+              0.7283825999999999,
+              1.7283825999999998
+            ],
+            "coveredWidth": 0.9999999999999999,
+            "parallel": true,
+            "fullWidth": true,
+            "glass": false,
+            "supported": true
+          }
+        ],
+        "parallelWalls": [
+          {
+            "wall": "auto-wall-58",
+            "from": [
+              11.3571582,
+              0.0847549
+            ],
+            "to": [
+              11.3571582,
+              2.3731375
+            ],
+            "length": 2.2883826,
+            "thickness": 0.16,
+            "height": 2.4,
+            "alignment": 1,
+            "gap": 0.030000000000001276,
+            "projections": [
+              0.7283825999999999,
+              1.7283825999999998
+            ],
+            "coveredWidth": 0.9999999999999999,
+            "parallel": true,
+            "fullWidth": true,
+            "glass": false,
+            "supported": true
+          },
+          {
+            "wall": "auto-wall-20",
+            "from": [
+              11.1593967,
+              9.4925501
+            ],
+            "to": [
+              11.1593967,
+              9.5773051
+            ],
+            "length": 0.08475499999999947,
+            "thickness": 0.22,
+            "height": 2.4,
+            "alignment": 1,
+            "gap": 0.1977615000000011,
+            "projections": [
+              -8.679412600000001,
+              -7.679412600000001
+            ],
+            "coveredWidth": 0,
+            "parallel": true,
+            "fullWidth": false,
+            "glass": false,
+            "supported": false
+          },
+          {
+            "wall": "auto-wall-61",
+            "from": [
+              10.9333836,
+              5.141798
+            ],
+            "to": [
+              10.9333836,
+              8.2212265
+            ],
+            "length": 3.0794285000000006,
+            "thickness": 0.16,
+            "height": 2.4,
+            "alignment": 1,
+            "gap": 0.45377460000000075,
+            "projections": [
+              -4.3286605,
+              -3.3286605
+            ],
+            "coveredWidth": 0,
+            "parallel": true,
+            "fullWidth": false,
+            "glass": false,
+            "supported": false
+          },
+          {
+            "wall": "auto-wall-60",
+            "from": [
+              10.5519865,
+              2.260131
+            ],
+            "to": [
+              10.5519865,
+              4.0964874
+            ],
+            "length": 1.8363564,
+            "thickness": 0.16,
+            "height": 2.4,
+            "alignment": 1,
+            "gap": 0.8351717000000018,
+            "projections": [
+              -1.4469935,
+              -0.44699350000000004
+            ],
+            "coveredWidth": 0,
+            "parallel": true,
+            "fullWidth": false,
+            "glass": false,
+            "supported": false
+          },
+          {
+            "wall": "auto-wall-22",
+            "from": [
+              10.4248542,
+              9.4925501
+            ],
+            "to": [
+              10.4248542,
+              9.5773051
+            ],
+            "length": 0.08475499999999947,
+            "thickness": 0.22,
+            "height": 2.4,
+            "alignment": 1,
+            "gap": 0.932304000000001,
+            "projections": [
+              -8.679412600000001,
+              -7.679412600000001
+            ],
+            "coveredWidth": 0,
+            "parallel": true,
+            "fullWidth": false,
+            "glass": false,
+            "supported": false
+          },
+          {
+            "wall": "auto-wall-16",
+            "from": [
+              12.7697401,
+              9.4925501
+            ],
+            "to": [
+              12.7697401,
+              9.5773051
+            ],
+            "length": 0.08475499999999947,
+            "thickness": 0.22,
+            "height": 2.4,
+            "alignment": 1,
+            "gap": -1.4125818999999986,
+            "projections": [
+              -8.679412600000001,
+              -7.679412600000001
+            ],
+            "coveredWidth": 0,
+            "parallel": true,
+            "fullWidth": false,
+            "glass": false,
+            "supported": false
+          },
+          {
+            "wall": "auto-wall-13",
+            "from": [
+              15.1711292,
+              0.0847549
+            ],
+            "to": [
+              15.1711292,
+              9.4925501
+            ],
+            "length": 9.4077952,
+            "thickness": 0.22,
+            "height": 2.4,
+            "alignment": 1,
+            "gap": -3.8139709999999973,
+            "projections": [
+              0.7283825999999999,
+              1.7283825999999998
+            ],
+            "coveredWidth": 0.9999999999999999,
+            "parallel": true,
+            "fullWidth": true,
+            "glass": false,
+            "supported": false
+          },
+          {
+            "wall": "auto-wall-25",
+            "from": [
+              6.8086446,
+              9.4925501
+            ],
+            "to": [
+              6.8086446,
+              9.5773051
+            ],
+            "length": 0.08475499999999947,
+            "thickness": 0.22,
+            "height": 2.4,
+            "alignment": 1,
+            "gap": 4.548513600000001,
+            "projections": [
+              -8.679412600000001,
+              -7.679412600000001
+            ],
+            "coveredWidth": 0,
+            "parallel": true,
+            "fullWidth": false,
+            "glass": false,
+            "supported": false
+          },
+          {
+            "wall": "auto-wall-63",
+            "from": [
+              6.1871086,
+              5.3113078
+            ],
+            "to": [
+              6.1871086,
+              9.3795436
+            ],
+            "length": 4.0682358,
+            "thickness": 0.16,
+            "height": 2.4,
+            "alignment": 1,
+            "gap": 5.200049600000002,
+            "projections": [
+              -4.4981703,
+              -3.4981703
+            ],
+            "coveredWidth": 0,
+            "parallel": true,
+            "fullWidth": false,
+            "glass": false,
+            "supported": false
+          },
+          {
+            "wall": "auto-wall-2",
+            "from": [
+              5.9610955,
+              0
+            ],
+            "to": [
+              5.9610955,
+              0.0847549
+            ],
+            "length": 0.0847549,
+            "thickness": 0.22,
+            "height": 2.4,
+            "alignment": 1,
+            "gap": 5.396062700000002,
+            "projections": [
+              0.8131374999999998,
+              1.8131374999999998
+            ],
+            "coveredWidth": 0,
+            "parallel": true,
+            "fullWidth": false,
+            "glass": false,
+            "supported": false
+          },
+          {
+            "wall": "auto-wall-57",
+            "from": [
+              5.8198373,
+              0
+            ],
+            "to": [
+              5.8198373,
+              1.1865688
+            ],
+            "length": 1.1865688,
+            "thickness": 0.16,
+            "height": 2.4,
+            "alignment": 1,
+            "gap": 5.567320900000002,
+            "projections": [
+              0.8131374999999998,
+              1.8131374999999998
+            ],
+            "coveredWidth": 0.37343130000000024,
+            "parallel": true,
+            "fullWidth": false,
+            "glass": false,
+            "supported": false
+          },
+          {
+            "wall": "auto-wall-27",
+            "from": [
+              5.6220758,
+              9.4925501
+            ],
+            "to": [
+              5.6220758,
+              9.5773051
+            ],
+            "length": 0.08475499999999947,
+            "thickness": 0.22,
+            "height": 2.4,
+            "alignment": 1,
+            "gap": 5.7350824000000005,
+            "projections": [
+              -8.679412600000001,
+              -7.679412600000001
+            ],
+            "coveredWidth": 0,
+            "parallel": true,
+            "fullWidth": false,
+            "glass": false,
+            "supported": false
+          },
+          {
+            "wall": "auto-wall-56",
+            "from": [
+              4.3366263,
+              0
+            ],
+            "to": [
+              4.3366263,
+              1.1300655
+            ],
+            "length": 1.1300655,
+            "thickness": 0.16,
+            "height": 2.4,
+            "alignment": 1,
+            "gap": 7.050531900000002,
+            "projections": [
+              0.8131374999999998,
+              1.8131374999999998
+            ],
+            "coveredWidth": 0.3169280000000001,
+            "parallel": true,
+            "fullWidth": false,
+            "glass": false,
+            "supported": false
+          },
+          {
+            "wall": "auto-wall-31",
+            "from": [
+              3.813971,
+              9.4925501
+            ],
+            "to": [
+              3.813971,
+              9.5773051
+            ],
+            "length": 0.08475499999999947,
+            "thickness": 0.22,
+            "height": 2.4,
+            "alignment": 1,
+            "gap": 7.5431872,
+            "projections": [
+              -8.679412600000001,
+              -7.679412600000001
+            ],
+            "coveredWidth": 0,
+            "parallel": true,
+            "fullWidth": false,
+            "glass": false,
+            "supported": false
+          },
+          {
+            "wall": "auto-wall-48",
+            "from": [
+              3.6162096,
+              0
+            ],
+            "to": [
+              3.6162096,
+              1.4973368
+            ],
+            "length": 1.4973368,
+            "thickness": 0.22,
+            "height": 2.4,
+            "alignment": 1,
+            "gap": 7.740948600000002,
+            "projections": [
+              0.8131374999999998,
+              1.8131374999999998
+            ],
+            "coveredWidth": 0.6841993000000002,
+            "parallel": true,
+            "fullWidth": false,
+            "glass": false,
+            "supported": false
+          },
+          {
+            "wall": "auto-wall-44",
+            "from": [
+              3.3336932,
+              1.8363564
+            ],
+            "to": [
+              3.3336932,
+              2.1471244
+            ],
+            "length": 0.31076799999999993,
+            "thickness": 0.22,
+            "height": 2.4,
+            "alignment": 1,
+            "gap": 8.023465000000002,
+            "projections": [
+              -1.0232189000000003,
+              -0.023218900000000264
+            ],
+            "coveredWidth": 0,
+            "parallel": true,
+            "fullWidth": false,
+            "glass": false,
+            "supported": false
+          },
+          {
+            "wall": "auto-wall-45",
+            "from": [
+              3.3054416,
+              1.7233499
+            ],
+            "to": [
+              3.3054416,
+              1.8363564
+            ],
+            "length": 0.11300650000000001,
+            "thickness": 0.22,
+            "height": 2.4,
+            "alignment": 1,
+            "gap": 8.051716600000002,
+            "projections": [
+              -0.9102124000000003,
+              0.08978759999999975
+            ],
+            "coveredWidth": 0.08978759999999975,
+            "parallel": true,
+            "fullWidth": false,
+            "glass": false,
+            "supported": false
+          },
+          {
+            "wall": "auto-wall-46",
+            "from": [
+              3.2771899,
+              1.4973368
+            ],
+            "to": [
+              3.2771899,
+              1.7233499
+            ],
+            "length": 0.22601310000000008,
+            "thickness": 0.22,
+            "height": 2.4,
+            "alignment": 1,
+            "gap": 8.079968300000003,
+            "projections": [
+              -0.6841993000000002,
+              0.3158006999999998
+            ],
+            "coveredWidth": 0.22601310000000008,
+            "parallel": true,
+            "fullWidth": false,
+            "glass": false,
+            "supported": false
+          },
+          {
+            "wall": "auto-wall-62",
+            "from": [
+              3.1359317,
+              5.3113078
+            ],
+            "to": [
+              3.1359317,
+              9.3795436
+            ],
+            "length": 4.0682358,
+            "thickness": 0.16,
+            "height": 2.4,
+            "alignment": 1,
+            "gap": 8.251226500000001,
+            "projections": [
+              -4.4981703,
+              -3.4981703
+            ],
+            "coveredWidth": 0,
+            "parallel": true,
+            "fullWidth": false,
+            "glass": false,
+            "supported": false
+          },
+          {
+            "wall": "auto-wall-33",
+            "from": [
+              2.6274023,
+              9.4925501
+            ],
+            "to": [
+              2.6274023,
+              9.5773051
+            ],
+            "length": 0.08475499999999947,
+            "thickness": 0.22,
+            "height": 2.4,
+            "alignment": 1,
+            "gap": 8.729755900000002,
+            "projections": [
+              -8.679412600000001,
+              -7.679412600000001
+            ],
+            "coveredWidth": 0,
+            "parallel": true,
+            "fullWidth": false,
+            "glass": false,
+            "supported": false
+          },
+          {
+            "wall": "auto-wall-59",
+            "from": [
+              1.8928597,
+              2.1471244
+            ],
+            "to": [
+              1.8928597,
+              4.4637587
+            ],
+            "length": 2.3166342999999996,
+            "thickness": 0.16,
+            "height": 2.4,
+            "alignment": 1,
+            "gap": 9.494298500000001,
+            "projections": [
+              -1.3339869000000002,
+              -0.3339869000000002
+            ],
+            "coveredWidth": 0,
+            "parallel": true,
+            "fullWidth": false,
+            "glass": false,
+            "supported": false
+          },
+          {
+            "wall": "auto-wall-41",
+            "from": [
+              1.6668466,
+              2.1471244
+            ],
+            "to": [
+              1.6668466,
+              2.7686605
+            ],
+            "length": 0.6215361000000001,
+            "thickness": 0.22,
+            "height": 2.4,
+            "alignment": 1,
+            "gap": 9.690311600000003,
+            "projections": [
+              -1.3339869000000002,
+              -0.3339869000000002
+            ],
+            "coveredWidth": 0,
+            "parallel": true,
+            "fullWidth": false,
+            "glass": false,
+            "supported": false
+          },
+          {
+            "wall": "auto-wall-37",
+            "from": [
+              0.8192975,
+              9.4925501
+            ],
+            "to": [
+              0.8192975,
+              9.5773051
+            ],
+            "length": 0.08475499999999947,
+            "thickness": 0.22,
+            "height": 2.4,
+            "alignment": 1,
+            "gap": 10.537860700000003,
+            "projections": [
+              -8.679412600000001,
+              -7.679412600000001
+            ],
+            "coveredWidth": 0,
+            "parallel": true,
+            "fullWidth": false,
+            "glass": false,
+            "supported": false
+          },
+          {
+            "wall": "auto-wall-39",
+            "from": [
+              0,
+              2.7686605
+            ],
+            "to": [
+              0,
+              9.4925501
+            ],
+            "length": 6.723889600000001,
+            "thickness": 0.22,
+            "height": 2.4,
+            "alignment": 1,
+            "gap": 11.357158200000002,
+            "projections": [
+              -1.9555230000000003,
+              -0.9555230000000003
+            ],
+            "coveredWidth": 0,
+            "parallel": true,
+            "fullWidth": false,
+            "glass": false,
+            "supported": false
+          }
+        ]
+      }
+    },
+    {
+      "id": "auto-furniture-14",
+      "room": "bedroom1",
+      "button": "안방",
+      "before": {
+        "id": "auto-furniture-14",
+        "room": "bedroom1",
+        "kind": "wardrobe",
+        "x": 12.882746599999999,
+        "z": 4.594739,
+        "rotation": 0,
+        "source": "typical",
+        "evidence": {
+          "note": "방 종류와 크기·충돌 여유로 자동 규칙 배치한 예시입니다. 실제 가구 위치는 확인하지 않았습니다."
+        }
+      },
+      "rejected": {
+        "geometry": 40,
+        "navigation": 0
+      },
+      "status": "omitted",
+      "candidates": 40,
+      "reason": "No full rear-face wall support candidate preserving other furniture, existing room starts and walking connections"
+    },
+    {
+      "id": "auto-furniture-17",
+      "room": "bedroom2",
+      "button": "침실2",
+      "before": {
+        "id": "auto-furniture-17",
+        "room": "bedroom2",
+        "kind": "wardrobe",
+        "x": 0.9060131,
+        "z": 6.0073209,
+        "rotation": 0,
+        "source": "typical",
+        "evidence": {
+          "note": "방 종류와 크기·충돌 여유로 자동 규칙 배치한 예시입니다. 실제 가구 위치는 확인하지 않았습니다."
+        }
+      },
+      "rejected": {
+        "geometry": 64,
+        "navigation": 9
+      },
+      "status": "placed",
+      "candidates": 152,
+      "after": {
+        "id": "auto-furniture-17",
+        "room": "bedroom2",
+        "kind": "wardrobe",
+        "x": 2.7359317,
+        "z": 6.4913077999999995,
+        "rotation": -1.5707963267948966,
+        "source": "typical",
+        "evidence": {
+          "note": "실제 벽 auto-wall-62에 뒷면 전체를 붙인 공통 예시 배치. 실제 가구 위치는 미확인."
+        }
+      },
+      "wall": "auto-wall-62",
+      "support": {
+        "width": 1,
+        "height": 2.01,
+        "depth": 0.58,
+        "back": [
+          3.0259317,
+          6.4913077999999995
+        ],
+        "ends": [
+          [
+            3.0259317,
+            5.9913077999999995
+          ],
+          [
+            3.0259317,
+            6.9913077999999995
+          ]
+        ],
+        "supported": true,
+        "supportingWalls": [
+          {
+            "wall": "auto-wall-62",
+            "from": [
+              3.1359317,
+              5.3113078
+            ],
+            "to": [
+              3.1359317,
+              9.3795436
+            ],
+            "length": 4.0682358,
+            "thickness": 0.16,
+            "height": 2.4,
+            "alignment": 1,
+            "gap": 0.029999999999999943,
+            "projections": [
+              0.6799999999999997,
+              1.6799999999999997
+            ],
+            "coveredWidth": 1,
+            "parallel": true,
+            "fullWidth": true,
+            "glass": false,
+            "supported": true
+          }
+        ],
+        "parallelWalls": [
+          {
+            "wall": "auto-wall-62",
+            "from": [
+              3.1359317,
+              5.3113078
+            ],
+            "to": [
+              3.1359317,
+              9.3795436
+            ],
+            "length": 4.0682358,
+            "thickness": 0.16,
+            "height": 2.4,
+            "alignment": 1,
+            "gap": 0.029999999999999943,
+            "projections": [
+              0.6799999999999997,
+              1.6799999999999997
+            ],
+            "coveredWidth": 1,
+            "parallel": true,
+            "fullWidth": true,
+            "glass": false,
+            "supported": true
+          },
+          {
+            "wall": "auto-wall-46",
+            "from": [
+              3.2771899,
+              1.4973368
+            ],
+            "to": [
+              3.2771899,
+              1.7233499
+            ],
+            "length": 0.22601310000000008,
+            "thickness": 0.22,
+            "height": 2.4,
+            "alignment": 1,
+            "gap": 0.14125820000000044,
+            "projections": [
+              4.493970999999999,
+              5.493970999999999
+            ],
+            "coveredWidth": 0,
+            "parallel": true,
+            "fullWidth": false,
+            "glass": false,
+            "supported": false
+          },
+          {
+            "wall": "auto-wall-45",
+            "from": [
+              3.3054416,
+              1.7233499
+            ],
+            "to": [
+              3.3054416,
+              1.8363564
+            ],
+            "length": 0.11300650000000001,
+            "thickness": 0.22,
+            "height": 2.4,
+            "alignment": 1,
+            "gap": 0.16950990000000016,
+            "projections": [
+              4.267957899999999,
+              5.267957899999999
+            ],
+            "coveredWidth": 0,
+            "parallel": true,
+            "fullWidth": false,
+            "glass": false,
+            "supported": false
+          },
+          {
+            "wall": "auto-wall-44",
+            "from": [
+              3.3336932,
+              1.8363564
+            ],
+            "to": [
+              3.3336932,
+              2.1471244
+            ],
+            "length": 0.31076799999999993,
+            "thickness": 0.22,
+            "height": 2.4,
+            "alignment": 1,
+            "gap": 0.1977615000000001,
+            "projections": [
+              4.1549514,
+              5.1549514
+            ],
+            "coveredWidth": 0,
+            "parallel": true,
+            "fullWidth": false,
+            "glass": false,
+            "supported": false
+          },
+          {
+            "wall": "auto-wall-48",
+            "from": [
+              3.6162096,
+              0
+            ],
+            "to": [
+              3.6162096,
+              1.4973368
+            ],
+            "length": 1.4973368,
+            "thickness": 0.22,
+            "height": 2.4,
+            "alignment": 1,
+            "gap": 0.48027790000000026,
+            "projections": [
+              5.9913077999999995,
+              6.9913077999999995
+            ],
+            "coveredWidth": 0,
+            "parallel": true,
+            "fullWidth": false,
+            "glass": false,
+            "supported": false
+          },
+          {
+            "wall": "auto-wall-33",
+            "from": [
+              2.6274023,
+              9.4925501
+            ],
+            "to": [
+              2.6274023,
+              9.5773051
+            ],
+            "length": 0.08475499999999947,
+            "thickness": 0.22,
+            "height": 2.4,
+            "alignment": 1,
+            "gap": -0.5085294000000004,
+            "projections": [
+              -3.5012423000000013,
+              -2.5012423000000013
+            ],
+            "coveredWidth": 0,
+            "parallel": true,
+            "fullWidth": false,
+            "glass": false,
+            "supported": false
+          },
+          {
+            "wall": "auto-wall-31",
+            "from": [
+              3.813971,
+              9.4925501
+            ],
+            "to": [
+              3.813971,
+              9.5773051
+            ],
+            "length": 0.08475499999999947,
+            "thickness": 0.22,
+            "height": 2.4,
+            "alignment": 1,
+            "gap": 0.6780392999999997,
+            "projections": [
+              -3.5012423000000013,
+              -2.5012423000000013
+            ],
+            "coveredWidth": 0,
+            "parallel": true,
+            "fullWidth": false,
+            "glass": false,
+            "supported": false
+          },
+          {
+            "wall": "auto-wall-59",
+            "from": [
+              1.8928597,
+              2.1471244
+            ],
+            "to": [
+              1.8928597,
+              4.4637587
+            ],
+            "length": 2.3166342999999996,
+            "thickness": 0.16,
+            "height": 2.4,
+            "alignment": 1,
+            "gap": -1.213072,
+            "projections": [
+              3.8441833999999995,
+              4.8441833999999995
+            ],
+            "coveredWidth": 0,
+            "parallel": true,
+            "fullWidth": false,
+            "glass": false,
+            "supported": false
+          },
+          {
+            "wall": "auto-wall-56",
+            "from": [
+              4.3366263,
+              0
+            ],
+            "to": [
+              4.3366263,
+              1.1300655
+            ],
+            "length": 1.1300655,
+            "thickness": 0.16,
+            "height": 2.4,
+            "alignment": 1,
+            "gap": 1.2306946,
+            "projections": [
+              5.9913077999999995,
+              6.9913077999999995
+            ],
+            "coveredWidth": 0,
+            "parallel": true,
+            "fullWidth": false,
+            "glass": false,
+            "supported": false
+          },
+          {
+            "wall": "auto-wall-41",
+            "from": [
+              1.6668466,
+              2.1471244
+            ],
+            "to": [
+              1.6668466,
+              2.7686605
+            ],
+            "length": 0.6215361000000001,
+            "thickness": 0.22,
+            "height": 2.4,
+            "alignment": 1,
+            "gap": -1.4690851,
+            "projections": [
+              3.8441833999999995,
+              4.8441833999999995
+            ],
+            "coveredWidth": 0,
+            "parallel": true,
+            "fullWidth": false,
+            "glass": false,
+            "supported": false
+          },
+          {
+            "wall": "auto-wall-37",
+            "from": [
+              0.8192975,
+              9.4925501
+            ],
+            "to": [
+              0.8192975,
+              9.5773051
+            ],
+            "length": 0.08475499999999947,
+            "thickness": 0.22,
+            "height": 2.4,
+            "alignment": 1,
+            "gap": -2.3166341999999998,
+            "projections": [
+              -3.5012423000000013,
+              -2.5012423000000013
+            ],
+            "coveredWidth": 0,
+            "parallel": true,
+            "fullWidth": false,
+            "glass": false,
+            "supported": false
+          },
+          {
+            "wall": "auto-wall-27",
+            "from": [
+              5.6220758,
+              9.4925501
+            ],
+            "to": [
+              5.6220758,
+              9.5773051
+            ],
+            "length": 0.08475499999999947,
+            "thickness": 0.22,
+            "height": 2.4,
+            "alignment": 1,
+            "gap": 2.4861441,
+            "projections": [
+              -3.5012423000000013,
+              -2.5012423000000013
+            ],
+            "coveredWidth": 0,
+            "parallel": true,
+            "fullWidth": false,
+            "glass": false,
+            "supported": false
+          },
+          {
+            "wall": "auto-wall-57",
+            "from": [
+              5.8198373,
+              0
+            ],
+            "to": [
+              5.8198373,
+              1.1865688
+            ],
+            "length": 1.1865688,
+            "thickness": 0.16,
+            "height": 2.4,
+            "alignment": 1,
+            "gap": 2.7139056,
+            "projections": [
+              5.9913077999999995,
+              6.9913077999999995
+            ],
+            "coveredWidth": 0,
+            "parallel": true,
+            "fullWidth": false,
+            "glass": false,
+            "supported": false
+          },
+          {
+            "wall": "auto-wall-2",
+            "from": [
+              5.9610955,
+              0
+            ],
+            "to": [
+              5.9610955,
+              0.0847549
+            ],
+            "length": 0.0847549,
+            "thickness": 0.22,
+            "height": 2.4,
+            "alignment": 1,
+            "gap": 2.8251638000000003,
+            "projections": [
+              5.9913077999999995,
+              6.9913077999999995
+            ],
+            "coveredWidth": 0,
+            "parallel": true,
+            "fullWidth": false,
+            "glass": false,
+            "supported": false
+          },
+          {
+            "wall": "auto-wall-63",
+            "from": [
+              6.1871086,
+              5.3113078
+            ],
+            "to": [
+              6.1871086,
+              9.3795436
+            ],
+            "length": 4.0682358,
+            "thickness": 0.16,
+            "height": 2.4,
+            "alignment": 1,
+            "gap": 3.0811769,
+            "projections": [
+              0.6799999999999997,
+              1.6799999999999997
+            ],
+            "coveredWidth": 1,
+            "parallel": true,
+            "fullWidth": true,
+            "glass": false,
+            "supported": false
+          },
+          {
+            "wall": "auto-wall-39",
+            "from": [
+              0,
+              2.7686605
+            ],
+            "to": [
+              0,
+              9.4925501
+            ],
+            "length": 6.723889600000001,
+            "thickness": 0.22,
+            "height": 2.4,
+            "alignment": 1,
+            "gap": -3.1359316999999995,
+            "projections": [
+              3.2226472999999993,
+              4.222647299999999
+            ],
+            "coveredWidth": 1,
+            "parallel": true,
+            "fullWidth": true,
+            "glass": false,
+            "supported": false
+          },
+          {
+            "wall": "auto-wall-25",
+            "from": [
+              6.8086446,
+              9.4925501
+            ],
+            "to": [
+              6.8086446,
+              9.5773051
+            ],
+            "length": 0.08475499999999947,
+            "thickness": 0.22,
+            "height": 2.4,
+            "alignment": 1,
+            "gap": 3.6727129,
+            "projections": [
+              -3.5012423000000013,
+              -2.5012423000000013
+            ],
+            "coveredWidth": 0,
+            "parallel": true,
+            "fullWidth": false,
+            "glass": false,
+            "supported": false
+          },
+          {
+            "wall": "auto-wall-22",
+            "from": [
+              10.4248542,
+              9.4925501
+            ],
+            "to": [
+              10.4248542,
+              9.5773051
+            ],
+            "length": 0.08475499999999947,
+            "thickness": 0.22,
+            "height": 2.4,
+            "alignment": 1,
+            "gap": 7.2889225,
+            "projections": [
+              -3.5012423000000013,
+              -2.5012423000000013
+            ],
+            "coveredWidth": 0,
+            "parallel": true,
+            "fullWidth": false,
+            "glass": false,
+            "supported": false
+          },
+          {
+            "wall": "auto-wall-60",
+            "from": [
+              10.5519865,
+              2.260131
+            ],
+            "to": [
+              10.5519865,
+              4.0964874
+            ],
+            "length": 1.8363564,
+            "thickness": 0.16,
+            "height": 2.4,
+            "alignment": 1,
+            "gap": 7.4460548,
+            "projections": [
+              3.7311767999999996,
+              4.7311768
+            ],
+            "coveredWidth": 0,
+            "parallel": true,
+            "fullWidth": false,
+            "glass": false,
+            "supported": false
+          },
+          {
+            "wall": "auto-wall-61",
+            "from": [
+              10.9333836,
+              5.141798
+            ],
+            "to": [
+              10.9333836,
+              8.2212265
+            ],
+            "length": 3.0794285000000006,
+            "thickness": 0.16,
+            "height": 2.4,
+            "alignment": 1,
+            "gap": 7.827451900000001,
+            "projections": [
+              0.8495097999999999,
+              1.8495097999999999
+            ],
+            "coveredWidth": 1,
+            "parallel": true,
+            "fullWidth": true,
+            "glass": false,
+            "supported": false
+          },
+          {
+            "wall": "auto-wall-20",
+            "from": [
+              11.1593967,
+              9.4925501
+            ],
+            "to": [
+              11.1593967,
+              9.5773051
+            ],
+            "length": 0.08475499999999947,
+            "thickness": 0.22,
+            "height": 2.4,
+            "alignment": 1,
+            "gap": 8.023465000000002,
+            "projections": [
+              -3.5012423000000013,
+              -2.5012423000000013
+            ],
+            "coveredWidth": 0,
+            "parallel": true,
+            "fullWidth": false,
+            "glass": false,
+            "supported": false
+          },
+          {
+            "wall": "auto-wall-58",
+            "from": [
+              11.3571582,
+              0.0847549
+            ],
+            "to": [
+              11.3571582,
+              2.3731375
+            ],
+            "length": 2.2883826,
+            "thickness": 0.16,
+            "height": 2.4,
+            "alignment": 1,
+            "gap": 8.2512265,
+            "projections": [
+              5.906552899999999,
+              6.906552899999999
+            ],
+            "coveredWidth": 0,
+            "parallel": true,
+            "fullWidth": false,
+            "glass": false,
+            "supported": false
+          },
+          {
+            "wall": "auto-wall-16",
+            "from": [
+              12.7697401,
+              9.4925501
+            ],
+            "to": [
+              12.7697401,
+              9.5773051
+            ],
+            "length": 0.08475499999999947,
+            "thickness": 0.22,
+            "height": 2.4,
+            "alignment": 1,
+            "gap": 9.6338084,
+            "projections": [
+              -3.5012423000000013,
+              -2.5012423000000013
+            ],
+            "coveredWidth": 0,
+            "parallel": true,
+            "fullWidth": false,
+            "glass": false,
+            "supported": false
+          },
+          {
+            "wall": "auto-wall-13",
+            "from": [
+              15.1711292,
+              0.0847549
+            ],
+            "to": [
+              15.1711292,
+              9.4925501
+            ],
+            "length": 9.4077952,
+            "thickness": 0.22,
+            "height": 2.4,
+            "alignment": 1,
+            "gap": 12.035197499999999,
+            "projections": [
+              5.906552899999999,
+              6.906552899999999
+            ],
+            "coveredWidth": 1,
+            "parallel": true,
+            "fullWidth": true,
+            "glass": false,
+            "supported": false
+          }
+        ]
+      }
+    },
+    {
+      "id": "auto-furniture-19",
+      "room": "bedroom3",
+      "button": "침실1",
+      "before": {
+        "id": "auto-furniture-19",
+        "room": "bedroom3",
+        "kind": "wardrobe",
+        "x": 3.9006867,
+        "z": 6.0073209,
+        "rotation": 0,
+        "source": "typical",
+        "evidence": {
+          "note": "방 종류와 크기·충돌 여유로 자동 규칙 배치한 예시입니다. 실제 가구 위치는 확인하지 않았습니다."
+        }
+      },
+      "rejected": {
+        "geometry": 12,
+        "navigation": 0
+      },
+      "status": "placed",
+      "candidates": 171,
+      "after": {
+        "id": "auto-furniture-19",
+        "room": "bedroom3",
+        "kind": "wardrobe",
+        "x": 3.5359317,
+        "z": 6.039543599999998,
+        "rotation": 1.5707963267948966,
+        "source": "typical",
+        "evidence": {
+          "note": "실제 벽 auto-wall-62에 뒷면 전체를 붙인 공통 예시 배치. 실제 가구 위치는 미확인."
+        }
+      },
+      "wall": "auto-wall-62",
+      "support": {
+        "width": 1,
+        "height": 2.01,
+        "depth": 0.58,
+        "back": [
+          3.2459317,
+          6.039543599999998
+        ],
+        "ends": [
+          [
+            3.2459317,
+            6.539543599999998
+          ],
+          [
+            3.2459317,
+            5.539543599999998
+          ]
+        ],
+        "supported": true,
+        "supportingWalls": [
+          {
+            "wall": "auto-wall-62",
+            "from": [
+              3.1359317,
+              5.3113078
+            ],
+            "to": [
+              3.1359317,
+              9.3795436
+            ],
+            "length": 4.0682358,
+            "thickness": 0.16,
+            "height": 2.4,
+            "alignment": 1,
+            "gap": 0.029999999999999916,
+            "projections": [
+              0.22823579999999843,
+              1.2282357999999984
+            ],
+            "coveredWidth": 1,
+            "parallel": true,
+            "fullWidth": true,
+            "glass": false,
+            "supported": true
+          }
+        ],
+        "parallelWalls": [
+          {
+            "wall": "auto-wall-62",
+            "from": [
+              3.1359317,
+              5.3113078
+            ],
+            "to": [
+              3.1359317,
+              9.3795436
+            ],
+            "length": 4.0682358,
+            "thickness": 0.16,
+            "height": 2.4,
+            "alignment": 1,
+            "gap": 0.029999999999999916,
+            "projections": [
+              0.22823579999999843,
+              1.2282357999999984
+            ],
+            "coveredWidth": 1,
+            "parallel": true,
+            "fullWidth": true,
+            "glass": false,
+            "supported": true
+          },
+          {
+            "wall": "auto-wall-46",
+            "from": [
+              3.2771899,
+              1.4973368
+            ],
+            "to": [
+              3.2771899,
+              1.7233499
+            ],
+            "length": 0.22601310000000008,
+            "thickness": 0.22,
+            "height": 2.4,
+            "alignment": 1,
+            "gap": -0.14125820000000006,
+            "projections": [
+              4.042206799999998,
+              5.042206799999998
+            ],
+            "coveredWidth": 0,
+            "parallel": true,
+            "fullWidth": false,
+            "glass": false,
+            "supported": false
+          },
+          {
+            "wall": "auto-wall-45",
+            "from": [
+              3.3054416,
+              1.7233499
+            ],
+            "to": [
+              3.3054416,
+              1.8363564
+            ],
+            "length": 0.11300650000000001,
+            "thickness": 0.22,
+            "height": 2.4,
+            "alignment": 1,
+            "gap": -0.16950989999999985,
+            "projections": [
+              3.816193699999998,
+              4.816193699999998
+            ],
+            "coveredWidth": 0,
+            "parallel": true,
+            "fullWidth": false,
+            "glass": false,
+            "supported": false
+          },
+          {
+            "wall": "auto-wall-44",
+            "from": [
+              3.3336932,
+              1.8363564
+            ],
+            "to": [
+              3.3336932,
+              2.1471244
+            ],
+            "length": 0.31076799999999993,
+            "thickness": 0.22,
+            "height": 2.4,
+            "alignment": 1,
+            "gap": -0.19776149999999978,
+            "projections": [
+              3.703187199999998,
+              4.703187199999999
+            ],
+            "coveredWidth": 0,
+            "parallel": true,
+            "fullWidth": false,
+            "glass": false,
+            "supported": false
+          },
+          {
+            "wall": "auto-wall-48",
+            "from": [
+              3.6162096,
+              0
+            ],
+            "to": [
+              3.6162096,
+              1.4973368
+            ],
+            "length": 1.4973368,
+            "thickness": 0.22,
+            "height": 2.4,
+            "alignment": 1,
+            "gap": -0.48027789999999965,
+            "projections": [
+              5.539543599999998,
+              6.539543599999998
+            ],
+            "coveredWidth": 0,
+            "parallel": true,
+            "fullWidth": false,
+            "glass": false,
+            "supported": false
+          },
+          {
+            "wall": "auto-wall-33",
+            "from": [
+              2.6274023,
+              9.4925501
+            ],
+            "to": [
+              2.6274023,
+              9.5773051
+            ],
+            "length": 0.08475499999999947,
+            "thickness": 0.22,
+            "height": 2.4,
+            "alignment": 1,
+            "gap": 0.5085293999999997,
+            "projections": [
+              -3.9530065000000025,
+              -2.9530065000000025
+            ],
+            "coveredWidth": 0,
+            "parallel": true,
+            "fullWidth": false,
+            "glass": false,
+            "supported": false
+          },
+          {
+            "wall": "auto-wall-31",
+            "from": [
+              3.813971,
+              9.4925501
+            ],
+            "to": [
+              3.813971,
+              9.5773051
+            ],
+            "length": 0.08475499999999947,
+            "thickness": 0.22,
+            "height": 2.4,
+            "alignment": 1,
+            "gap": -0.6780393000000003,
+            "projections": [
+              -3.9530065000000025,
+              -2.9530065000000025
+            ],
+            "coveredWidth": 0,
+            "parallel": true,
+            "fullWidth": false,
+            "glass": false,
+            "supported": false
+          },
+          {
+            "wall": "auto-wall-56",
+            "from": [
+              4.3366263,
+              0
+            ],
+            "to": [
+              4.3366263,
+              1.1300655
+            ],
+            "length": 1.1300655,
+            "thickness": 0.16,
+            "height": 2.4,
+            "alignment": 1,
+            "gap": -1.1706945999999996,
+            "projections": [
+              5.539543599999998,
+              6.539543599999998
+            ],
+            "coveredWidth": 0,
+            "parallel": true,
+            "fullWidth": false,
+            "glass": false,
+            "supported": false
+          },
+          {
+            "wall": "auto-wall-59",
+            "from": [
+              1.8928597,
+              2.1471244
+            ],
+            "to": [
+              1.8928597,
+              4.4637587
+            ],
+            "length": 2.3166342999999996,
+            "thickness": 0.16,
+            "height": 2.4,
+            "alignment": 1,
+            "gap": 1.273072,
+            "projections": [
+              3.392419199999998,
+              4.392419199999998
+            ],
+            "coveredWidth": 0,
+            "parallel": true,
+            "fullWidth": false,
+            "glass": false,
+            "supported": false
+          },
+          {
+            "wall": "auto-wall-41",
+            "from": [
+              1.6668466,
+              2.1471244
+            ],
+            "to": [
+              1.6668466,
+              2.7686605
+            ],
+            "length": 0.6215361000000001,
+            "thickness": 0.22,
+            "height": 2.4,
+            "alignment": 1,
+            "gap": 1.4690851,
+            "projections": [
+              3.392419199999998,
+              4.392419199999998
+            ],
+            "coveredWidth": 0,
+            "parallel": true,
+            "fullWidth": false,
+            "glass": false,
+            "supported": false
+          },
+          {
+            "wall": "auto-wall-37",
+            "from": [
+              0.8192975,
+              9.4925501
+            ],
+            "to": [
+              0.8192975,
+              9.5773051
+            ],
+            "length": 0.08475499999999947,
+            "thickness": 0.22,
+            "height": 2.4,
+            "alignment": 1,
+            "gap": 2.3166341999999998,
+            "projections": [
+              -3.9530065000000025,
+              -2.9530065000000025
+            ],
+            "coveredWidth": 0,
+            "parallel": true,
+            "fullWidth": false,
+            "glass": false,
+            "supported": false
+          },
+          {
+            "wall": "auto-wall-27",
+            "from": [
+              5.6220758,
+              9.4925501
+            ],
+            "to": [
+              5.6220758,
+              9.5773051
+            ],
+            "length": 0.08475499999999947,
+            "thickness": 0.22,
+            "height": 2.4,
+            "alignment": 1,
+            "gap": -2.4861441,
+            "projections": [
+              -3.9530065000000025,
+              -2.9530065000000025
+            ],
+            "coveredWidth": 0,
+            "parallel": true,
+            "fullWidth": false,
+            "glass": false,
+            "supported": false
+          },
+          {
+            "wall": "auto-wall-57",
+            "from": [
+              5.8198373,
+              0
+            ],
+            "to": [
+              5.8198373,
+              1.1865688
+            ],
+            "length": 1.1865688,
+            "thickness": 0.16,
+            "height": 2.4,
+            "alignment": 1,
+            "gap": -2.6539055999999994,
+            "projections": [
+              5.539543599999998,
+              6.539543599999998
+            ],
+            "coveredWidth": 0,
+            "parallel": true,
+            "fullWidth": false,
+            "glass": false,
+            "supported": false
+          },
+          {
+            "wall": "auto-wall-2",
+            "from": [
+              5.9610955,
+              0
+            ],
+            "to": [
+              5.9610955,
+              0.0847549
+            ],
+            "length": 0.0847549,
+            "thickness": 0.22,
+            "height": 2.4,
+            "alignment": 1,
+            "gap": -2.8251637999999994,
+            "projections": [
+              5.539543599999998,
+              6.539543599999998
+            ],
+            "coveredWidth": 0,
+            "parallel": true,
+            "fullWidth": false,
+            "glass": false,
+            "supported": false
+          },
+          {
+            "wall": "auto-wall-63",
+            "from": [
+              6.1871086,
+              5.3113078
+            ],
+            "to": [
+              6.1871086,
+              9.3795436
+            ],
+            "length": 4.0682358,
+            "thickness": 0.16,
+            "height": 2.4,
+            "alignment": 1,
+            "gap": -3.0211769000000004,
+            "projections": [
+              0.22823579999999843,
+              1.2282357999999984
+            ],
+            "coveredWidth": 1,
+            "parallel": true,
+            "fullWidth": true,
+            "glass": false,
+            "supported": false
+          },
+          {
+            "wall": "auto-wall-39",
+            "from": [
+              0,
+              2.7686605
+            ],
+            "to": [
+              0,
+              9.4925501
+            ],
+            "length": 6.723889600000001,
+            "thickness": 0.22,
+            "height": 2.4,
+            "alignment": 1,
+            "gap": 3.1359317,
+            "projections": [
+              2.770883099999998,
+              3.770883099999998
+            ],
+            "coveredWidth": 1,
+            "parallel": true,
+            "fullWidth": true,
+            "glass": false,
+            "supported": false
+          },
+          {
+            "wall": "auto-wall-25",
+            "from": [
+              6.8086446,
+              9.4925501
+            ],
+            "to": [
+              6.8086446,
+              9.5773051
+            ],
+            "length": 0.08475499999999947,
+            "thickness": 0.22,
+            "height": 2.4,
+            "alignment": 1,
+            "gap": -3.6727129,
+            "projections": [
+              -3.9530065000000025,
+              -2.9530065000000025
+            ],
+            "coveredWidth": 0,
+            "parallel": true,
+            "fullWidth": false,
+            "glass": false,
+            "supported": false
+          },
+          {
+            "wall": "auto-wall-22",
+            "from": [
+              10.4248542,
+              9.4925501
+            ],
+            "to": [
+              10.4248542,
+              9.5773051
+            ],
+            "length": 0.08475499999999947,
+            "thickness": 0.22,
+            "height": 2.4,
+            "alignment": 1,
+            "gap": -7.288922500000001,
+            "projections": [
+              -3.9530065000000025,
+              -2.9530065000000025
+            ],
+            "coveredWidth": 0,
+            "parallel": true,
+            "fullWidth": false,
+            "glass": false,
+            "supported": false
+          },
+          {
+            "wall": "auto-wall-60",
+            "from": [
+              10.5519865,
+              2.260131
+            ],
+            "to": [
+              10.5519865,
+              4.0964874
+            ],
+            "length": 1.8363564,
+            "thickness": 0.16,
+            "height": 2.4,
+            "alignment": 1,
+            "gap": -7.3860548,
+            "projections": [
+              3.2794125999999983,
+              4.279412599999999
+            ],
+            "coveredWidth": 0,
+            "parallel": true,
+            "fullWidth": false,
+            "glass": false,
+            "supported": false
+          },
+          {
+            "wall": "auto-wall-61",
+            "from": [
+              10.9333836,
+              5.141798
+            ],
+            "to": [
+              10.9333836,
+              8.2212265
+            ],
+            "length": 3.0794285000000006,
+            "thickness": 0.16,
+            "height": 2.4,
+            "alignment": 1,
+            "gap": -7.767451900000001,
+            "projections": [
+              0.3977455999999986,
+              1.3977455999999986
+            ],
+            "coveredWidth": 1,
+            "parallel": true,
+            "fullWidth": true,
+            "glass": false,
+            "supported": false
+          },
+          {
+            "wall": "auto-wall-20",
+            "from": [
+              11.1593967,
+              9.4925501
+            ],
+            "to": [
+              11.1593967,
+              9.5773051
+            ],
+            "length": 0.08475499999999947,
+            "thickness": 0.22,
+            "height": 2.4,
+            "alignment": 1,
+            "gap": -8.023465,
+            "projections": [
+              -3.9530065000000025,
+              -2.9530065000000025
+            ],
+            "coveredWidth": 0,
+            "parallel": true,
+            "fullWidth": false,
+            "glass": false,
+            "supported": false
+          },
+          {
+            "wall": "auto-wall-58",
+            "from": [
+              11.3571582,
+              0.0847549
+            ],
+            "to": [
+              11.3571582,
+              2.3731375
+            ],
+            "length": 2.2883826,
+            "thickness": 0.16,
+            "height": 2.4,
+            "alignment": 1,
+            "gap": -8.1912265,
+            "projections": [
+              5.454788699999998,
+              6.454788699999998
+            ],
+            "coveredWidth": 0,
+            "parallel": true,
+            "fullWidth": false,
+            "glass": false,
+            "supported": false
+          },
+          {
+            "wall": "auto-wall-16",
+            "from": [
+              12.7697401,
+              9.4925501
+            ],
+            "to": [
+              12.7697401,
+              9.5773051
+            ],
+            "length": 0.08475499999999947,
+            "thickness": 0.22,
+            "height": 2.4,
+            "alignment": 1,
+            "gap": -9.6338084,
+            "projections": [
+              -3.9530065000000025,
+              -2.9530065000000025
+            ],
+            "coveredWidth": 0,
+            "parallel": true,
+            "fullWidth": false,
+            "glass": false,
+            "supported": false
+          },
+          {
+            "wall": "auto-wall-13",
+            "from": [
+              15.1711292,
+              0.0847549
+            ],
+            "to": [
+              15.1711292,
+              9.4925501
+            ],
+            "length": 9.4077952,
+            "thickness": 0.22,
+            "height": 2.4,
+            "alignment": 1,
+            "gap": -12.035197499999999,
+            "projections": [
+              5.454788699999998,
+              6.454788699999998
+            ],
+            "coveredWidth": 1,
+            "parallel": true,
+            "fullWidth": true,
+            "glass": false,
+            "supported": false
+          }
+        ]
+      }
+    }
+  ],
+  "bathrooms": [
+    {
+      "room": "bath1",
+      "button": "욕실2",
+      "status": "unchanged",
+      "explicitPolygon": false
+    },
+    {
+      "room": "bath2",
+      "button": "욕실1",
+      "status": "unchanged",
+      "explicitPolygon": false
+    }
+  ],
+  "manualCoordinates": 0,
+  "parity": {
+    "otherHomeFields": true,
+    "bedsAndDesks": true,
+    "unchangedRooms": true,
+    "roomPolygons": true
+  },
+  "changedRooms": [
+    {
+      "room": "dress1",
+      "button": "드레스룸"
+    },
+    {
+      "room": "bedroom1",
+      "button": "안방"
+    },
+    {
+      "room": "bedroom2",
+      "button": "침실2"
+    },
+    {
+      "room": "bedroom3",
+      "button": "침실1"
+    }
+  ],
+  "afterConnections": {
+    "radius": 0.22,
+    "step": 0.15,
+    "groups": [
+      [
+        "balcony1",
+        "balcony2",
+        "bath1",
+        "bath2",
+        "bedroom1",
+        "bedroom2",
+        "bedroom3",
+        "dress1",
+        "entry1",
+        "kitchen1",
+        "kitchen2",
+        "living1",
+        "utility1"
+      ]
+    ],
+    "rooms": [
+      {
+        "id": "kitchen1",
+        "button_name": "주방",
+        "component": 0,
+        "valid_target": true
+      },
+      {
+        "id": "dress1",
+        "button_name": "드레스룸",
+        "component": 0,
+        "valid_target": true
+      },
+      {
+        "id": "balcony1",
+        "button_name": "발코니2",
+        "component": 0,
+        "valid_target": true
+      },
+      {
+        "id": "kitchen2",
+        "button_name": "주방식당",
+        "component": 0,
+        "valid_target": true
+      },
+      {
+        "id": "entry1",
+        "button_name": "현관",
+        "component": 0,
+        "valid_target": true
+      },
+      {
+        "id": "bath1",
+        "button_name": "욕실2",
+        "component": 0,
+        "valid_target": true
+      },
+      {
+        "id": "bath2",
+        "button_name": "욕실1",
+        "component": 0,
+        "valid_target": true
+      },
+      {
+        "id": "bedroom1",
+        "button_name": "안방",
+        "component": 0,
+        "valid_target": true
+      },
+      {
+        "id": "bedroom2",
+        "button_name": "침실2",
+        "component": 0,
+        "valid_target": true
+      },
+      {
+        "id": "bedroom3",
+        "button_name": "침실1",
+        "component": 0,
+        "valid_target": true
+      },
+      {
+        "id": "living1",
+        "button_name": "거실",
+        "component": 0,
+        "valid_target": true
+      },
+      {
+        "id": "balcony2",
+        "button_name": "발코니1",
+        "component": 0,
+        "valid_target": true
+      },
+      {
+        "id": "utility1",
+        "button_name": "실외기실",
+        "component": 0,
+        "valid_target": true
+      }
+    ],
+    "reachable": [
+      {
+        "id": "kitchen1",
+        "reachable": true
+      },
+      {
+        "id": "dress1",
+        "reachable": true
+      },
+      {
+        "id": "balcony1",
+        "reachable": true
+      },
+      {
+        "id": "kitchen2",
+        "reachable": true
+      },
+      {
+        "id": "entry1",
+        "reachable": true
+      },
+      {
+        "id": "bath1",
+        "reachable": true
+      },
+      {
+        "id": "bath2",
+        "reachable": true
+      },
+      {
+        "id": "bedroom1",
+        "reachable": true
+      },
+      {
+        "id": "bedroom2",
+        "reachable": true
+      },
+      {
+        "id": "bedroom3",
+        "reachable": true
+      },
+      {
+        "id": "living1",
+        "reachable": true
+      },
+      {
+        "id": "balcony2",
+        "reachable": true
+      },
+      {
+        "id": "utility1",
+        "reachable": true
+      }
+    ]
+  },
+  "invalidStorageAfter": [],
+  "invalidBathroomAfter": [],
+  "missingMandatory": [],
+  "homeSha256": "6662d320a723d568beb0117e1d27f6310407885ab5c31bf30bed80952e56e640"
+}

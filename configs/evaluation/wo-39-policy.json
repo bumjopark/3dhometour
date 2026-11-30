@@ -1,0 +1,26 @@
+{
+  "unit": "facade",
+  "seed": "WO-39-blind-pair-v1:2026-10-26",
+  "fill_fraction_limit": 0.2,
+  "capture_views": [
+    "one-metre",
+    "half-metre",
+    "oblique"
+  ],
+  "sizes": [
+    [
+      1920,
+      1080,
+      1
+    ],
+    [
+      2735,
+      977,
+      1.25
+    ]
+  ],
+  "promotion": "every observed window/view/size must have no detected defects, both blind orders prefer candidate, and independent Codex visual approval; unobserved faces N/A; distance reported separately",
+  "baseline": "current public default at same pose; step-0 OneBailey approval exception is separate from automatic quality-pass",
+  "prompt": "한 장의 비교표입니다. 위쪽 A와 아래쪽 B는 같은 방, 같은 카메라에서 본 창밖입니다. 새 버전인지 여부는 알려지지 않았습니다. 두 창밖 중 실제 아파트 창에서 밖을 보는 느낌이 더 자연스러운 쪽을 고르세요. 건물과 나무 사진이 끊기지 않고 넓게 이어지는가, 회색/검정 막이나 가장자리 픽셀 줄무늬가 건물의 창문 격자를 가리는가를 함께 보세요. 사진 조각이 떠 있는 화면도, 사진을 어두운 막으로 덮어 이음새만 감춘 화면도 좋지 않습니다. 밝은 하늘 자체를 안개로 판단하지 마세요. 실내 벽/창틀/시스템의 안내 배지는 평가하지 마세요. 두 부분을 실제로 각각 관찰하고 판단하세요. 동률이면 tie입니다. 원본 사진에 남은 사람/로고/글자/삽입 도면은 overlay, 사진 끝은 photo_edge, 늘인 픽셀 띠는 stretched_stripe입니다. fill_fraction은 사진의 세부를 덮는 인공 막의 면적/창 면적(0~1)입니다. 평가는 독립적으로 기록하며 수치를 만들어내지 마세요. JSON만 출력하세요: {\"winner\":\"A|B|tie\",\"reason\":\"눈으로 보이는 근거 한 문장\",\"A\":{\"photo_edge\":false,\"stretched_stripe\":false,\"fill_fraction\":0.0,\"overlay\":false,\"evidence\":\"관측\"},\"B\":{\"photo_edge\":false,\"stretched_stripe\":false,\"fill_fraction\":0.0,\"overlay\":false,\"evidence\":\"관측\"}}",
+  "input_layout": "vertical-pair"
+}
