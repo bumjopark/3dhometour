@@ -6,6 +6,10 @@ Roomtour turns an apartment floor plan and a video tour into a 3D home you can w
 
 Live demo (browse only): https://hometour.coco-ai.shop/
 
+| Watch the home take shape · 1 min 28 sec | Walk through the home · 52 sec |
+| --- | --- |
+| [![Floor plan with room labels during the build replay](demo-media/build.webp)](demo-media/build.mp4) | [![Living room facing the window](demo-media/walk.webp)](demo-media/walk.mp4) |
+
 ## Scope and limitations
 
 Roomtour is designed for Korean apartment plans around 84 m². Dimensions are estimates and furniture illustrates a possible layout. A window may show footage from elsewhere in the same apartment complex or a representative landscape.

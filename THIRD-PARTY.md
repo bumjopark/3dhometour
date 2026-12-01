@@ -88,6 +88,10 @@ Roomtour 기여자가 작성한 코드에는 루트의 [MIT 라이선스](LICENS
 | ujeonghanyang84-full-auto-v5 | [도면](https://ebyw.co.kr/ace-cube/) | [영상](https://www.youtube.com/watch?v=Pew9zdC-cnM) | 기록 없음 | 확인 못 함 |
 | cheongjugreenity84a-full-auto-v4 | [도면](https://terynet.tistory.com/1106) | [영상](https://www.youtube.com/watch?v=kBoTQlS51xQ) | 기록 없음 | CC BY 4.0 |
 
+README의 두 영상은 청주 집의 앱 화면을 녹화한 것이고, 대표 이미지는 각 영상에서 뽑았다. 도면과 영상 출처는 위 표의 `cheongjugreenity84a-full-auto-v4` 행에 있다.
+
+The two README videos show the Cheongju home in the app. Each preview is a frame from its video. The Cheongju row above lists the floor plan and source footage.
+
 ## 이전 작업과 시험 자료 / Earlier builds and test fixtures
 
 기존 빌드와 회귀 시험에 사용한 자료의 출처도 보존합니다.
