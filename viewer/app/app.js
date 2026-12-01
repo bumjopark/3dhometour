@@ -1,4 +1,4 @@
-import {messages} from './messages.js';
+import {appendBrowseRepositoryLink, messages} from './messages.js';
 const browseOnly=document.documentElement.hasAttribute('data-browse-only');
 const $=id=>document.getElementById(id), tabs=browseOnly?['library']:['library','build','queue'];
 let lang=new URLSearchParams(location.search).get('lang')||localStorage.getItem('roomtour-app-lang');
@@ -94,6 +94,7 @@ function render(){
   document.documentElement.lang=lang;document.title=tr(tab)+' · '+tr('brand');$('brand').textContent=tr('brand');
   for(const l of ['ko','en']){$(l).textContent=tr(l);$(l).setAttribute('aria-pressed',String(lang===l));}
   document.querySelectorAll('[data-t]').forEach(e=>e.textContent=tr(e.dataset.t));
+  appendBrowseRepositoryLink(lang);
   document.querySelectorAll('[data-tab]').forEach(e=>{const k=e.dataset.tab;e.textContent=tr(k);e.setAttribute('aria-current',tab===k?'page':'false');$(k).hidden=tab!==k;});
   $('about-link').href='./about.html?lang='+lang;
   renderLibrary();

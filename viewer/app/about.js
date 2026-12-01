@@ -1,4 +1,4 @@
-import {messages} from './messages.js';
+import {appendBrowseRepositoryLink, messages} from './messages.js';
 
 const params=new URLSearchParams(location.search);
 let lang=(params.get('lang')||localStorage.getItem('roomtour-app-lang'))==='en'?'en':'ko';
@@ -7,6 +7,7 @@ function translate(){
   const t=messages[lang];
   document.documentElement.lang=lang;document.title=t.about+' · Roomtour';
   document.querySelectorAll('[data-t]').forEach(el=>{el.textContent=t[el.dataset.t];});
+  appendBrowseRepositoryLink(lang);
   document.querySelectorAll('[data-alt]').forEach(el=>{el.alt=t[el.dataset.alt];});
   document.querySelectorAll('[data-film]').forEach(el=>{el.title=t[el.dataset.film];});
   document.querySelectorAll('[data-destination]').forEach(a=>{a.href='./?lang='+lang+'#'+a.dataset.destination;});
