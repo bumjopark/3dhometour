@@ -1527,8 +1527,8 @@
   },
   {
    "path": "viewer/app/about.js",
-   "bytes": 2306,
-   "sha256": "8a93496246b1e2948252027a6bbd5447667ee44cb3dc20205031f4a485bc1ae5"
+   "bytes": 2550,
+   "sha256": "56d073dd8772c7d0eb36c40b4d4f0ed02068e133562aacc29f6aa8674015794e"
   },
   {
    "path": "viewer/app/app.css",
@@ -1537,8 +1537,8 @@
   },
   {
    "path": "viewer/app/app.js",
-   "bytes": 11974,
-   "sha256": "241e7753591643d0baf19d24f73e40e097c50b66e7df69b5a1a738783813381b"
+   "bytes": 12189,
+   "sha256": "00f0dd1653bd09ecb276cec4b4e0e482b52bd150d3812baa61b65979abe2deec"
   },
   {
    "path": "viewer/app/index.html",
@@ -1562,8 +1562,8 @@
   },
   {
    "path": "viewer/app/messages.js",
-   "bytes": 11121,
-   "sha256": "3867d7be221b7f4f5cb5d616ef9fc296deb5dc26a8959c88de604470b01e6f21"
+   "bytes": 10714,
+   "sha256": "584d12b113b433196c4b79ca2face8a1b4288c350bec6bf43418085b6d833a10"
   },
   {
    "path": "viewer/app/step-build.webp",
@@ -2717,5 +2717,5 @@
   }
  ],
  "count": 543,
- "bytes": 30778303
+ "bytes": 30778355
 }

@@ -1,5 +1,6 @@
-import {appendBrowseRepositoryLink, messages} from './messages.js';
+import {messages} from './messages.js';
 
+const browseOnly=document.documentElement.hasAttribute('data-browse-only');
 const params=new URLSearchParams(location.search);
 let lang=(params.get('lang')||localStorage.getItem('roomtour-app-lang'))==='en'?'en':'ko';
 const films=document.getElementById('films');
@@ -7,7 +8,12 @@ function translate(){
   const t=messages[lang];
   document.documentElement.lang=lang;document.title=t.about+' · Roomtour';
   document.querySelectorAll('[data-t]').forEach(el=>{el.textContent=t[el.dataset.t];});
-  appendBrowseRepositoryLink(lang);
+  if (browseOnly) {
+    const link = document.createElement('a');
+    link.href = 'https://github.com/bumjopark/3dhometour';
+    link.textContent = lang === 'en' ? 'GitHub repository' : 'GitHub 저장소';
+    document.querySelector('[data-t=browseOnly]').append(' ', link);
+  }
   document.querySelectorAll('[data-alt]').forEach(el=>{el.alt=t[el.dataset.alt];});
   document.querySelectorAll('[data-film]').forEach(el=>{el.title=t[el.dataset.film];});
   document.querySelectorAll('[data-destination]').forEach(a=>{a.href='./?lang='+lang+'#'+a.dataset.destination;});
@@ -18,7 +24,7 @@ for(const l of ['ko','en'])document.getElementById(l).onclick=()=>{
   lang=l;localStorage.setItem('roomtour-app-lang',l);
   const u=new URL(location.href);u.searchParams.set('lang',l);history.replaceState(null,'',u);translate();
 };
-if(document.documentElement.hasAttribute('data-browse-only')){
+if(browseOnly){
   document.querySelector('[data-destination=build]').hidden=true;
   document.querySelector('[data-t=browseOnly]').hidden=false;
 }

@@ -1,5 +1,4 @@
 const pairs={
-  repositoryLink:['GitHub 저장소','GitHub repository'],
   browseOnly:['이 사이트는 둘러보기 전용입니다. 직접 집을 지으려면 README에 따라 설치하고 실행하세요.','This site is for browsing only. To build your own home, follow the README to install and run Roomtour.'],
   videoPrep:['영상 준비','Prepare videos'],convert:['변환','Converting'],downloadVideo:['내려받기','Downloading'],
   videoFiles:['내 영상 파일','My video files'],chooseVideos:['영상 파일 선택','Choose videos'],
@@ -43,11 +42,3 @@ const pairs={
   'input-triage':['입력 확인','Input review'],'vlm-input-card':['도면 입력 카드','Plan input card'],'plan-ocr':['도면 글자 읽기','Plan OCR'],'plan-label-review':['도면 이름 확인','Plan labels'],'plan-footprint':['외곽 계산','Footprint'],'metric-scale-proposal':['축척 추정','Scale estimate'],'auto-furnish':['가구 배치','Furniture'],'required-fixtures':['필수 설비','Fixtures'],'video-classification':['영상 분류','Video classification'],'video-independent-type':['영상 유형 확인','Video type'],'video-scene-cuts':['영상 장면 나누기','Video scenes'],'navigation':['보행 검사','Walkability'],'draft-screening':['초안 검사','Draft review'],'window-view':['창밖 영상 훑기','Window views']
 };
 export const messages=Object.fromEntries(['ko','en'].map((lang,i)=>[lang,Object.fromEntries(Object.entries(pairs).map(([key,v])=>[key,v[i]]))]));
-
-export function appendBrowseRepositoryLink(lang) {
-  if (!document.documentElement.hasAttribute('data-browse-only')) return;
-  const link = document.createElement('a');
-  link.href = 'https://github.com/bumjopark/3dhometour';
-  link.textContent = messages[lang].repositoryLink;
-  document.querySelector('[data-t=browseOnly]').append(' ', link);
-}
